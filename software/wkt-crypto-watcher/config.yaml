@@ -1,0 +1,110 @@
+# WKT crypto paper watcher: every threshold lives here. Paper only, simulated ledger on live public quotes.
+# The hash of this file's PARSED values goes on every log line. Change any value and the counts restart under the new hash
+# (comment edits do not count as changes). List each change in CONFIG-CHANGES.md.
+# Rules source: D:\WKP\Investing\wkt-locked-rules.md. Design: DESIGN.md. Devils-advocate ruling 2026-11-26. Choices: CHANGES-2026-11-30.md.
+# Indicator periods (EMA 20/50, Bollinger 20, MACD 12/26/9, stochastic 14/3, ADX 14) and market-mood weights are fixed in code (copied from the stock watcher).
+
+mode: paper                    # startup refuses anything else. No live path exists.
+scan_interval_seconds: 900     # quotes and exits checked every 15 minutes, candles fetched once per new settled hour
+
+pairs:                         # frozen list (DA change 8: BTC, ETH and at most 4 more). Kraken name is the cross-check pair. Cap = max position percent of equity (tier 1 = 25, tier 2 = 15).
+  - {id: BTC-USD, kraken: XBTUSD, cap_pct: 25}
+  - {id: ETH-USD, kraken: ETHUSD, cap_pct: 25}
+  - {id: SOL-USD, kraken: SOLUSD, cap_pct: 15}
+market_gauge: BTC-USD
+
+data:
+  timeframe_seconds: 3600
+  bars_lookback_hours: 130
+  bar_settle_minutes: 60         # Q2: a bar is used only once its end is this far in the past (one full interval)
+  max_gap_bars_in_window: 0      # any missing hourly bar inside the last min_bars = UNKNOWN
+  max_clock_skew_seconds: 5
+  quote_max_age_seconds: 10
+  spread_insane_bps: 500         # above this the quote is UNKNOWN (a merely wide spread is a SKIP, see filters)
+  source_disagree_bps: 50        # Coinbase mid versus Kraken mid
+  breaker_scans: 3               # consecutive scans with the primary source down open the circuit breaker
+  breaker_clear_scans: 2
+
+paper_book:
+  starting_equity: 100000.0      # placeholder, results judged in percent
+  fee_bps_each_side: 0           # ASSUMPTION: market-maker routing shows no fee line. The 95 bps exchange fee is run as scenario F95
+  max_gap_atr: 1.0               # drop a signal if the fill-time mid is more than this many ATR from the signal close
+  signal_max_age_minutes: 120    # main ledger: a waiting signal expires after this
+  weekend_extra_bps: 20          # Q3: extra haircut on entries filled on a weekend or in LOW_LIQ hours
+  min_order_usd: 1.00            # PLACEHOLDER, Robinhood minimum NOT VERIFIED
+  qty_decimals: 8                # PLACEHOLDER, increment NOT VERIFIED
+
+ledgers:                       # judging ledger is zac (and zac_60, the $60 view). main is a plumbing check, labeled "not tradeable by Zac".
+  - {name: main, kind: main, equity: 100000, haircut_bps: 15}
+  - {name: zac, kind: zac, equity: 100000, haircut_bps: 30}
+  - {name: zac_60, kind: zac, equity: 60, haircut_bps: 30}
+
+zac_ledger:                    # Q8 default: Zac can act at lunch and in the evening, ET hours [start, end)
+  windows_et: [[12, 13], [18, 21]]
+  ticket_max_age_hours: 20
+
+rules:
+  min_score_to_trade: 70
+  risk_per_trade_pct: {70: 0.5, 80: 1.0, 90: 2.0}
+  atr_stop_multiple: 2.0
+  atr_period: 14
+  reward_multiple: 2.5
+  time_stop_hours: 72            # 3 days, locked rules for crypto
+  daily_kill_switch_pct: 5
+  watch_days: [Mon]              # Q5: ET weekday abbreviations, trade only at hot_score or higher
+  hot_score: 90
+  max_open_positions: 4          # open plus waiting signals, per ledger
+
+filters:
+  min_bars: 60
+  min_price: 1.0
+  min_avg_dollar_volume_1h: 200000
+  max_stale_days: 0.5
+  min_24h_usd: 5000000
+  max_spread_bps: 20
+  max_spread_bps_weekend: 10
+  max_cost_to_risk: 0.5          # round trip cost at pass_haircut_bps (30 bps, the pass line) divided by the stop distance in percent. Same 30 bps as the pass line on purpose, F95 is a STRESS level only. F95 cost_r is logged on every trade, see CHANGES
+  min_stop_to_spread: 4          # stop distance must be at least this many times the quoted spread
+
+tags:
+  weekend_days: [Sat, Sun]
+  low_liq_start_hour_et: 0       # ASSUMPTION, only secondary sources
+  low_liq_end_hour_et: 6
+  extra_gate_score: 90           # weekend and LOW_LIQ entries only at this score or higher
+
+counting:
+  min_score: 70                  # a decision counts only at this score or higher, once per setup run
+
+scorecard:
+  haircut_views_bps: [5, 10, 15, 30, 50, 100]   # 50 and 100 are STRESS, not measured
+  pass_haircut_bps: 30           # THE PASS LINE (DESIGN.md section 1 item 4): the Zac-can-act ledger must be positive at 30 bps each side. Also the cost-to-risk filter level. F95 below is a STRESS level, printed first, not the pass line
+  f95: {fee_bps: 95, haircut_bps: 5}            # exchange-routed standard tier scenario, snippet-level confidence
+  coverage_floor_pct: 80         # a counted period watched less than this is reported as partial
+
+end_rule:
+  last_day: "2026-12-24"         # matches the stock watcher. Open paper positions are closed at the last good bid after this ET day
+  close_open_at_last_close: true
+
+sizing:
+  max_loss_per_trade_pct: 3
+  max_loss_per_week_pct: 6
+  total_open_risk_cap_pct: 4.0   # sum of risk-at-stop across open positions
+
+scoring:                       # copied from the stock watcher config, UNVERIFIED, tune only by the one-rule policy
+  base: 55
+  adx_trending: 25
+  adx_range: 20
+  mood_weight: 8
+  volume_good_ratio: 1.2
+  volume_good_pts: 5
+  volume_bad_ratio: 0.6
+  volume_bad_pts: -5
+  stretch_far: 3
+  stretch_far_pts: -20
+  stretch_mid: 2
+  stretch_mid_pts: -8
+  too_volatile_stop_pct: 12
+  too_volatile_pts: -10
+  pullback: {atr_touch: 0.5, rsi_lo: 40, rsi_hi: 60, rsi_pts: 10, macd_pts: 8, trend_pts: 7}
+  mean_reversion: {prev_rsi_max: 35, deep_rsi: 28, deep_pts: 6, range_pts: 12, semi_range_pts: 5, trend_penalty: -10, stoch_low: 20, stoch_pts: 5, knife_pts: -15}
+  breakout: {vol_ratio_min: 1.5, vol_ratio_big: 2.5, vol_big_pts: 12, vol_pts: 6, trend_pts: 6, near_high_frac: 0.25, near_high_pts: 5}

@@ -53,7 +53,7 @@ for s in stops:
         return m.group(1).strip() if m else None
     ti, to = kind("In"), kind("Out")
     PLAIN = ("hard cut", "cross dissolve", "film dissolve", "dip to black")
-    got = [n for n in (ti, to) if n]
+    got = [n for n in (ti, to) if n and not n.lower().startswith("end of")]  # 2026-11-30: "Out: end of video" is not a transition
     if got:
         stop_total += 1
         if any(n.lower() not in PLAIN for n in got): stop_designed += 1
@@ -74,6 +74,7 @@ if cross > MAX_CROSS: fails.append(f"Cross Dissolve appears {cross} times, limit
 if "—" in text: fails.append("em dash found in the document")
 if "Transition map" not in text: warns.append("no Transition map table at the end")
 tot = stop_total
+if len(stops) > 36: fails.append(f"{len(stops)} stops, hard cap is 36 (Zac 2026-12-02)")
 if tot and stop_designed / tot < 0.45: fails.append(f"only {stop_designed} of {tot} stops have a designed transition, target is about half")
 
 print(f"stops {len(stops)} | cross dissolves {cross} | stops with a designed transition {stop_designed} of {tot} | trailer clips {len(clip_lens)} ({sum(l for _, l in clip_lens):.1f}s)")

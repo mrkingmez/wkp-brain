@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14100d">
+<title>Math Mystery: Case Files</title>
+<style>
+:root {
+  --ink: #1a1410;
+  --desk: #14100d;
+  --paper: #f4dfb4;
+  --accent: #e8731a;
+  --deep: #3b1d0a;
+  --stamp: #c4271f;
+  --good: #1f7a46;
+  --slab: "Rockwell", "Roboto Slab", "Cambria", "Georgia", serif;
+  --type: "Courier New", ui-monospace, "SF Mono", Menlo, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --tap: 56px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; font-family: var(--sans); color: var(--ink);
+  background:
+    repeating-linear-gradient(135deg, rgba(255,255,255,.025) 0 2px, transparent 2px 9px),
+    linear-gradient(180deg, var(--deep), var(--desk) 70%);
+  background-color: var(--desk);
+  -webkit-tap-highlight-color: transparent;
+}
+body[data-case] { transition: background .4s; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px var(--stamp); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#app { max-width: 1120px; margin: 0 auto; padding: 14px 14px 56px; }
+
+/* ---------- shared pieces ---------- */
+.label { font-family: var(--type); text-transform: uppercase; letter-spacing: .14em; font-size: 12px; font-weight: 700; }
+.btn {
+  min-height: var(--tap); padding: 12px 22px; border: 3px solid var(--ink); border-radius: 6px;
+  background: var(--accent); color: #fff; font-family: var(--slab); font-weight: 800; font-size: 19px;
+  box-shadow: 0 5px 0 var(--ink); transition: transform .08s, box-shadow .08s, filter .15s;
+  text-shadow: 0 1px 0 rgba(0,0,0,.35);
+}
+.btn:hover { filter: brightness(1.08); }
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--ink); }
+.btn[disabled] { filter: grayscale(1) opacity(.55); cursor: not-allowed; }
+.btn.ghost { background: transparent; color: var(--paper); border-color: var(--paper); box-shadow: 0 5px 0 rgba(244,223,180,.35); text-shadow: none; }
+.btn.paper { background: var(--paper); color: var(--ink); text-shadow: none; }
+.btn.small { min-height: 48px; font-size: 16px; padding: 8px 16px; }
+.stamp {
+  display: inline-block; font-family: var(--type); font-weight: 900; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--stamp); border: 4px double var(--stamp); border-radius: 6px; padding: 4px 12px; transform: rotate(-7deg);
+  mix-blend-mode: multiply; background: rgba(196,39,31,.04);
+}
+.tape { position: absolute; width: 74px; height: 22px; background: rgba(255,246,200,.55); border-left: 2px dashed rgba(0,0,0,.12); border-right: 2px dashed rgba(0,0,0,.12); }
+
+/* ---------- home ---------- */
+.home-hero { position: relative; border: 3px solid #000; border-radius: 8px; overflow: hidden; min-height: 300px; display: flex; align-items: flex-end; box-shadow: 0 10px 0 rgba(0,0,0,.45); }
+.home-hero .art { position: absolute; inset: 0; }
+.home-hero .art svg { width: 100%; height: 100%; display: block; }
+.home-hero .title-block .stamp { display: block; width: fit-content; margin: 0 0 18px; }
+.home-hero .title-block { position: relative; padding: 26px 22px; width: 100%; background: linear-gradient(0deg, rgba(10,6,4,.92), rgba(10,6,4,.0)); color: #fff; }
+.home-hero h1 { margin: 6px 0 4px; font-family: var(--slab); font-size: clamp(40px, 9vw, 84px); line-height: .92; letter-spacing: -.01em; text-transform: uppercase; }
+.home-hero h1 em { font-style: normal; color: var(--accent); }
+.home-hero p { margin: 8px 0 0; max-width: 46ch; font-size: 18px; line-height: 1.4; }
+.folders { margin: 26px 0 0; display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+.folder { position: relative; padding: 26px 18px 18px; background: var(--paper); border: 3px solid #000; border-radius: 4px 12px 6px 6px; box-shadow: 0 8px 0 rgba(0,0,0,.45); display: flex; flex-direction: column; gap: 8px; }
+.folder::before { content: ""; position: absolute; top: -14px; left: 18px; width: 110px; height: 14px; background: var(--paper); border: 3px solid #000; border-bottom: 0; border-radius: 8px 8px 0 0; }
+.folder .no { font-family: var(--type); font-weight: 900; color: var(--accent); font-size: 14px; letter-spacing: .16em; text-transform: uppercase; }
+.folder h2 { margin: 0; font-family: var(--slab); font-size: 27px; line-height: 1.05; }
+.folder p { margin: 0; font-size: 16px; line-height: 1.4; }
+.folder .meta { font-family: var(--type); font-size: 13px; color: #4a3a2a; }
+.folder .row { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 8px; flex-wrap: wrap; }
+.folder.locked { background: #cdbd96; filter: saturate(.55); }
+.folder.locked .btn { background: #6b5a40; }
+.folder .best { font-family: var(--type); font-weight: 700; font-size: 14px; }
+.foot { margin-top: 36px; color: rgba(244,223,180,.75); font-size: 14px; line-height: 1.5; max-width: 70ch; }
+.foot b { color: var(--paper); }
+
+/* ---------- case intro ---------- */
+.intro { margin-top: 10px; display: grid; gap: 20px; grid-template-columns: 1fr; }
+@media (min-width: 860px) { .intro { grid-template-columns: 1.05fr 1fr; align-items: start; } }
+.intro .scene { border: 3px solid #000; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 0 rgba(0,0,0,.45); aspect-ratio: 400/220; }
+.intro .scene svg { width: 100%; height: 100%; display: block; }
+.paper-sheet { position: relative; background: var(--paper); border: 3px solid #000; border-radius: 4px; padding: 26px 22px 22px; box-shadow: 0 8px 0 rgba(0,0,0,.45); }
+.paper-sheet h1 { margin: 6px 0 12px; font-family: var(--slab); font-size: clamp(30px, 6vw, 46px); line-height: 1; }
+.paper-sheet p { font-size: 18px; line-height: 1.5; margin: 0 0 12px; }
+.topbar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 14px; color: var(--paper); }
+.topbar .spacer { flex: 1; }
+.chip { font-family: var(--type); font-weight: 800; font-size: 15px; background: rgba(0,0,0,.45); border: 2px solid rgba(244,223,180,.5); border-radius: 999px; padding: 8px 14px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; color: var(--paper); }
+.chip b { color: #fff; font-size: 20px; }
+
+/* ---------- board ---------- */
+.board { display: grid; gap: 22px; grid-template-columns: 1fr; }
+@media (min-width: 940px) { .board { grid-template-columns: 1.55fr 1fr; align-items: start; } }
+.sect-title { margin: 0 0 12px; color: var(--paper); font-family: var(--slab); font-size: 24px; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.sect-title .label { color: var(--accent); filter: brightness(1.25); }
+.suspects { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 640px) { .suspects { grid-template-columns: repeat(3, 1fr); } }
+.sus { position: relative; background: var(--paper); border: 3px solid #000; border-radius: 4px; padding: 10px 10px 12px; box-shadow: 0 6px 0 rgba(0,0,0,.45); display: flex; flex-direction: column; gap: 6px; transition: transform .2s; }
+.sus:nth-child(odd) { transform: rotate(-.7deg); }
+.sus:nth-child(even) { transform: rotate(.6deg); }
+.sus .pic { position: relative; border: 3px solid #000; background: #fff; aspect-ratio: 1; overflow: hidden; }
+.sus .pic svg { width: 100%; height: 100%; display: block; transition: filter .5s; }
+.sus h3 { margin: 2px 0 0; font-family: var(--slab); font-size: 19px; line-height: 1.1; }
+.sus .role { font-family: var(--type); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #6a4a2a; }
+.sus .blurb { margin: 0; font-size: 14px; line-height: 1.35; }
+.facts { margin: 4px 0 0; padding: 8px 0 0; border-top: 2px dashed rgba(0,0,0,.35); font-family: var(--type); font-size: 12.5px; line-height: 1.45; list-style: none; }
+.facts li { display: block; margin-bottom: 3px; }
+.facts li span::after { content: ":"; }
+.facts li b { font-size: 15px; margin-left: 5px; }
+.sus.cleared { filter: none; }
+.sus.cleared .pic svg { filter: grayscale(1) contrast(.9) brightness(.8); }
+.sus.cleared .facts, .sus.cleared .blurb { opacity: .55; }
+.sus .stampwrap { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.sus .stampwrap .stamp { font-size: 20px; }
+.sus.fresh .stampwrap .stamp { animation: slam .55s cubic-bezier(.2,1.6,.4,1) both; }
+.sus .why { font-size: 12.5px; line-height: 1.35; color: #5a3a22; margin: 0; }
+.sus .accuse { margin-top: 4px; }
+@keyframes slam { 0% { transform: rotate(-7deg) scale(3); opacity: 0; } 70% { opacity: 1; } 100% { transform: rotate(-7deg) scale(1); opacity: 1; } }
+
+.cluelist { display: grid; gap: 12px; }
+.clue { display: grid; grid-template-columns: 52px 1fr auto; gap: 12px; align-items: center; width: 100%; text-align: left; background: var(--paper); border: 3px solid #000; border-radius: 4px; padding: 10px 12px; min-height: 76px; box-shadow: 0 5px 0 rgba(0,0,0,.45); transition: transform .1s; }
+.clue:hover:not(.done) { transform: translateY(-2px); }
+.clue .num { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #fff; font-family: var(--slab); font-weight: 900; font-size: 24px; border: 3px solid #000; }
+.clue h3 { margin: 0; font-family: var(--slab); font-size: 19px; line-height: 1.1; }
+.clue .skill { font-family: var(--type); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #6a4a2a; }
+.clue .state { font-family: var(--type); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .1em; }
+.clue.done { background: #cfd8b8; }
+.clue.done .num { background: var(--good); }
+.clue.done .state { color: var(--good); }
+.evidence { margin-top: 22px; display: grid; gap: 10px; }
+.note { background: #fff7d6; border: 2px solid #000; border-left: 10px solid var(--accent); padding: 10px 12px; font-family: var(--type); font-size: 14px; line-height: 1.45; box-shadow: 0 4px 0 rgba(0,0,0,.4); }
+.note .n { font-weight: 900; color: var(--stamp); }
+.accuse-bar { margin-top: 22px; padding: 14px; border: 3px dashed var(--paper); border-radius: 6px; color: var(--paper); font-size: 17px; line-height: 1.4; }
+.accuse-bar.ready { border-style: solid; border-color: var(--stamp); background: rgba(196,39,31,.18); }
+.accuse-bar b { color: #fff; }
+
+/* ---------- clue sheet (dialog) ---------- */
+.veil { position: fixed; inset: 0; background: rgba(5,3,2,.72); display: flex; align-items: flex-end; justify-content: center; z-index: 20; padding: 0; overflow-y: auto; }
+@media (min-width: 700px) { .veil { align-items: center; padding: 22px; } }
+.sheet { position: relative; width: 100%; max-width: 560px; background: var(--paper); border: 3px solid #000; border-radius: 14px 14px 0 0; padding: 20px 18px 22px; box-shadow: 0 -6px 0 rgba(0,0,0,.4); animation: rise .22s ease-out; max-height: 100vh; overflow-y: auto; }
+@media (min-width: 700px) { .sheet { border-radius: 8px; box-shadow: 0 12px 0 rgba(0,0,0,.5); } }
+@keyframes rise { from { transform: translateY(28px); opacity: 0; } to { transform: none; opacity: 1; } }
+.sheet h2 { margin: 4px 0 8px; font-family: var(--slab); font-size: 28px; line-height: 1.05; }
+.sheet .prompt { font-size: 20px; line-height: 1.45; margin: 0 0 14px; padding: 12px 14px; background: #fff7d6; border-left: 8px solid var(--accent); }
+.sheet .close { position: absolute; top: 10px; right: 10px; min-width: 48px; min-height: 48px; border: 3px solid #000; border-radius: 6px; background: #fff; font-weight: 900; font-size: 20px; }
+.readout { display: flex; align-items: stretch; gap: 8px; margin-bottom: 10px; }
+.readout .screen { flex: 1; min-height: 64px; display: flex; align-items: center; justify-content: flex-end; padding: 0 14px; background: #1a1d16; color: #9dff9a; font-family: var(--type); font-weight: 900; font-size: 34px; border: 3px solid #000; border-radius: 4px; overflow: hidden; text-shadow: 0 0 8px rgba(157,255,154,.45); }
+.readout .screen.shake { animation: shake .4s; }
+.readout .screen .caret { display: inline-block; width: 3px; height: 34px; background: #9dff9a; margin-left: 2px; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes shake { 20% { transform: translateX(-9px); } 40% { transform: translateX(9px); } 60% { transform: translateX(-6px); } 80% { transform: translateX(6px); } }
+.readout .unit { align-self: center; font-family: var(--type); font-weight: 700; font-size: 14px; max-width: 8ch; line-height: 1.1; }
+.pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.pad button { min-height: 64px; font-family: var(--type); font-weight: 900; font-size: 28px; background: #fff; border: 3px solid #000; border-radius: 6px; box-shadow: 0 4px 0 #000; }
+.pad button:active { transform: translateY(3px); box-shadow: 0 1px 0 #000; }
+.pad .wide { grid-column: 1 / -1; background: var(--accent); color: #fff; font-family: var(--slab); font-size: 22px; text-shadow: 0 1px 0 rgba(0,0,0,.35); }
+.pad .erase { background: #f1d0c9; }
+.hints { display: flex; gap: 10px; margin: 14px 0 6px; flex-wrap: wrap; }
+.hints .btn { flex: 1 1 150px; font-size: 16px; }
+.hinttext { margin: 8px 0 0; padding: 10px 12px; background: #e3f1e7; border: 2px solid #1f7a46; border-radius: 4px; font-size: 17px; line-height: 1.4; }
+.msg { min-height: 28px; margin: 10px 0 0; font-weight: 700; font-size: 17px; }
+.msg.bad { color: var(--stamp); }
+.reveal { text-align: left; }
+.reveal .stamp { font-size: 26px; margin-bottom: 8px; }
+.reveal .tag { margin: 12px 0; padding: 14px; background: #fff7d6; border: 3px solid #000; border-left: 12px solid var(--accent); font-family: var(--type); font-size: 17px; line-height: 1.45; font-weight: 700; }
+.reveal ul { margin: 10px 0 16px; padding-left: 20px; font-size: 16px; line-height: 1.45; }
+
+/* ---------- confirm ---------- */
+.confirm .sheet { max-width: 440px; border-radius: 8px; }
+.confirm .row { display: flex; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
+.confirm .row .btn { flex: 1 1 140px; }
+
+/* ---------- win ---------- */
+.win { display: grid; gap: 22px; grid-template-columns: 1fr; margin-top: 10px; }
+@media (min-width: 860px) { .win { grid-template-columns: 340px 1fr; align-items: start; } }
+.mugshot { position: relative; background: var(--paper); border: 3px solid #000; padding: 14px; box-shadow: 0 8px 0 rgba(0,0,0,.45); transform: rotate(-1.4deg); }
+.mugshot .pic { border: 3px solid #000; aspect-ratio: 1; overflow: hidden; background: #fff; }
+.mugshot .pic svg { width: 100%; height: 100%; display: block; }
+.mugshot h2 { margin: 10px 0 0; font-family: var(--slab); font-size: 28px; }
+.mugshot .stamp { position: absolute; right: -6px; top: 28px; font-size: 24px; background: rgba(255,255,255,.7); animation: slam .7s cubic-bezier(.2,1.6,.4,1) both; }
+.scoreboard { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0; }
+.scoreboard div { background: #fff7d6; border: 3px solid #000; padding: 10px; text-align: center; }
+.scoreboard b { display: block; font-family: var(--slab); font-size: 30px; line-height: 1.1; }
+.scoreboard span { font-family: var(--type); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+.rank { font-family: var(--slab); font-size: clamp(26px, 5vw, 38px); margin: 4px 0 8px; color: var(--stamp); }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+</style>
+</head>
+<body>
+<noscript><p style="color:#fff;padding:20px;font:18px sans-serif">Math Mystery needs JavaScript turned on to run. It does not connect to the internet.</p></noscript>
+<div id="app"></div>
+<div id="modal"></div>
+<script>/* Math Mystery engine. Pure functions, no DOM, no network, no storage.
+   Works in a browser (window.MM) and in Node (module.exports) so the same
+   code that ships is the code the tests run. */
+(function (root) {
+  'use strict';
+
+  var SCORE = {
+    clue: 100,        // points per clue before deductions
+    hint1: 15,
+    hint2: 25,
+    wrong: 5,         // per wrong answer
+    floor: 20,        // a solved clue is never worth less than this
+    wrongAccuse: 40,
+    cleanBonus: 50    // no wrong accusation
+  };
+
+  // ---------- safe arithmetic (no eval, no Function) ----------
+  // Supports + - * / // % ( ) and decimals. Used by the tests to prove
+  // every stored answer against its stored expression.
+  function evalExpr(src) {
+    var s = String(src).replace(/\s+/g, '');
+    var i = 0;
+    function peek() { return s.charAt(i); }
+    function num() {
+      var m = /^(\d+(\.\d+)?|\.\d+)/.exec(s.slice(i));
+      if (!m) throw new Error('number expected at ' + i + ' in ' + src);
+      i += m[0].length;
+      return parseFloat(m[0]);
+    }
+    function atom() {
+      if (peek() === '(') {
+        i++;
+        var v = add();
+        if (peek() !== ')') throw new Error('missing ) in ' + src);
+        i++;
+        return v;
+      }
+      if (peek() === '-') { i++; return -atom(); }
+      return num();
+    }
+    function mul() {
+      var v = atom();
+      for (;;) {
+        if (s.substr(i, 2) === '//') { i += 2; v = Math.floor(v / atom()); }
+        else if (peek() === '*') { i++; v = v * atom(); }
+        else if (peek() === '/') { i++; v = v / atom(); }
+        else if (peek() === '%') { i++; v = v % atom(); }
+        else return v;
+      }
+    }
+    function add() {
+      var v = mul();
+      for (;;) {
+        if (peek() === '+') { i++; v = v + mul(); }
+        else if (peek() === '-') { i++; v = v - mul(); }
+        else return v;
+      }
+    }
+    var out = add();
+    if (i !== s.length) throw new Error('unexpected "' + peek() + '" in ' + src);
+    return out;
+  }
+
+  // ---------- reading what a child types ----------
+  // Accepts 36, "36", "1,234", "$4.50", "4.5", "3/4", "1 1/2". Anything else is NaN.
+  function parseAnswer(raw) {
+    if (raw === null || raw === undefined) return NaN;
+    var s = String(raw).trim().replace(/[$,]/g, '').replace(/\s+/g, ' ');
+    if (s === '' || s.length > 14) return NaN;
+    var m;
+    if ((m = /^(\d+) (\d+)\/(\d+)$/.exec(s))) {
+      if (+m[3] === 0) return NaN;
+      return +m[1] + (+m[2]) / (+m[3]);
+    }
+    if ((m = /^(\d+)\/(\d+)$/.exec(s))) {
+      if (+m[2] === 0) return NaN;
+      return (+m[1]) / (+m[2]);
+    }
+    if (/^\d+(\.\d+)?$/.test(s) || /^\.\d+$/.test(s)) return parseFloat(s);
+    return NaN;
+  }
+
+  function checkAnswer(raw, expected) {
+    var v = parseAnswer(raw);
+    if (!isFinite(v)) return false;
+    return Math.abs(v - Number(expected)) < 1e-9;
+  }
+
+  // ---------- elimination rules ----------
+  function ruleHolds(op, have, want) {
+    switch (op) {
+      case 'eq': return have === want;
+      case 'ne': return have !== want;
+      case 'gt': return have > want;
+      case 'gte': return have >= want;
+      case 'lt': return have < want;
+      case 'lte': return have <= want;
+      default: throw new Error('unknown op ' + op);
+    }
+  }
+  var OP_WORDS = {
+    eq: 'to be exactly', ne: 'to not be', gt: 'to be more than',
+    gte: 'to be at least', lt: 'to be less than', lte: 'to be at most'
+  };
+
+  function clueValue(clue) {
+    return clue.rule.value === 'ans' ? Number(clue.answer) : clue.rule.value;
+  }
+
+  // Suspects this clue clears: everyone whose fact fails the clue's rule.
+  function clearedBy(caseData, clue) {
+    var want = clueValue(clue);
+    return caseData.suspects.filter(function (s) {
+      return !ruleHolds(clue.rule.op, s.facts[clue.rule.fact], want);
+    }).map(function (s) { return s.id; });
+  }
+
+  function fill(text, clue) {
+    return String(text).replace(/\{ans\}/g, String(clue.answer));
+  }
+
+  // One-line reason shown on a cleared suspect.
+  function reasonFor(caseData, clue, suspect) {
+    var label = caseData.factLabels[clue.rule.fact];
+    var first = suspect.name.replace(/^(Dr|Mr|Mrs|Ms)\.\s+/, '').split(' ')[0];
+    return 'The evidence needs ' + label + ' ' + OP_WORDS[clue.rule.op] + ' ' +
+      clueValue(clue) + '. ' + first + ' has ' + suspect.facts[clue.rule.fact] + '. Cleared.';
+  }
+
+  // ---------- game state ----------
+  function newGame(caseData) {
+    return {
+      caseId: caseData.id,
+      solved: {},        // clueId -> {attempts, hints, points}
+      progress: {},      // clueId -> {attempts, hints} for clues in progress
+      cleared: {},       // suspectId -> clueId or 'accused'
+      penalties: 0,
+      wrongAccusations: 0,
+      accused: null,
+      finished: false
+    };
+  }
+
+  function clueProgress(game, clueId) {
+    return game.progress[clueId] || { attempts: 0, hints: 0 };
+  }
+
+  function clueWorth(p) {
+    var cost = (p.hints >= 1 ? SCORE.hint1 : 0) + (p.hints >= 2 ? SCORE.hint2 : 0) +
+      p.attempts * SCORE.wrong;
+    return Math.max(SCORE.floor, SCORE.clue - cost);
+  }
+
+  function findClue(caseData, clueId) {
+    for (var i = 0; i < caseData.clues.length; i++) {
+      if (caseData.clues[i].id === clueId) return caseData.clues[i];
+    }
+    return null;
+  }
+
+  function remaining(caseData, game) {
+    return caseData.suspects.filter(function (s) { return !game.cleared[s.id]; })
+      .map(function (s) { return s.id; });
+  }
+
+  function submit(caseData, game, clueId, raw) {
+    var clue = findClue(caseData, clueId);
+    if (!clue) return { ok: false, error: 'no such clue' };
+    if (game.finished) return { ok: false, error: 'case closed' };
+    if (game.solved[clueId]) return { ok: false, error: 'already solved' };
+    if (!isFinite(parseAnswer(raw))) return { ok: false, error: 'not a number' };
+    var p = clueProgress(game, clueId);
+    if (checkAnswer(raw, clue.answer)) {
+      var points = clueWorth(p);
+      game.solved[clueId] = { attempts: p.attempts, hints: p.hints, points: points };
+      var newly = [];
+      clearedBy(caseData, clue).forEach(function (sid) {
+        if (!game.cleared[sid]) { game.cleared[sid] = clueId; newly.push(sid); }
+      });
+      return { ok: true, correct: true, points: points, cleared: newly };
+    }
+    p.attempts += 1;
+    game.progress[clueId] = p;
+    return { ok: true, correct: false, worth: clueWorth(p) };
+  }
+
+  function useHint(caseData, game, clueId) {
+    var clue = findClue(caseData, clueId);
+    if (!clue || game.solved[clueId] || game.finished) return { ok: false };
+    var p = clueProgress(game, clueId);
+    if (p.hints >= clue.hints.length) return { ok: false, error: 'no more hints' };
+    p.hints += 1;
+    game.progress[clueId] = p;
+    return { ok: true, text: clue.hints[p.hints - 1], hintsUsed: p.hints };
+  }
+
+  function canAccuse(caseData, game) {
+    return !game.finished && remaining(caseData, game).length <= 2;
+  }
+
+  function accuse(caseData, game, suspectId) {
+    if (!canAccuse(caseData, game)) return { ok: false, error: 'not yet' };
+    var left = remaining(caseData, game);
+    if (left.indexOf(suspectId) < 0) return { ok: false, error: 'already cleared' };
+    if (suspectId === caseData.culprit) {
+      game.accused = suspectId;
+      game.finished = true;
+      return { ok: true, correct: true };
+    }
+    game.wrongAccusations += 1;
+    game.penalties += SCORE.wrongAccuse;
+    game.cleared[suspectId] = 'accused';
+    return { ok: true, correct: false, penalty: SCORE.wrongAccuse };
+  }
+
+  function maxScore(caseData) {
+    return caseData.clues.length * SCORE.clue + SCORE.cleanBonus;
+  }
+
+  function score(caseData, game) {
+    var total = 0;
+    Object.keys(game.solved).forEach(function (k) { total += game.solved[k].points; });
+    total -= game.penalties;
+    if (game.finished && game.wrongAccusations === 0) total += SCORE.cleanBonus;
+    return Math.max(0, total);
+  }
+
+  function rank(caseData, game) {
+    var pct = score(caseData, game) / maxScore(caseData);
+    if (pct >= 0.9) return 'Master Detective';
+    if (pct >= 0.7) return 'Detective';
+    if (pct >= 0.5) return 'Junior Detective';
+    return 'Trainee Detective';
+  }
+
+  function hintsUsed(game) {
+    var n = 0;
+    Object.keys(game.solved).forEach(function (k) { n += game.solved[k].hints; });
+    Object.keys(game.progress).forEach(function (k) { if (!game.solved[k]) n += game.progress[k].hints; });
+    return n;
+  }
+
+  // ---------- case data check (used by tests and by the build) ----------
+  function validateCase(c) {
+    var problems = [];
+    function bad(m) { problems.push(c.id + ': ' + m); }
+    ['id', 'title', 'grade', 'blurb', 'setting', 'intro', 'solution', 'culprit', 'theme']
+      .forEach(function (k) { if (c[k] === undefined || c[k] === '') bad('missing ' + k); });
+    if (!c.suspects || c.suspects.length !== 6) bad('needs 6 suspects');
+    if (!c.clues || c.clues.length !== 5) bad('needs 5 clues');
+    if (problems.length) return problems;
+    var ids = {};
+    c.suspects.forEach(function (s) {
+      if (ids[s.id]) bad('duplicate suspect ' + s.id);
+      ids[s.id] = true;
+      Object.keys(c.factLabels).forEach(function (f) {
+        if (typeof s.facts[f] !== 'number') bad(s.id + ' missing numeric fact ' + f);
+      });
+    });
+    if (!ids[c.culprit]) bad('culprit is not a suspect');
+    var cleared = {};
+    var seenClue = {};
+    c.clues.forEach(function (cl, idx) {
+      if (seenClue[cl.id]) bad('duplicate clue id ' + cl.id);
+      seenClue[cl.id] = true;
+      var calc;
+      try { calc = evalExpr(cl.expr); } catch (e) { bad(cl.id + ' expr error ' + e.message); return; }
+      if (Math.abs(calc - cl.answer) > 1e-9) bad(cl.id + ' answer ' + cl.answer + ' but expr gives ' + calc);
+      if (!cl.hints || cl.hints.length !== 2) bad(cl.id + ' needs exactly 2 hints');
+      if (!c.factLabels[cl.rule.fact]) bad(cl.id + ' rule uses unknown fact');
+      var out = clearedBy(c, cl);
+      if (out.indexOf(c.culprit) >= 0) bad(cl.id + ' clears the culprit');
+      var fresh = out.filter(function (sid) { return !cleared[sid]; });
+      if (fresh.length < 1) bad(cl.id + ' (clue ' + (idx + 1) + ') clears nobody new');
+      out.forEach(function (sid) { cleared[sid] = true; });
+    });
+    var left = c.suspects.filter(function (s) { return !cleared[s.id]; }).map(function (s) { return s.id; });
+    if (left.length !== 1 || left[0] !== c.culprit) bad('after all clues, suspects left: ' + left.join(','));
+    return problems;
+  }
+
+  var api = {
+    SCORE: SCORE, evalExpr: evalExpr, parseAnswer: parseAnswer, checkAnswer: checkAnswer,
+    ruleHolds: ruleHolds, clearedBy: clearedBy, clueValue: clueValue, fill: fill,
+    reasonFor: reasonFor, newGame: newGame, clueProgress: clueProgress, clueWorth: clueWorth,
+    findClue: findClue, remaining: remaining, submit: submit, useHint: useHint,
+    canAccuse: canAccuse, accuse: accuse, maxScore: maxScore, score: score, rank: rank,
+    hintsUsed: hintsUsed, validateCase: validateCase
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.MM = api;
+})(typeof window !== 'undefined' ? window : this);
+</script>
+<script>/* Original art, drawn in code as SVG. No images, no fonts, nothing fetched. */
+(function (root) {
+  'use strict';
+  var SKINS = ['#f3d3b5', '#e6bb92', '#c98e63', '#9a6440', '#6b4128'];
+
+  function portrait(look, id) {
+    var skin = SKINS[look.skin] || SKINS[1];
+    var hc = look.hairColor || '#333';
+    var s = '';
+    s += '<svg viewBox="0 0 100 100" role="img" aria-hidden="true" focusable="false">';
+    s += '<rect width="100" height="100" fill="' + look.bg + '"/>';
+    s += '<circle cx="82" cy="18" r="30" fill="#fff" opacity=".18"/>';
+    // hair behind head
+    if (look.hair === 'long') {
+      s += '<path d="M27 50 Q25 20 50 20 Q75 20 73 50 L77 84 L23 84Z" fill="' + hc + '"/>';
+    }
+    if (look.hair === 'braids') {
+      s += '<rect x="25" y="46" width="8" height="34" rx="4" fill="' + hc + '"/>';
+      s += '<rect x="67" y="46" width="8" height="34" rx="4" fill="' + hc + '"/>';
+      s += '<path d="M27 52h4M27 60h4M27 68h4M69 52h4M69 60h4M69 68h4" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>';
+    }
+    // shoulders and shirt
+    s += '<path d="M12 100 Q14 72 36 68 L64 68 Q86 72 88 100Z" fill="' + look.shirt + '"/>';
+    s += '<path d="M42 68 L50 80 L58 68Z" fill="' + skin + '"/>';
+    // neck and head
+    s += '<rect x="43" y="58" width="14" height="14" rx="4" fill="' + skin + '"/>';
+    s += '<ellipse cx="50" cy="45" rx="19" ry="22" fill="' + skin + '"/>';
+    s += '<ellipse cx="31" cy="47" rx="3.2" ry="5" fill="' + skin + '"/><ellipse cx="69" cy="47" rx="3.2" ry="5" fill="' + skin + '"/>';
+    // hair front
+    var h = look.hair;
+    if (h === 'short' || h === 'long' || h === 'bun' || h === 'braids' || h === 'cap') {
+      s += '<path d="M30 46 Q28 20 50 21 Q72 20 70 46 Q64 33 50 33 Q36 33 30 46Z" fill="' + hc + '"/>';
+    }
+    if (h === 'bun') s += '<circle cx="50" cy="15" r="8" fill="' + hc + '"/>';
+    if (h === 'curly') {
+      var pts = [[32, 36], [40, 26], [50, 23], [60, 26], [68, 36], [31, 46], [69, 46]];
+      pts.forEach(function (p) { s += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="9" fill="' + hc + '"/>'; });
+    }
+    if (h === 'bald') {
+      s += '<path d="M31 44 Q31 40 33 38 M69 44 Q69 40 67 38" stroke="' + hc + '" stroke-width="4" fill="none" stroke-linecap="round"/>';
+    }
+    if (h === 'cap') {
+      s += '<path d="M29 38 Q30 18 50 18 Q70 18 71 38Z" fill="' + look.shirt + '"/>';
+      s += '<path d="M29 38 L16 41 Q18 45 29 44Z" fill="' + look.shirt + '"/><rect x="29" y="35" width="42" height="5" fill="#000" opacity=".15"/>';
+    }
+    // face
+    s += '<circle cx="43" cy="45" r="2.3" fill="#1b1410"/><circle cx="57" cy="45" r="2.3" fill="#1b1410"/>';
+    s += '<path d="M40 40 Q43 38 46 40 M54 40 Q57 38 60 40" stroke="' + hc + '" stroke-width="1.6" fill="none" stroke-linecap="round"/>';
+    s += '<path d="M50 47 L48.5 53 L51.5 53" stroke="#000" stroke-opacity=".25" fill="none" stroke-width="1.2" stroke-linecap="round"/>';
+    s += '<path d="M43 58 Q50 63 57 58" stroke="#5a2a22" stroke-width="2" fill="none" stroke-linecap="round"/>';
+    // accessories
+    var a = look.acc;
+    if (a === 'glasses') {
+      s += '<circle cx="43" cy="45" r="6.2" fill="none" stroke="#2b2b33" stroke-width="1.8"/><circle cx="57" cy="45" r="6.2" fill="none" stroke="#2b2b33" stroke-width="1.8"/><path d="M49.2 45h1.6" stroke="#2b2b33" stroke-width="1.8"/>';
+    }
+    if (a === 'mustache') {
+      s += '<path d="M40 55 Q45 51 50 55 Q55 51 60 55 Q55 58 50 56 Q45 58 40 55Z" fill="' + hc + '"/>';
+    }
+    if (a === 'beard') {
+      s += '<path d="M31 52 Q33 70 50 72 Q67 70 69 52 Q64 62 50 62 Q36 62 31 52Z" fill="' + hc + '"/>';
+      s += '<path d="M43 58 Q50 63 57 58" stroke="#5a2a22" stroke-width="2" fill="none" stroke-linecap="round"/>';
+    }
+    if (a === 'hat') {
+      s += '<ellipse cx="50" cy="31" rx="30" ry="6" fill="#4a3a2c"/><path d="M33 31 Q34 12 50 12 Q66 12 67 31Z" fill="#5d4a38"/><rect x="33" y="25" width="34" height="5" fill="' + look.shirt + '"/>';
+    }
+    if (a === 'scarf') {
+      s += '<path d="M34 70 Q50 78 66 70 L68 80 Q50 88 32 80Z" fill="' + look.bg + '"/><path d="M34 70 Q50 78 66 70" stroke="#000" stroke-opacity=".2" fill="none" stroke-width="1.5"/><path d="M60 78 L64 94 L72 92 L68 78Z" fill="' + look.bg + '"/>';
+    }
+    if (a === 'bow') {
+      s += '<path d="M50 74 L38 68 L38 80Z M50 74 L62 68 L62 80Z" fill="#c4382f"/><circle cx="50" cy="74" r="3.2" fill="#8d2a22"/>';
+    }
+    s += '</svg>';
+    return s;
+  }
+
+  function scene(name) {
+    var s = '<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true" focusable="false">';
+    if (name === 'harvest') {
+      s += '<defs><linearGradient id="skyH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1646"/><stop offset=".55" stop-color="#b8461f"/><stop offset="1" stop-color="#f2a33a"/></linearGradient></defs>';
+      s += '<rect width="400" height="220" fill="url(#skyH)"/>';
+      s += '<circle cx="320" cy="62" r="26" fill="#ffe7a8" opacity=".9"/>';
+      s += '<path d="M0 150 Q80 120 160 146 T320 140 T400 150 V220 H0Z" fill="#3a1d0b"/>';
+      s += '<path d="M0 176 Q120 150 230 172 T400 168 V220 H0Z" fill="#241006"/>';
+      // tent
+      s += '<path d="M40 150 L100 100 L160 150Z" fill="#f4dfb4"/><path d="M100 100 L100 150" stroke="#b8461f" stroke-width="4"/><path d="M70 150 L100 100 L130 150" fill="#c8512a" opacity=".55"/><rect x="92" y="126" width="16" height="24" fill="#241006"/><path d="M100 100 L100 84 L116 90 L100 96" fill="#e8731a"/>';
+      // big pumpkin
+      s += '<ellipse cx="262" cy="150" rx="68" ry="50" fill="#e8731a"/>';
+      s += '<ellipse cx="236" cy="150" rx="26" ry="48" fill="#cf5f12"/><ellipse cx="288" cy="150" rx="26" ry="48" fill="#cf5f12"/><ellipse cx="262" cy="150" rx="24" ry="50" fill="#f08a2e"/>';
+      s += '<path d="M258 102 Q256 88 266 80 L272 84 Q266 92 268 102Z" fill="#4c5b1d"/><path d="M270 96 Q290 86 298 92 Q288 100 272 100Z" fill="#6b8a2a"/>';
+      s += '<g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="1.6"/><circle cx="110" cy="26" r="1.2"/><circle cx="180" cy="48" r="1.5"/><circle cx="214" cy="20" r="1.2"/><circle cx="370" cy="30" r="1.4"/></g>';
+    } else if (name === 'harbor') {
+      s += '<defs><linearGradient id="skyL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06131f"/><stop offset=".7" stop-color="#14465a"/><stop offset="1" stop-color="#1d6f78"/></linearGradient></defs>';
+      s += '<rect width="400" height="220" fill="url(#skyL)"/>';
+      s += '<g fill="#fff" opacity=".75"><circle cx="40" cy="30" r="1.4"/><circle cx="90" cy="60" r="1"/><circle cx="150" cy="24" r="1.3"/><circle cx="260" cy="40" r="1.1"/><circle cx="360" cy="26" r="1.4"/></g>';
+      s += '<path d="M0 150 Q100 140 200 150 T400 148 V220 H0Z" fill="#0b2a3b"/>';
+      s += '<polygon points="200,58 400,10 400,92" fill="#ffe9a3" opacity=".28"/><polygon points="200,58 0,18 0,98" fill="#ffe9a3" opacity=".16"/>';
+      s += '<path d="M178 190 L190 70 L210 70 L222 190Z" fill="#f2f2ee"/><path d="M184 150 L186 120 L214 120 L216 150Z" fill="#c4382f"/><path d="M188 100 L190 70 L210 70 L212 100Z" fill="#c4382f"/>';
+      s += '<rect x="186" y="52" width="28" height="20" fill="#ffe9a3"/><path d="M182 52 L200 36 L218 52Z" fill="#283a48"/><rect x="194" y="56" width="12" height="12" fill="#fff3c4"/>';
+      s += '<path d="M120 190 Q200 176 280 190 V220 H120Z" fill="#241a12"/>';
+      s += '<g stroke="#9fe1e1" stroke-width="2" fill="none" opacity=".55"><path d="M10 176 q10 -6 20 0 t20 0 t20 0"/><path d="M300 200 q10 -6 20 0 t20 0 t20 0"/><path d="M60 206 q10 -6 20 0 t20 0"/></g>';
+      s += '<path d="M310 182 L360 182 L350 196 L320 196Z" fill="#7a2a22"/><path d="M335 182 L335 150 L356 180Z" fill="#f2f2ee"/>';
+    } else {
+      s += '<defs><linearGradient id="skyR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120a1a"/><stop offset="1" stop-color="#4a1d36"/></linearGradient></defs>';
+      s += '<rect width="400" height="220" fill="url(#skyR)"/>';
+      s += '<circle cx="86" cy="52" r="22" fill="#f5e7c0"/><circle cx="96" cy="46" r="20" fill="#2a0f1f" opacity=".0"/>';
+      s += '<g fill="#fff" opacity=".7"><circle cx="190" cy="30" r="1.3"/><circle cx="250" cy="52" r="1"/><circle cx="330" cy="26" r="1.4"/><circle cx="372" cy="70" r="1.1"/></g>';
+      s += '<path d="M0 150 L60 96 L110 134 L170 80 L240 140 L300 90 L360 130 L400 104 V220 H0Z" fill="#1c0c1a"/>';
+      s += '<path d="M0 170 L70 130 L130 160 L210 120 L300 162 L400 134 V220 H0Z" fill="#12071a"/>';
+      s += '<rect x="0" y="184" width="400" height="6" fill="#53402a"/><rect x="0" y="196" width="400" height="3" fill="#53402a"/>';
+      s += '<g fill="#0b0610"><rect x="60" y="136" width="84" height="46" rx="4"/><rect x="150" y="146" width="70" height="36" rx="3"/><rect x="226" y="146" width="70" height="36" rx="3"/><rect x="302" y="146" width="70" height="36" rx="3"/><rect x="104" y="116" width="24" height="24" rx="2"/><rect x="110" y="98" width="12" height="20"/></g>';
+      s += '<g fill="#ffd36b"><rect x="160" y="154" width="12" height="14" rx="2"/><rect x="180" y="154" width="12" height="14" rx="2"/><rect x="200" y="154" width="12" height="14" rx="2"/><rect x="236" y="154" width="12" height="14" rx="2"/><rect x="256" y="154" width="12" height="14" rx="2"/><rect x="276" y="154" width="12" height="14" rx="2"/><rect x="312" y="154" width="12" height="14" rx="2"/><rect x="332" y="154" width="12" height="14" rx="2"/><rect x="352" y="154" width="12" height="14" rx="2"/><rect x="72" y="146" width="14" height="16" rx="2"/></g>';
+      s += '<g fill="#fff" opacity=".35"><circle cx="112" cy="86" r="10"/><circle cx="124" cy="70" r="13"/><circle cx="144" cy="56" r="16"/></g>';
+    }
+    s += '</svg>';
+    return s;
+  }
+
+  var api = { portrait: portrait, scene: scene };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.MMArt = api;
+})(typeof window !== 'undefined' ? window : this);
+</script>
+<script>window.__MM_EDITION__ = {"id":"full","name":"Full pack: Cases 1 to 3","teasers":[]}; window.__MM_CASES__ = [{"id":"pumpkin","number":1,"title":"The Great Pumpkin Heist","grade":3,"skills":"Division, multiplication, addition, subtraction, money","theme":{"name":"harvest","accent":"#e8731a","deep":"#3b1d0a","paper":"#f4dfb4"},"blurb":"Big Duchess, the 214 pound prize pumpkin, vanished the night before the Cedar Creek Harvest Fair. Six people were near the judging tent. Only one took her.","setting":"Cedar Creek Harvest Fair, the judging tent","intro":["The Cedar Creek Harvest Fair opens at sunrise, and the whole town is coming. The star of the fair is Big Duchess, a pumpkin so large it needed a forklift and three people to place it on the judging stand.","At 9 PM the guard checked the tent. Big Duchess was there. At 9:30 PM the stand was empty and a trail of orange pulp led out under the tent flap.","Deputy Fern has six names on her list and a pile of evidence tags with the numbers smudged out. She needs a detective who can do the math. That detective is you."],"factLabels":{"boot":"boot size","band":"wristband number","seen":"minutes after 8 PM when last seen near the tent"},"suspects":[{"id":"mabel","name":"Mabel Tuck","role":"Pie judge","blurb":"Has judged every pie at the fair for thirty years and never smiled once.","look":{"skin":1,"hair":"bun","hairColor":"#b9b9c2","acc":"glasses","shirt":"#7a3b69","bg":"#f0c27a"},"facts":{"boot":6,"band":24,"seen":55}},{"id":"orrin","name":"Orrin Pike","role":"Prize farmer","blurb":"His pumpkin came second last year and he has not forgotten it.","look":{"skin":0,"hair":"short","hairColor":"#5a3a22","acc":"mustache","shirt":"#2f6b3a","bg":"#e9a35d"},"facts":{"boot":9,"band":32,"seen":48}},{"id":"dee","name":"Dee Okafor","role":"Fair announcer","blurb":"Talks into a microphone all day and sometimes forgets to turn it off.","look":{"skin":3,"hair":"curly","hairColor":"#1e1410","acc":"bow","shirt":"#1d5fa8","bg":"#f2cf8c"},"facts":{"boot":8,"band":25,"seen":30}},{"id":"walt","name":"Walt Brandt","role":"Scarecrow maker","blurb":"Has built forty scarecrows this season and he is two heads short.","look":{"skin":2,"hair":"cap","hairColor":"#8a5a2b","acc":"beard","shirt":"#a8421f","bg":"#e8b46a"},"facts":{"boot":10,"band":27,"seen":50}},{"id":"priya","name":"Priya Nair","role":"Cider seller","blurb":"Her cider stand sits right across from the tent, so she sees everything.","look":{"skin":2,"hair":"long","hairColor":"#1b1311","acc":"scarf","shirt":"#c4382f","bg":"#f0c27a"},"facts":{"boot":12,"band":22,"seen":52}},{"id":"jo","name":"Jo Calloway","role":"Truck driver","blurb":"Hauled Big Duchess to the fair and still has the loading straps.","look":{"skin":4,"hair":"braids","hairColor":"#17100d","acc":"hat","shirt":"#46515c","bg":"#e9a35d"},"facts":{"boot":7,"band":19,"seen":47}}],"clues":[{"id":"c1","title":"The Boot Print","skill":"Division","prompt":"Farmer Pike packed 48 apples into crates. Each crate holds 8 apples. How many crates did he fill?","expr":"48/8","answer":6,"unit":"crates","hints":["Share 48 into groups of 8. How many groups do you get?","Count by 8s: 8, 16, 24 and keep going until you reach 48."],"tag":"Deputy Fern reads your answer off her boot chart. The print in the mud is bigger than size {ans}.","rule":{"fact":"boot","op":"gt","value":"ans"}},{"id":"c2","title":"The Wristband Scrap","skill":"Multiplication","prompt":"The ticket booth sold 5 books of tickets. Each book has 6 tickets. How many tickets is that in all?","expr":"5*6","answer":30,"unit":"tickets","hints":["5 groups of 6 is the same as 5 times 6.","Count by 6s five times: 6, 12, 18, 24, 30."],"tag":"A torn wristband scrap lies by the tent. The number on it is lower than {ans}.","rule":{"fact":"band","op":"lt","value":"ans"}},{"id":"c3","title":"The Guard's Log","skill":"Addition with regrouping","prompt":"Dee called out 28 prize winners in the morning and 17 more in the afternoon. How many winners did she call in all?","expr":"28+17","answer":45,"unit":"winners","hints":["Add the ones first: 8 + 7. Do you need to carry?","8 + 7 = 15. Write 5, carry 1 to the tens, then 2 + 1 + 1."],"tag":"The guard's log says the thief was last seen at the tent more than {ans} minutes after 8:00 PM.","rule":{"fact":"seen","op":"gt","value":"ans"}},{"id":"c4","title":"The Tent Flap","skill":"Subtraction","prompt":"A box holds 100 blue ribbons. 88 have been handed out. How many ribbons are left in the box?","expr":"100-88","answer":12,"unit":"ribbons","hints":["How far is 88 from 100? Count up from 88.","88 plus 2 is 90. 90 plus 10 is 100. Add the two jumps."],"tag":"The thief crawled under the tent flap. The gap is too small for a boot of size {ans} or bigger.","rule":{"fact":"boot","op":"lt","value":"ans"}},{"id":"c5","title":"The Cash Box","skill":"Money and multiplication","prompt":"Mabel sold 5 pies. Each pie cost $4. How many dollars did she collect?","expr":"5*4","answer":20,"unit":"dollars","hints":["Five pies at $4 each is 5 times 4.","Count by 4s: 4, 8, 12, 16, 20."],"tag":"A smudge on the cash box matches a wristband number higher than {ans}.","rule":{"fact":"band","op":"gt","value":"ans"}}],"culprit":"walt","solution":["Walt Brandt is the one wearing size 10 boots, a wristband numbered 27, and was last seen at the tent 50 minutes after 8 PM. Every clue fits him and only him.","Walt's own prize pumpkin rotted a week ago, and the scarecrow contest closes at sunrise. He borrowed Big Duchess to use as a scarecrow head, meaning to bring her back before morning. He hid her behind the hay maze.","Deputy Fern found Big Duchess safe and unbruised. Walt returned her, apologized to the whole fair, and now builds the new scarecrow with a gourd. The fair opened on time."]},{"id":"lighthouse","number":2,"title":"The Lighthouse Lamp Mystery","grade":4,"skills":"Multi-digit division, perimeter, elapsed time, multi-step problems, remainders","theme":{"name":"harbor","accent":"#17a2a2","deep":"#0b2a3b","paper":"#e3ecee"},"blurb":"The great brass lamp of Gull Point Light is gone, and the harbor will be dark tonight. Six people had a reason to be near the tower. One of them has the lamp.","setting":"Gull Point Lighthouse and harbor","intro":["Gull Point Light has guided boats into the harbor for ninety years. Its brass lamp was last polished on Monday and bolted in place on Tuesday.","On Wednesday evening Keeper Marlo climbed the stairs and found the lamp room empty, with four small bolts lying on the floor and a smear of lamp oil on the door.","Fog is rolling in. Boats will need that light by midnight. The harbor log has six names and a set of locked clue sheets. Solve each sheet and the evidence tells you who can be crossed off."],"factLabels":{"key":"key tag number","slip":"boat slip number","tide":"minutes after 6 PM when they left the harbor"},"suspects":[{"id":"marlo","name":"Marlo Quinn","role":"Lighthouse keeper","blurb":"Knows all 245 steps by heart and counts them out loud.","look":{"skin":1,"hair":"short","hairColor":"#c9c9cf","acc":"beard","shirt":"#1f3b63","bg":"#a9d3d6"},"facts":{"key":30,"slip":11,"tide":100}},{"id":"tilda","name":"Tilda Ross","role":"Ferry captain","blurb":"Runs the evening ferry and has never once been late.","look":{"skin":3,"hair":"braids","hairColor":"#1a1210","acc":"hat","shirt":"#b3322b","bg":"#cfe3e5"},"facts":{"key":38,"slip":18,"tide":105}},{"id":"bram","name":"Bram Oduya","role":"Fisherman","blurb":"Leaves before sunrise and comes back smelling of salt and sardines.","look":{"skin":4,"hair":"bald","hairColor":"#17100d","acc":"mustache","shirt":"#e0a21b","bg":"#a9d3d6"},"facts":{"key":36,"slip":10,"tide":75}},{"id":"ned","name":"Ned Quill","role":"Clockmaker","blurb":"Fixes every clock in town and is always chasing one more gear.","look":{"skin":0,"hair":"short","hairColor":"#6b4a2f","acc":"glasses","shirt":"#5b4a8a","bg":"#cfe3e5"},"facts":{"key":40,"slip":12,"tide":95}},{"id":"sunny","name":"Sunny Park","role":"Ice cream seller","blurb":"Sells cones on the pier even in the cold and knows every visitor.","look":{"skin":2,"hair":"long","hairColor":"#2a1a14","acc":"bow","shirt":"#e46a8a","bg":"#a9d3d6"},"facts":{"key":42,"slip":9,"tide":98}},{"id":"hollis","name":"Hollis Ward","role":"Harbor painter","blurb":"Paints the lighthouse every summer and swears it is never the right white.","look":{"skin":1,"hair":"curly","hairColor":"#8a5a2b","acc":"scarf","shirt":"#2c8c6a","bg":"#cfe3e5"},"facts":{"key":50,"slip":13,"tide":110}}],"clues":[{"id":"c1","title":"The Tower Stairs","skill":"Division","prompt":"The lighthouse has 245 steps in 7 equal flights. How many steps are in each flight?","expr":"245/7","answer":35,"unit":"steps","hints":["Split 245 into 7 equal groups. Start with 7 times 30.","7 times 30 is 210. You have 35 left over. How many 7s in 35?"],"tag":"Scratches on the lamp room lock show a key tag number of {ans} or higher.","rule":{"fact":"key","op":"gte","value":"ans"}},{"id":"c2","title":"The Sail Cloth","skill":"Perimeter","prompt":"A square sail has a perimeter of 60 meters. How long is one side of the sail, in meters?","expr":"60/4","answer":15,"unit":"meters","hints":["A square has 4 equal sides. The perimeter is all 4 sides added.","Divide the perimeter by 4."],"tag":"Rope marks on the pier show the thief's boat was tied at a slip numbered lower than {ans}.","rule":{"fact":"slip","op":"lt","value":"ans"}},{"id":"c3","title":"The Ferry Log","skill":"Elapsed time","prompt":"The ferry left at 6:25 PM and docked at 7:55 PM. How many minutes was the trip?","expr":"(7*60+55)-(6*60+25)","answer":90,"unit":"minutes","hints":["From 6:25 to 7:25 is one hour. Then count the rest to 7:55.","One hour is 60 minutes. From 7:25 to 7:55 is 30 more minutes."],"tag":"The harbor bell log shows the thief left more than {ans} minutes after 6 PM.","rule":{"fact":"tide","op":"gt","value":"ans"}},{"id":"c4","title":"The Lamp Bulbs","skill":"Multi-step problem","prompt":"The lamp uses 3 bulbs a night. Marlo has 2 boxes of 12 bulbs and 3 loose bulbs. How many nights will the bulbs last?","expr":"(2*12+3)/3","answer":9,"unit":"nights","hints":["First find how many bulbs there are in all: 2 boxes of 12 plus 3.","That is 27 bulbs. Now share them out, 3 bulbs a night."],"tag":"Slip {ans} was empty all night, so the thief did not tie up there.","rule":{"fact":"slip","op":"ne","value":"ans"}},{"id":"c5","title":"The Flare Boxes","skill":"Division with a remainder","prompt":"Marlo packs 365 flares into boxes of 8. How many full boxes can he pack?","expr":"365//8","answer":45,"unit":"boxes","hints":["Divide 365 by 8. The leftover flares do not fill a box.","8 times 45 is 360. That leaves 5 flares, not enough for another box."],"tag":"Marlo's spare key log shows no key tagged above {ans} was used at the tower.","rule":{"fact":"key","op":"lte","value":"ans"}}],"culprit":"ned","solution":["Ned Quill carried a key tagged 40, tied his boat at slip 12, and left the harbor 95 minutes after 6 PM. Every clue clears the other five and leaves only him.","The old clock in the harbor tower stopped last week and its main gear was worn smooth. Ned knew the lamp's brass gear was the right size. He meant to copy it overnight and bolt the lamp back before dark, but he lost track of time.","The lamp was back in place by 11 PM, with a new brass gear spinning inside the harbor clock. Ned has promised to ask before he borrows, and the harbor kept its light."]},{"id":"train","number":3,"title":"The Midnight Train Ledger","grade":5,"skills":"Order of operations, fractions of a number, decimals and money, number patterns, volume","theme":{"name":"rail","accent":"#c9a227","deep":"#2a0f1f","paper":"#ecdcc0"},"blurb":"The 11 PM night train carries a very old ledger of every ticket sold since 1911. At the end of the line the ledger was gone. Six passengers, one ledger, and a locked case with a number code.","setting":"The Evergreen Night Express","intro":["The Evergreen Night Express runs once a night through the mountains. Its ledger is kept in a steel case in the baggage car, written in ink, and no one has ever opened it without the conductor.","When the train rolled into the last station, the case was open and the ledger was gone. The conductor has six passengers on his list and a clipboard full of sheets that he cannot read.","Each sheet holds a problem. Solve it and the answer completes an evidence note. The notes will tell you who could not have done it."],"factLabels":{"seat":"seat number","ticket":"ticket price in dollars","left":"minutes after 11 PM when they left the platform","car":"car number"},"suspects":[{"id":"abel","name":"Abel Finch","role":"Conductor","blurb":"Punches every ticket twice, just to be sure.","look":{"skin":1,"hair":"short","hairColor":"#8d8d96","acc":"mustache","shirt":"#2a3b5a","bg":"#d9bf8a"},"facts":{"seat":12,"ticket":11,"left":35,"car":2}},{"id":"ines","name":"Dr. Ines Marek","role":"Mountain doctor","blurb":"Travels with a black bag and never lets anyone carry it.","look":{"skin":2,"hair":"bun","hairColor":"#2a1c16","acc":"glasses","shirt":"#2f7a6e","bg":"#e4d1a6"},"facts":{"seat":30,"ticket":16.5,"left":50,"car":3}},{"id":"tobias","name":"Tobias Wren","role":"Stage magician","blurb":"Pulls coins from ears and has never once explained how.","look":{"skin":0,"hair":"short","hairColor":"#1c1c24","acc":"hat","shirt":"#6d1d38","bg":"#d9bf8a"},"facts":{"seat":18,"ticket":14,"left":25,"car":5}},{"id":"nora","name":"Nora Bell","role":"History student","blurb":"Writing a school report on the old railroad and asking every question twice.","look":{"skin":3,"hair":"braids","hairColor":"#17100d","acc":"glasses","shirt":"#c9702a","bg":"#e4d1a6"},"facts":{"seat":24,"ticket":12.5,"left":40,"car":6}},{"id":"clem","name":"Clementine Roux","role":"Newspaper writer","blurb":"Takes notes on everything and trusts nothing she has not checked.","look":{"skin":1,"hair":"curly","hairColor":"#8a3a1f","acc":"scarf","shirt":"#3c5aa6","bg":"#d9bf8a"},"facts":{"seat":22,"ticket":9.75,"left":45,"car":4}},{"id":"gil","name":"Gil Armand","role":"Baggage porter","blurb":"Knows the weight of every suitcase on the train just by lifting it.","look":{"skin":4,"hair":"cap","hairColor":"#17100d","acc":"beard","shirt":"#7a7a2a","bg":"#e4d1a6"},"facts":{"seat":41,"ticket":13,"left":38,"car":1}}],"clues":[{"id":"c1","title":"The Lock Code","skill":"Order of operations","prompt":"The ledger case had a lock. Its code is the value of 2 + 5 × 2. What is the code?","expr":"2+5*2","answer":12,"unit":"","hints":["Multiplication comes before addition.","Work out 5 × 2 first, then add 2."],"tag":"A dent in a cushion shows the thief sat in a seat numbered higher than {ans}.","rule":{"fact":"seat","op":"gt","value":"ans"}},{"id":"c2","title":"The Dining Car","skill":"Fraction of a number","prompt":"The dining car made 25 sandwiches. Three fifths of them were ham. How many ham sandwiches were there?","expr":"25*3/5","answer":15,"unit":"sandwiches","hints":["Find one fifth of 25 first.","One fifth of 25 is 5. Three fifths is 3 times that."],"tag":"A receipt scrap shows the thief paid a ticket price of ${ans} or less.","rule":{"fact":"ticket","op":"lte","value":"ans"}},{"id":"c3","title":"The Gift Shop","skill":"Decimals and money","prompt":"Booklets cost $4.50 each. Clementine buys 4 booklets and one map that costs $12. How many dollars does she spend in all?","expr":"4.5*4+12","answer":30,"unit":"dollars","hints":["Find the cost of the 4 booklets first, then add the map.","4 times $4.50 is $18. Add the $12 map."],"tag":"A pocket watch left on the platform stopped. The thief walked away at least {ans} minutes after 11 PM.","rule":{"fact":"left","op":"gte","value":"ans"}},{"id":"c4","title":"The Car Posts","skill":"Number patterns","prompt":"The posts along the platform are numbered 28, 24, 20, 16, 12, 8 and then the pattern keeps going. What number comes next?","expr":"8-4","answer":4,"unit":"","hints":["Look at how much the number drops each step.","It goes down by 4 every time."],"tag":"Car {ans} was locked all night, so the thief did not ride in car {ans}.","rule":{"fact":"car","op":"ne","value":"ans"}},{"id":"c5","title":"The Luggage Crate","skill":"Volume","prompt":"A luggage crate is 5 meters long, 4 meters wide and 2 meters tall. What is its volume in cubic meters?","expr":"5*4*2","answer":40,"unit":"cubic meters","hints":["Volume is length times width times height.","5 × 4 is 20. Then multiply by 2."],"tag":"Seats numbered {ans} or higher sat behind the luggage crate, and the thief never passed it.","rule":{"fact":"seat","op":"lt","value":"ans"}}],"culprit":"nora","solution":["Nora Bell sat in seat 24, paid $12.50 for her ticket, left the platform 40 minutes after 11 PM, and rode in car 6. The clues clear everyone else.","Nora is writing a report on the old railroad and the ledger holds the only record of the first ticket ever sold. She planned to copy one page in the quiet of the baggage car and put it back before anyone woke up.","The ledger is back in its steel case. The conductor has agreed to let Nora read it at the station library, with him standing beside her, and he is helping with her report."]}];</script>
+<script>/* Math Mystery interface. Everything runs in this page. Nothing is sent anywhere.
+   Progress is saved in localStorage on this device only. */
+(function () {
+  'use strict';
+  var MM = window.MM, Art = window.MMArt;
+  var CASES = window.__MM_CASES__ || [];
+  var EDITION = window.__MM_EDITION__ || { id: 'full', name: 'Full pack', teasers: [] };
+  var app = document.getElementById('app');
+  var modalRoot = document.getElementById('modal');
+  var KEY = 'mm.v1';
+
+  // ---------- storage (safe if blocked) ----------
+  var store = { games: {}, best: {} };
+  try {
+    var raw = window.localStorage.getItem(KEY);
+    if (raw) {
+      var parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        store.games = (parsed.games && typeof parsed.games === 'object') ? parsed.games : {};
+        store.best = (parsed.best && typeof parsed.best === 'object') ? parsed.best : {};
+      }
+    }
+  } catch (e) { /* private mode or corrupt: start fresh */ }
+
+  // Saved data is untrusted: rebuild every game from known-good pieces only.
+  function int(x) { x = Math.floor(Number(x)); return isFinite(x) && x > 0 ? x : 0; }
+  function cleanGame(c, g) {
+    if (!g || typeof g !== 'object' || Array.isArray(g) || g.caseId !== c.id) return null;
+    var out = MM.newGame(c);
+    var solved = (g.solved && typeof g.solved === 'object') ? g.solved : {};
+    var prog = (g.progress && typeof g.progress === 'object') ? g.progress : {};
+    c.clues.forEach(function (cl) {
+      var s = solved[cl.id], p = prog[cl.id];
+      if (s && typeof s === 'object') {
+        out.solved[cl.id] = { attempts: int(s.attempts), hints: Math.min(2, int(s.hints)),
+          points: Math.min(MM.SCORE.clue, Math.max(MM.SCORE.floor, int(s.points))) };
+        MM.clearedBy(c, cl).forEach(function (sid) { out.cleared[sid] = cl.id; });
+      } else if (p && typeof p === 'object') {
+        out.progress[cl.id] = { attempts: int(p.attempts), hints: Math.min(2, int(p.hints)) };
+      }
+    });
+    var cl0 = (g.cleared && typeof g.cleared === 'object') ? g.cleared : {};
+    c.suspects.forEach(function (s) {
+      if (cl0[s.id] === 'accused' && s.id !== c.culprit && !out.cleared[s.id]) {
+        out.cleared[s.id] = 'accused';
+        out.wrongAccusations += 1;
+        out.penalties += MM.SCORE.wrongAccuse;
+      }
+    });
+    if (g.finished === true && !out.cleared[c.culprit]) { out.finished = true; out.accused = c.culprit; }
+    return out;
+  }
+  Object.keys(store.best).forEach(function (k) {
+    var n = Number(store.best[k]);
+    if (isFinite(n) && n > 0 && n < 100000) store.best[k] = Math.floor(n); else delete store.best[k];
+  });
+  CASES.forEach(function (c) {
+    var g = cleanGame(c, store.games[c.id]);
+    if (g) store.games[c.id] = g; else delete store.games[c.id];
+  });
+  function persist() {
+    try { window.localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* ignore */ }
+  }
+
+  // ---------- small helpers ----------
+  function esc(t) {
+    return String(t).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+  function caseById(id) { return CASES.filter(function (c) { return c.id === id; })[0]; }
+  function suspectById(c, id) { return c.suspects.filter(function (s) { return s.id === id; })[0]; }
+
+  function gameFor(c) {
+    var g = store.games[c.id];
+    if (!g) {
+      g = MM.newGame(c);
+      store.games[c.id] = g;
+    }
+    return g;
+  }
+  function theme(c) {
+    var r = document.documentElement.style;
+    var t = c ? c.theme : { accent: '#e8731a', deep: '#3b1d0a', paper: '#f4dfb4' };
+    r.setProperty('--accent', t.accent);
+    r.setProperty('--deep', t.deep);
+    r.setProperty('--paper', t.paper);
+  }
+
+  var view = { name: 'home', caseId: null, fresh: [] };
+
+  function render() {
+    closeModal(true);
+    window.scrollTo(0, 0);
+    if (view.name === 'home') { theme(null); renderHome(); }
+    else {
+      var c = caseById(view.caseId);
+      theme(c);
+      if (view.name === 'intro') renderIntro(c);
+      else if (view.name === 'board') renderBoard(c);
+      else if (view.name === 'win') renderWin(c);
+    }
+  }
+  function go(name, caseId) { view = { name: name, caseId: caseId || null, fresh: [] }; render(); }
+
+  // ---------- home ----------
+  function renderHome() {
+    document.title = 'Math Mystery: Case Files';
+    var h = '<header class="home-hero"><div class="art">' + Art.scene('harvest') + '</div>' +
+      '<div class="title-block"><span class="label stamp" style="color:#ffb27a;border-color:#ffb27a;mix-blend-mode:normal">Case files for young detectives</span>' +
+      '<h1>Math <em>Mystery</em></h1>' +
+      '<p>Solve the math. Read the evidence. Clear the innocent. Name the one who did it.</p></div></header>';
+    h += '<section class="folders" aria-label="Case files">';
+    CASES.forEach(function (c) {
+      var g = store.games[c.id];
+      var done = g && g.finished;
+      var solved = g ? Object.keys(g.solved || {}).length : 0;
+      var status = done ? 'Case closed' : (solved > 0 ? 'In progress: ' + solved + ' of ' + c.clues.length + ' clues' : 'New case');
+      var best = store.best[c.id];
+      var btn = done ? 'Open file' : (solved > 0 ? 'Continue' : 'Open case');
+      h += '<article class="folder"><span class="no">Case ' + c.number + ' &middot; Grade ' + c.grade + '</span>' +
+        '<h2>' + esc(c.title) + '</h2><p>' + esc(c.blurb) + '</p>' +
+        '<div class="meta">' + esc(c.skills) + '</div>' +
+        '<div class="row"><span class="best">' + esc(status) + (best ? ' &middot; Best ' + int(best) : '') + '</span>' +
+        '<button class="btn small" data-act="open" data-id="' + esc(c.id) + '">' + btn + '</button></div></article>';
+    });
+    (EDITION.teasers || []).forEach(function (t) {
+      h += '<article class="folder locked"><span class="no">Case ' + t.number + ' &middot; Grade ' + t.grade + '</span>' +
+        '<h2>' + esc(t.title) + '</h2><p>' + esc(t.blurb) + '</p>' +
+        '<div class="row"><span class="best">In the full pack</span>' +
+        '<button class="btn small" disabled>Locked</button></div></article>';
+    });
+    h += '</section>';
+    h += '<p class="foot"><b>' + esc(EDITION.name) + '.</b> Made for grades 3 to 5. Every clue is a real math problem and every answer is checked right here in the page. ' +
+      'There are no accounts, no ads and no tracking. Your progress is saved on this device only.' +
+      ' <button class="btn ghost small" data-act="reset-all" style="margin-left:6px">Erase my progress</button></p>';
+    app.innerHTML = h;
+  }
+
+  // ---------- intro ----------
+  function renderIntro(c) {
+    document.title = c.title + ' | Math Mystery';
+    var g = store.games[c.id];
+    var h = '<div class="topbar"><button class="btn ghost small" data-act="home">&larr; Case files</button></div>' +
+      '<div class="intro"><div class="scene">' + Art.scene(c.theme.name) + '</div>' +
+      '<div class="paper-sheet"><span class="tape" style="top:-12px;left:30px;transform:rotate(-4deg)"></span>' +
+      '<span class="label" style="color:var(--accent);filter:brightness(.8)">Case ' + c.number + ' &middot; Grade ' + c.grade + ' &middot; ' + esc(c.setting) + '</span>' +
+      '<h1>' + esc(c.title) + '</h1>';
+    c.intro.forEach(function (p) { h += '<p>' + esc(p) + '</p>'; });
+    h += '<p class="label">Skills: ' + esc(c.skills) + '</p>' +
+      '<div class="actions"><button class="btn" data-act="start" data-id="' + esc(c.id) + '">' +
+      (g && !g.finished && Object.keys(g.solved).length ? 'Back to the case' : 'Open the case') + '</button></div></div></div>';
+    app.innerHTML = h;
+  }
+
+  // ---------- board ----------
+  function renderBoard(c) {
+    var g = gameFor(c);
+    var left = MM.remaining(c, g);
+    var solvedCount = Object.keys(g.solved).length;
+    var h = '<div class="topbar"><button class="btn ghost small" data-act="home">&larr; Case files</button>' +
+      '<span class="spacer"></span>' +
+      '<span class="chip" title="Clues solved">Clues <b>' + solvedCount + '/' + c.clues.length + '</b></span>' +
+      '<span class="chip" title="Score so far">Score <b id="score">' + MM.score(c, g) + '</b></span>' +
+      '<span class="chip" title="Hints used">Hints <b>' + MM.hintsUsed(g) + '</b></span></div>';
+    h += '<div class="board"><section aria-label="Suspects"><h2 class="sect-title">Suspects <span class="label">' + left.length + ' still in the running</span></h2><div class="suspects">';
+    var canAcc = MM.canAccuse(c, g);
+    c.suspects.forEach(function (s) {
+      var clearedBy = g.cleared[s.id];
+      var isFresh = view.fresh.indexOf(s.id) >= 0;
+      h += '<article class="sus' + (clearedBy ? ' cleared' : '') + (isFresh ? ' fresh' : '') + '" data-sus="' + esc(s.id) + '">' +
+        '<div class="pic">' + Art.portrait(s.look, s.id) +
+        (clearedBy ? '<div class="stampwrap"><span class="stamp">' + (clearedBy === 'accused' ? 'Not them' : 'Cleared') + '</span></div>' : '') + '</div>' +
+        '<h3>' + esc(s.name) + '</h3><span class="role">' + esc(s.role) + '</span>';
+      if (!clearedBy) h += '<p class="blurb">' + esc(s.blurb) + '</p>';
+      h += '<ul class="facts">';
+      Object.keys(c.factLabels).forEach(function (f) {
+        h += '<li><span>' + esc(cap(c.factLabels[f])) + '</span><b>' + esc(s.facts[f]) + '</b></li>';
+      });
+      h += '</ul>';
+      if (clearedBy && clearedBy !== 'accused') {
+        var clue = MM.findClue(c, clearedBy);
+        h += '<p class="why">' + esc(MM.reasonFor(c, clue, s)) + '</p>';
+      }
+      if (!clearedBy && canAcc) {
+        h += '<button class="btn small accuse" data-act="accuse" data-id="' + esc(s.id) + '">Accuse ' + esc(s.name.replace(/^Dr\.\s+/, '').split(' ')[0]) + '</button>';
+      }
+      h += '</article>';
+    });
+    h += '</div>';
+    h += '<div class="accuse-bar' + (canAcc ? ' ready' : '') + '">';
+    if (g.finished) h += 'Case closed.';
+    else if (canAcc) h += '<b>Two suspects left.</b> You can name the thief now. A wrong accusation costs ' + MM.SCORE.wrongAccuse + ' points. You can also solve more clues to be sure.';
+    else h += 'Solve clues to clear suspects. When only two are left, you can make an accusation.';
+    h += '</div></section>';
+
+    h += '<aside aria-label="Clue sheets"><h2 class="sect-title">Clue sheets <span class="label">solve to read the evidence</span></h2><div class="cluelist">';
+    c.clues.forEach(function (cl, i) {
+      var done = !!g.solved[cl.id];
+      h += '<button class="clue' + (done ? ' done' : '') + '" data-act="clue" data-id="' + esc(cl.id) + '">' +
+        '<span class="num">' + (i + 1) + '</span><span><h3>' + esc(cl.title) + '</h3><span class="skill">' + esc(cl.skill) + '</span></span>' +
+        '<span class="state">' + (done ? 'Solved +' + int(g.solved[cl.id].points) : 'Open') + '</span></button>';
+    });
+    h += '</div>';
+    if (solvedCount) {
+      h += '<div class="evidence"><h2 class="sect-title" style="margin-bottom:2px">Evidence board</h2>';
+      c.clues.forEach(function (cl, i) {
+        if (g.solved[cl.id]) h += '<div class="note"><span class="n">#' + (i + 1) + '</span> ' + esc(MM.fill(cl.tag, cl)) + '</div>';
+      });
+      h += '</div>';
+    }
+    h += '</aside></div>';
+    app.innerHTML = h;
+    document.title = c.title + ' | Math Mystery';
+  }
+
+  // ---------- win ----------
+  function renderWin(c) {
+    var g = gameFor(c);
+    var culprit = suspectById(c, c.culprit);
+    var sc = MM.score(c, g);
+    var wrong = 0;
+    Object.keys(g.solved).forEach(function (k) { wrong += g.solved[k].attempts; });
+    var nextCase = CASES.filter(function (x) { return x.number === c.number + 1; })[0];
+    var h = '<div class="topbar"><button class="btn ghost small" data-act="home">&larr; Case files</button></div><div class="win">' +
+      '<div class="mugshot"><span class="tape" style="top:-12px;left:40%;transform:rotate(3deg)"></span><div class="pic">' + Art.portrait(culprit.look) + '</div>' +
+      '<h2>' + esc(culprit.name) + '</h2><span class="label">' + esc(culprit.role) + '</span><span class="stamp">Case closed</span></div>' +
+      '<div class="paper-sheet"><span class="label" style="color:var(--accent);filter:brightness(.8)">You solved it</span>' +
+      '<h1>' + esc(c.title) + '</h1><div class="rank">' + esc(MM.rank(c, g)) + '</div>' +
+      '<div class="scoreboard"><div><b>' + sc + '</b><span>of ' + MM.maxScore(c) + ' points</span></div>' +
+      '<div><b>' + MM.hintsUsed(g) + '</b><span>hints used</span></div>' +
+      '<div><b>' + wrong + '</b><span>wrong answers</span></div></div>';
+    c.solution.forEach(function (p) { h += '<p>' + esc(p) + '</p>'; });
+    h += '<div class="actions">';
+    if (nextCase) h += '<button class="btn" data-act="open" data-id="' + esc(nextCase.id) + '">Next case</button>';
+    else if (EDITION.teasers && EDITION.teasers.length) h += '<button class="btn" data-act="home">More cases in the full pack</button>';
+    h += '<button class="btn paper" data-act="replay" data-id="' + esc(c.id) + '">Play this case again</button>' +
+      '<button class="btn ghost" data-act="home">Case files</button></div></div></div>';
+    app.innerHTML = h;
+    document.title = 'Case closed: ' + c.title;
+  }
+
+  // ---------- modal plumbing ----------
+  var modalOpener = null;
+  var sheetCtx = null;   // active clue sheet state
+  function openModal(html, cls) {
+    modalOpener = document.activeElement;
+    modalRoot.innerHTML = '<div class="veil ' + (cls || '') + '" data-veil="1"><div class="sheet" role="dialog" aria-modal="true">' + html + '</div></div>';
+    app.setAttribute('inert', '');
+    app.setAttribute('aria-hidden', 'true');
+    var first = modalRoot.querySelector('button');
+    if (first) first.focus();
+  }
+  function closeModal(silent) {
+    if (!modalRoot.firstChild) { sheetCtx = null; return; }
+    modalRoot.innerHTML = '';
+    sheetCtx = null;
+    app.removeAttribute('inert');
+    app.removeAttribute('aria-hidden');
+    if (!silent && modalOpener && document.body.contains(modalOpener)) modalOpener.focus();
+  }
+
+  // ---------- clue sheet ----------
+  function openClue(c, clueId) {
+    var g = gameFor(c);
+    var clue = MM.findClue(c, clueId);
+    if (!clue) return;
+    sheetCtx = { c: c, g: g, clue: clue, buf: '', msg: '', bad: false, shake: false, hintTexts: [], revealed: !!g.solved[clueId] };
+    var p = MM.clueProgress(g, clueId);
+    for (var i = 0; i < p.hints; i++) sheetCtx.hintTexts.push(clue.hints[i]);
+    if (g.solved[clueId]) { sheetCtx.hintTexts = clue.hints.slice(0, g.solved[clueId].hints); }
+    openModal(sheetHtml());
+  }
+
+  function padKeys() {
+    var k = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '.', '0', '/'];
+    return k.map(function (x) { return '<button type="button" data-key="' + x + '" aria-label="' + (x === '.' ? 'point' : x === '/' ? 'slash' : x) + '">' + x + '</button>'; }).join('');
+  }
+
+  function sheetHtml() {
+    var s = sheetCtx, c = s.c, g = s.g, clue = s.clue;
+    var idx = c.clues.indexOf(clue) + 1;
+    var h = '<button class="close" data-sheet="close" aria-label="Close clue sheet">&times;</button>' +
+      '<span class="label" style="color:var(--accent);filter:brightness(.8)">Clue ' + idx + ' of ' + c.clues.length + ' &middot; ' + esc(clue.skill) + '</span>' +
+      '<h2>' + esc(clue.title) + '</h2>';
+    if (s.revealed) {
+      var sol = g.solved[clue.id];
+      var out = MM.clearedBy(c, clue).filter(function (sid) { return g.cleared[sid] === clue.id; });
+      h += '<div class="reveal"><span class="stamp">Solved +' + int(sol.points) + '</span>' +
+        '<p class="prompt">' + esc(clue.prompt) + '<br><b>Answer: ' + esc(clue.answer) + (clue.unit ? ' ' + esc(clue.unit) : '') + '</b></p>' +
+        '<div class="tag">' + esc(MM.fill(clue.tag, clue)) + '</div>';
+      if (out.length) {
+        h += '<span class="label">Cleared by this clue</span><ul>';
+        out.forEach(function (sid) {
+          var su = suspectById(c, sid);
+          h += '<li><b>' + esc(su.name) + '</b>. ' + esc(MM.reasonFor(c, clue, su)) + '</li>';
+        });
+        h += '</ul>';
+      } else {
+        h += '<p>This evidence did not clear anyone new. Everyone it points away from was already cleared.</p>';
+      }
+      h += '<button class="btn" data-sheet="back" style="width:100%">Back to the case board</button></div>';
+      return h;
+    }
+    h += '<p class="prompt">' + esc(clue.prompt) + '</p>' +
+      '<div class="readout"><div class="screen' + (s.shake ? ' shake' : '') + '" id="screen" role="status" aria-label="Your answer">' +
+      (s.buf ? esc(s.buf) : '') + '<span class="caret"></span></div>' +
+      (clue.unit ? '<span class="unit">' + esc(clue.unit) + '</span>' : '') + '</div>' +
+      '<div class="pad">' + padKeys() +
+      '<button type="button" class="erase" data-key="back" aria-label="Delete last digit">&#9003;</button>' +
+      '<button type="button" class="erase" data-key="clear" aria-label="Clear answer" style="grid-column: span 2; font-size:20px">Clear</button>' +
+      '<button type="button" class="wide" data-sheet="check">Check my answer</button></div>';
+    var p = MM.clueProgress(g, clue.id);
+    h += '<div class="hints">' +
+      '<button class="btn paper small" data-sheet="hint"' + (p.hints >= 2 ? ' disabled' : '') + '>' +
+      (p.hints === 0 ? 'Hint 1 (costs ' + MM.SCORE.hint1 + ')' : p.hints === 1 ? 'Hint 2 (costs ' + MM.SCORE.hint2 + ')' : 'No more hints') + '</button></div>';
+    s.hintTexts.forEach(function (t, i) { h += '<p class="hinttext"><b>Hint ' + (i + 1) + '.</b> ' + esc(t) + '</p>'; });
+    h += '<p class="msg' + (s.bad ? ' bad' : '') + '" aria-live="polite">' + esc(s.msg) + '</p>';
+    h += '<p class="label" style="margin:6px 0 0">This clue is worth ' + MM.clueWorth(p) + ' points right now</p>';
+    return h;
+  }
+
+  function refreshSheet() {
+    var sheet = modalRoot.querySelector('.sheet');
+    if (!sheet || !sheetCtx) return;
+    sheet.innerHTML = sheetHtml();
+    sheet.style.animation = 'none';
+    var scr = document.getElementById('screen');
+    if (sheetCtx.shake && scr) {
+      scr.classList.remove('shake'); void scr.offsetWidth; scr.classList.add('shake');
+    }
+    sheetCtx.shake = false;
+  }
+
+  function typeKey(k) {
+    var s = sheetCtx;
+    if (!s || s.revealed) return;
+    if (k === 'back') s.buf = s.buf.slice(0, -1);
+    else if (k === 'clear') s.buf = '';
+    else if (s.buf.length < 10) s.buf += k;
+    s.msg = ''; s.bad = false;
+    var scr = document.getElementById('screen');
+    if (scr) scr.innerHTML = esc(s.buf) + '<span class="caret"></span>';
+    var m = modalRoot.querySelector('.msg');
+    if (m) { m.textContent = ''; m.classList.remove('bad'); }
+  }
+
+  function checkClue() {
+    var s = sheetCtx;
+    if (!s || s.revealed) return;
+    var before = Object.keys(s.g.cleared);
+    var res = MM.submit(s.c, s.g, s.clue.id, s.buf);
+    if (!res.ok) {
+      s.msg = res.error === 'not a number' ? 'Type a number first, then press Check.' : 'That does not work right now.';
+      s.bad = true; s.shake = true;
+    } else if (res.correct) {
+      s.revealed = true;
+      s.hintTexts = s.clue.hints.slice(0, s.g.solved[s.clue.id].hints);
+      view.fresh = res.cleared.slice();
+      persist();
+    } else {
+      s.msg = 'Not quite. Look at the problem again and try once more. That costs ' + MM.SCORE.wrong + ' points.';
+      s.bad = true; s.shake = true; s.buf = '';
+      persist();
+    }
+    refreshSheet();
+    if (s.revealed) { var b = modalRoot.querySelector('[data-sheet="back"]'); if (b) b.focus(); }
+  }
+
+  function takeHint() {
+    var s = sheetCtx;
+    if (!s) return;
+    var res = MM.useHint(s.c, s.g, s.clue.id);
+    if (res.ok) { s.hintTexts.push(res.text); persist(); }
+    refreshSheet();
+  }
+
+  // ---------- accusation ----------
+  function confirmAccuse(c, sid) {
+    var su = suspectById(c, sid);
+    openModal('<span class="label">Make an accusation</span><h2>Accuse ' + esc(su.name) + '?</h2>' +
+      '<p style="font-size:18px;line-height:1.45">If you are right, the case is closed. If you are wrong, you lose ' + MM.SCORE.wrongAccuse + ' points and ' + esc(su.name) + ' is cleared.</p>' +
+      '<div class="row"><button class="btn" data-confirm="yes" data-id="' + esc(sid) + '">Yes, accuse</button>' +
+      '<button class="btn paper" data-confirm="no">Not yet</button></div>', 'confirm');
+  }
+  function doAccuse(c, sid) {
+    var g = gameFor(c);
+    var res = MM.accuse(c, g, sid);
+    persist();
+    if (!res.ok) { closeModal(); return; }
+    if (res.correct) {
+      var sc = MM.score(c, g);
+      if (!store.best[c.id] || sc > store.best[c.id]) store.best[c.id] = sc;
+      persist();
+      go('win', c.id);
+    } else {
+      view.fresh = [sid];
+      closeModal(true);
+      renderBoard(c);
+      openModal('<span class="stamp">Wrong suspect</span><h2>Not them.</h2>' +
+        '<p style="font-size:18px;line-height:1.45">' + esc(suspectById(c, sid).name) + ' is cleared. You lost ' + MM.SCORE.wrongAccuse + ' points. Look at the evidence board again. Only one suspect is left standing.</p>' +
+        '<button class="btn" data-confirm="no" style="width:100%">Back to the board</button>', 'confirm');
+    }
+  }
+
+  // ---------- events ----------
+  app.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-act]');
+    if (!t) return;
+    var act = t.getAttribute('data-act'), id = t.getAttribute('data-id');
+    var byId = (act === 'open' || act === 'start' || act === 'replay');
+    var c = byId ? caseById(id) : caseById(view.caseId);
+    if (act === 'home') go('home');
+    else if (act === 'open') {
+      var g = store.games[id];
+      if (g && !g.finished && Object.keys(g.solved).length) go('board', id); else go('intro', id);
+    }
+    else if (act === 'start') { gameFor(c); persist(); go('board', id); }
+    else if (act === 'clue') openClue(c, id);
+    else if (act === 'accuse') confirmAccuse(c, id);
+    else if (act === 'replay') { store.games[id] = MM.newGame(c); persist(); go('intro', id); }
+    else if (act === 'reset-all') {
+      confirmReset();
+    }
+  });
+
+  function confirmReset() {
+    openModal('<span class="label">Erase progress</span><h2>Start over?</h2>' +
+      '<p style="font-size:18px;line-height:1.45">This erases every saved case and best score on this device.</p>' +
+      '<div class="row"><button class="btn" data-confirm="reset">Erase it</button><button class="btn paper" data-confirm="no">Keep it</button></div>', 'confirm');
+  }
+
+  modalRoot.addEventListener('click', function (e) {
+    var key = e.target.closest('[data-key]');
+    if (key) { typeKey(key.getAttribute('data-key')); return; }
+    var sh = e.target.closest('[data-sheet]');
+    if (sh) {
+      var a = sh.getAttribute('data-sheet');
+      if (a === 'check') checkClue();
+      else if (a === 'hint') takeHint();
+      else if (a === 'close' || a === 'back') { closeSheet(); }
+      return;
+    }
+    var cf = e.target.closest('[data-confirm]');
+    if (cf) {
+      var v = cf.getAttribute('data-confirm');
+      if (v === 'yes') { var c = caseById(view.caseId); closeModal(true); doAccuse(c, cf.getAttribute('data-id')); }
+      else if (v === 'reset') { store = { games: {}, best: {} }; persist(); closeModal(true); go('home'); }
+      else { closeModal(); }
+      return;
+    }
+    if (e.target.getAttribute && e.target.getAttribute('data-veil')) { if (sheetCtx) closeSheet(); else closeModal(); }
+  });
+  function closeSheet() {
+    closeModal(true);
+    if (view.name === 'board') renderBoard(caseById(view.caseId));
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (!modalRoot.firstChild) return;
+    if (e.key === 'Escape') { if (sheetCtx) closeSheet(); else closeModal(); return; }
+    if (!sheetCtx || sheetCtx.revealed) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    var t = e.target;
+    if (/^[0-9./]$/.test(e.key)) { e.preventDefault(); typeKey(e.key); }
+    else if (e.key === 'Backspace') { e.preventDefault(); typeKey('back'); }
+    else if (e.key === 'Enter' && !(t && t.tagName === 'BUTTON' && t.getAttribute('data-key'))) { e.preventDefault(); checkClue(); }
+  });
+
+  // First screen. Resume nothing automatically: kids start at the case files.
+  render();
+  // Small test hook so scripted play-throughs can read state. Read-only copy.
+  window.__mmState = function () { return JSON.parse(JSON.stringify({ view: view, store: store })); };
+})();
+</script>
+</body>
+</html>

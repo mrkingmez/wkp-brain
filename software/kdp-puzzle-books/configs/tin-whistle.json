@@ -1,0 +1,299 @@
+{
+ "name": "tin-whistle",
+ "title": "Detective Club Logic Puzzles for Kids",
+ "subtitle": "Sudoku, Mazes, Logic Grids and Story Cases for Ages 8 to 12",
+ "series": "Tin Whistle Puzzles, Volume 1",
+ "author": "",
+ "copyright_holder": "Warrior King Productions",
+ "year": 2026,
+ "trim": "8.5x11",
+ "bleed": false,
+ "target_pages": 110,
+ "seed": 20261202,
+ "label": "Puzzle",
+ "body_size": 13,
+ "margins_in": {
+  "inside": 0.75,
+  "outside": 0.5,
+  "top": 0.5,
+  "bottom": 0.5
+ },
+ "key_fs": 10,
+ "front": [
+  {
+   "page": "title"
+  },
+  {
+   "page": "copyright"
+  },
+  {
+   "page": "text",
+   "title": "Welcome to the Tin Whistle Detective Club",
+   "size": 14,
+   "body": [
+    "The Tin Whistle Detective Club meets in an old shed behind the school. It has one rule: a good detective never guesses. A good detective works it out.",
+    "This book holds five cases. Each case starts with a short story page. Then come the puzzles: sudoku, mazes, logic grids, number puzzles and word searches. Solve them in order and you will have worked the whole case.",
+    "The logic grids hold the biggest clues. Each one ends with a question, and the answer tells you who was there when it happened.",
+    "Stuck? Every puzzle has exactly one answer, and you never need to guess. Take a break, then look again. The answers are in the back of the book if you need to check."
+   ]
+  },
+  {
+   "page": "howto",
+   "title": "How to Play: Part 1",
+   "types": [
+    "sudoku",
+    "logicgrid"
+   ],
+   "levels": {
+    "sudoku": [
+     "kids4",
+     "kids6"
+    ],
+    "logicgrid": [
+     "kids",
+     "easy"
+    ]
+   }
+  },
+  {
+   "page": "howto",
+   "title": "How to Play: Part 2",
+   "types": [
+    "maze",
+    "cagemath",
+    "futoshiki",
+    "wordsearch"
+   ]
+  }
+ ],
+ "howto_text": {
+  "sudoku": {
+   "text": [
+    "Fill every empty box so that each row, each column and each outlined box has every number exactly once.",
+    "4x4 puzzles use the numbers 1 to 4. 6x6 puzzles use 1 to 6, and their outlined boxes are 2 rows tall and 3 columns wide.",
+    "Every puzzle has exactly one answer. You never need to guess."
+   ]
+  },
+  "logicgrid": {
+   "text": [
+    "Read the story and the clues. Then use the grid to work out who goes with what.",
+    "Put an X in a box when two things do NOT go together. Put an O when they DO. When you mark an O, every other box in that row and column of the block gets an X.",
+    "When the grid is done, answer the question at the bottom of the clues. That answer is your clue for the case."
+   ]
+  },
+  "maze": {
+   "text": [
+    "Draw a path from START to FINISH without crossing a wall. There is exactly one way through."
+   ]
+  },
+  "cagemath": {
+   "text": [
+    "Fill each row and each column with the numbers 1 to 4, each number once.",
+    "Heavy lines make cages. The numbers in a cage must add up to the small number in its corner. A few boxes are filled in to start."
+   ]
+  },
+  "futoshiki": {
+   "text": [
+    "Fill each row and each column with the numbers 1 to 4, each number once.",
+    "The signs between boxes point to the smaller number, like this: 1 < 3. Some boxes are filled in to start."
+   ]
+  },
+  "wordsearch": {
+   "text": [
+    "Find each word in the list. Words run left to right or top to bottom. Circle each one when you find it."
+   ]
+  }
+ },
+ "level_desc": {
+  "sudoku": {
+   "kids4": "4x4 grid, numbers 1 to 4. Warm-up puzzles.",
+   "kids6": "6x6 grid, numbers 1 to 6. A little harder."
+  },
+  "logicgrid": {
+   "kids": "3 friends, 3 things each, a few easy clues.",
+   "easy": "4 friends, more clues, some about order such as earlier and later."
+  }
+ },
+ "case_blocks": [
+  {
+   "type": "sudoku",
+   "level": "kids4",
+   "count": 4,
+   "per_page": 4
+  },
+  {
+   "type": "logicgrid",
+   "level": "kids",
+   "count": 1,
+   "opts": {
+    "themes": "KIDS",
+    "theme": "$case"
+   },
+   "style": {
+    "fs": 14,
+    "fs_label": 12,
+    "max_cell": 40
+   }
+  },
+  {
+   "type": "maze",
+   "level": "easy",
+   "count": 1
+  },
+  {
+   "type": "sudoku",
+   "level": "kids6",
+   "count": 2,
+   "per_page": 2
+  },
+  {
+   "type": "cagemath",
+   "level": "kids",
+   "count": 2,
+   "per_page": 2
+  },
+  {
+   "type": "logicgrid",
+   "level": "easy",
+   "count": 1,
+   "opts": {
+    "themes": "KIDS",
+    "theme": "$case"
+   },
+   "style": {
+    "fs": 14,
+    "fs_label": 12,
+    "max_cell": 40
+   }
+  },
+  {
+   "type": "wordsearch",
+   "level": "kids",
+   "count": 1
+  },
+  {
+   "type": "maze",
+   "level": "medium",
+   "count": 1
+  },
+  {
+   "type": "futoshiki",
+   "level": "kids",
+   "count": 2,
+   "per_page": 2
+  },
+  {
+   "type": "sudoku",
+   "level": "kids6",
+   "count": 2,
+   "per_page": 2
+  },
+  {
+   "type": "logicgrid",
+   "level": "easy",
+   "count": 1,
+   "opts": {
+    "themes": "KIDS",
+    "theme": "$case"
+   },
+   "style": {
+    "fs": 14,
+    "fs_label": 12,
+    "max_cell": 40
+   }
+  },
+  {
+   "type": "maze",
+   "level": "easy",
+   "count": 1
+  },
+  {
+   "type": "wordsearch",
+   "level": "easy",
+   "count": 1
+  },
+  {
+   "type": "logicgrid",
+   "level": "kids",
+   "count": 1,
+   "opts": {
+    "themes": "KIDS",
+    "theme": "$case"
+   },
+   "style": {
+    "fs": 14,
+    "fs_label": 12,
+    "max_cell": 40
+   }
+  },
+  {
+   "type": "maze",
+   "level": "medium",
+   "count": 1
+  },
+  {
+   "type": "sudoku",
+   "level": "kids6",
+   "count": 2,
+   "per_page": 2
+  }
+ ],
+ "cases": [
+  {
+   "kicker": "Case 1",
+   "title": "The Swapped Sign",
+   "theme": "The Swapped Sign",
+   "body": [
+    "On Monday morning the sign on the clubhouse door said CLUB CLOSED, in big wobbly letters. The real sign, the one with the tin whistle painted on it, was gone.",
+    "Nobody would own up. But every member had been to the shed that week, one on each day, and each brought a snack.",
+    "Your job: work through the puzzles in this case. The logic grids will tell you who was at the shed on the day the sign was swapped."
+   ],
+   "size": 14
+  },
+  {
+   "kicker": "Case 2",
+   "title": "The Pet Parade",
+   "theme": "The Pet Parade",
+   "body": [
+    "The town pet parade was going well until one pet slipped its lead and ran off with the judge's straw hat. Was it a goat, a pony or a very bold rabbit?",
+    "The judge wants her hat back. She wants to know whose pet took it. The club has been asked to help.",
+    "Work the puzzles in this case. The logic grids will tell you who walked in line right where the hat thief walked."
+   ],
+   "size": 14
+  },
+  {
+   "kicker": "Case 3",
+   "title": "Lost at Space Camp",
+   "theme": "Lost at Space Camp",
+   "body": [
+    "At summer space camp, every camper built a model rocket. On launch week, the best rocket of all disappeared from the launch table.",
+    "Each camper had one turn at the table, on a different day, and each painted a planet on the camp mural.",
+    "Work the puzzles in this case. The logic grids will tell you which camper was at the table on the day the rocket vanished."
+   ],
+   "size": 14
+  },
+  {
+   "kicker": "Case 4",
+   "title": "The Missing Trophy",
+   "theme": "The Missing Trophy",
+   "body": [
+    "The spelling bee is on Monday. On Saturday, the shiny trophy vanished from the school hall.",
+    "Some children came in to practice on the stage, one each hour, and each one practiced a very tricky word.",
+    "Work the puzzles in this case. The logic grids will tell you who was on stage when the trophy went missing."
+   ],
+   "size": 14
+  },
+  {
+   "kicker": "Case 5",
+   "title": "The Muddy Soccer Ball",
+   "theme": "The Muddy Soccer Ball",
+   "body": [
+    "Crash! A muddy soccer ball knocked a flowerpot off the wall by the school gate. The principal found the pieces, and a very muddy ball.",
+    "After school, some players took turns kicking a ball against the wall, ten minutes each.",
+    "Work the puzzles in this case. The logic grids will tell you who was kicking the ball when the pot broke. Then the club can close its fifth case."
+   ],
+   "size": 14
+  }
+ ],
+ "show_type": true
+}

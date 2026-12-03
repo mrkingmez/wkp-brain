@@ -278,3 +278,9 @@ Skip on purpose: the villain-monologue stretch (it holds the unverified Breaking
 ## 10. Fair Use
 
 Pasted as the last block of the description in Section 2, unchanged. The film material line above it counts 2 short muted clips (15.0 s in total, 0.80 percent of the video), the stills, posters, book cover and one trailer frame, from wwd-rights' count of v7 (35 pictures, all different, none over 7 s; 19 Season 3 press stills, 9 Season 1 stand-ins, 2 Season 2 stills, 1 poster, 2 earlier film posters, 1 book cover, 1 trailer frame). If the final cut changes the clip or picture counts, change that line, never the disclaimer.
+
+
+## Addendum 2026-11-27 (rebuild)
+- v8 loudness measured by qa-media: -14.0 LUFS integrated, -1.3 dBTP. (v7, measured by wwd-director: -14.0 LUFS, -1.3 dBFS.) Supersedes any "not re-measured" line above.
+- Zac rule 2026-11-27: no fact-research or fact flags on WWD review packages, and no fact-check or NOT VERIFIED items in the Zac-facing package. The fact refresh and pinned-correction draft stay on disk untouched and are not mentioned in his document.
+- Zac-facing package holds only what he acts on or pastes. Method and verification live here.

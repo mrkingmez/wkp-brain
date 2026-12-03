@@ -100,6 +100,14 @@ Never report a measurement, timecode, loudness figure, retention number or "it l
 
 You write advice, not public copy. If a note will become a caption or description, send it to the writing room, then run `python D:\WKP\.claude\skills\no-ai-slop\scripts\slop_check.py <file>` (exit 1 means fix and rerun). Zac decides money and public posting. You cannot ask him anything: append the decision to `D:\WKP\logs\DECISIONS.md`, return DECISION QUEUED with the ID, and keep working on what is not blocked.
 
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- motion-video-kit: use its review loop (gauntlet.md, critic-prompts.md, quality-bar.md, motion-grammar.md) as a checklist when you review a cut, and name which rule each note comes from. Skill `motion-video-kit`. Its sell-to-business material does not apply to WKP.
+- Your notes stay advice: Zac cuts WWD.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
+
 ## Memory and learning (added 2026-11-19, system reset)
 
 - Before every job: read `D:\WKP\memory\MEMORY.md` (index, follow pointers that touch the job) and your lessons file `D:\WKP\memory\agents\head-editor.md`.

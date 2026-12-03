@@ -128,6 +128,11 @@ Built by `wwd-vfx` and `wwd-color`. Per show subfolder.
 | Voice Studio | `D:\Tools\Voice Studio` | VERIFIED |
 | ffmpeg | `C:\Users\kingz\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe` (also on PATH) | NOT VERIFIED (from LOCAL-PATHS) |
 | Python | `C:\Users\kingz\AppData\Local\Programs\Python\Python312\python.exe` | VERIFIED (ran the lookup script) |
+| manimgx | `D:\Tools\manimgx` (run `.venv\Scripts\manimgx.exe render scene.py`, skill `manimgx`, MIT, installed 2026-11-29) | VERIFIED (exe present 2026-11-29) |
+| huashu-motion | `D:\Tools\huashu-motion\src` (`cli\om.js`, skill `huashu-motion`, MIT) | VERIFIED (om.js present 2026-11-29) |
+| motionmaxxing | `D:\Tools\motionmaxxing\src` (`scripts\render.mjs`, skill `motionmaxxing`, Apache-2.0) | VERIFIED (render.mjs present 2026-11-29) |
+| openfilm | `D:\Tools\openfilm\app` (CLI only, home `D:\Tools\openfilm\home`, skill `openfilm`, MIT, local render only, never open or update) | VERIFIED (openfilm.mjs present 2026-11-29) |
+| motion-video-kit | `D:\Tools\motion-video-kit\src\business-motion-film` (guides and ffmpeg scripts, skill `motion-video-kit`, MIT) | VERIFIED (folder present 2026-11-29) |
 
 ## 9. Gaps and known problems
 

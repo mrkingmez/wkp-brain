@@ -15,16 +15,17 @@ title, series, episode, date, date_basis, status, youtube_id, local_path, upload
 ## URL pattern
 `https://www.youtube.com/watch?v=<ID>`. Shorts: `https://www.youtube.com/shorts/<ID>`.
 
-## Latest FrostCast (read from disk 2026-11-21, EP 122 added 2026-11-25 by wwd-director)
+## Latest FrostCast (read from disk 2026-11-21, EP 123 added 2026-12-02 by wwd-director)
 | EP | Recorded | Title (from file name) | ID |
 |---|---|---|---|
+| 123 | Wed 2026-12-02 | We're gonna miss you Sir Michael Caine / Star Fighter Trailer FIRST look | NOT KNOWN |
 | 122 | Wed 2026-11-25 | The Doomsday hype is REAL / Hunger Games not starved at Box Office | NOT KNOWN |
 | 121 | Wed 2026-11-18 | The name's Edwa-- er Bond / Snyderverse 2.0 | NOT KNOWN |
 | 120 | Wed 2026-11-11 | James Gunn is James GONE | NOT KNOWN |
 | 119 | Wed 2026-11-04 | Godzilla UNLEASHES on the Box Office | NOT KNOWN |
 | 118 | published 2026-10-29 | James Gunn fires back after Clayface "Flop" | kYsixGzX3PQ |
 
-Next: **EP 123, Wed 2026-12-02, 9 PM** (every Wednesday; calendar NOT VERIFIED). Newest FrostCast ID we hold is EP 118, so any card 3 must say "newest not in inventory" and use the real latest episode number above.
+Next: **EP 124, Wed 2026-12-09, 9 PM** (every Wednesday; calendar NOT VERIFIED). Newest FrostCast ID we hold is EP 118, so any card 3 must say "newest not in inventory" and use the real latest episode number above.
 
 ## In production or just finished (not in the live list)
 

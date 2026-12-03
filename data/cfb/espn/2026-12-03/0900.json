@@ -1,0 +1,2199 @@
+{
+ "taken_at": "2026-12-03 09:00",
+ "source": "ESPN site.api.espn.com college-football (unofficial, keyless), cfb-espn-snapshot",
+ "contains_injury_data": false,
+ "injury_notice": "NO INJURY DATA: this snapshot carries no injuries, starting QBs or depth charts. Injury and QB status must come from the conference availability reports (Big Ten, SEC) read by hand and labeled SECONDARY.",
+ "calls_made": 12,
+ "not_retrieved": [],
+ "games": [
+  {
+   "game_id": "401858314",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "ND",
+   "home": "SYR",
+   "away_name": "Notre Dame Fighting Irish",
+   "home_name": "Syracuse Orange",
+   "away_rank": 4,
+   "home_rank": null,
+   "away_score": "52",
+   "home_score": "17",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858311",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "BC",
+   "home": "MIA",
+   "away_name": "Boston College Eagles",
+   "home_name": "Miami Hurricanes",
+   "away_rank": null,
+   "home_rank": 7,
+   "away_score": "11",
+   "home_score": "45",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856761",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "LOU",
+   "home": "UK",
+   "away_name": "Louisville Cardinals",
+   "home_name": "Kentucky Wildcats",
+   "away_rank": 19,
+   "home_rank": null,
+   "away_score": "21",
+   "home_score": "24",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858540",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "MICH",
+   "home": "OSU",
+   "away_name": "Michigan Wolverines",
+   "home_name": "Ohio State Buckeyes",
+   "away_rank": null,
+   "home_rank": 21,
+   "away_score": "0",
+   "home_score": "45",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858313",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "NCSU",
+   "home": "UNC",
+   "away_name": "NC State Wolfpack",
+   "home_name": "North Carolina Tar Heels",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "6",
+   "home_score": "35",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401861969",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "CONN",
+   "home": "WYO",
+   "away_name": "UConn Huskies",
+   "home_name": "Wyoming Cowboys",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "10",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401862842",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "NAVY",
+   "home": "CLT",
+   "away_name": "Navy Midshipmen",
+   "home_name": "Charlotte 49ers",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "28",
+   "home_score": "26",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401866474",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "CMU",
+   "home": "BALL",
+   "away_name": "Central Michigan Chippewas",
+   "home_name": "Ball State Cardinals",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "10",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869954",
+   "kickoff": "2026-11-28T17:00Z",
+   "state": "post",
+   "away": "LT",
+   "home": "GASO",
+   "away_name": "Louisiana Tech Bulldogs",
+   "home_name": "Georgia Southern Eagles",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "3",
+   "home_score": "41",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858537",
+   "kickoff": "2026-11-28T17:30Z",
+   "state": "post",
+   "away": "ILL",
+   "home": "NU",
+   "away_name": "Illinois Fighting Illini",
+   "home_name": "Northwestern Wildcats",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "31",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856758",
+   "kickoff": "2026-11-28T17:45Z",
+   "state": "post",
+   "away": "LSU",
+   "home": "ARK",
+   "away_name": "LSU Tigers",
+   "home_name": "Arkansas Razorbacks",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "25",
+   "home_score": "10",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401862837",
+   "kickoff": "2026-11-28T18:00Z",
+   "state": "post",
+   "away": "FAU",
+   "home": "ECU",
+   "away_name": "Florida Atlantic Owls",
+   "home_name": "East Carolina Pirates",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "42",
+   "home_score": "16",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401870804",
+   "kickoff": "2026-11-28T18:00Z",
+   "state": "post",
+   "away": "KENN",
+   "home": "WKU",
+   "away_name": "Kennesaw State Owls",
+   "home_name": "Western Kentucky Hilltoppers",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "35",
+   "home_score": "31",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401871102",
+   "kickoff": "2026-11-28T18:00Z",
+   "state": "post",
+   "away": "MRSH",
+   "home": "ULM",
+   "away_name": "Marshall Thundering Herd",
+   "home_name": "UL Monroe Warhawks",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "27",
+   "home_score": "17",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401871103",
+   "kickoff": "2026-11-28T18:00Z",
+   "state": "post",
+   "away": "USM",
+   "home": "ODU",
+   "away_name": "Southern Miss Golden Eagles",
+   "home_name": "Old Dominion Monarchs",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "27",
+   "home_score": "10",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856875",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "UCF",
+   "home": "COLO",
+   "away_name": "UCF Knights",
+   "home_name": "Colorado Buffaloes",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "28",
+   "home_score": "47",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856878",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "KSU",
+   "home": "ISU",
+   "away_name": "Kansas State Wildcats",
+   "home_name": "Iowa State Cyclones",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "20",
+   "home_score": "38",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401862841",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "ARMY",
+   "home": "RICE",
+   "away_name": "Army Black Knights",
+   "home_name": "Rice Owls",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "35",
+   "home_score": "17",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869947",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "CCU",
+   "home": "JMU",
+   "away_name": "Coastal Carolina Chanticleers",
+   "home_name": "James Madison Dukes",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "10",
+   "home_score": "66",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869959",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "UL",
+   "home": "GAST",
+   "away_name": "Louisiana Ragin' Cajuns",
+   "home_name": "Georgia State Panthers",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "40",
+   "home_score": "38",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401871063",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "LIB",
+   "home": "MOST",
+   "away_name": "Liberty Flames",
+   "home_name": "Missouri State Bears",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "52",
+   "home_score": "29",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401871082",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "SHSU",
+   "home": "FIU",
+   "away_name": "Sam Houston Bearkats",
+   "home_name": "Florida International Panthers",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "16",
+   "home_score": "28",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401871083",
+   "kickoff": "2026-11-28T19:00Z",
+   "state": "post",
+   "away": "NMSU",
+   "home": "MTSU",
+   "away_name": "New Mexico State Aggies",
+   "home_name": "Middle Tennessee Blue Raiders",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "35",
+   "home_score": "49",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858317",
+   "kickoff": "2026-11-28T20:00Z",
+   "state": "post",
+   "away": "UVA",
+   "home": "VT",
+   "away_name": "Virginia Cavaliers",
+   "home_name": "Virginia Tech Hokies",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "37",
+   "home_score": "13",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869939",
+   "kickoff": "2026-11-28T20:00Z",
+   "state": "post",
+   "away": "TROY",
+   "home": "ARST",
+   "away_name": "Troy Trojans",
+   "home_name": "Arkansas State Red Wolves",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "7",
+   "home_score": "21",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856764",
+   "kickoff": "2026-11-28T20:10Z",
+   "state": "post",
+   "away": "SC",
+   "home": "CLEM",
+   "away_name": "South Carolina Gamecocks",
+   "home_name": "Clemson Tigers",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "21",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856760",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "GT",
+   "home": "UGA",
+   "away_name": "Georgia Tech Yellow Jackets",
+   "home_name": "Georgia Bulldogs",
+   "away_rank": null,
+   "home_rank": 1,
+   "away_score": "0",
+   "home_score": "63",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858312",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "DUKE",
+   "home": "WAKE",
+   "away_name": "Duke Blue Devils",
+   "home_name": "Wake Forest Demon Deacons",
+   "away_rank": null,
+   "home_rank": 8,
+   "away_score": "7",
+   "home_score": "31",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858543",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "USC",
+   "home": "UCLA",
+   "away_name": "USC Trojans",
+   "home_name": "UCLA Bruins",
+   "away_rank": 15,
+   "home_rank": 9,
+   "away_score": "45",
+   "home_score": "10",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856876",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "CIN",
+   "home": "BYU",
+   "away_name": "Cincinnati Bearcats",
+   "home_name": "BYU Cougars",
+   "away_rank": null,
+   "home_rank": 10,
+   "away_score": "10",
+   "home_score": "42",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858316",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "SMU",
+   "home": "STAN",
+   "away_name": "SMU Mustangs",
+   "home_name": "Stanford Cardinal",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "34",
+   "home_score": "35",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858539",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "PSU",
+   "home": "MD",
+   "away_name": "Penn State Nittany Lions",
+   "home_name": "Maryland Terrapins",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "27",
+   "home_score": "26",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401862839",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "TULN",
+   "home": "USF",
+   "away_name": "Tulane Green Wave",
+   "home_name": "South Florida Bulls",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "24",
+   "home_score": "34",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401864550",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "UTEP",
+   "home": "NIU",
+   "away_name": "UTEP Miners",
+   "home_name": "Northern Illinois Huskies",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "24",
+   "home_score": "31",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401866475",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "MASS",
+   "home": "BGSU",
+   "away_name": "Massachusetts Minutemen",
+   "home_name": "Bowling Green Falcons",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "16",
+   "home_score": "13",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401871062",
+   "kickoff": "2026-11-28T20:30Z",
+   "state": "post",
+   "away": "JXST",
+   "home": "DEL",
+   "away_name": "Jacksonville State Gamecocks",
+   "home_name": "Delaware Blue Hens",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "28",
+   "home_score": "14",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401862843",
+   "kickoff": "2026-11-28T21:00Z",
+   "state": "post",
+   "away": "UAB",
+   "home": "UNT",
+   "away_name": "UAB Blazers",
+   "home_name": "North Texas Mean Green",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "8",
+   "home_score": "23",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856763",
+   "kickoff": "2026-11-28T21:15Z",
+   "state": "post",
+   "away": "OU",
+   "home": "MIZ",
+   "away_name": "Oklahoma Sooners",
+   "home_name": "Missouri Tigers",
+   "away_rank": 17,
+   "home_rank": 23,
+   "away_score": "34",
+   "home_score": "31",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858542",
+   "kickoff": "2026-11-28T21:15Z",
+   "state": "post",
+   "away": "MSU",
+   "home": "RUTG",
+   "away_name": "Michigan State Spartans",
+   "home_name": "Rutgers Scarlet Knights",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "25",
+   "home_score": "21",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401860926",
+   "kickoff": "2026-11-28T23:00Z",
+   "state": "post",
+   "away": "BOIS",
+   "home": "CSU",
+   "away_name": "Boise State Broncos",
+   "home_name": "Colorado State Rams",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "49",
+   "home_score": "28",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856877",
+   "kickoff": "2026-11-28T23:15Z",
+   "state": "post",
+   "away": "KU",
+   "home": "OKST",
+   "away_name": "Kansas Jayhawks",
+   "home_name": "Oklahoma State Cowboys",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "47",
+   "home_score": "49",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401860929",
+   "kickoff": "2026-11-28T23:30Z",
+   "state": "post",
+   "away": "SDSU",
+   "home": "WSU",
+   "away_name": "San Diego State Aztecs",
+   "home_name": "Washington State Cougars",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "14",
+   "home_score": "20",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856765",
+   "kickoff": "2026-11-29T00:00Z",
+   "state": "post",
+   "away": "TENN",
+   "home": "VAN",
+   "away_name": "Tennessee Volunteers",
+   "home_name": "Vanderbilt Commodores",
+   "away_rank": 5,
+   "home_rank": null,
+   "away_score": "26",
+   "home_score": "12",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858538",
+   "kickoff": "2026-11-29T00:00Z",
+   "state": "post",
+   "away": "PUR",
+   "home": "IU",
+   "away_name": "Purdue Boilermakers",
+   "home_name": "Indiana Hoosiers",
+   "away_rank": null,
+   "home_rank": 14,
+   "away_score": "14",
+   "home_score": "41",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856757",
+   "kickoff": "2026-11-29T00:30Z",
+   "state": "post",
+   "away": "AUB",
+   "home": "ALA",
+   "away_name": "Auburn Tigers",
+   "home_name": "Alabama Crimson Tide",
+   "away_rank": null,
+   "home_rank": 6,
+   "away_score": "30",
+   "home_score": "23",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858541",
+   "kickoff": "2026-11-29T00:30Z",
+   "state": "post",
+   "away": "WASH",
+   "home": "ORE",
+   "away_name": "Washington Huskies",
+   "home_name": "Oregon Ducks",
+   "away_rank": 24,
+   "home_rank": 12,
+   "away_score": "33",
+   "home_score": "27",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858315",
+   "kickoff": "2026-11-29T00:30Z",
+   "state": "post",
+   "away": "PITT",
+   "home": "CAL",
+   "away_name": "Pittsburgh Panthers",
+   "home_name": "California Golden Bears",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "41",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856873",
+   "kickoff": "2026-11-29T02:00Z",
+   "state": "post",
+   "away": "ASU",
+   "home": "ARIZ",
+   "away_name": "Arizona State Sun Devils",
+   "home_name": "Arizona Wildcats",
+   "away_rank": null,
+   "home_rank": 16,
+   "away_score": "21",
+   "home_score": "42",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401864548",
+   "kickoff": "2026-11-29T02:00Z",
+   "state": "post",
+   "away": "NEV",
+   "home": "UNLV",
+   "away_name": "Nevada Wolf Pack",
+   "home_name": "UNLV Rebels",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "14",
+   "home_score": "34",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401856874",
+   "kickoff": "2026-11-29T02:30Z",
+   "state": "post",
+   "away": "BAY",
+   "home": "HOU",
+   "away_name": "Baylor Bears",
+   "home_name": "Houston Cougars",
+   "away_rank": null,
+   "home_rank": 18,
+   "away_score": "27",
+   "home_score": "30",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401860928",
+   "kickoff": "2026-11-29T02:30Z",
+   "state": "post",
+   "away": "TXST",
+   "home": "USU",
+   "away_name": "Texas State Bobcats",
+   "home_name": "Utah State Aggies",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "31",
+   "home_score": "37",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401860927",
+   "kickoff": "2026-11-29T03:00Z",
+   "state": "post",
+   "away": "ORST",
+   "home": "FRES",
+   "away_name": "Oregon State Beavers",
+   "home_name": "Fresno State Bulldogs",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "38",
+   "home_score": "10",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401864547",
+   "kickoff": "2026-11-29T04:00Z",
+   "state": "post",
+   "away": "SAC",
+   "home": "HAW",
+   "away_name": "Sacramento State Hornets",
+   "home_name": "Hawai'i Rainbow Warriors",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "13",
+   "home_score": "16",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869535",
+   "kickoff": "2026-12-04T23:00Z",
+   "state": "pre",
+   "away": "JXST",
+   "home": "LIB",
+   "away_name": "Jacksonville State Gamecocks",
+   "home_name": "Liberty Flames",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "LIB -13.5",
+    "spread_home": 13.5,
+    "open_spread_home": 12.5,
+    "total": 50.5,
+    "open_total": 52.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Caden Creel",
+      "pos": "QB",
+      "line": "217/322, 2660 YDS, 19 TD, 9 INT"
+     },
+     "rushingLeader": {
+      "player": "Caden Creel",
+      "pos": "QB",
+      "line": "176 CAR, 951 YDS, 10 TD"
+     },
+     "receivingLeader": {
+      "player": "Deondre Johnson",
+      "pos": "WR",
+      "line": "33 REC, 696 YDS, 5 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Deshawn Purdie",
+      "pos": "QB",
+      "line": "163/247, 2474 YDS, 16 TD, 1 INT"
+     },
+     "rushingLeader": {
+      "player": "Kam Davis",
+      "pos": "RB",
+      "line": "144 CAR, 912 YDS, 12 TD"
+     },
+     "receivingLeader": {
+      "player": "Makai Jackson",
+      "pos": "WR",
+      "line": "42 REC, 850 YDS, 8 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401869546",
+   "kickoff": "2026-12-05T00:00Z",
+   "state": "pre",
+   "away": "LT",
+   "home": "GASO",
+   "away_name": "Louisiana Tech Bulldogs",
+   "home_name": "Georgia Southern Eagles",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "GASO -3",
+    "spread_home": 3.0,
+    "open_spread_home": 3.5,
+    "total": 51.5,
+    "open_total": 49.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Blake Baker",
+      "pos": "QB",
+      "line": "169/232, 2154 YDS, 21 TD, 2 INT"
+     },
+     "rushingLeader": {
+      "player": "Andrew Burnette",
+      "pos": "RB",
+      "line": "108 CAR, 439 YDS, 4 TD"
+     },
+     "receivingLeader": {
+      "player": "Jalen Mickens",
+      "pos": "WR",
+      "line": "64 REC, 828 YDS, 5 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Max Johnson",
+      "pos": "QB",
+      "line": "264/377, 2801 YDS, 20 TD, 3 INT"
+     },
+     "rushingLeader": {
+      "player": "David Mbadinga",
+      "pos": "RB",
+      "line": "73 CAR, 372 YDS"
+     },
+     "receivingLeader": {
+      "player": "Alex Taylor",
+      "pos": "WR",
+      "line": "56 REC, 773 YDS, 6 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401869533",
+   "kickoff": "2026-12-05T01:00Z",
+   "state": "pre",
+   "away": "TTU",
+   "home": "UTAH",
+   "away_name": "Texas Tech Red Raiders",
+   "home_name": "Utah Utes",
+   "away_rank": 9,
+   "home_rank": 2,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "UTAH -2.5",
+    "spread_home": 2.5,
+    "open_spread_home": 2.5,
+    "total": 61.5,
+    "open_total": 56.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Will Hammond",
+      "pos": "QB",
+      "line": "141/207, 1570 YDS, 6 TD, 6 INT"
+     },
+     "rushingLeader": {
+      "player": "J'Koby Williams",
+      "pos": "RB",
+      "line": "164 CAR, 1207 YDS, 9 TD"
+     },
+     "receivingLeader": {
+      "player": "Kenny Johnson",
+      "pos": "WR",
+      "line": "48 REC, 803 YDS, 6 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Devon Dampier",
+      "pos": "QB",
+      "line": "220/327, 2928 YDS, 29 TD, 8 INT"
+     },
+     "rushingLeader": {
+      "player": "Wayshawn Parker",
+      "pos": "RB",
+      "line": "130 CAR, 766 YDS, 9 TD"
+     },
+     "receivingLeader": {
+      "player": "Braden Pegan",
+      "pos": "WR",
+      "line": "54 REC, 852 YDS, 11 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401869542",
+   "kickoff": "2026-12-05T01:00Z",
+   "state": "pre",
+   "away": "SDSU",
+   "home": "BOIS",
+   "away_name": "San Diego State Aztecs",
+   "home_name": "Boise State Broncos",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "BOIS -17.5",
+    "spread_home": 17.5,
+    "open_spread_home": 15.5,
+    "total": 57.5,
+    "open_total": 57.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Stone Saunders",
+      "pos": "QB",
+      "line": "85/165, 1072 YDS, 4 TD, 6 INT"
+     },
+     "rushingLeader": {
+      "player": "Javion Kinnard",
+      "pos": "RB",
+      "line": "141 CAR, 813 YDS, 5 TD"
+     },
+     "receivingLeader": {
+      "player": "Jaylon Hawkins",
+      "pos": "WR",
+      "line": "31 REC, 509 YDS, 4 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Maddux Madsen",
+      "pos": "QB",
+      "line": "214/316, 2664 YDS, 21 TD, 4 INT"
+     },
+     "rushingLeader": {
+      "player": "Dylan Riley",
+      "pos": "RB",
+      "line": "231 CAR, 1468 YDS, 14 TD"
+     },
+     "receivingLeader": {
+      "player": "Rasean Jones",
+      "pos": "WR",
+      "line": "67 REC, 1076 YDS, 8 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401874049",
+   "kickoff": "2026-12-05T02:00Z",
+   "state": "pre",
+   "away": "NDSU",
+   "home": "UNM",
+   "away_name": "North Dakota State Bison",
+   "home_name": "New Mexico Lobos",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "UNM -7",
+    "spread_home": 7.0,
+    "open_spread_home": 7.5,
+    "total": 39.5,
+    "open_total": 43.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Nathan Hayes",
+      "pos": "QB",
+      "line": "173/271, 2054 YDS, 18 TD, 9 INT"
+     },
+     "rushingLeader": {
+      "player": "DJ Scott",
+      "pos": "RB",
+      "line": "136 CAR, 571 YDS, 8 TD"
+     },
+     "receivingLeader": {
+      "player": "Jackson Williams",
+      "pos": "WR",
+      "line": "57 REC, 843 YDS, 3 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Toa Fa'avae",
+      "pos": "QB",
+      "line": "79/135, 1081 YDS, 8 TD, 8 INT"
+     },
+     "rushingLeader": {
+      "player": "Kiefer Sibley",
+      "pos": "RB",
+      "line": "141 CAR, 810 YDS, 7 TD"
+     },
+     "receivingLeader": {
+      "player": "Bailen George",
+      "pos": "WR",
+      "line": "33 REC, 490 YDS, 5 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401858318",
+   "kickoff": "2026-12-05T17:00Z",
+   "state": "pre",
+   "away": "WAKE",
+   "home": "MIA",
+   "away_name": "Wake Forest Demon Deacons",
+   "home_name": "Miami Hurricanes",
+   "away_rank": 7,
+   "home_rank": 6,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "MIA -3",
+    "spread_home": 3.0,
+    "open_spread_home": 3.0,
+    "total": 56.5,
+    "open_total": 56.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Gio Lopez",
+      "pos": "QB",
+      "line": "197/297, 2917 YDS, 23 TD, 1 INT"
+     },
+     "rushingLeader": {
+      "player": "Ty Clark III",
+      "pos": "RB",
+      "line": "115 CAR, 591 YDS, 11 TD"
+     },
+     "receivingLeader": {
+      "player": "Carlos Hernandez",
+      "pos": "WR",
+      "line": "80 REC, 1270 YDS, 8 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Darian Mensah",
+      "pos": "QB",
+      "line": "296/394, 3748 YDS, 34 TD, 4 INT"
+     },
+     "rushingLeader": {
+      "player": "Mark Fletcher Jr.",
+      "pos": "RB",
+      "line": "140 CAR, 652 YDS, 13 TD"
+     },
+     "receivingLeader": {
+      "player": "Malachi Toney",
+      "pos": "WR",
+      "line": "73 REC, 1027 YDS, 13 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401869536",
+   "kickoff": "2026-12-05T17:00Z",
+   "state": "pre",
+   "away": "TOL",
+   "home": "BUFF",
+   "away_name": "Toledo Rockets",
+   "home_name": "Buffalo Bulls",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "TOL -7.5",
+    "spread_home": -7.5,
+    "open_spread_home": -6.0,
+    "total": 49.5,
+    "open_total": 49.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "John Alan Richter",
+      "pos": "QB",
+      "line": "227/353, 2903 YDS, 22 TD, 3 INT"
+     },
+     "rushingLeader": {
+      "player": "CJ Miller",
+      "pos": "RB",
+      "line": "180 CAR, 971 YDS, 9 TD"
+     },
+     "receivingLeader": {
+      "player": "Adjatay Dabbs",
+      "pos": "WR",
+      "line": "53 REC, 826 YDS, 9 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Jason Wright",
+      "pos": "QB",
+      "line": "133/276, 1633 YDS, 12 TD, 6 INT"
+     },
+     "rushingLeader": {
+      "player": "Messiah Burch",
+      "pos": "RB",
+      "line": "244 CAR, 1440 YDS, 10 TD"
+     },
+     "receivingLeader": {
+      "player": "Chance Morrow",
+      "pos": "WR",
+      "line": "59 REC, 746 YDS, 10 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401869545",
+   "kickoff": "2026-12-05T21:00Z",
+   "state": "pre",
+   "away": "TEX",
+   "home": "UGA",
+   "away_name": "Texas Longhorns",
+   "home_name": "Georgia Bulldogs",
+   "away_rank": 3,
+   "home_rank": 1,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "UGA -8.5",
+    "spread_home": 8.5,
+    "open_spread_home": 9.5,
+    "total": 43.5,
+    "open_total": 44.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Arch Manning",
+      "pos": "QB",
+      "line": "226/348, 2628 YDS, 22 TD, 11 INT"
+     },
+     "rushingLeader": {
+      "player": "Raleek Brown",
+      "pos": "RB",
+      "line": "138 CAR, 608 YDS, 6 TD"
+     },
+     "receivingLeader": {
+      "player": "Ryan Wingo",
+      "pos": "WR",
+      "line": "59 REC, 696 YDS, 4 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Gunner Stockton",
+      "pos": "QB",
+      "line": "196/269, 2623 YDS, 26 TD, 4 INT"
+     },
+     "rushingLeader": {
+      "player": "Dwight Phillips Jr.",
+      "pos": "RB",
+      "line": "86 CAR, 634 YDS, 2 TD"
+     },
+     "receivingLeader": {
+      "player": "Talyn Taylor",
+      "pos": "WR",
+      "line": "34 REC, 603 YDS, 7 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401869534",
+   "kickoff": "2026-12-06T01:00Z",
+   "state": "pre",
+   "away": "UCLA",
+   "home": "IU",
+   "away_name": "UCLA Bruins",
+   "home_name": "Indiana Hoosiers",
+   "away_rank": 14,
+   "home_rank": 11,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "IU -14",
+    "spread_home": 14.0,
+    "open_spread_home": -11.5,
+    "total": 38.5,
+    "open_total": 39.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Ty Dieffenbach",
+      "pos": "QB",
+      "line": "117/201, 1602 YDS, 9 TD, 7 INT"
+     },
+     "rushingLeader": {
+      "player": "Wayne Knight",
+      "pos": "RB",
+      "line": "166 CAR, 890 YDS, 13 TD"
+     },
+     "receivingLeader": {
+      "player": "Semaj Morgan",
+      "pos": "WR",
+      "line": "54 REC, 694 YDS, 4 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Josh Hoover",
+      "pos": "QB",
+      "line": "148/241, 2265 YDS, 23 TD, 2 INT"
+     },
+     "rushingLeader": {
+      "player": "Lee Beebe Jr.",
+      "pos": "RB",
+      "line": "176 CAR, 924 YDS, 4 TD"
+     },
+     "receivingLeader": {
+      "player": "Charlie Becker",
+      "pos": "WR",
+      "line": "64 REC, 1246 YDS, 13 TD"
+     }
+    }
+   }
+  },
+  {
+   "game_id": "401869532",
+   "kickoff": "2026-12-06T01:00Z",
+   "state": "pre",
+   "away": "UNT",
+   "home": "UTSA",
+   "away_name": "North Texas Mean Green",
+   "home_name": "UTSA Roadrunners",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "UTSA -6.5",
+    "spread_home": 6.5,
+    "open_spread_home": 7.5,
+    "total": 54.5,
+    "open_total": 53.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Tayven Jackson",
+      "pos": "QB",
+      "line": "221/318, 3005 YDS, 23 TD, 6 INT"
+     },
+     "rushingLeader": {
+      "player": "Jahiem White",
+      "pos": "RB",
+      "line": "212 CAR, 1419 YDS, 16 TD"
+     },
+     "receivingLeader": {
+      "player": "Justin Stevenson",
+      "pos": "WR",
+      "line": "62 REC, 1030 YDS, 8 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Owen McCown",
+      "pos": "QB",
+      "line": "238/354, 2566 YDS, 15 TD, 7 INT"
+     },
+     "rushingLeader": {
+      "player": "Will Henderson III",
+      "pos": "RB",
+      "line": "173 CAR, 950 YDS, 5 TD"
+     },
+     "receivingLeader": {
+      "player": "Mekhi Anderson",
+      "pos": "WR",
+      "line": "40 REC, 507 YDS, 5 TD"
+     }
+    }
+   }
+  }
+ ],
+ "rankings": [
+  {
+   "poll": "Playoff Committee Rankings",
+   "headline": "2026 CFP Rankings: Week 14",
+   "date": "2026-12-01T08:00Z",
+   "ranks": [
+    {
+     "rank": 1,
+     "team": "UGA",
+     "record": "11-1"
+    },
+    {
+     "rank": 2,
+     "team": "UTAH",
+     "record": "12-0"
+    },
+    {
+     "rank": 3,
+     "team": "TEX",
+     "record": "10-2"
+    },
+    {
+     "rank": 4,
+     "team": "ND",
+     "record": "11-1"
+    },
+    {
+     "rank": 5,
+     "team": "TENN",
+     "record": "10-2"
+    },
+    {
+     "rank": 6,
+     "team": "MIA",
+     "record": "11-1"
+    },
+    {
+     "rank": 7,
+     "team": "WAKE",
+     "record": "11-1"
+    },
+    {
+     "rank": 8,
+     "team": "BYU",
+     "record": "10-2"
+    },
+    {
+     "rank": 9,
+     "team": "TTU",
+     "record": "11-1"
+    },
+    {
+     "rank": 10,
+     "team": "IOWA",
+     "record": "10-2"
+    },
+    {
+     "rank": 11,
+     "team": "IU",
+     "record": "10-2"
+    },
+    {
+     "rank": 12,
+     "team": "USC",
+     "record": "9-3"
+    },
+    {
+     "rank": 13,
+     "team": "ALA",
+     "record": "9-3"
+    },
+    {
+     "rank": 14,
+     "team": "UCLA",
+     "record": "10-2"
+    },
+    {
+     "rank": 15,
+     "team": "OU",
+     "record": "8-4"
+    },
+    {
+     "rank": 16,
+     "team": "ARIZ",
+     "record": "9-3"
+    },
+    {
+     "rank": 17,
+     "team": "ORE",
+     "record": "8-4"
+    },
+    {
+     "rank": 18,
+     "team": "HOU",
+     "record": "9-3"
+    },
+    {
+     "rank": 19,
+     "team": "FLA",
+     "record": "8-4"
+    },
+    {
+     "rank": 20,
+     "team": "OSU",
+     "record": "8-4"
+    },
+    {
+     "rank": 21,
+     "team": "MISS",
+     "record": "8-4"
+    },
+    {
+     "rank": 22,
+     "team": "WASH",
+     "record": "8-4"
+    },
+    {
+     "rank": 23,
+     "team": "AUB",
+     "record": "8-4"
+    },
+    {
+     "rank": 24,
+     "team": "UK",
+     "record": "8-4"
+    },
+    {
+     "rank": 25,
+     "team": "WIS",
+     "record": "8-4"
+    }
+   ]
+  },
+  {
+   "poll": "AP Top 25",
+   "headline": "2026 AP Poll: Week 14",
+   "date": "2026-11-29T08:00Z",
+   "ranks": [
+    {
+     "rank": 1,
+     "team": "UGA",
+     "record": "11-1"
+    },
+    {
+     "rank": 2,
+     "team": "UTAH",
+     "record": "12-0"
+    },
+    {
+     "rank": 3,
+     "team": "ND",
+     "record": "11-1"
+    },
+    {
+     "rank": 4,
+     "team": "MIA",
+     "record": "11-1"
+    },
+    {
+     "rank": 5,
+     "team": "TEX",
+     "record": "10-2"
+    },
+    {
+     "rank": 6,
+     "team": "TENN",
+     "record": "10-2"
+    },
+    {
+     "rank": 7,
+     "team": "WAKE",
+     "record": "11-1"
+    },
+    {
+     "rank": 8,
+     "team": "TTU",
+     "record": "11-1"
+    },
+    {
+     "rank": 9,
+     "team": "BYU",
+     "record": "10-2"
+    },
+    {
+     "rank": 10,
+     "team": "IU",
+     "record": "10-2"
+    },
+    {
+     "rank": 11,
+     "team": "IOWA",
+     "record": "10-2"
+    },
+    {
+     "rank": 12,
+     "team": "USC",
+     "record": "9-3"
+    },
+    {
+     "rank": 13,
+     "team": "ALA",
+     "record": "9-3"
+    },
+    {
+     "rank": 14,
+     "team": "ARIZ",
+     "record": "9-3"
+    },
+    {
+     "rank": 15,
+     "team": "UCLA",
+     "record": "10-2"
+    },
+    {
+     "rank": 16,
+     "team": "HOU",
+     "record": "9-3"
+    },
+    {
+     "rank": 17,
+     "team": "OU",
+     "record": "8-4"
+    },
+    {
+     "rank": 18,
+     "team": "FLA",
+     "record": "8-4"
+    },
+    {
+     "rank": 19,
+     "team": "WASH",
+     "record": "8-4"
+    },
+    {
+     "rank": 20,
+     "team": "OSU",
+     "record": "8-4"
+    },
+    {
+     "rank": 21,
+     "team": "ORE",
+     "record": "8-4"
+    },
+    {
+     "rank": 22,
+     "team": "LIB",
+     "record": "11-1"
+    },
+    {
+     "rank": 23,
+     "team": "BOIS",
+     "record": "10-2"
+    },
+    {
+     "rank": 24,
+     "team": "MISS",
+     "record": "8-4"
+    },
+    {
+     "rank": 25,
+     "team": "AUB",
+     "record": "8-4"
+    }
+   ]
+  },
+  {
+   "poll": "AFCA Coaches Poll",
+   "headline": "2026 AFCA Coaches Poll: Week 14",
+   "date": "2026-11-29T08:00Z",
+   "ranks": [
+    {
+     "rank": 1,
+     "team": "UGA",
+     "record": "11-1"
+    },
+    {
+     "rank": 2,
+     "team": "UTAH",
+     "record": "12-0"
+    },
+    {
+     "rank": 3,
+     "team": "ND",
+     "record": "11-1"
+    },
+    {
+     "rank": 4,
+     "team": "MIA",
+     "record": "11-1"
+    },
+    {
+     "rank": 5,
+     "team": "TEX",
+     "record": "10-2"
+    },
+    {
+     "rank": 6,
+     "team": "TENN",
+     "record": "10-2"
+    },
+    {
+     "rank": 7,
+     "team": "WAKE",
+     "record": "11-1"
+    },
+    {
+     "rank": 8,
+     "team": "TTU",
+     "record": "11-1"
+    },
+    {
+     "rank": 9,
+     "team": "IU",
+     "record": "10-2"
+    },
+    {
+     "rank": 10,
+     "team": "BYU",
+     "record": "10-2"
+    },
+    {
+     "rank": 11,
+     "team": "IOWA",
+     "record": "10-2"
+    },
+    {
+     "rank": 12,
+     "team": "USC",
+     "record": "9-3"
+    },
+    {
+     "rank": 13,
+     "team": "ALA",
+     "record": "9-3"
+    },
+    {
+     "rank": 14,
+     "team": "UCLA",
+     "record": "10-2"
+    },
+    {
+     "rank": 15,
+     "team": "ARIZ",
+     "record": "9-3"
+    },
+    {
+     "rank": 16,
+     "team": "HOU",
+     "record": "9-3"
+    },
+    {
+     "rank": 17,
+     "team": "MISS",
+     "record": "8-4"
+    },
+    {
+     "rank": 18,
+     "team": "OU",
+     "record": "8-4"
+    },
+    {
+     "rank": 19,
+     "team": "FLA",
+     "record": "8-4"
+    },
+    {
+     "rank": 20,
+     "team": "OSU",
+     "record": "8-4"
+    },
+    {
+     "rank": 21,
+     "team": "ORE",
+     "record": "8-4"
+    },
+    {
+     "rank": 22,
+     "team": "WASH",
+     "record": "8-4"
+    },
+    {
+     "rank": 23,
+     "team": "BOIS",
+     "record": "10-2"
+    },
+    {
+     "rank": 24,
+     "team": "UK",
+     "record": "8-4"
+    },
+    {
+     "rank": 25,
+     "team": "AUB",
+     "record": "8-4"
+    }
+   ]
+  }
+ ],
+ "pass_leaders": {
+  "UGA": {
+   "player": "Gunner Stockton",
+   "line": "20/26, 233 YDS, 4 TD",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "ND": {
+   "player": "CJ Carr",
+   "line": "15/23, 269 YDS, 3 TD, 1 INT",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "VAN": {
+   "player": "Jared Curtis",
+   "line": "17/36, 171 YDS",
+   "kickoff": "2026-11-29T00:00Z"
+  },
+  "ALA": {
+   "player": "Keelon Russell",
+   "line": "19/31, 216 YDS, 1 TD, 1 INT",
+   "kickoff": "2026-11-29T00:30Z"
+  },
+  "MIA": {
+   "player": "Darian Mensah",
+   "line": "29/40, 431 YDS, 5 TD",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "WAKE": {
+   "player": "Gio Lopez",
+   "line": "13/22, 216 YDS, 2 TD",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "UCLA": {
+   "player": "Ty Dieffenbach",
+   "line": "18/35, 196 YDS, 1 TD, 3 INT",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "BYU": {
+   "player": "Bear Bachmeier",
+   "line": "21/28, 332 YDS, 3 TD",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "WASH": {
+   "player": "Demond Williams Jr.",
+   "line": "28/39, 270 YDS, 3 TD",
+   "kickoff": "2026-11-29T00:30Z"
+  },
+  "IU": {
+   "player": "Josh Hoover",
+   "line": "17/22, 284 YDS, 3 TD",
+   "kickoff": "2026-11-29T00:00Z"
+  },
+  "ASU": {
+   "player": "Jake Fette",
+   "line": "30/53, 369 YDS, 2 TD",
+   "kickoff": "2026-11-29T02:00Z"
+  },
+  "MIZ": {
+   "player": "Austin Simmons",
+   "line": "19/27, 385 YDS, 3 TD, 2 INT",
+   "kickoff": "2026-11-28T21:15Z"
+  },
+  "BAY": {
+   "player": "DJ Lagway",
+   "line": "20/39, 266 YDS, 1 INT",
+   "kickoff": "2026-11-29T02:30Z"
+  },
+  "LOU": {
+   "player": "Lincoln Kienholz",
+   "line": "23/36, 150 YDS, 1 TD",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "OSU": {
+   "player": "Luke Fahey",
+   "line": "18/36, 253 YDS, 3 TD",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "UNC": {
+   "player": "Travis Burgess",
+   "line": "22/32, 373 YDS, 3 TD",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "CONN": {
+   "player": "Kalieb Osborne",
+   "line": "13/21, 194 YDS, 1 INT",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "CLT": {
+   "player": "Conner Harrell",
+   "line": "21/27, 335 YDS, 2 TD",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "CMU": {
+   "player": "Jadyn Glasser",
+   "line": "13/21, 148 YDS, 1 TD",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "GASO": {
+   "player": "Max Johnson",
+   "line": "18/25, 176 YDS",
+   "kickoff": "2026-11-28T17:00Z"
+  },
+  "ILL": {
+   "player": "Dane Eisenmenger",
+   "line": "10/13, 140 YDS, 2 TD, 1 INT",
+   "kickoff": "2026-11-28T17:30Z"
+  },
+  "LSU": {
+   "player": "Sam Leavitt",
+   "line": "23/34, 231 YDS, 1 TD",
+   "kickoff": "2026-11-28T17:45Z"
+  },
+  "FAU": {
+   "player": "Caden Veltkamp",
+   "line": "20/30, 253 YDS, 1 TD, 1 INT",
+   "kickoff": "2026-11-28T18:00Z"
+  },
+  "KENN": {
+   "player": "Landon Varnes",
+   "line": "22/34, 311 YDS, 3 TD",
+   "kickoff": "2026-11-28T18:00Z"
+  },
+  "ULM": {
+   "player": "Austin Carlisle",
+   "line": "18/25, 180 YDS, 1 TD, 1 INT",
+   "kickoff": "2026-11-28T18:00Z"
+  },
+  "USM": {
+   "player": "John White",
+   "line": "21/33, 289 YDS, 1 TD",
+   "kickoff": "2026-11-28T18:00Z"
+  },
+  "COLO": {
+   "player": "Isaac Wilson",
+   "line": "11/16, 116 YDS, 1 TD",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "ISU": {
+   "player": "Jaylen Raynor",
+   "line": "10/17, 229 YDS, 1 TD",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "RICE": {
+   "player": "Gael Ochoa",
+   "line": "5/9, 86 YDS, 1 INT",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "JMU": {
+   "player": "JC Evans",
+   "line": "17/21, 199 YDS, 4 TD",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "GAST": {
+   "player": "Ayden Pereira",
+   "line": "24/38, 330 YDS, 4 TD, 1 INT",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "LIB": {
+   "player": "Deshawn Purdie",
+   "line": "21/25, 361 YDS, 2 TD",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "FIU": {
+   "player": "JJ Kohl",
+   "line": "19/30, 238 YDS, 2 TD, 2 INT",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "MTSU": {
+   "player": "Roman Gagliano",
+   "line": "16/18, 305 YDS, 5 TD",
+   "kickoff": "2026-11-28T19:00Z"
+  },
+  "VT": {
+   "player": "Ethan Grunkemeyer",
+   "line": "24/43, 221 YDS, 2 TD, 2 INT",
+   "kickoff": "2026-11-28T20:00Z"
+  },
+  "ARST": {
+   "player": "Drew Dickey",
+   "line": "10/13, 179 YDS, 2 TD",
+   "kickoff": "2026-11-28T20:00Z"
+  },
+  "CLEM": {
+   "player": "Trent Pearman",
+   "line": "17/27, 197 YDS, 2 TD",
+   "kickoff": "2026-11-28T20:10Z"
+  },
+  "STAN": {
+   "player": "Davis Warren",
+   "line": "31/46, 389 YDS, 3 TD, 2 INT",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "MD": {
+   "player": "Malik Washington",
+   "line": "22/30, 265 YDS, 2 TD",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "TULN": {
+   "player": "Trace Johnson",
+   "line": "21/36, 236 YDS, 2 TD, 2 INT",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "NIU": {
+   "player": "Taron Dickens",
+   "line": "20/34, 212 YDS, 3 TD, 2 INT",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "BGSU": {
+   "player": "Austin Novosad",
+   "line": "7/13, 71 YDS",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "DEL": {
+   "player": "Nick Minicucci",
+   "line": "30/46, 282 YDS, 1 INT",
+   "kickoff": "2026-11-28T20:30Z"
+  },
+  "UAB": {
+   "player": "Ryder Burton",
+   "line": "11/24, 132 YDS, 1 TD",
+   "kickoff": "2026-11-28T21:00Z"
+  },
+  "MSU": {
+   "player": "Kayd Coffman",
+   "line": "24/34, 249 YDS, 3 TD, 3 INT",
+   "kickoff": "2026-11-28T21:15Z"
+  },
+  "BOIS": {
+   "player": "Maddux Madsen",
+   "line": "20/27, 301 YDS, 1 TD, 1 INT",
+   "kickoff": "2026-11-28T23:00Z"
+  },
+  "OKST": {
+   "player": "Drew Mestemaker",
+   "line": "23/44, 393 YDS, 4 TD",
+   "kickoff": "2026-11-28T23:15Z"
+  },
+  "SDSU": {
+   "player": "Stone Saunders",
+   "line": "7/25, 113 YDS, 1 TD, 1 INT",
+   "kickoff": "2026-11-28T23:30Z"
+  },
+  "CAL": {
+   "player": "Jaron-Keawe Sagapolutele",
+   "line": "31/42, 347 YDS, 2 TD, 2 INT",
+   "kickoff": "2026-11-29T00:30Z"
+  },
+  "UNLV": {
+   "player": "Jackson Arnold",
+   "line": "15/22, 234 YDS, 2 TD",
+   "kickoff": "2026-11-29T02:00Z"
+  },
+  "TXST": {
+   "player": "Brad Jackson",
+   "line": "27/45, 394 YDS, 3 TD, 1 INT",
+   "kickoff": "2026-11-29T02:30Z"
+  },
+  "ORST": {
+   "player": "Maalik Murphy",
+   "line": "20/26, 258 YDS, 2 TD",
+   "kickoff": "2026-11-29T03:00Z"
+  },
+  "HAW": {
+   "player": "Bjorn Jurgensen",
+   "line": "34/50, 288 YDS",
+   "kickoff": "2026-11-29T04:00Z"
+  }
+ }
+}

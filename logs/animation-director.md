@@ -11,3 +11,9 @@ Benches: none (done by the director, headless Blender only). Zac approved BH1, B
 
 ## 2026-11-24 | Previs method (free Blender previs for any shot) | asked by Zac via Jarvis
 Benches: none (director built it, headless Blender 5.2.4 only, Blender MCP down). Files: D:\WKP\ANIMATION\previs\ (HOWTO.md, CHECKLIST.md, cards, renders), D:\Blender Projects\Previs Template v1.blend, D:\WKP Reports\Previs Method\2026-11-24 - Previs Method.docx. Proof: Ian garage wrench hand-off (2 runs, first staging failed hands-only, free third hand caught) and WWD cold open shot 1 (hand over face caught, shelf tangent seen by eye and left). Gate: STANDARDS A applies to assets, not to layout stand-ins, so G1 to G3 used (numbers read, images looked at, spend none). Open: engine adherence UNTESTED (T6), no qa-director pass.
+
+## 2026-11-29 | B-17 taxi animation (order from Zac via Jarvis, RUBY TWO tie-in)
+- Benches: blender-asset-scout (found CC0 B-17G GLB, row logged in animation-asset-log.csv). Build, rig split, animation, render done by animation-director headless (no MCP, no live Blender).
+- Method: glTF split by loose parts into 4 props + 3 wheels, taxi path 41.6 m, props spin with motion blur, 313 frames Cycles OptiX 48 spl 1920x1080 24 fps.
+- Files: D:\Blender Projects\B17\B-17 Flying Fortress v8.blend (v1 to v7 are test builds), B-17 Animation v2.mp4, 3 stills v2; copy D:\WKP Reports\B-17 Animation\2026-11-29 - B-17 Animation.mp4 plus credits txt. Scripts D:\WKP\scratch\b17\scripts\.
+- Gate: looked at frames from 4 sides; wheels and props verified moving. Weak: model is mgg8's approximate-markings procedural B-17, 229k tris, no flaps/rudder motion, taxiway/trees are simple, prop disc is a faint added translucent disc. qa-media pending.

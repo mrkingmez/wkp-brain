@@ -783,3 +783,34 @@ Attorney question, not a guess. Percy Jackson S3 E1-2 review, Assembly v7: two D
 **Options:** A. Zac, or any session not scoped read-only (e.g. chief-of-staff, or Jarvis in an ordinary working session), calls `update_trigger` directly on `trig_01FkRBY9ZbXXjHurmZbUJ2P9` with a corrected prompt that reads venture status from CLAUDE.md each run instead of hardcoding a venture list — now a one-line, already-fully-specified fix with the exact tool and trigger ID confirmed. B. Leave it; a fifth identical log entry costs little and the hand-correction keeps tonight's report accurate regardless.
 **Recommendation:** A, this cycle specifically. The blocker was never finding the fix, it was that three straight "DECIDED A" entries never got an actual non-restricted session to place the one call. The path is now fully spelled out (tool name and trigger ID both confirmed live) rather than needing further diagnosis.
 **Status:** OPEN
+
+## [ETSY-2026-11-27-01] 2026-11-27 | Etsy (WKD) | Add new Christmas puzzle (Printify) listings against the 8/31 digital-only lock?
+
+**Blocked:** ETSY\CLAUDE.md (locked 8/31) bars new physical puzzle or canvas listings. The live puzzles (Santa Praying at Manger $32.95, four other Nativity and Christmas puzzles) are what sold this month. The Christmas batch built 2026-11-27 is six digital listings only and obeys the lock.
+**Options:** A. Keep digital only (recommended for now: puzzle delivery before Christmas not verified). B. Add new Christmas puzzle listings for Star of Bethlehem and Candlelit Service art, reversing the lock for the season.
+**Recommendation:** A, revisit only if Zac wants to test puzzles and a free Printify shipping-time check clears.
+**Status:** OPEN
+
+## MMG-2026-11-27-01 (qa-director) Math Mystery portraits are code-drawn
+**Blocked:** memory\feedback-code-made-art.md (Zac 2026-11-10) says code-drawn art looked amateur and public graphics should be image-model art. The itch page screenshots and "original art" copy use code-drawn SVG suspect portraits.
+**Options:** A. Ship as is, it is a game UI and screenshots look clean. B. Replace portraits with Firefly art (credits, Zac's yes). C. Keep, lead screenshots with board and clue sheet.
+**Recommendation:** C now, B only if early plays show interest.
+**Status:** OPEN
+
+- 2026-11-30 TRADING-2026-11-26-21 CLOSED (Zac): "Yes my machine stays on." Verified: up 9 days 17 h since 2026-11-20 22:21, Eastern time zone, High performance plan, sleep on AC = never.
+
+- TRADING-2026-11-30-01 | trading-director | Crypto paper watcher built (70 tests, tester and QA PASS WITH NOTES). Needs Zac or director ruling: M1 (pass line 30 bps in config vs F95 label in scorecard), M2 (cost-to-risk filter runs at 30 bps not F95), Q17 end date 2026-12-24 confirm, and creating GO-COUNTED.flag in software\wkt-crypto-watcher (not created; DA gate wanted the stock week's first scorecard clear qa-claims first). Task WKT-Crypto-Watcher registered daily 09:30 from 2026-12-01; without the flag it will not count. Robinhood Q9 app check is Zac's.
+- TRADING-2026-11-30-01 UPDATE: M1/M2 fixed (30 bps pass line, F95 stress), crypto GO-COUNTED.flag created per Zac's words 'Be ensure they are in the paper tomorrow and crypto tomorrow.' 2026-11-30, end 2026-12-24, Q17 closed. Launcher dry-run PASS, dry-run rows in watch-week\crypto\DRY-RUN-2026-11-30.
+
+## DECISION QUEUED: WWD-2026-12-01-01 (wwd-rights)
+Attorney question, Doom expose Script C: a host voices Doom in first person over muted Marvel footage of Robert Downey Jr. (clip 01), saying "my new big movie" and naming him. Right of publicity or false endorsement risk, and does the parody framing help? Rated MEDIUM, not decided. Zac runs A or B, or accepts the risk, or takes it to an attorney. Detail: WWD\reports\Doom-Expose-Rights-Note.md.
+
+## DECISION QUEUED: WWD-2026-12-03-01 (script-room, Doom 10-minute cut)
+"I am Doom!" roar (Script C section 6, Zac's locked persona roar). Two benches flagged it new on 2026-12-03: originality-01 found Downey's Doom in the Avengers: Doomsday D23 special look says "Hell answers to me, for I am Doom" (secondary write-ups only, trailer not watched), so inside a film-promo frame the roar can read as homage to the marketing; clearance-01 rates it a STOP S3 (the script's own note calls it the comics catchphrase, verbatim dialogue risk at any length, attorney question). Options: (a) keep, with the existing rule enforced in the run sheet (comics picture only under it, never near Doomsday footage, never in a Short, title or thumbnail); (b) end section 6 on "Then I came back." with no proclamation. Script-room kept (a) as written, no change made. Files: Post-Production\writing-room\doom-cut-10min\originality-01.md and clearance-01.md. Owner: wwd-director to take to Zac with WWD-2026-12-01-01.
+
+- 2026-12-02 ETSY-2026-11-27-01 CLOSED (Zac): "puzzles are back on the menu". Physical puzzles return (reverses the 8/31 digital-only lock). Push Christmas, Christian and Veteran designs.
+- 2026-12-02 etsy-director: lock reversal recorded in ETSY\CLAUDE.md and wkd-weekly-batch skill note. Open for Zac, no ID needed: confirm cap used Mon/Tue, and which Firefly model for new art (commercial safety of partner models NOT VERIFIED).
+
+UPDATE 2026-12-02 (wwd-rights) to WWD-2026-12-01-01: Script C draft 07 now voices Doom with an AI voice (ElevenLabs original design), not a host, over muted clip 01 of Robert Downey Jr. Question for an attorney is restated in `WWD\reports\Doom-Expose-Rights-Note.md`. Safer swap: same line over the Doomsday poster. DECISION QUEUED WWD-2026-12-01-01 (still open).
+
+- 2026-12-02 DECISION QUEUED KDP-2026-12-02-01 (software-director): KDP puzzle book interiors built (3 books, 110 pages each, validator PASS). Zac only: (a) pen name or own name, (b) KDP account tax interview and bank done?, (c) Book 1 printed proof copy, print plus shipping read at KDP checkout (cost NOT RETRIEVED), (d) cover finish matte or glossy, (e) Expanded Distribution on or off. Upload sheet `D:\WKP Reports\KDP Puzzle Books\2026-12-02 - KDP Puzzle Books.docx`.

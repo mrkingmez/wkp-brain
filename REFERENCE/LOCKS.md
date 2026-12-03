@@ -62,6 +62,7 @@ Owner: chief-of-staff. Built 2026-11-21 from root `CLAUDE.md` (R), `WWD\CLAUDE.m
 | Loudness target -14 LUFS integrated, -1 dBTP | 2026-11-12 (STANDARDS) | S; qa-media spec |
 | Stay on the movie: package, shorts, hooks, chapters and tags are about the reviewed title | 2026-10-19 | W |
 | Zac follows the run sheet to edit: bake style into the run sheet and prep cut, teach in tiny steps | 2026-11-20 | memory\feedback-run-guide-not-straight-cuts.md |
+| CHARACTER EXPOSE FORMAT: cold open on the news hook, real name, origin with every major backstory version, powers in depth incl. intellect ranking, power ranking vs top beings with comic outcomes, storylines, goals, allies, rival, weaknesses, could-he-beat-Thanos verdict, extras. Substance over thesis; every claim sourced. Full text in WWD\CLAUDE.md | 2026-12-01 | Zac; W |
 
 ## WWD upload package locks
 | Lock | Date | Source |
@@ -104,3 +105,27 @@ Owner: chief-of-staff. Built 2026-11-21 from root `CLAUDE.md` (R), `WWD\CLAUDE.m
 
 ## Standing standards (not locks)
 - Prompting playbook, 2026-11-24: `REFERENCE\PROMPTING-PLAYBOOK.md` is the standing method for all generated assets in every venture. Standard, not a format lock. Read before ordering or writing any generation prompt. Its Firefly child is `data\firefly-prompt-guide\STANDARD.md`.
+
+## AI video prompts (added 2026-11-29)
+| Lock | Date | Source |
+|---|---|---|
+| AI video prompt sheet holds only the style line, then PICTURE, PROMPT, PICTURE, PROMPT, ..., ending prompt. No change reports, no not-verified lines, no tool-setting or button instructions. Every deliverable emailed to kingzpotus@gmail.com | 2026-11-29 | Zac; ai-filmmaker spec |
+| All AI video prompts go to ai-filmmaker (Animation department); graphic-design keeps stills | 2026-11-29 | Zac |
+
+## Review run sheet density (added 2026-12-01)
+| Lock | Date | Source |
+|---|---|---|
+| WWD review run sheet: HARD CAP 36 stops total (Zac 2026-12-02), about 25 to 30 pictures, about 5 clips, 6 to 8 pages, one line per stop, transition sounds only on designed transitions, gag SFX only on host lines. Two-shot is the base, faceless density only for EXPOSE | 2026-12-01 | Zac; WWD\CLAUDE.md, memory	opics
+eview-run-sheet-density.md |
+
+## Nothing over the intro (Zac 2026-12-01, furious)
+The intro video and the hosts' opening are there to pull viewers in. NO pictures, clips or cutaways over the intro video, and no rapid pictures in the opening. The first picture comes only after the hosts have opened the show and hit a real talking point. Never a picture every 2 to 4 seconds anywhere. Applies to every WWD review run sheet.
+
+## Photos always move in faceless and expose videos (Zac 2026-12-02)
+In assembled or faceless videos, every still photo gets subtle motion (slow push, pull, pan or drift). Never a static photo on screen.
+
+## Upload packages wait for the finished edit (Zac 2026-12-02)
+Never build an upload package (Doom, reviews, any video) until Zac says the edit is done. Applies to every WWD and channel video.
+
+## Doom expose runtime: 10 minutes max (Zac 2026-12-03)
+Finished video is 10 minutes or less ("I thought we agreed no more than 10"). Script C draft 07 is about 2,800 spoken words (about 24 min) and must be cut to about 1,400 words. No earlier record of this cap in LOCKS or the logs, so it is locked now on his word.

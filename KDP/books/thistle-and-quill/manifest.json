@@ -1,0 +1,12626 @@
+{
+ "name": "thistle-and-quill",
+ "title": "Cozy Logic Grid Mysteries",
+ "trim": "8.5x11",
+ "bleed": false,
+ "pages": 110,
+ "page_kinds": [
+  "title",
+  "copyright",
+  "text",
+  "howto",
+  "example",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "puzzles",
+  "keys",
+  "keys",
+  "keys",
+  "keys",
+  "keys",
+  "keys",
+  "keys",
+  "keys",
+  "notes"
+ ],
+ "margins_pt": {
+  "inside": 54.0,
+  "outside": 36.0,
+  "top": 36.0,
+  "bottom": 36.0
+ },
+ "label": "Case",
+ "spine_in_white": 0.2477,
+ "puzzles": [
+  {
+   "num": 1,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 6,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 7 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:00",
+       "8:05",
+       "8:10",
+       "8:15"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Florence",
+       "Edith",
+       "Cyril",
+       "Ivo"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "treble",
+       "tenor",
+       "fourth",
+       "third"
+      ],
+      "phrase": "the one on the {} bell"
+     }
+    ],
+    "clues": [
+     [
+      "next",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:15 started too early. Who was it?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 1,
+     "1,2": 0,
+     "1,3": 2,
+     "2,0": 3,
+     "2,1": 0,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 2,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 7,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 5 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "5 pm",
+       "6 pm",
+       "7 pm",
+       "8 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Florence",
+       "Mabel",
+       "Rupert",
+       "Ivo"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "mill",
+       "hill",
+       "river",
+       "woods"
+      ],
+      "phrase": "the guest who walked to the {}"
+     }
+    ],
+    "clues": [
+     [
+      "next",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 7 pm. Which guest made them?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 2,
+     "1,2": 3,
+     "1,3": 1,
+     "2,0": 2,
+     "2,1": 1,
+     "2,2": 3,
+     "2,3": 0
+    },
+    "answer": "Mabel"
+   }
+  },
+  {
+   "num": 3,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 8,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 5 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:00",
+       "8:05",
+       "8:10",
+       "8:15"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Cyril",
+       "Florence",
+       "Rosalind",
+       "Edith"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "treble",
+       "second",
+       "fourth",
+       "third"
+      ],
+      "phrase": "the one on the {} bell"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:05 started too early. Who was it?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 0,
+     "1,2": 3,
+     "1,3": 1,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Edith"
+   }
+  },
+  {
+   "num": 4,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 9,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 10 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Wrong Parcel",
+    "intro": "A parcel for the vicar went home with the wrong person from the village post office. Each villager called in at a different time this morning.",
+    "cats": [
+     {
+      "name": "Called",
+      "items": [
+       "9:00",
+       "9:15",
+       "9:30",
+       "9:45"
+      ],
+      "phrase": "the villager who called at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} called in earlier than {B}.",
+       "next": "{A} and {B} called in fifteen minutes apart.",
+       "notnext": "{A} and {B} did not call in fifteen minutes apart."
+      }
+     },
+     {
+      "name": "Villager",
+      "items": [
+       "Bertie",
+       "Rosalind",
+       "Agnes",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Errand",
+      "items": [
+       "a postcard",
+       "a letter",
+       "stamps",
+       "a newspaper"
+      ],
+      "phrase": "the one who came for {}"
+     }
+    ],
+    "clues": [
+     [
+      "before",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The vicar's parcel was handed over at 9:15. Who took it home?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "2,0": 3,
+     "2,1": 0,
+     "2,2": 1,
+     "2,3": 2
+    },
+    "answer": "Rosalind"
+   }
+  },
+  {
+   "num": 5,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 10,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 9 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Missing Teapot",
+    "intro": "At the Thistlecombe summer fete, the silver teapot vanished from the tea tent. Each helper took one turn minding the tent and also ran one stall.",
+    "cats": [
+     {
+      "name": "Turn",
+      "items": [
+       "10 am",
+       "11 am",
+       "noon",
+       "1 pm"
+      ],
+      "phrase": "the {} helper",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} minded the tent earlier than {B}.",
+       "next": "{A} and {B} minded the tent one straight after the other.",
+       "notnext": "{A} and {B} did not mind the tent one straight after the other."
+      }
+     },
+     {
+      "name": "Helper",
+      "items": [
+       "Mabel",
+       "Arthur",
+       "Edith",
+       "Hattie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Stall",
+      "items": [
+       "cake",
+       "plant",
+       "jam",
+       "book"
+      ],
+      "phrase": "the helper from the {} stall"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The teapot went missing during the 1 pm turn. Who was minding the tent?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 2,
+     "1,2": 3,
+     "1,3": 1,
+     "2,0": 3,
+     "2,1": 2,
+     "2,2": 0,
+     "2,3": 1
+    },
+    "answer": "Edith"
+   }
+  },
+  {
+   "num": 6,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 11,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 7 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "5 pm",
+       "6 pm",
+       "7 pm",
+       "8 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Mabel",
+       "Rupert",
+       "Cyril",
+       "Ivo"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "hill",
+       "river",
+       "farm",
+       "woods"
+      ],
+      "phrase": "the guest who walked to the {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 7 pm. Which guest made them?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 2,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Ivo"
+   }
+  },
+  {
+   "num": 7,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 12,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 6 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Late Library Books",
+    "intro": "A pile of overdue books came back to the Thistlecombe library on one busy afternoon. One held a note that was never meant to be found.",
+    "cats": [
+     {
+      "name": "Returned",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth"
+      ],
+      "phrase": "the reader who came {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} returned a book earlier than {B}.",
+       "next": "{A} and {B} returned their books one straight after the other.",
+       "notnext": "{A} and {B} did not return their books one straight after the other."
+      }
+     },
+     {
+      "name": "Reader",
+      "items": [
+       "Mabel",
+       "Arthur",
+       "Hattie",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Book",
+      "items": [
+       "bird guide",
+       "poetry book",
+       "cookbook",
+       "atlas"
+      ],
+      "phrase": "the one who borrowed the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "question": "The note was tucked inside the book that came back first. Who returned it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 2,
+     "2,0": 1,
+     "2,1": 2,
+     "2,2": 3,
+     "2,3": 0
+    },
+    "answer": "Mabel"
+   }
+  },
+  {
+   "num": 8,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 13,
+   "key_page": 102,
+   "proof": "exhaustive solver: exactly 1 solution; 8 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Wrong Parcel",
+    "intro": "A parcel for the vicar went home with the wrong person from the village post office. Each villager called in at a different time this morning.",
+    "cats": [
+     {
+      "name": "Called",
+      "items": [
+       "9:00",
+       "9:15",
+       "9:30",
+       "9:45"
+      ],
+      "phrase": "the villager who called at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} called in earlier than {B}.",
+       "next": "{A} and {B} called in fifteen minutes apart.",
+       "notnext": "{A} and {B} did not call in fifteen minutes apart."
+      }
+     },
+     {
+      "name": "Villager",
+      "items": [
+       "Arthur",
+       "Rosalind",
+       "Agnes",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Errand",
+      "items": [
+       "seeds",
+       "a postcard",
+       "a newspaper",
+       "stamps"
+      ],
+      "phrase": "the one who came for {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "question": "The vicar's parcel was handed over at 9:45. Who took it home?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "2,0": 3,
+     "2,1": 2,
+     "2,2": 1,
+     "2,3": 0
+    },
+    "answer": "Agnes"
+   }
+  },
+  {
+   "num": 9,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 14,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 7 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Wrong Parcel",
+    "intro": "A parcel for the vicar went home with the wrong person from the village post office. Each villager called in at a different time this morning.",
+    "cats": [
+     {
+      "name": "Called",
+      "items": [
+       "9:15",
+       "9:30",
+       "9:45",
+       "10:00"
+      ],
+      "phrase": "the villager who called at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} called in earlier than {B}.",
+       "next": "{A} and {B} called in fifteen minutes apart.",
+       "notnext": "{A} and {B} did not call in fifteen minutes apart."
+      }
+     },
+     {
+      "name": "Villager",
+      "items": [
+       "Nell",
+       "Rosalind",
+       "Arthur",
+       "Agnes"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Errand",
+      "items": [
+       "seeds",
+       "a newspaper",
+       "stamps",
+       "a letter"
+      ],
+      "phrase": "the one who came for {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    "question": "The vicar's parcel was handed over at 9:45. Who took it home?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 1,
+     "1,2": 0,
+     "1,3": 2,
+     "2,0": 3,
+     "2,1": 1,
+     "2,2": 2,
+     "2,3": 0
+    },
+    "answer": "Agnes"
+   }
+  },
+  {
+   "num": 10,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 15,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 8 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Cyril",
+       "Edith",
+       "Hattie",
+       "Florence"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "dahlias",
+       "sweet peas",
+       "roses",
+       "pansies"
+      ],
+      "phrase": "the one showing {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 4. Whose table was it?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 0,
+     "1,3": 3,
+     "2,0": 1,
+     "2,1": 3,
+     "2,2": 2,
+     "2,3": 0
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 11,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 16,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 10 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Edith",
+       "Cyril",
+       "Wilfred",
+       "Hattie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "roses",
+       "dahlias",
+       "lilies",
+       "pansies"
+      ],
+      "phrase": "the one showing {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 2. Whose table was it?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 1,
+     "1,1": 3,
+     "1,2": 2,
+     "1,3": 0,
+     "2,0": 1,
+     "2,1": 0,
+     "2,2": 2,
+     "2,3": 3
+    },
+    "answer": "Edith"
+   }
+  },
+  {
+   "num": 12,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 17,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 8 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "4 pm",
+       "5 pm",
+       "6 pm",
+       "7 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Ivo",
+       "Cyril",
+       "Florence",
+       "Rupert"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "river",
+       "hill",
+       "mill",
+       "woods"
+      ],
+      "phrase": "the guest who walked to the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 5 pm. Which guest made them?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 2,
+     "1,2": 3,
+     "1,3": 1,
+     "2,0": 3,
+     "2,1": 0,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Rupert"
+   }
+  },
+  {
+   "num": 13,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 18,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 12 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Late Library Books",
+    "intro": "A pile of overdue books came back to the Thistlecombe library on one busy afternoon. One held a note that was never meant to be found.",
+    "cats": [
+     {
+      "name": "Returned",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth"
+      ],
+      "phrase": "the reader who came {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} returned a book earlier than {B}.",
+       "next": "{A} and {B} returned their books one straight after the other.",
+       "notnext": "{A} and {B} did not return their books one straight after the other."
+      }
+     },
+     {
+      "name": "Reader",
+      "items": [
+       "Mabel",
+       "Rupert",
+       "Nell",
+       "Hattie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Book",
+      "items": [
+       "bird guide",
+       "novel",
+       "atlas",
+       "poetry book"
+      ],
+      "phrase": "the one who borrowed the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    "question": "The note was tucked inside the book that came back third. Who returned it?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 2,
+     "2,0": 3,
+     "2,1": 2,
+     "2,2": 0,
+     "2,3": 1
+    },
+    "answer": "Hattie"
+   }
+  },
+  {
+   "num": 14,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 19,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 7 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Hattie",
+       "Edith",
+       "Cyril",
+       "Wilfred"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "lilies",
+       "dahlias",
+       "pansies",
+       "roses"
+      ],
+      "phrase": "the one showing {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 1. Whose table was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 2,
+     "1,2": 1,
+     "1,3": 0,
+     "2,0": 0,
+     "2,1": 2,
+     "2,2": 3,
+     "2,3": 1
+    },
+    "answer": "Wilfred"
+   }
+  },
+  {
+   "num": 15,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 20,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 7 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Late Library Books",
+    "intro": "A pile of overdue books came back to the Thistlecombe library on one busy afternoon. One held a note that was never meant to be found.",
+    "cats": [
+     {
+      "name": "Returned",
+      "items": [
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the reader who came {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} returned a book earlier than {B}.",
+       "next": "{A} and {B} returned their books one straight after the other.",
+       "notnext": "{A} and {B} did not return their books one straight after the other."
+      }
+     },
+     {
+      "name": "Reader",
+      "items": [
+       "Nell",
+       "Rupert",
+       "Arthur",
+       "Mabel"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Book",
+      "items": [
+       "poetry book",
+       "novel",
+       "atlas",
+       "bird guide"
+      ],
+      "phrase": "the one who borrowed the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    "question": "The note was tucked inside the book that came back fifth. Who returned it?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 2,
+     "1,2": 1,
+     "1,3": 3,
+     "2,0": 3,
+     "2,1": 0,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Mabel"
+   }
+  },
+  {
+   "num": 16,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 21,
+   "key_page": 103,
+   "proof": "exhaustive solver: exactly 1 solution; 8 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Wrong Parcel",
+    "intro": "A parcel for the vicar went home with the wrong person from the village post office. Each villager called in at a different time this morning.",
+    "cats": [
+     {
+      "name": "Called",
+      "items": [
+       "9:00",
+       "9:15",
+       "9:30",
+       "9:45"
+      ],
+      "phrase": "the villager who called at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} called in earlier than {B}.",
+       "next": "{A} and {B} called in fifteen minutes apart.",
+       "notnext": "{A} and {B} did not call in fifteen minutes apart."
+      }
+     },
+     {
+      "name": "Villager",
+      "items": [
+       "Nell",
+       "Bertie",
+       "Arthur",
+       "Rosalind"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Errand",
+      "items": [
+       "seeds",
+       "stamps",
+       "a letter",
+       "a postcard"
+      ],
+      "phrase": "the one who came for {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The vicar's parcel was handed over at 9:15. Who took it home?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "2,0": 2,
+     "2,1": 1,
+     "2,2": 0,
+     "2,3": 3
+    },
+    "answer": "Bertie"
+   }
+  },
+  {
+   "num": 17,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 22,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 7 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Wrong Parcel",
+    "intro": "A parcel for the vicar went home with the wrong person from the village post office. Each villager called in at a different time this morning.",
+    "cats": [
+     {
+      "name": "Called",
+      "items": [
+       "9:15",
+       "9:30",
+       "9:45",
+       "10:00"
+      ],
+      "phrase": "the villager who called at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} called in earlier than {B}.",
+       "next": "{A} and {B} called in fifteen minutes apart.",
+       "notnext": "{A} and {B} did not call in fifteen minutes apart."
+      }
+     },
+     {
+      "name": "Villager",
+      "items": [
+       "Bertie",
+       "Agnes",
+       "Arthur",
+       "Rosalind"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Errand",
+      "items": [
+       "a postcard",
+       "stamps",
+       "a newspaper",
+       "a letter"
+      ],
+      "phrase": "the one who came for {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    ],
+    "question": "The vicar's parcel was handed over at 9:30. Who took it home?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 1,
+     "1,1": 3,
+     "1,2": 0,
+     "1,3": 2,
+     "2,0": 2,
+     "2,1": 0,
+     "2,2": 1,
+     "2,3": 3
+    },
+    "answer": "Bertie"
+   }
+  },
+  {
+   "num": 18,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 23,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 8 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Wrong Parcel",
+    "intro": "A parcel for the vicar went home with the wrong person from the village post office. Each villager called in at a different time this morning.",
+    "cats": [
+     {
+      "name": "Called",
+      "items": [
+       "9:00",
+       "9:15",
+       "9:30",
+       "9:45"
+      ],
+      "phrase": "the villager who called at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} called in earlier than {B}.",
+       "next": "{A} and {B} called in fifteen minutes apart.",
+       "notnext": "{A} and {B} did not call in fifteen minutes apart."
+      }
+     },
+     {
+      "name": "Villager",
+      "items": [
+       "Arthur",
+       "Rosalind",
+       "Nell",
+       "Agnes"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Errand",
+      "items": [
+       "stamps",
+       "seeds",
+       "a newspaper",
+       "a postcard"
+      ],
+      "phrase": "the one who came for {}"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "question": "The vicar's parcel was handed over at 9:45. Who took it home?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 2,
+     "2,0": 2,
+     "2,1": 1,
+     "2,2": 0,
+     "2,3": 3
+    },
+    "answer": "Nell"
+   }
+  },
+  {
+   "num": 19,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 24,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 5 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:00",
+       "8:05",
+       "8:10",
+       "8:15"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Edith",
+       "Florence",
+       "Ivo",
+       "Cyril"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "tenor",
+       "fourth",
+       "second",
+       "third"
+      ],
+      "phrase": "the one on the {} bell"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:00 started too early. Who was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 0,
+     "1,3": 3,
+     "2,0": 3,
+     "2,1": 0,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Ivo"
+   }
+  },
+  {
+   "num": 20,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 25,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 8 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Open Allotment Gate",
+    "intro": "Someone left the allotment gate open, and the vicar's goats got into the cabbages. Each gardener visited on a different day this week.",
+    "cats": [
+     {
+      "name": "Day",
+      "items": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "phrase": "the {} visitor",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} visited earlier in the week than {B}.",
+       "next": "{A} and {B} visited on days next to each other.",
+       "notnext": "{A} and {B} did not visit on days next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Clara",
+       "Bertie",
+       "Wilfred",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Crop",
+      "items": [
+       "onions",
+       "beans",
+       "rhubarb",
+       "leeks"
+      ],
+      "phrase": "the one growing {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The gate was left open on Thursday. Which gardener visited that day?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 1,
+     "1,1": 2,
+     "1,2": 0,
+     "1,3": 3,
+     "2,0": 0,
+     "2,1": 1,
+     "2,2": 3,
+     "2,3": 2
+    },
+    "answer": "Nell"
+   }
+  },
+  {
+   "num": 21,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 26,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 6 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:05",
+       "8:10",
+       "8:15",
+       "8:20"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Florence",
+       "Cyril",
+       "Ivo",
+       "Rosalind"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "fourth",
+       "treble",
+       "tenor",
+       "third"
+      ],
+      "phrase": "the one on the {} bell"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:15 started too early. Who was it?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 0,
+     "1,2": 1,
+     "1,3": 3,
+     "2,0": 3,
+     "2,1": 0,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 22,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 27,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 8 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Late Library Books",
+    "intro": "A pile of overdue books came back to the Thistlecombe library on one busy afternoon. One held a note that was never meant to be found.",
+    "cats": [
+     {
+      "name": "Returned",
+      "items": [
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the reader who came {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} returned a book earlier than {B}.",
+       "next": "{A} and {B} returned their books one straight after the other.",
+       "notnext": "{A} and {B} did not return their books one straight after the other."
+      }
+     },
+     {
+      "name": "Reader",
+      "items": [
+       "Hattie",
+       "Arthur",
+       "Mabel",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Book",
+      "items": [
+       "bird guide",
+       "novel",
+       "cookbook",
+       "poetry book"
+      ],
+      "phrase": "the one who borrowed the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "question": "The note was tucked inside the book that came back fifth. Who returned it?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 2,
+     "2,3": 1
+    },
+    "answer": "Mabel"
+   }
+  },
+  {
+   "num": 23,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 28,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 6 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "The Open Allotment Gate",
+    "intro": "Someone left the allotment gate open, and the vicar's goats got into the cabbages. Each gardener visited on a different day this week.",
+    "cats": [
+     {
+      "name": "Day",
+      "items": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "phrase": "the {} visitor",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} visited earlier in the week than {B}.",
+       "next": "{A} and {B} visited on days next to each other.",
+       "notnext": "{A} and {B} did not visit on days next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Clara",
+       "Wilfred",
+       "Bertie",
+       "Agnes"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Crop",
+      "items": [
+       "beans",
+       "rhubarb",
+       "marrows",
+       "onions"
+      ],
+      "phrase": "the one growing {}"
+     }
+    ],
+    "clues": [
+     [
+      "next",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "question": "The gate was left open on Thursday. Which gardener visited that day?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 2,
+     "1,2": 1,
+     "1,3": 3,
+     "2,0": 1,
+     "2,1": 0,
+     "2,2": 2,
+     "2,3": 3
+    },
+    "answer": "Agnes"
+   }
+  },
+  {
+   "num": 24,
+   "kind": "logicgrid",
+   "level": "easy",
+   "page": 29,
+   "key_page": 104,
+   "proof": "exhaustive solver: exactly 1 solution; 10 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 3,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "4 pm",
+       "5 pm",
+       "6 pm",
+       "7 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Mabel",
+       "Florence",
+       "Cyril",
+       "Ivo"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "mill",
+       "river",
+       "hill",
+       "woods"
+      ],
+      "phrase": "the guest who walked to the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 6 pm. Which guest made them?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 1,
+     "1,1": 0,
+     "1,2": 3,
+     "1,3": 2,
+     "2,0": 0,
+     "2,1": 1,
+     "2,2": 2,
+     "2,3": 3
+    },
+    "answer": "Ivo"
+   }
+  },
+  {
+   "num": 25,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 30,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 9 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Salt in the Sponge",
+    "intro": "At the village bake-off, the judges took one bite of a cake and reached for the water jug. Somebody's sugar jar was full of salt. The bakes were judged one at a time.",
+    "cats": [
+     {
+      "name": "Judged",
+      "items": [
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the baker judged {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} was judged earlier than {B}.",
+       "next": "{A} and {B} were judged one straight after the other.",
+       "notnext": "{A} and {B} were not judged one straight after the other."
+      }
+     },
+     {
+      "name": "Baker",
+      "items": [
+       "Hattie",
+       "Bertie",
+       "Clara",
+       "Wilfred"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bake",
+      "items": [
+       "sponge",
+       "scones",
+       "flapjacks",
+       "tart"
+      ],
+      "phrase": "the one who baked the {}"
+     },
+     {
+      "name": "Tin",
+      "items": [
+       "cream",
+       "red",
+       "green",
+       "tartan"
+      ],
+      "phrase": "the baker with the {} tin"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "question": "The salty bake was judged second. Whose bake was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 0,
+     "1,2": 1,
+     "1,3": 2,
+     "2,0": 3,
+     "2,1": 1,
+     "2,2": 0,
+     "2,3": 2,
+     "3,0": 1,
+     "3,1": 3,
+     "3,2": 2,
+     "3,3": 0
+    },
+    "answer": "Bertie"
+   }
+  },
+  {
+   "num": 26,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 32,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 11 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Missing Teapot",
+    "intro": "At the Thistlecombe summer fete, the silver teapot vanished from the tea tent. Each helper took one turn minding the tent and also ran one stall.",
+    "cats": [
+     {
+      "name": "Turn",
+      "items": [
+       "10 am",
+       "11 am",
+       "noon",
+       "1 pm"
+      ],
+      "phrase": "the {} helper",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} minded the tent earlier than {B}.",
+       "next": "{A} and {B} minded the tent one straight after the other.",
+       "notnext": "{A} and {B} did not mind the tent one straight after the other."
+      }
+     },
+     {
+      "name": "Helper",
+      "items": [
+       "Edith",
+       "Hattie",
+       "Mabel",
+       "Arthur"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Stall",
+      "items": [
+       "plant",
+       "book",
+       "raffle",
+       "cake"
+      ],
+      "phrase": "the helper from the {} stall"
+     },
+     {
+      "name": "Apron",
+      "items": [
+       "green",
+       "blue",
+       "floral",
+       "yellow"
+      ],
+      "phrase": "the helper in the {} apron"
+     }
+    ],
+    "clues": [
+     [
+      "before",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The teapot went missing during the 1 pm turn. Who was minding the tent?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 2,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 1,
+     "2,3": 2,
+     "3,0": 2,
+     "3,1": 1,
+     "3,2": 3,
+     "3,3": 0
+    },
+    "answer": "Mabel"
+   }
+  },
+  {
+   "num": 27,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 34,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 11 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Wrong Parcel",
+    "intro": "A parcel for the vicar went home with the wrong person from the village post office. Each villager called in at a different time this morning.",
+    "cats": [
+     {
+      "name": "Called",
+      "items": [
+       "9:00",
+       "9:15",
+       "9:30",
+       "9:45"
+      ],
+      "phrase": "the villager who called at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} called in earlier than {B}.",
+       "next": "{A} and {B} called in fifteen minutes apart.",
+       "notnext": "{A} and {B} did not call in fifteen minutes apart."
+      }
+     },
+     {
+      "name": "Villager",
+      "items": [
+       "Bertie",
+       "Arthur",
+       "Nell",
+       "Agnes"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Errand",
+      "items": [
+       "seeds",
+       "a letter",
+       "a newspaper",
+       "a postcard"
+      ],
+      "phrase": "the one who came for {}"
+     },
+     {
+      "name": "Dog",
+      "items": [
+       "beagle",
+       "poodle",
+       "spaniel",
+       "terrier"
+      ],
+      "phrase": "the owner of the {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "question": "The vicar's parcel was handed over at 9:45. Who took it home?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 1,
+     "1,1": 2,
+     "1,2": 3,
+     "1,3": 0,
+     "2,0": 0,
+     "2,1": 2,
+     "2,2": 1,
+     "2,3": 3,
+     "3,0": 1,
+     "3,1": 3,
+     "3,2": 2,
+     "3,3": 0
+    },
+    "answer": "Nell"
+   }
+  },
+  {
+   "num": 28,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 36,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 10 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Edith",
+       "Hattie",
+       "Florence",
+       "Wilfred"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "dahlias",
+       "pansies",
+       "lilies",
+       "sweet peas"
+      ],
+      "phrase": "the one showing {}"
+     },
+     {
+      "name": "Vase",
+      "items": [
+       "glass",
+       "china",
+       "jam jar",
+       "jug"
+      ],
+      "phrase": "the one using the {} vase"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 3. Whose table was it?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 2,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 1,
+     "2,3": 2,
+     "3,0": 2,
+     "3,1": 1,
+     "3,2": 3,
+     "3,3": 0
+    },
+    "answer": "Hattie"
+   }
+  },
+  {
+   "num": 29,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 38,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 14 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "5 pm",
+       "6 pm",
+       "7 pm",
+       "8 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Cyril",
+       "Mabel",
+       "Florence",
+       "Ivo"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "hill",
+       "farm",
+       "river",
+       "mill"
+      ],
+      "phrase": "the guest who walked to the {}"
+     },
+     {
+      "name": "Drink",
+      "items": [
+       "cocoa",
+       "lemonade",
+       "cider",
+       "tea"
+      ],
+      "phrase": "the guest who ordered {}"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 7 pm. Which guest made them?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 1,
+     "1,1": 3,
+     "1,2": 0,
+     "1,3": 2,
+     "2,0": 1,
+     "2,1": 2,
+     "2,2": 0,
+     "2,3": 3,
+     "3,0": 2,
+     "3,1": 0,
+     "3,2": 3,
+     "3,3": 1
+    },
+    "answer": "Ivo"
+   }
+  },
+  {
+   "num": 30,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 40,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 12 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Late Library Books",
+    "intro": "A pile of overdue books came back to the Thistlecombe library on one busy afternoon. One held a note that was never meant to be found.",
+    "cats": [
+     {
+      "name": "Returned",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth"
+      ],
+      "phrase": "the reader who came {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} returned a book earlier than {B}.",
+       "next": "{A} and {B} returned their books one straight after the other.",
+       "notnext": "{A} and {B} did not return their books one straight after the other."
+      }
+     },
+     {
+      "name": "Reader",
+      "items": [
+       "Mabel",
+       "Arthur",
+       "Hattie",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Book",
+      "items": [
+       "poetry book",
+       "novel",
+       "cookbook",
+       "bird guide"
+      ],
+      "phrase": "the one who borrowed the {}"
+     },
+     {
+      "name": "Bookmark",
+      "items": [
+       "ribbon",
+       "feather",
+       "bus ticket",
+       "leaf"
+      ],
+      "phrase": "the one using a {} as a bookmark"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The note was tucked inside the book that came back first. Who returned it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 3,
+     "1,2": 0,
+     "1,3": 1,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 1,
+     "2,3": 2,
+     "3,0": 1,
+     "3,1": 3,
+     "3,2": 2,
+     "3,3": 0
+    },
+    "answer": "Hattie"
+   }
+  },
+  {
+   "num": 31,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 42,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 9 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "4 pm",
+       "5 pm",
+       "6 pm",
+       "7 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Mabel",
+       "Rupert",
+       "Ivo",
+       "Florence"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "farm",
+       "hill",
+       "river",
+       "mill"
+      ],
+      "phrase": "the guest who walked to the {}"
+     },
+     {
+      "name": "Drink",
+      "items": [
+       "cocoa",
+       "coffee",
+       "cider",
+       "lemonade"
+      ],
+      "phrase": "the guest who ordered {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 5 pm. Which guest made them?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 1,
+     "1,2": 0,
+     "1,3": 2,
+     "2,0": 1,
+     "2,1": 3,
+     "2,2": 0,
+     "2,3": 2,
+     "3,0": 1,
+     "3,1": 2,
+     "3,2": 0,
+     "3,3": 3
+    },
+    "answer": "Rupert"
+   }
+  },
+  {
+   "num": 32,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 44,
+   "key_page": 105,
+   "proof": "exhaustive solver: exactly 1 solution; 11 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Salt in the Sponge",
+    "intro": "At the village bake-off, the judges took one bite of a cake and reached for the water jug. Somebody's sugar jar was full of salt. The bakes were judged one at a time.",
+    "cats": [
+     {
+      "name": "Judged",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth"
+      ],
+      "phrase": "the baker judged {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} was judged earlier than {B}.",
+       "next": "{A} and {B} were judged one straight after the other.",
+       "notnext": "{A} and {B} were not judged one straight after the other."
+      }
+     },
+     {
+      "name": "Baker",
+      "items": [
+       "Agnes",
+       "Bertie",
+       "Clara",
+       "Hattie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bake",
+      "items": [
+       "scones",
+       "sponge",
+       "tart",
+       "loaf"
+      ],
+      "phrase": "the one who baked the {}"
+     },
+     {
+      "name": "Tin",
+      "items": [
+       "cream",
+       "tartan",
+       "green",
+       "red"
+      ],
+      "phrase": "the baker with the {} tin"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "question": "The salty bake was judged second. Whose bake was it?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 2,
+     "1,2": 0,
+     "1,3": 1,
+     "2,0": 3,
+     "2,1": 1,
+     "2,2": 2,
+     "2,3": 0,
+     "3,0": 1,
+     "3,1": 2,
+     "3,2": 3,
+     "3,3": 0
+    },
+    "answer": "Hattie"
+   }
+  },
+  {
+   "num": 33,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 46,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 11 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Open Allotment Gate",
+    "intro": "Someone left the allotment gate open, and the vicar's goats got into the cabbages. Each gardener visited on a different day this week.",
+    "cats": [
+     {
+      "name": "Day",
+      "items": [
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "phrase": "the {} visitor",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} visited earlier in the week than {B}.",
+       "next": "{A} and {B} visited on days next to each other.",
+       "notnext": "{A} and {B} did not visit on days next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Bertie",
+       "Wilfred",
+       "Clara",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Crop",
+      "items": [
+       "marrows",
+       "beans",
+       "rhubarb",
+       "leeks"
+      ],
+      "phrase": "the one growing {}"
+     },
+     {
+      "name": "Tool",
+      "items": [
+       "spade",
+       "hoe",
+       "shears",
+       "trowel"
+      ],
+      "phrase": "the one who brought the {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The gate was left open on Wednesday. Which gardener visited that day?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 0,
+     "1,2": 1,
+     "1,3": 2,
+     "2,0": 2,
+     "2,1": 3,
+     "2,2": 0,
+     "2,3": 1,
+     "3,0": 1,
+     "3,1": 3,
+     "3,2": 2,
+     "3,3": 0
+    },
+    "answer": "Clara"
+   }
+  },
+  {
+   "num": 34,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 48,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 9 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Salt in the Sponge",
+    "intro": "At the village bake-off, the judges took one bite of a cake and reached for the water jug. Somebody's sugar jar was full of salt. The bakes were judged one at a time.",
+    "cats": [
+     {
+      "name": "Judged",
+      "items": [
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the baker judged {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} was judged earlier than {B}.",
+       "next": "{A} and {B} were judged one straight after the other.",
+       "notnext": "{A} and {B} were not judged one straight after the other."
+      }
+     },
+     {
+      "name": "Baker",
+      "items": [
+       "Clara",
+       "Agnes",
+       "Wilfred",
+       "Bertie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bake",
+      "items": [
+       "tart",
+       "scones",
+       "flapjacks",
+       "loaf"
+      ],
+      "phrase": "the one who baked the {}"
+     },
+     {
+      "name": "Tin",
+      "items": [
+       "cream",
+       "tartan",
+       "blue",
+       "red"
+      ],
+      "phrase": "the baker with the {} tin"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    ],
+    "question": "The salty bake was judged third. Whose bake was it?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "2,0": 0,
+     "2,1": 1,
+     "2,2": 2,
+     "2,3": 3,
+     "3,0": 1,
+     "3,1": 0,
+     "3,2": 3,
+     "3,3": 2
+    },
+    "answer": "Agnes"
+   }
+  },
+  {
+   "num": 35,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 50,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 10 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "4 pm",
+       "5 pm",
+       "6 pm",
+       "7 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Ivo",
+       "Mabel",
+       "Florence",
+       "Rupert"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "mill",
+       "woods",
+       "river",
+       "hill"
+      ],
+      "phrase": "the guest who walked to the {}"
+     },
+     {
+      "name": "Drink",
+      "items": [
+       "coffee",
+       "lemonade",
+       "cider",
+       "cocoa"
+      ],
+      "phrase": "the guest who ordered {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 5 pm. Which guest made them?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 2,
+     "1,2": 1,
+     "1,3": 0,
+     "2,0": 2,
+     "2,1": 1,
+     "2,2": 3,
+     "2,3": 0,
+     "3,0": 0,
+     "3,1": 3,
+     "3,2": 2,
+     "3,3": 1
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 36,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 52,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 14 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Hattie",
+       "Cyril",
+       "Wilfred",
+       "Florence"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "pansies",
+       "lilies",
+       "dahlias",
+       "roses"
+      ],
+      "phrase": "the one showing {}"
+     },
+     {
+      "name": "Vase",
+      "items": [
+       "jam jar",
+       "jug",
+       "tin",
+       "china"
+      ],
+      "phrase": "the one using the {} vase"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 3. Whose table was it?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 1,
+     "1,2": 2,
+     "1,3": 0,
+     "2,0": 3,
+     "2,1": 1,
+     "2,2": 0,
+     "2,3": 2,
+     "3,0": 0,
+     "3,1": 1,
+     "3,2": 2,
+     "3,3": 3
+    },
+    "answer": "Wilfred"
+   }
+  },
+  {
+   "num": 37,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 54,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 9 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Mud on the Inn Floor",
+    "intro": "Muddy boot prints crossed the freshly scrubbed floor of the Quill inn. Each guest came in from a walk at a different hour and ordered one drink by the fire.",
+    "cats": [
+     {
+      "name": "Came in",
+      "items": [
+       "5 pm",
+       "6 pm",
+       "7 pm",
+       "8 pm"
+      ],
+      "phrase": "the guest who came in at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} came in earlier than {B}.",
+       "next": "{A} and {B} came in an hour apart.",
+       "notnext": "{A} and {B} did not come in an hour apart."
+      }
+     },
+     {
+      "name": "Guest",
+      "items": [
+       "Cyril",
+       "Ivo",
+       "Rupert",
+       "Florence"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Walk",
+      "items": [
+       "farm",
+       "hill",
+       "river",
+       "mill"
+      ],
+      "phrase": "the guest who walked to the {}"
+     },
+     {
+      "name": "Drink",
+      "items": [
+       "tea",
+       "cocoa",
+       "lemonade",
+       "cider"
+      ],
+      "phrase": "the guest who ordered {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The muddy prints were made at 5 pm. Which guest made them?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "2,0": 2,
+     "2,1": 3,
+     "2,2": 1,
+     "2,3": 0,
+     "3,0": 1,
+     "3,1": 0,
+     "3,2": 2,
+     "3,3": 3
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 38,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 56,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 11 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Open Allotment Gate",
+    "intro": "Someone left the allotment gate open, and the vicar's goats got into the cabbages. Each gardener visited on a different day this week.",
+    "cats": [
+     {
+      "name": "Day",
+      "items": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "phrase": "the {} visitor",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} visited earlier in the week than {B}.",
+       "next": "{A} and {B} visited on days next to each other.",
+       "notnext": "{A} and {B} did not visit on days next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Agnes",
+       "Clara",
+       "Bertie",
+       "Wilfred"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Crop",
+      "items": [
+       "rhubarb",
+       "leeks",
+       "beans",
+       "onions"
+      ],
+      "phrase": "the one growing {}"
+     },
+     {
+      "name": "Tool",
+      "items": [
+       "shears",
+       "spade",
+       "trowel",
+       "rake"
+      ],
+      "phrase": "the one who brought the {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "question": "The gate was left open on Monday. Which gardener visited that day?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 3,
+     "1,2": 2,
+     "1,3": 1,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 1,
+     "2,3": 2,
+     "3,0": 0,
+     "3,1": 2,
+     "3,2": 1,
+     "3,3": 3
+    },
+    "answer": "Agnes"
+   }
+  },
+  {
+   "num": 39,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 58,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 13 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:05",
+       "8:10",
+       "8:15",
+       "8:20"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Rosalind",
+       "Florence",
+       "Cyril",
+       "Edith"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "third",
+       "fourth",
+       "tenor",
+       "treble"
+      ],
+      "phrase": "the one on the {} bell"
+     },
+     {
+      "name": "Scarf",
+      "items": [
+       "brown",
+       "red",
+       "grey",
+       "white"
+      ],
+      "phrase": "the ringer in the {} scarf"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:15 started too early. Who was it?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 2,
+     "1,2": 1,
+     "1,3": 0,
+     "2,0": 3,
+     "2,1": 2,
+     "2,2": 1,
+     "2,3": 0,
+     "3,0": 2,
+     "3,1": 3,
+     "3,2": 0,
+     "3,3": 1
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 40,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 60,
+   "key_page": 106,
+   "proof": "exhaustive solver: exactly 1 solution; 12 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "Salt in the Sponge",
+    "intro": "At the village bake-off, the judges took one bite of a cake and reached for the water jug. Somebody's sugar jar was full of salt. The bakes were judged one at a time.",
+    "cats": [
+     {
+      "name": "Judged",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth"
+      ],
+      "phrase": "the baker judged {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} was judged earlier than {B}.",
+       "next": "{A} and {B} were judged one straight after the other.",
+       "notnext": "{A} and {B} were not judged one straight after the other."
+      }
+     },
+     {
+      "name": "Baker",
+      "items": [
+       "Agnes",
+       "Clara",
+       "Wilfred",
+       "Bertie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bake",
+      "items": [
+       "loaf",
+       "tart",
+       "sponge",
+       "flapjacks"
+      ],
+      "phrase": "the one who baked the {}"
+     },
+     {
+      "name": "Tin",
+      "items": [
+       "tartan",
+       "red",
+       "cream",
+       "green"
+      ],
+      "phrase": "the baker with the {} tin"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    ],
+    "question": "The salty bake was judged second. Whose bake was it?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 3,
+     "1,1": 1,
+     "1,2": 2,
+     "1,3": 0,
+     "2,0": 1,
+     "2,1": 0,
+     "2,2": 3,
+     "2,3": 2,
+     "3,0": 2,
+     "3,1": 3,
+     "3,2": 0,
+     "3,3": 1
+    },
+    "answer": "Clara"
+   }
+  },
+  {
+   "num": 41,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 62,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 9 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:00",
+       "8:05",
+       "8:10",
+       "8:15"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Edith",
+       "Florence",
+       "Rosalind",
+       "Ivo"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "second",
+       "third",
+       "treble",
+       "tenor"
+      ],
+      "phrase": "the one on the {} bell"
+     },
+     {
+      "name": "Scarf",
+      "items": [
+       "white",
+       "tartan",
+       "grey",
+       "brown"
+      ],
+      "phrase": "the ringer in the {} scarf"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:00 started too early. Who was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 1,
+     "1,1": 0,
+     "1,2": 2,
+     "1,3": 3,
+     "2,0": 2,
+     "2,1": 3,
+     "2,2": 0,
+     "2,3": 1,
+     "3,0": 1,
+     "3,1": 0,
+     "3,2": 3,
+     "3,3": 2
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 42,
+   "kind": "logicgrid",
+   "level": "medium",
+   "page": 64,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 10 clues, each needed",
+   "data": {
+    "N": 4,
+    "K": 4,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Hattie",
+       "Florence",
+       "Cyril",
+       "Wilfred"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "pansies",
+       "sweet peas",
+       "lilies",
+       "dahlias"
+      ],
+      "phrase": "the one showing {}"
+     },
+     {
+      "name": "Vase",
+      "items": [
+       "china",
+       "jug",
+       "jam jar",
+       "tin"
+      ],
+      "phrase": "the one using the {} vase"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 1. Whose table was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "1,0": 0,
+     "1,1": 3,
+     "1,2": 1,
+     "1,3": 2,
+     "2,0": 1,
+     "2,1": 2,
+     "2,2": 3,
+     "2,3": 0,
+     "3,0": 2,
+     "3,1": 3,
+     "3,2": 0,
+     "3,3": 1
+    },
+    "answer": "Hattie"
+   }
+  },
+  {
+   "num": 43,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 66,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 13 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Missing Teapot",
+    "intro": "At the Thistlecombe summer fete, the silver teapot vanished from the tea tent. Each helper took one turn minding the tent and also ran one stall.",
+    "cats": [
+     {
+      "name": "Turn",
+      "items": [
+       "9 am",
+       "10 am",
+       "11 am",
+       "noon",
+       "1 pm"
+      ],
+      "phrase": "the {} helper",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} minded the tent earlier than {B}.",
+       "next": "{A} and {B} minded the tent one straight after the other.",
+       "notnext": "{A} and {B} did not mind the tent one straight after the other."
+      }
+     },
+     {
+      "name": "Helper",
+      "items": [
+       "Mabel",
+       "Rupert",
+       "Hattie",
+       "Arthur",
+       "Edith"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Stall",
+      "items": [
+       "raffle",
+       "cake",
+       "plant",
+       "book",
+       "jam"
+      ],
+      "phrase": "the helper from the {} stall"
+     },
+     {
+      "name": "Apron",
+      "items": [
+       "striped",
+       "blue",
+       "yellow",
+       "floral",
+       "green"
+      ],
+      "phrase": "the helper in the {} apron"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "question": "The teapot went missing during the 11 am turn. Who was minding the tent?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 0,
+     "1,1": 4,
+     "1,2": 2,
+     "1,3": 3,
+     "1,4": 1,
+     "2,0": 2,
+     "2,1": 3,
+     "2,2": 0,
+     "2,3": 1,
+     "2,4": 4,
+     "3,0": 3,
+     "3,1": 4,
+     "3,2": 1,
+     "3,3": 0,
+     "3,4": 2
+    },
+    "answer": "Hattie"
+   }
+  },
+  {
+   "num": 44,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 68,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 16 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Missing Teapot",
+    "intro": "At the Thistlecombe summer fete, the silver teapot vanished from the tea tent. Each helper took one turn minding the tent and also ran one stall.",
+    "cats": [
+     {
+      "name": "Turn",
+      "items": [
+       "9 am",
+       "10 am",
+       "11 am",
+       "noon",
+       "1 pm"
+      ],
+      "phrase": "the {} helper",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} minded the tent earlier than {B}.",
+       "next": "{A} and {B} minded the tent one straight after the other.",
+       "notnext": "{A} and {B} did not mind the tent one straight after the other."
+      }
+     },
+     {
+      "name": "Helper",
+      "items": [
+       "Hattie",
+       "Edith",
+       "Mabel",
+       "Rupert",
+       "Arthur"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Stall",
+      "items": [
+       "jam",
+       "plant",
+       "raffle",
+       "cake",
+       "book"
+      ],
+      "phrase": "the helper from the {} stall"
+     },
+     {
+      "name": "Apron",
+      "items": [
+       "floral",
+       "green",
+       "yellow",
+       "blue",
+       "striped"
+      ],
+      "phrase": "the helper in the {} apron"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "question": "The teapot went missing during the 10 am turn. Who was minding the tent?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 3,
+     "1,1": 1,
+     "1,2": 2,
+     "1,3": 0,
+     "1,4": 4,
+     "2,0": 3,
+     "2,1": 2,
+     "2,2": 1,
+     "2,3": 4,
+     "2,4": 0,
+     "3,0": 4,
+     "3,1": 0,
+     "3,2": 3,
+     "3,3": 1,
+     "3,4": 2
+    },
+    "answer": "Edith"
+   }
+  },
+  {
+   "num": 45,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 70,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 17 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Wilfred",
+       "Hattie",
+       "Edith",
+       "Florence",
+       "Cyril"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "sweet peas",
+       "dahlias",
+       "roses",
+       "pansies",
+       "lilies"
+      ],
+      "phrase": "the one showing {}"
+     },
+     {
+      "name": "Vase",
+      "items": [
+       "jam jar",
+       "china",
+       "jug",
+       "glass",
+       "tin"
+      ],
+      "phrase": "the one using the {} vase"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 1. Whose table was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 2,
+     "1,1": 4,
+     "1,2": 3,
+     "1,3": 1,
+     "1,4": 0,
+     "2,0": 4,
+     "2,1": 1,
+     "2,2": 3,
+     "2,3": 0,
+     "2,4": 2,
+     "3,0": 1,
+     "3,1": 4,
+     "3,2": 0,
+     "3,3": 2,
+     "3,4": 3
+    },
+    "answer": "Cyril"
+   }
+  },
+  {
+   "num": 46,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 72,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 18 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:00",
+       "8:05",
+       "8:10",
+       "8:15",
+       "8:20"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Rosalind",
+       "Florence",
+       "Ivo",
+       "Edith",
+       "Cyril"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "treble",
+       "second",
+       "third",
+       "tenor",
+       "fourth"
+      ],
+      "phrase": "the one on the {} bell"
+     },
+     {
+      "name": "Scarf",
+      "items": [
+       "grey",
+       "red",
+       "brown",
+       "white",
+       "tartan"
+      ],
+      "phrase": "the ringer in the {} scarf"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:20 started too early. Who was it?",
+    "question_slot": 4
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 2,
+     "1,1": 4,
+     "1,2": 3,
+     "1,3": 0,
+     "1,4": 1,
+     "2,0": 4,
+     "2,1": 1,
+     "2,2": 2,
+     "2,3": 3,
+     "2,4": 0,
+     "3,0": 0,
+     "3,1": 2,
+     "3,2": 1,
+     "3,3": 3,
+     "3,4": 4
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 47,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 74,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 14 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Open Allotment Gate",
+    "intro": "Someone left the allotment gate open, and the vicar's goats got into the cabbages. Each gardener visited on a different day this week.",
+    "cats": [
+     {
+      "name": "Day",
+      "items": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "phrase": "the {} visitor",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} visited earlier in the week than {B}.",
+       "next": "{A} and {B} visited on days next to each other.",
+       "notnext": "{A} and {B} did not visit on days next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Nell",
+       "Bertie",
+       "Agnes",
+       "Clara",
+       "Wilfred"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Crop",
+      "items": [
+       "rhubarb",
+       "beans",
+       "leeks",
+       "marrows",
+       "onions"
+      ],
+      "phrase": "the one growing {}"
+     },
+     {
+      "name": "Tool",
+      "items": [
+       "trowel",
+       "hoe",
+       "rake",
+       "spade",
+       "shears"
+      ],
+      "phrase": "the one who brought the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    ],
+    "question": "The gate was left open on Monday. Which gardener visited that day?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "1,4": 4,
+     "2,0": 4,
+     "2,1": 1,
+     "2,2": 3,
+     "2,3": 0,
+     "2,4": 2,
+     "3,0": 1,
+     "3,1": 0,
+     "3,2": 3,
+     "3,3": 2,
+     "3,4": 4
+    },
+    "answer": "Clara"
+   }
+  },
+  {
+   "num": 48,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 76,
+   "key_page": 107,
+   "proof": "exhaustive solver: exactly 1 solution; 23 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:00",
+       "8:05",
+       "8:10",
+       "8:15",
+       "8:20"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Rosalind",
+       "Edith",
+       "Ivo",
+       "Florence",
+       "Cyril"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "fourth",
+       "third",
+       "second",
+       "treble",
+       "tenor"
+      ],
+      "phrase": "the one on the {} bell"
+     },
+     {
+      "name": "Scarf",
+      "items": [
+       "white",
+       "tartan",
+       "red",
+       "grey",
+       "brown"
+      ],
+      "phrase": "the ringer in the {} scarf"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:00 started too early. Who was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 4,
+     "1,1": 3,
+     "1,2": 0,
+     "1,3": 1,
+     "1,4": 2,
+     "2,0": 1,
+     "2,1": 2,
+     "2,2": 0,
+     "2,3": 3,
+     "2,4": 4,
+     "3,0": 3,
+     "3,1": 1,
+     "3,2": 0,
+     "3,3": 2,
+     "3,4": 4
+    },
+    "answer": "Ivo"
+   }
+  },
+  {
+   "num": 49,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 78,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 24 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Open Allotment Gate",
+    "intro": "Someone left the allotment gate open, and the vicar's goats got into the cabbages. Each gardener visited on a different day this week.",
+    "cats": [
+     {
+      "name": "Day",
+      "items": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "phrase": "the {} visitor",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} visited earlier in the week than {B}.",
+       "next": "{A} and {B} visited on days next to each other.",
+       "notnext": "{A} and {B} did not visit on days next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Bertie",
+       "Agnes",
+       "Clara",
+       "Wilfred",
+       "Nell"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Crop",
+      "items": [
+       "onions",
+       "beans",
+       "marrows",
+       "leeks",
+       "rhubarb"
+      ],
+      "phrase": "the one growing {}"
+     },
+     {
+      "name": "Tool",
+      "items": [
+       "spade",
+       "hoe",
+       "rake",
+       "trowel",
+       "shears"
+      ],
+      "phrase": "the one who brought the {}"
+     }
+    ],
+    "clues": [
+     [
+      "notnext",
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ]
+    ],
+    "question": "The gate was left open on Tuesday. Which gardener visited that day?",
+    "question_slot": 1
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 3,
+     "1,1": 4,
+     "1,2": 0,
+     "1,3": 1,
+     "1,4": 2,
+     "2,0": 1,
+     "2,1": 2,
+     "2,2": 4,
+     "2,3": 0,
+     "2,4": 3,
+     "3,0": 4,
+     "3,1": 1,
+     "3,2": 2,
+     "3,3": 0,
+     "3,4": 3
+    },
+    "answer": "Wilfred"
+   }
+  },
+  {
+   "num": 50,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 80,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 14 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Wilfred",
+       "Florence",
+       "Cyril",
+       "Hattie",
+       "Edith"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "dahlias",
+       "roses",
+       "lilies",
+       "sweet peas",
+       "pansies"
+      ],
+      "phrase": "the one showing {}"
+     },
+     {
+      "name": "Vase",
+      "items": [
+       "glass",
+       "tin",
+       "jam jar",
+       "china",
+       "jug"
+      ],
+      "phrase": "the one using the {} vase"
+     }
+    ],
+    "clues": [
+     [
+      "next",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 4. Whose table was it?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 1,
+     "1,1": 2,
+     "1,2": 3,
+     "1,3": 0,
+     "1,4": 4,
+     "2,0": 1,
+     "2,1": 0,
+     "2,2": 4,
+     "2,3": 3,
+     "2,4": 2,
+     "3,0": 2,
+     "3,1": 4,
+     "3,2": 3,
+     "3,3": 0,
+     "3,4": 1
+    },
+    "answer": "Cyril"
+   }
+  },
+  {
+   "num": 51,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 82,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 13 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "Salt in the Sponge",
+    "intro": "At the village bake-off, the judges took one bite of a cake and reached for the water jug. Somebody's sugar jar was full of salt. The bakes were judged one at a time.",
+    "cats": [
+     {
+      "name": "Judged",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the baker judged {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} was judged earlier than {B}.",
+       "next": "{A} and {B} were judged one straight after the other.",
+       "notnext": "{A} and {B} were not judged one straight after the other."
+      }
+     },
+     {
+      "name": "Baker",
+      "items": [
+       "Clara",
+       "Bertie",
+       "Wilfred",
+       "Hattie",
+       "Agnes"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bake",
+      "items": [
+       "loaf",
+       "sponge",
+       "flapjacks",
+       "tart",
+       "scones"
+      ],
+      "phrase": "the one who baked the {}"
+     },
+     {
+      "name": "Tin",
+      "items": [
+       "tartan",
+       "red",
+       "cream",
+       "blue",
+       "green"
+      ],
+      "phrase": "the baker with the {} tin"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       3
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "question": "The salty bake was judged first. Whose bake was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 4,
+     "1,1": 1,
+     "1,2": 3,
+     "1,3": 0,
+     "1,4": 2,
+     "2,0": 4,
+     "2,1": 1,
+     "2,2": 2,
+     "2,3": 0,
+     "2,4": 3,
+     "3,0": 1,
+     "3,1": 4,
+     "3,2": 3,
+     "3,3": 2,
+     "3,4": 0
+    },
+    "answer": "Hattie"
+   }
+  },
+  {
+   "num": 52,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 84,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 17 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Florence",
+       "Edith",
+       "Wilfred",
+       "Cyril",
+       "Hattie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "sweet peas",
+       "lilies",
+       "dahlias",
+       "pansies",
+       "roses"
+      ],
+      "phrase": "the one showing {}"
+     },
+     {
+      "name": "Vase",
+      "items": [
+       "glass",
+       "jug",
+       "tin",
+       "jam jar",
+       "china"
+      ],
+      "phrase": "the one using the {} vase"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 1. Whose table was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 4,
+     "1,3": 0,
+     "1,4": 3,
+     "2,0": 0,
+     "2,1": 3,
+     "2,2": 4,
+     "2,3": 2,
+     "2,4": 1,
+     "3,0": 4,
+     "3,1": 2,
+     "3,2": 1,
+     "3,3": 0,
+     "3,4": 3
+    },
+    "answer": "Cyril"
+   }
+  },
+  {
+   "num": 53,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 86,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 16 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Late Library Books",
+    "intro": "A pile of overdue books came back to the Thistlecombe library on one busy afternoon. One held a note that was never meant to be found.",
+    "cats": [
+     {
+      "name": "Returned",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the reader who came {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} returned a book earlier than {B}.",
+       "next": "{A} and {B} returned their books one straight after the other.",
+       "notnext": "{A} and {B} did not return their books one straight after the other."
+      }
+     },
+     {
+      "name": "Reader",
+      "items": [
+       "Arthur",
+       "Rupert",
+       "Nell",
+       "Hattie",
+       "Mabel"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Book",
+      "items": [
+       "bird guide",
+       "atlas",
+       "poetry book",
+       "cookbook",
+       "novel"
+      ],
+      "phrase": "the one who borrowed the {}"
+     },
+     {
+      "name": "Bookmark",
+      "items": [
+       "bus ticket",
+       "leaf",
+       "ribbon",
+       "feather",
+       "postcard"
+      ],
+      "phrase": "the one using a {} as a bookmark"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "question": "The note was tucked inside the book that came back third. Who returned it?",
+    "question_slot": 2
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 4,
+     "1,1": 1,
+     "1,2": 0,
+     "1,3": 3,
+     "1,4": 2,
+     "2,0": 1,
+     "2,1": 3,
+     "2,2": 0,
+     "2,3": 2,
+     "2,4": 4,
+     "3,0": 0,
+     "3,1": 4,
+     "3,2": 3,
+     "3,3": 1,
+     "3,4": 2
+    },
+    "answer": "Mabel"
+   }
+  },
+  {
+   "num": 54,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 88,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 17 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Flower Show Ribbon",
+    "intro": "The first prize ribbon at the flower show turned up under the wrong table. Each gardener stood at one numbered table and showed one type of flower.",
+    "cats": [
+     {
+      "name": "Table",
+      "items": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "phrase": "the gardener at Table {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} stood at a lower numbered table than {B}.",
+       "next": "{A} and {B} stood at tables next to each other.",
+       "notnext": "{A} and {B} did not stand at tables next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Florence",
+       "Wilfred",
+       "Cyril",
+       "Edith",
+       "Hattie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Flower",
+      "items": [
+       "sweet peas",
+       "lilies",
+       "dahlias",
+       "roses",
+       "pansies"
+      ],
+      "phrase": "the one showing {}"
+     },
+     {
+      "name": "Vase",
+      "items": [
+       "jam jar",
+       "glass",
+       "tin",
+       "china",
+       "jug"
+      ],
+      "phrase": "the one using the {} vase"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       4
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       4
+      ]
+     ]
+    ],
+    "question": "The ribbon was found under Table 5. Whose table was it?",
+    "question_slot": 4
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 4,
+     "1,1": 3,
+     "1,2": 0,
+     "1,3": 1,
+     "1,4": 2,
+     "2,0": 3,
+     "2,1": 4,
+     "2,2": 0,
+     "2,3": 2,
+     "2,4": 1,
+     "3,0": 0,
+     "3,1": 1,
+     "3,2": 2,
+     "3,3": 3,
+     "3,4": 4
+    },
+    "answer": "Florence"
+   }
+  },
+  {
+   "num": 55,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 90,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 16 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Missing Teapot",
+    "intro": "At the Thistlecombe summer fete, the silver teapot vanished from the tea tent. Each helper took one turn minding the tent and also ran one stall.",
+    "cats": [
+     {
+      "name": "Turn",
+      "items": [
+       "9 am",
+       "10 am",
+       "11 am",
+       "noon",
+       "1 pm"
+      ],
+      "phrase": "the {} helper",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} minded the tent earlier than {B}.",
+       "next": "{A} and {B} minded the tent one straight after the other.",
+       "notnext": "{A} and {B} did not mind the tent one straight after the other."
+      }
+     },
+     {
+      "name": "Helper",
+      "items": [
+       "Edith",
+       "Hattie",
+       "Arthur",
+       "Mabel",
+       "Rupert"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Stall",
+      "items": [
+       "plant",
+       "book",
+       "raffle",
+       "jam",
+       "cake"
+      ],
+      "phrase": "the helper from the {} stall"
+     },
+     {
+      "name": "Apron",
+      "items": [
+       "striped",
+       "floral",
+       "yellow",
+       "green",
+       "blue"
+      ],
+      "phrase": "the helper in the {} apron"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "question": "The teapot went missing during the 9 am turn. Who was minding the tent?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 3,
+     "1,1": 1,
+     "1,2": 2,
+     "1,3": 4,
+     "1,4": 0,
+     "2,0": 3,
+     "2,1": 2,
+     "2,2": 4,
+     "2,3": 0,
+     "2,4": 1,
+     "3,0": 1,
+     "3,1": 3,
+     "3,2": 4,
+     "3,3": 2,
+     "3,4": 0
+    },
+    "answer": "Rupert"
+   }
+  },
+  {
+   "num": 56,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 92,
+   "key_page": 108,
+   "proof": "exhaustive solver: exactly 1 solution; 20 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Open Allotment Gate",
+    "intro": "Someone left the allotment gate open, and the vicar's goats got into the cabbages. Each gardener visited on a different day this week.",
+    "cats": [
+     {
+      "name": "Day",
+      "items": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "phrase": "the {} visitor",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} visited earlier in the week than {B}.",
+       "next": "{A} and {B} visited on days next to each other.",
+       "notnext": "{A} and {B} did not visit on days next to each other."
+      }
+     },
+     {
+      "name": "Gardener",
+      "items": [
+       "Nell",
+       "Wilfred",
+       "Agnes",
+       "Clara",
+       "Bertie"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Crop",
+      "items": [
+       "rhubarb",
+       "marrows",
+       "leeks",
+       "onions",
+       "beans"
+      ],
+      "phrase": "the one growing {}"
+     },
+     {
+      "name": "Tool",
+      "items": [
+       "rake",
+       "hoe",
+       "shears",
+       "trowel",
+       "spade"
+      ],
+      "phrase": "the one who brought the {}"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "question": "The gate was left open on Thursday. Which gardener visited that day?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 1,
+     "1,1": 0,
+     "1,2": 4,
+     "1,3": 3,
+     "1,4": 2,
+     "2,0": 4,
+     "2,1": 2,
+     "2,2": 1,
+     "2,3": 0,
+     "2,4": 3,
+     "3,0": 0,
+     "3,1": 2,
+     "3,2": 3,
+     "3,3": 4,
+     "3,4": 1
+    },
+    "answer": "Clara"
+   }
+  },
+  {
+   "num": 57,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 94,
+   "key_page": 109,
+   "proof": "exhaustive solver: exactly 1 solution; 15 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "Salt in the Sponge",
+    "intro": "At the village bake-off, the judges took one bite of a cake and reached for the water jug. Somebody's sugar jar was full of salt. The bakes were judged one at a time.",
+    "cats": [
+     {
+      "name": "Judged",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the baker judged {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} was judged earlier than {B}.",
+       "next": "{A} and {B} were judged one straight after the other.",
+       "notnext": "{A} and {B} were not judged one straight after the other."
+      }
+     },
+     {
+      "name": "Baker",
+      "items": [
+       "Clara",
+       "Bertie",
+       "Agnes",
+       "Hattie",
+       "Wilfred"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bake",
+      "items": [
+       "scones",
+       "loaf",
+       "sponge",
+       "tart",
+       "flapjacks"
+      ],
+      "phrase": "the one who baked the {}"
+     },
+     {
+      "name": "Tin",
+      "items": [
+       "red",
+       "tartan",
+       "blue",
+       "cream",
+       "green"
+      ],
+      "phrase": "the baker with the {} tin"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       4
+      ],
+      [
+       0,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ]
+    ],
+    "question": "The salty bake was judged fourth. Whose bake was it?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 1,
+     "1,1": 3,
+     "1,2": 2,
+     "1,3": 0,
+     "1,4": 4,
+     "2,0": 4,
+     "2,1": 1,
+     "2,2": 0,
+     "2,3": 3,
+     "2,4": 2,
+     "3,0": 0,
+     "3,1": 1,
+     "3,2": 4,
+     "3,3": 2,
+     "3,4": 3
+    },
+    "answer": "Bertie"
+   }
+  },
+  {
+   "num": 58,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 96,
+   "key_page": 109,
+   "proof": "exhaustive solver: exactly 1 solution; 22 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Missing Teapot",
+    "intro": "At the Thistlecombe summer fete, the silver teapot vanished from the tea tent. Each helper took one turn minding the tent and also ran one stall.",
+    "cats": [
+     {
+      "name": "Turn",
+      "items": [
+       "9 am",
+       "10 am",
+       "11 am",
+       "noon",
+       "1 pm"
+      ],
+      "phrase": "the {} helper",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} minded the tent earlier than {B}.",
+       "next": "{A} and {B} minded the tent one straight after the other.",
+       "notnext": "{A} and {B} did not mind the tent one straight after the other."
+      }
+     },
+     {
+      "name": "Helper",
+      "items": [
+       "Edith",
+       "Hattie",
+       "Mabel",
+       "Arthur",
+       "Rupert"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Stall",
+      "items": [
+       "plant",
+       "cake",
+       "book",
+       "jam",
+       "raffle"
+      ],
+      "phrase": "the helper from the {} stall"
+     },
+     {
+      "name": "Apron",
+      "items": [
+       "blue",
+       "green",
+       "striped",
+       "floral",
+       "yellow"
+      ],
+      "phrase": "the helper in the {} apron"
+     }
+    ],
+    "clues": [
+     [
+      "same",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       4
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       1
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       3
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       4
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    ],
+    "question": "The teapot went missing during the noon turn. Who was minding the tent?",
+    "question_slot": 3
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 3,
+     "1,1": 4,
+     "1,2": 2,
+     "1,3": 1,
+     "1,4": 0,
+     "2,0": 4,
+     "2,1": 2,
+     "2,2": 0,
+     "2,3": 3,
+     "2,4": 1,
+     "3,0": 2,
+     "3,1": 1,
+     "3,2": 3,
+     "3,3": 4,
+     "3,4": 0
+    },
+    "answer": "Edith"
+   }
+  },
+  {
+   "num": 59,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 98,
+   "key_page": 109,
+   "proof": "exhaustive solver: exactly 1 solution; 13 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Bell Ringers' Muddle",
+    "intro": "On Sunday morning the church bells rang out in the wrong order. Each ringer arrived at the tower at a different time and pulls a different bell.",
+    "cats": [
+     {
+      "name": "Arrived",
+      "items": [
+       "8:00",
+       "8:05",
+       "8:10",
+       "8:15",
+       "8:20"
+      ],
+      "phrase": "the ringer who arrived at {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} arrived earlier than {B}.",
+       "next": "{A} and {B} arrived five minutes apart.",
+       "notnext": "{A} and {B} did not arrive five minutes apart."
+      }
+     },
+     {
+      "name": "Ringer",
+      "items": [
+       "Ivo",
+       "Edith",
+       "Rosalind",
+       "Florence",
+       "Cyril"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Bell",
+      "items": [
+       "third",
+       "tenor",
+       "second",
+       "fourth",
+       "treble"
+      ],
+      "phrase": "the one on the {} bell"
+     },
+     {
+      "name": "Scarf",
+      "items": [
+       "tartan",
+       "red",
+       "grey",
+       "brown",
+       "white"
+      ],
+      "phrase": "the ringer in the {} scarf"
+     }
+    ],
+    "clues": [
+     [
+      "diff",
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "before",
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "before",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       2
+      ]
+     ],
+     [
+      "same",
+      [
+       1,
+       2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "next",
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "question": "The ringer who arrived at 8:00 started too early. Who was it?",
+    "question_slot": 0
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 4,
+     "1,1": 1,
+     "1,2": 2,
+     "1,3": 3,
+     "1,4": 0,
+     "2,0": 4,
+     "2,1": 1,
+     "2,2": 3,
+     "2,3": 0,
+     "2,4": 2,
+     "3,0": 0,
+     "3,1": 1,
+     "3,2": 4,
+     "3,3": 3,
+     "3,4": 2
+    },
+    "answer": "Cyril"
+   }
+  },
+  {
+   "num": 60,
+   "kind": "logicgrid",
+   "level": "hard",
+   "page": 100,
+   "key_page": 109,
+   "proof": "exhaustive solver: exactly 1 solution; 14 clues, each needed",
+   "data": {
+    "N": 5,
+    "K": 4,
+    "theme": "The Late Library Books",
+    "intro": "A pile of overdue books came back to the Thistlecombe library on one busy afternoon. One held a note that was never meant to be found.",
+    "cats": [
+     {
+      "name": "Returned",
+      "items": [
+       "first",
+       "second",
+       "third",
+       "fourth",
+       "fifth"
+      ],
+      "phrase": "the reader who came {}",
+      "ordered": true,
+      "sentences": {
+       "before": "{A} returned a book earlier than {B}.",
+       "next": "{A} and {B} returned their books one straight after the other.",
+       "notnext": "{A} and {B} did not return their books one straight after the other."
+      }
+     },
+     {
+      "name": "Reader",
+      "items": [
+       "Nell",
+       "Mabel",
+       "Hattie",
+       "Arthur",
+       "Rupert"
+      ],
+      "phrase": "{}"
+     },
+     {
+      "name": "Book",
+      "items": [
+       "novel",
+       "poetry book",
+       "bird guide",
+       "cookbook",
+       "atlas"
+      ],
+      "phrase": "the one who borrowed the {}"
+     },
+     {
+      "name": "Bookmark",
+      "items": [
+       "leaf",
+       "postcard",
+       "bus ticket",
+       "feather",
+       "ribbon"
+      ],
+      "phrase": "the one using a {} as a bookmark"
+     }
+    ],
+    "clues": [
+     [
+      "before",
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     [
+      "same",
+      [
+       3,
+       3
+      ],
+      [
+       2,
+       1
+      ]
+     ],
+     [
+      "notnext",
+      [
+       3,
+       4
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       2
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "same",
+      [
+       2,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     [
+      "same",
+      [
+       0,
+       2
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       0,
+       0
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "diff",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      "next",
+      [
+       3,
+       0
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     [
+      "next",
+      [
+       1,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      "diff",
+      [
+       3,
+       1
+      ],
+      [
+       0,
+       3
+      ]
+     ]
+    ],
+    "question": "The note was tucked inside the book that came back fifth. Who returned it?",
+    "question_slot": 4
+   },
+   "solution": {
+    "pos": {
+     "0,0": 0,
+     "0,1": 1,
+     "0,2": 2,
+     "0,3": 3,
+     "0,4": 4,
+     "1,0": 2,
+     "1,1": 1,
+     "1,2": 4,
+     "1,3": 0,
+     "1,4": 3,
+     "2,0": 2,
+     "2,1": 3,
+     "2,2": 1,
+     "2,3": 4,
+     "2,4": 0,
+     "3,0": 2,
+     "3,1": 0,
+     "3,2": 4,
+     "3,3": 3,
+     "3,4": 1
+    },
+    "answer": "Hattie"
+   }
+  }
+ ]
+}

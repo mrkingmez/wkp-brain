@@ -1,0 +1,4 @@
+GO-COUNTED created 2026-11-30 by software-director on trading-director's order, relaying Zac's words dated 2026-11-30: "Be ensure they are in the paper tomorrow and crypto tomorrow."
+Counted PAPER run for the crypto watcher starts 2026-12-01, end rule last_day 2026-12-24 (Zac can change it in config.yaml). Simulated ledger only, no orders of any kind, no keys.
+Config hash c79888402483654f. Code SHA-256 e62e3c8de51b035f6e4aa08153138936696728f271dff72aff51042f1365ecea. Hash list: D:\WKP\software\wkt-crypto-watcher\CODE-SHA256.txt.
+Checks: software-tester recheck PASS WITH NOTES 2026-11-30 (logs\qa\2026-11-30-crypto-watcher-tester.md), 70 tests OK, qa-director earlier PASS WITH NOTES (M1, M2 resolved by relabel). Any code or config change restarts the counts. Delete this file to stop counting.

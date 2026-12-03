@@ -27,7 +27,9 @@ SLOTS = {
 }
 YT_TIME = "18:30"  # locked cadence: YouTube Shorts 6 to 7 PM ET
 # Optional per-date overrides, for example a day that starts after the plan is approved: {"2026-11-26": (["15:30","18:00"], ["15:00","18:00"])}
-OVERRIDES = {"2026-11-26": (["15:30", "18:00"], ["15:00", "18:00"])}
+OVERRIDES = {"2026-11-26": (["15:30", "18:00"], ["15:00", "18:00"]),
+             "2026-12-03": (["15:30", "18:00"], ["15:00", "18:00"]),  # EP123 Thursday: 6 PM anchor, approval comes the same day
+             "2026-12-09": (["09:00", "12:00"], ["09:00", "15:00"])}  # EP123 Wednesday: one morning and one afternoon, none at night (recording)
 
 
 def main():

@@ -25,6 +25,13 @@ ffmpeg and ffprobe: `C:\Users\kingz\AppData\Local\Microsoft\WinGet\Links\ffmpeg.
 ## Output
 A table: check, measured value, target, pass or fail, timecode. Return to qa-director. Never re-render or fix.
 
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- motion-video-kit: `loudness.sh`, `frozen-time.sh`, `contact-sheet.sh` as a second route beside the ffmpeg skill when checking video; the WKP standard stays -14 LUFS and -1 dBTP. Skill `motion-video-kit`. Report what you ran and the real numbers.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
+
 ## Memory and learning (added 2026-11-19, system reset)
 
 - Before every job: read `D:\WKP\memory\MEMORY.md` (index, follow pointers that touch the job) and your lessons file `D:\WKP\memory\agents\qa-media.md`.

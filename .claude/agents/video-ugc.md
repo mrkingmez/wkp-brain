@@ -57,6 +57,13 @@ source clips and paths, the platform and length it is cut for, and the test vari
 Include why it should convert, in one line. Flag anything needing a graphic overlay so it can route
 to graphic-design, and anything needing a real person or a likeness release.
 
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- huashu-motion (skill `huashu-motion`): short product teaser loops and launch cards only, rendered by motion-graphics on your order. Creator-style UGC footage stays outside these tools. Add no tool output to an ad until the writing room and marketing gates pass.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
+
 ## Memory and learning (added 2026-11-19, system reset)
 
 - Before every job: read `D:\WKP\memory\MEMORY.md` (index, follow pointers that touch the job) and your lessons file `D:\WKP\memory\agents\video-ugc.md`.

@@ -14,3 +14,8 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 
 ## Lessons
 - 2026-11-26 | STANDING RULE: when a tool or source fails, try the other connected route (other browser, other connection, other source) before escalating; only Zac's money and public posting are hard stops; never spoof headers or user agents to get past a block (say it plainly in the report if no other route exists) | evidence: Zac 2026-11-26, wwd-pictures PJ S3 follow-up (no browser step ran, agent-runs.md 2026-11-26) | NEW
+- 2026-12-01 | Check the music bench report and the intro kit before writing placeholders; the kit already holds a 6 s sting wav but its title mp4 is 8 s, flag a picture longer than the 6 s sting | evidence: Percy-Jackson-S3-E3-4-Sound-Plan.md section 5 | NEW
+- 2026-12-01 | Rimshot or cartoon cues near a villain's death talk: put the cue on a hypothetical joke, not the beating, and say the distance in the plan | evidence: C5 in PJ E3-4 sound plan | NEW
+
+### 2026-12-01 - Review density (Zac, angry, Percy Jackson E3-4)
+Run sheet came out 23 pages, 67 stops, 47 pictures, 7 clips, 22 paired transition sounds. Rule: a review is two-shot based, pictures and clips only on big beats. Aim 25 to 30 pictures (cover every main character once, drop the rest from the sheet, leave files in USE), about 5 clips, designed transitions only where used and each with its own sound, gag SFX only where a host line calls for it, 6 to 8 pages, one line per stop. Fix was done in place by wwd-director (40 stops, 26 pictures, 5 clips, 12 designed transitions, lint PASS). Source: memory	opicseview-run-sheet-density.md.

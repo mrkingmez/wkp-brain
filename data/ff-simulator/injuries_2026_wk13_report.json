@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-03T23:41Z",
+ "sources": {
+  "MFL_players_refresh": "2730 players",
+  "MFL_INJ": "497 rows, response timestamp 2026-12-03T23:01Z, week 13",
+  "MFL_ROSTER": "28 fantasy-IR-slot rows (note only), pulled 2026-12-03T23:41Z",
+  "NFLV_INJ": "279 rows for week 13 (weeks present: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13)]), release updated 2026-12-03T07:01Z",
+  "NFLR_INJ": "279 rows for week 13 via nflreadpy",
+  "NFLV_ROST": "2281 week-13 roster rows, 2281 records, release updated 2026-12-03T07:03Z",
+  "ESPN_INJ": "800 rows, feed timestamp 2026-12-03T23:41Z",
+  "ESPN_TX": "142 team-transaction lines in last 10 days -> 292 player moves, feed timestamp 2026-12-03T23:15Z (dates are date-only, midnight ET)"
+ },
+ "merged_rows": 2538,
+ "raw_rows": 4456,
+ "unresolved_gsis": 75,
+ "newest_as_of": "2026-12-03T23:34Z",
+ "age_hours_of_newest": 0.1,
+ "stale_over_24h": false,
+ "conflicts": 73,
+ "trades_in": {},
+ "espn_team_check": [
+  "Washington Jr., Mike: ESPN says LV, MFL says LVR, no roster row this week"
+ ]
+}

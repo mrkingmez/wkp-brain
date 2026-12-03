@@ -73,3 +73,8 @@ learnings go here.
 - [Rule One and options gate](project-rule-one-options-gate.md) - Rule One joins when options start; options wait until the account hits $500; plan is vertical spreads (Zac 2026-11-26)
 - [Partner and celebrate](feedback-partner-and-celebrate.md) - Zac wants Claude as business partner and friend on the journey, celebrate wins first, never a replacement for people (Zac 2026-11-27)
 - [Answer only what asked](feedback-answer-only-what-asked.md) - give only what Zac asked, no extra files, warnings or recaps; over-sharing is a problem across ventures (Zac 2026-11-27)
+- [AI filmmaker department](project-ai-filmmaker-department.md) — AI video prompts go to ai-filmmaker plus researcher and checker benches, not graphic-design (Zac 2026-11-29)
+- [Live session log](../SOP/SOP-Session-Start-Checklist.md) - hooks log every Zac prompt to logs\zac-live\ and restore a digest after compact or new session; grep it before asking Zac anything (Zac 2026-11-29)
+- [Review run sheet density](topics/review-run-sheet-density.md) - WWD reviews are two-shot: ~25 to 32 pictures, ~5 clips, 6 to 8 page run sheet; faceless density only for exposes (Zac 2026-12-01)
+- [ElevenLabs standard](../data/elevenlabs-guide/STANDARD.md) - model-by-model controls (v3 no Speed/Similarity/Boost, v4 Stability+Similarity only), Voice Design prompt and safety rules, v3 tags, script-for-TTS rules; four failures in LESSONS.md beside it (Zac 2026-12-01)
+- [Do not cut on-air claims](feedback-dont-cut-onair-claims.md) - audio cuts keep Zac/Matt claims unless provably false; "not found" is never grounds to cut (Zac 2026-12-02, Buffett)

@@ -12,3 +12,4 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 
 ## Lessons
 - 2026-11-26 | STANDING RULE: when a tool or source fails, try the other connected route (other browser, other connection, other source) before escalating; only Zac's money and public posting are hard stops; never spoof headers or user agents to get past a block (say it plainly in the report if no other route exists) | evidence: Zac 2026-11-26, wwd-pictures PJ S3 follow-up (no browser step ran, agent-runs.md 2026-11-26) | NEW
+- 2026-12-02 | For Amazon data, plain WebFetch/curl get 503; the Windows Chrome tab (not logged in) works and in-page fetch() of /s and /dp pages gives BSR, pages, date, ratings; keep batches under 40s per call and slice output to about 12 rows | evidence: KDP puzzle market job | NEW

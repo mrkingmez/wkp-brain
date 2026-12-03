@@ -1,0 +1,121 @@
+{
+ "name": "thistle-and-quill",
+ "title": "Cozy Logic Grid Mysteries",
+ "subtitle": "About 60 Large Print Village Puzzles, Easy to Hard, Answers in the Back",
+ "series": "Thistle and Quill Puzzles, Volume 1",
+ "author": "",
+ "copyright_holder": "Warrior King Productions",
+ "year": 2026,
+ "trim": "8.5x11",
+ "bleed": false,
+ "target_pages": 110,
+ "seed": 20261201,
+ "label": "Case",
+ "body_size": 14,
+ "margins_in": {
+  "inside": 0.75,
+  "outside": 0.5,
+  "top": 0.5,
+  "bottom": 0.5
+ },
+ "key_fs": 11,
+ "front": [
+  {
+   "page": "title"
+  },
+  {
+   "page": "copyright"
+  },
+  {
+   "page": "text",
+   "title": "Welcome to Thistlecombe",
+   "body": [
+    "Thistlecombe is a small village where it rains a little most days and something goes missing most weeks. A teapot walks off from the fete. A gate is left open and the goats get into the cabbages. The church bells ring in the wrong order.",
+    "The same villagers turn up again and again: Edith and Arthur, Mabel and Rupert, Hattie, Wilfred, Clara, Agnes, Bertie, Nell, Cyril, Florence, Ivo and Rosalind. Someone always saw something. Nobody saw everything.",
+    "Each case gives you a short story, a list of clues and one question. Work the grid, cross off what cannot be true, and one answer will be left. There is only ever one.",
+    "The cases start Easy, move to Medium, and finish Hard. Medium and Hard cases take two facing pages: the clues on the left, a big grid with room for notes on the right."
+   ]
+  },
+  {
+   "page": "howto",
+   "types": [
+    "logicgrid"
+   ],
+   "levels": {
+    "logicgrid": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
+  },
+  {
+   "page": "example",
+   "type": "logicgrid",
+   "level": "kids",
+   "opts": {
+    "themes": "COZY",
+    "theme": "The Missing Teapot"
+   },
+   "title": "A Small Solved Case",
+   "body": [
+    "Here is a tiny case with three people, already solved. Read the clues, then look at the grid below. Each circle marks a match. Every row and every column in a block holds exactly one circle."
+   ]
+  }
+ ],
+ "level_desc": {
+  "logicgrid": {
+   "easy": "Four people, each matched to a time and one other detail. A handful of clues, and every clue gets you somewhere.",
+   "medium": "Four people, each matched to a time and two other details, with clues such as earlier, later and next to each other.",
+   "hard": "Five people, each matched to a time and two other details. Longer clue lists and more order clues. Put two clues together to make progress."
+  }
+ },
+ "sections": [
+  {
+   "blocks": [
+    {
+     "type": "logicgrid",
+     "level": "easy",
+     "count": 24,
+     "per_page": 1,
+     "opts": {
+      "themes": "COZY"
+     },
+     "style": {
+      "fs": 14,
+      "fs_label": 11,
+      "max_cell": 30
+     }
+    },
+    {
+     "type": "logicgrid",
+     "level": "medium",
+     "count": 18,
+     "spread": true,
+     "opts": {
+      "themes": "COZY"
+     },
+     "style": {
+      "fs": 14,
+      "fs_label": 11,
+      "max_cell": 34
+     }
+    },
+    {
+     "type": "logicgrid",
+     "level": "hard",
+     "count": 18,
+     "spread": true,
+     "opts": {
+      "themes": "COZY"
+     },
+     "style": {
+      "fs": 14,
+      "fs_label": 11,
+      "max_cell": 27
+     }
+    }
+   ]
+  }
+ ]
+}

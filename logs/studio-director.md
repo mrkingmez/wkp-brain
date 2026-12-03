@@ -22,3 +22,4 @@
 - Fix outside the job: TASKS.md tables (Ian, WWD, Money) had been deleted by commit 6711cc5; restored from e47875c with that commit's path fix kept.
 - Credit cost: NOT RETRIEVED (helpx credit pages 403 to web-fetch).
 - Outputs: Post-Production/reports/Ian-Wrench-Turner-Trailer-Draft3-3.md; D:/WKP Reports/Ian Book Trailer/2026-11-20 - Ian Book Trailer Draft 3.3.docx; Rough Cut v3 and v4 silent files (4 each); working files in Post-Production/projects/ian-trailer/.
+2026-11-30 | studio-director | Ian trailer Edit Kit 2026-11-30 (music prompts, script 2 passes, SFX kit 38 files + cue list, head-editor glance applied) | point man assistant-editor | verified: files exist on disk | not verified: nothing heard, no clips viewed, no qa-director pass

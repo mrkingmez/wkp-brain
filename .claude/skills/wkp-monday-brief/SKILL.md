@@ -19,6 +19,9 @@ Each venture's logs\ folder for last week's activity
 TASKS.md
 Google Calendar - both WKP - All Ventures and Winter Wolf's Den
  
+## Month-end trigger (added 2026-12-01)
+If the Monday brief is the first brief after a month closes (or the 1st to 7th of the month) and `D:\WKP Reports\WWD Month-End Status\<YYYY-MM-01> - WWD Month-End Status.docx` for the month just ended does not exist, call tracking-director to build it (spec: its Month-end report line) before writing the brief, and link it in BLUF. Never skip because the Monday run is automatic: the October report was the only one ever built and Zac noticed November was missing.
+
 ## Sections, in this order
  
 **1. BLUF** - the three things that matter most this week.

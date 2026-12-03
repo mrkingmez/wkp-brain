@@ -558,3 +558,169 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Actions taken:** found the video is the team-built Assembly (v7, then v8 after a 1.000 s trim of a leftover wrong-claim echo); raw 48:25 mp4 unused; mapped transcript chapters to the assembly plan and audio-checked 13 of 14 on v7 with faster-whisper; marketing-director (copywriting, social-media, graphic-design) wrote copy, slop_check exit 0; fact-research refresh (3 sources for episode titles, cast pairs, Episodes 3 and 4 titles); wwd-rights refresh on v7 (HIGH 0, MEDIUM 5); assistant-editor v8 render; marketing-director pinned correction draft; I assembled the package, tags 454 chars by len(), 5 hashtags, slop_check exit 0, docx built and copied.
 **Deliverables:** WWDeports\Percy-Jackson-S3-E1-2-Upload-Package.md, Copy-Final.md, Facts-Refresh-2026-11-27.md, Pinned-Correction-DRAFT.md, Assembly-v8-Cut-List.md; D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E1 and 2 Upload Package6-11-27 - Percy Jackson S3 E1 and 2 Upload Package.docx; copy in the movie folder.
 **Flags for Zac:** Tide of Heroes source NOT KNOWN (blocks upload); AI box and Adobe plan for the Veo intro; CC BY credit block for the subscribe overlay; clip C01 corner mark (attorney question WWD-2026-11-27-01); release date; Next Up title unknown (generic card in cut); card and end-tile IDs NOT KNOWN; shorts and AUDIO not built. devils-advocate not run (standard format). No Drive copy, nothing posted or spent.
+
+### 2026-11-29 - Percy Jackson S3 Eps 3 and 4 intake
+**Status:** DONE (intake stage; waits on recording and edited-cut transcript)
+**Trigger:** Zac: about to record Percy Jackson ep 3 and 4, create folder and get ready
+**Classification:** Review intake
+**Actions taken:** folder pattern confirmed (EP 3 and 4 existed empty), added USE, USE-extra, clips, export; wwd-pictures pull (16 USE, 17 extra); wwd-clip-scout (7 clips, 51.55 s); rights note started. Next Up card status: only an eps 1-2 era card and a generic one exist, eps 5 and 6 card not built. No calendar tool.
+**Deliverables:** L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\; WWD\reports\Percy-Jackson-S3-E3-4-Clip-Scout.md, -Rights-Note-START.md
+**Flags for Zac:** CALENDAR NEEDED (recording time not known, listing to confirm); Atlas and Aphrodite no stills; Tide of Heroes source still open from eps 1-2.
+
+### 2026-11-30 - WWD Music Prompts (sting, FrostCast countdown, funny song)
+**Status:** DONE (prompts only, nothing generated)
+**Trigger:** Zac order 2026-11-30, ElevenLabs Music prompts for three WWD pieces
+**Classification:** Music request
+**Actions taken:** devils-advocate ruled GO WITH CHANGES (license question open, Matt hears it first); script-room wrote lyrics A and B (passes self-run, slop_check 0); music wrote prompts and built doc (slop_check 0).
+**Deliverables:** D:\WKP Reports\WWD Music Prompts\2026-11-30 - WWD Music Prompts.docx; md WWD\reports\WWD-Music-Prompts.md; txt D:\WKP\scratch\mail\WWD-Music-Prompts.txt
+**Flags for Zac:** Matt hears funny song before it airs; Gabby OK on Oracle lines; ElevenLabs Individual Use question open; countdown length is a proposal (breakdown still with Zac).
+
+### 2026-11-30 - Doctor Doom Expose picture pull (wwd-pictures)
+**Status:** DONE with gaps
+**Trigger:** wwd-director handoff, Doom-Expose-Job-Brief.md
+**Classification:** Picture pull (faceless character expose, no base 18)
+**Actions taken:** pulled from Marvel Fandom API, Marvelrivals Fandom, TMDb web pages, Wikimedia Commons; viewed every image; 60 in USE (22 covers, 9 panels, 14 stills, 6 promo, 6 art, 3 cast), 31 spares, 1 twin and 2 superseded files in _unverified; dup check clean.
+**Deliverables:** L:\Winter Wolfs Den review show\Raw Footage\Doctor Doom Expose\USE\ (+ pictures-tags.md); WWD\reports\Doom-Expose-Picture-Manifest.md; D:\WKP\scratch\doom\urls.txt
+**Flags:** no First Steps Doom still, no comic scarred-face panel, IMDb/marvel.com/Comic Vine not usable, scratch originals (raw, tm) left because delete is denied.
+
+## 2026-11-30 wwd-clip-scout, Doctor Doom expose clip stock
+**Actions taken:** yt-dlp from official Marvel Entertainment uploads only, 360p scans, 1080p video-only pulls for 10 videos, 20 clips cut and encoded H.264 crf 16 muted, each verified by frames and scene detect.
+**Deliverables:** L:\Winter Wolfs Den review show\Raw Footage\Doctor Doom Expose\clips\ (20 mp4 + clip-list.md); D:\WKP\WWD\reports\Doom-Expose-Clip-Scout.md
+**Flags:** gaps are Doom 2005 and 2015 films, Rivals, Fortnite, Strange, Thanos; three Marvel HQ videos not available; scans in D:\WKP\scratch\doom\ (src1080 2.4 GB) for deletion.
+
+## 2026-11-30 wwd-rights, Doctor Doom expose rights note
+**Actions taken:** read STANDARDS, brief, devils-advocate ruling, picture manifest, clip scout, script C draft; ffprobe on 20 clips; CC credits from Commons API; current YouTube and ElevenLabs pages fetched.
+**Deliverables:** WWD\reports\Doom-Expose-Rights-Note.md; D:\WKP Reports\WWD Doom Expose\2026-11-30 - Doom Expose Rights Note.docx
+**Flags:** no HIGH on assets on disk, all MEDIUM or lower; script C cues a First Steps mid-credits clip (HIGH, not on disk) and a 2005 film clip (no official source); picture #32 has no source; all 20 clips = 136.2 s so clip budget advised; 4 CC credit lines for Zac; attorney share-alike question.
+
+### 2026-11-30 - Doctor Doom Expose Edit Run Sheet (wwd-run-sheet)
+**Status:** DONE, lint PASS
+**Trigger:** wwd-director handoff, faceless expose, Script A structure
+**Actions taken:** built the sheet from Script A with a generator (parse, search-word uniqueness, hold, path and neighbor checks); pulled and viewed first and last frames of the 10 clips; swapped four card stand-ins and three weak fits for the 9-picture gap fill; ran lint, dHash check, slop_check; made docx and movie-folder copy; patched lint to ignore Out: end of video.
+**Deliverables:** WWD\reports\Doom-Expose-Edit-Run-Sheet.md; D:\WKP Reports\WWD Doom Expose\2026-11-30 - Doom Expose Edit Run Sheet.docx (+ copy in the movie folder)
+**Flags:** timecodes are estimates until the voice is recorded; two cards and the end card not built; spares and 7 new pictures not rated by wwd-rights; music files owned but license unproven; Matt must hear the faceless idea before recording; poster 48 date line under a non-film line.
+
+### 2026-11-30 - Doctor Doom faceless character expose (prep)
+**Status:** DONE (prep), waits on qa-director final and on Zac and Matt to record
+**Trigger:** Zac order 2026-11-30, faceless Doom expose 6 to 8 min, three scripts, full asset pull
+**Classification:** Expose (EXPOSE.md; faceless variant is new)
+**Elapsed:** about 10 hours wall, two usage-limit stops (script-room cut off twice, resumed from disk)
+**Actions taken:** fact-research brief (133 claims, Doomsday opens Fri 18 Dec 2026); devils-advocate FIX FIRST (ship A as a test, Matt must OK, C only as a 45 to 60 s Short, host voices Doom); wwd-pictures 69 pictures in USE plus 32 spares; wwd-clip-scout 20 clips 136.2 s; wwd-rights HIGH 0, advise 8 to 10 clips; script-room 3 scripts two passes each (A 1,019 words, B 966, C 923); wwd-run-sheet 77 stops lint PASS; marketing package idea, 5 titles; music prompt only; media-manager asset list; qa-director ordered.
+**Deliverables:** D:\WKP Reports\WWD Doom Expose\ (scripts A, B, C, run sheet, asset list, rights note, package idea); WWD\reports\Doom-Expose-*.md; L:\...\Raw Footage\Doctor Doom Expose\
+**Flags for Zac:** Matt hears the faceless idea first; two Doom parody lines need both OKs; paste CC credit line; attorney question (share-alike, Marvel recap clips); delete scratch\doom folders; Doom end card and sound pull not built; spend nothing, post nothing.
+2026-11-30 wwd-rights: Doom rights note revised for QA B1, see agent-runs
+
+### 2026-11-30 - [wwd-vfx] Doom expose end card
+**Status:** DONE
+**Actions taken:** built End Card - Doctor Doom Expose (.mov, MP4, .png) in P:\WWD Kit\Cards\, script make_doom_end_card.py
+**Flags for Zac:** audio not heard
+2026-12-01 wwd-clip-scout Doom expose extension, 11 clips 78.1 s, see Doom-Expose-Clip-Scout.md
+
+### 2026-12-01 - [wwd-vfx] PJ S3 Eps 3 and 4 kit
+**Status:** DONE
+**Trigger:** wwd-director job brief 2026-12-01
+**Actions taken:** end card reused (frames viewed); built Next Up Percy Jackson S3 Eps 5 and 6 (6.0 s, free); kit path list written
+**Deliverables:** P:\WWD Kit\Cards\Next Up - Percy Jackson S3 Eps 5 and 6 (MP4).mp4 and .mov; D:\WKP\WWD\reports\Percy-Jackson-S3-E3-4-Kit-Report.md
+**Flags for Zac:** next-review title unconfirmed (use generic card if wrong); audio unheard
+2026-12-01 wwd-sound: PJ S3 Eps 3 and 4 sound plan written, 8 gag cues, 8 transitions.
+2026-12-01 wwd-rights: Doom expose rights note re-rated (108 pics, 31 clips, scripts A/B/C); HIGH 0; advised 10 clips (max 12) 65-85 s; Script C RDJ question WWD-2026-12-01-01.
+
+### 2026-12-01 - [wwd-rights] PJ S3 Eps 3 and 4 rights note
+**Status:** DONE
+**Trigger:** wwd-director handoff, SOP row 6
+**Actions taken:** full note written in place, START marked superseded
+**Deliverables:** D:\WKP\WWDeports\Percy-Jackson-S3-E3-4-Rights-Note.md
+**Flags for Zac:** HIGH 0, MEDIUM 5, FLAG 6 (theme origin, AI intro box and tool, intro mp4 audio origin, Adobe Music tree, clip F tie, Like and Subscribe); no export exists
+
+### 2026-12-01 - [wwd-run-sheet] PJ S3 Eps 3 and 4 Edit Run Sheet
+**Status:** DONE (lint PASS)
+**Trigger:** wwd-director resume handoff, prior run cut off by usage limit, no draft existed
+**Actions taken:** built from Picture-Fit, Clip-Placements, Sound-Plan, Music, Kit-Report; 47 of 59 pictures placed, 22 designed transitions, 2 Cross Dissolve; 7 clips, 3 cams, 8 gag cues
+**Deliverables:** D:\WKP\WWD\reports\Percy-Jackson-S3-E3-4-Edit-Run-Sheet.md; D:\WKP Reports\Asset Placement Run Sheets\2026-12-01 - Percy Jackson S3 E3 and 4 Edit Run Sheet.docx (copy in the movie folder); D:\WKP\WWD\reports\Percy-Jackson-S3-E3-4-Run-Sheet-Internal-Notes.md
+**Flags for Zac:** Still open list in the sheet (theme source, intro AI box and tool, Next Up title, clip F, Atlas still, own Like and Subscribe clip, edited-cut transcript and export)
+
+### 2026-12-01 13:10 - PJ S3 Eps 3 and 4 director roll-up
+**Status:** DONE, qa-director pass ordered
+**Actions taken:** pictures 16 to 64 in USE, 7 clips placed (51.55 s), music intro 6 s and outro 18 s (owned, theme origin NOT KNOWN), Next Up Eps 5 and 6 built, sound plan 8 gags and 8 paired transitions, sound pull 19 files in P:\WWD Kit\Percy Jackson S3 (The Titan s Curse)\SoundsP 3 and 4\, rights note, run sheet lint PASS 67 stops. Rights and run-sheet benches were cut off by a usage limit and finished on disk. No prep stringout (recording times).
+**Flags for Zac:** CALENDAR NEEDED (record time not set); see run sheet Still open list. Scratch deletes denied.
+
+### 2026-12-01 - [wwd-run-sheet] Doom Expose Edit Run Sheet rebuild
+**Status:** DONE (lint PASS)
+**Trigger:** wwd-director resume order, first run cut off, old sheet was on the rejected script
+**Actions taken:** rebuilt in place from Script A (1,173 words); 99 stops, 85 pictures, 10 clips 67.8 s, 47 of 96 designed, 3 Cross Dissolve; sound pull rewritten (35 SFX, none missing); internal notes appended
+**Deliverables:** D:\WKP\WWD\reports\Doom-Expose-Edit-Run-Sheet.md; D:\WKP Reports\WWD Doom Expose\2026-11-30 - Doom Expose Edit Run Sheet.docx (copy in the movie folder); P:\WWD Kit\Doctor Doom Expose\Sounds\sound-pull.md
+**Flags for Zac:** nearest-image placements and no-picture lines are listed in Gaps; recheck "less than three weeks" after 3 Dec; music sources have no license proof; Matt must record or Script B
+
+### 2026-12-01 - Doctor Doom expose rewrite to Zac's locked format
+**Status:** DONE (prep), QA PASS WITH NOTES, blocker B1 fixed after QA
+**Trigger:** Zac rejected scripts A/B/C ("not how an expose is done")
+**Actions taken:** format locked in WWD\CLAUDE.md and REFERENCE\LOCKS.md; fact brief 9,095 to 25,224 words (C1 to C304, 63 URLs); pictures 69 to 108; clips 20 to 31 (10 advised); scripts A 1,173 / B 1,135 / C 1,118 spoken words, two passes; rights re-rated (HIGH 0); run sheet rebuilt (99 stops, 85 pictures, 10 clips, lint PASS); package idea rebuilt; ElevenLabs license lines fixed; end card and sound pull confirmed built; qa-director log logs\qa\2026-12-01-doom-expose-rewrite.md.
+**Flags for Zac:** Matt must OK faceless idea; Script C parody and RDJ-voice attorney question (WWD-2026-12-01-01); music license proof; "less than three weeks" true only through Dec 3; Wikipedia-only lines (SW2015 #4, #9, healthcare) hedged; Marvel HQ animated Doom videos blocked in yt-dlp; FrostCast EP 122 YouTube ID NOT KNOWN for card 3.
+
+### 2026-12-01 - DECISION: Doom expose goes with Script C (Doom narrates, AI voice)
+**Status:** IN PROGRESS
+**Trigger:** Zac 2026-12-01 "this one b" (notes describe the Doom-narrates version). His decision overrides the devils-advocate note.
+**Decision:** Script C goes ahead full length with an ElevenLabs AI voice for Doom (original voice, no actor imitation). Scripts A and B parked.
+**Actions taken:** ordered script-room to edit Script C in place (deeper backstory with Doom commenting on each version, wrap to Avengers: Doomsday Dec 18 with recomputed weeks-away line, Doom line that WWD is his favorite show; 6 to 8 min; two passes, clearance, slop_check; docx same name). Ordered wwd-vfx to write the Doom ElevenLabs voice sheet (no generation, no credits).
+**Deliverables:** pending, `D:\WKP Reports\WWD Doom Expose\`
+**Flags for Zac:** none yet
+**Update 2026-12-01 (later):** DONE. Script C edited in place (1,082 spoken words, about 6:46), Percy Jackson S3 Eps 3 and 4 review line added to the WWD line, two passes logged, slop_check exit 0, docx overwritten. ElevenLabs Doom voice sheet built (docs only, no credits). Flags: Eps 3 and 4 review not yet recorded or posted so the line holds only once it is out; WWD endorsement line clearance STOP S1 (Matt OK and non-affiliation label owed, keep out of Shorts, title, description); accent vs Romani wording open.
+
+### 2026-12-01 21:50 - Percy Jackson S3 Eps 3 and 4 upload package
+**Status:** DONE (built on the recording transcript, no edited cut yet)
+**Trigger:** Zac order: build the upload package now, no edited-cut transcript or export
+**Classification:** Review
+**Elapsed:** about 15 min
+**Actions taken:** read 49:00 recording transcript; built package in locked upload order (2 titles, description with 14 chapters, tags 498 chars verified, 5 hashtags, thumbnail brief, 3 cards before 3:00, end screen, post sequence with FB/IG V1 and V2, Shorts 1 to 5 with 3 time options each); copy through script-room and marketing-director (edited in place); slop_check exit 0, zero em dashes; docx built from a fence-free copy, no backticks in XML. No fact check (Zac rule). devils-advocate not run (template reuse).
+**Deliverables:** md D:\WKP\WWDeports\Percy-Jackson-S3-E3-4-Upload-Package.md; notes ...-Package-Internal-Notes.md; docx D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E3 and 4 Upload Package6-12-01 - Percy Jackson S3 E3 and 4 Upload Package.docx plus copy in the movie folder
+**Flags for Zac:** chapters, cards and end card keyed to the recording, re-key when the edit lands (internal notes only); Next Up Eps 5 and 6 low confidence; card 3 FrostCast EP 122 ID NOT KNOWN; outro theme origin; AI box; Shorts and audio not built; nothing posted; calendar NOT VERIFIED.
+
+### 2026-12-02 - FrostCast EP 123 show prep
+**Status:** DONE
+**Trigger:** Zac: run wwd-show-prep on the EP 123 topic-list picture, add Batman and Spider-Man swap, note Michael Caine
+**Classification:** FrostCast (show prep, pre-record)
+**Elapsed:** about 25 min
+**Actions taken:** read FrostCast EP 123.jpg (8 topics, Caine already item 1); 3 parallel fact-research runs (topics 1-3, 4-6, 7-9); built the sheet with talking points per host, quick hits and questions; slop_check clean; docx built; board row updated.
+**Deliverables:** md D:\WKP\WWD\reports\FrostCast-EP123-Show-Prep.md; internal notes (sources, unverified list) ...-Show-Prep-Internal-Notes.md; docx D:\WKP Reports\FrostCast Show Prep\2026-12-02 - FrostCast EP 123 Show Prep.docx; copy L:\Winter Wolfs Den review show\Frost-Cast\FrostCast Show docs\FrostCast EP 123 Show Prep.docx
+**Flags for Zac:** RLM "muted fan interest" quote not found; Hexed matched Wish (premise corrected); "Superhero reversals" read as studio flips; Doomsday $200M is tracker data. No devils-advocate run (internal prep).
+
+| 2026-12-02 | wwd-rights | Doom Expose rights note updated for Script C draft 07: HIGH 0, MEDIUM 10, LOW 7. Notes in WWDeports\Doom-Expose-Rights-Note.md and -Internal-Notes.md |
+
+## 2026-12-02 wwd-run-sheet: Doom expose Edit Run Sheet
+- Did: md, docx (3 places), Timing List csv, Internal Notes. 184 stops, 151 pictures, 23 clips 156.65 s, 9 cards, 168 designed, 9 plain, 3 Cross Dissolve, 2 hard cut, est 24:27.
+- Verified: paths exist, gapless, no file twice, all beats covered, no em dashes (scripts). Lint: only picture-over-7 s FAILs (83), not applicable to expose.
+- Not verified: audio, Premiere, 5 panels by file name.
+
+### 2026-12-02 - Doom expose downstream on draft 07
+**Status:** DONE (qa-director pass ordered)
+**Trigger:** Zac's five orders: asset check, new run sheet, assembled picture track, Firefly thumbnail, board/log/lessons
+**Classification:** Review (character expose, faceless)
+**Actions taken:** wwd-pictures (152-beat table, 26 new pulls), wwd-clip-scout (16 new clips, 6 flagged to drop), wwd-vfx (7 text cards, 18 transition pairs), wwd-rights (HIGH 0, MEDIUM 10, LOW 7), wwd-run-sheet (184 stops, 23 clips 156.65 s, est 1466.72 s), assistant-editor (picture track v1, 44,002 frames), graphic-design (3 thumbnail concepts, pick Iron Stare). Side job: EP 123 show prep topic 7 replaced with Zac's Batman and Spider-Man swap. Upload package cancelled by Zac, waits for finished edit.
+**Deliverables:** L:\Winter Wolfs Den review show\EXPOSE\Doom\export\Doom Expose Picture Track v1.mp4 and timing list csv; run sheet, rights note, thumbnail docx in D:\WKP Reports\WWD Doom Expose\ with copies in EXPOSE\Doom\Reports
+**Flags for Zac:** 42 pictures hold over 10 s (12 over 12 s), more pictures needed or accept; voice only 3 of the parts on disk; ElevenLabs receipt, music receipts, tick AI box, CC credit lines (Downey, Kebbell, Latveria flag); L: copy of show prep docx locked by Word
+
+### 2026-12-02 23:30 - FrostCast EP 123 chain (steps 1-5 plus 8, no Messenger, no Opus)
+**Status:** DONE (Messenger send and Opus shorts left to the main session by order)
+**Trigger:** Zac says EP 123 is downloaded, run chain steps 1 to 5 and 8, zero-question rule
+**Classification:** FrostCast
+**Elapsed:** about 35 min (transcription about 20 min on GPU for 97 min of audio)
+**Actions taken:** one mp4 in folder (97:33, size stable since 22:51, no duplicates); wav to scratch\ep123; transcribe.py --num-speakers 3 detached on GPU (clusters mapped Matt 0.89, Zac 0.84, third cluster mapped to Matt; result Zac and Matt only); chapters (14) read from the full transcript; fact-research on 17 claims (scratch\ep123\facts.md); audio cut md plus docx (35 Start blocks, about 60:51 with 16 s cold open); VIDEO-LIBRARY csv and md row 123; PROJECT-BOARD FrostCast rows and note.
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\EP 123\ (transcript .txt, EP123-chapters.txt); L:\Winter Wolfs Den review show\Audio\podcast Frostcast audio files\FrostCast ep 123 2026-12-02.md and .docx; D:\WKP Reports\FrostCast\2026-12-02 - FrostCast EP123 Audio Cut.docx
+**Flags for Zac:** DELIVER TRANSCRIPT TO MATT VIA MESSENGER (main session); Opus shorts manual; Buffett, NFL and McKellen death claims cut (not true); Doomsday presale block cut; YouTube ID NOT KNOWN; calendar for EP 124 NOT VERIFIED.
+
+### 2026-12-03 00:10 - Percy Jackson S3 Eps 3 and 4 post-transcript chain (FINAL transcript)
+**Status:** DONE for package, facts and rights. QUEUED for Shorts and AUDIO (export still rendering)
+**Trigger:** Zac: final transcript is in, run the chain with the zero-question rule
+**Classification:** Review
+**Elapsed:** about 25 minutes
+**Actions taken:** read final transcript (47:57); fact-research (about 60 claims, 5 provably wrong, notes only); wwd-rights refresh (HIGH 0, MEDIUM 5); marketing-director copy through script-room, slop_check exit 0; rebuilt upload package md and both docx in place; pinned correction draft; internal notes.
+**Deliverables:** WWD\reports\Percy-Jackson-S3-E3-4-Upload-Package.md, -Fact-Notes.md, -Rights-Note.md, -Copy-FINAL.md, -Pinned-Correction-DRAFT.md, -Package-Internal-Notes.md; docx in D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E3 and 4 Upload Package\ and the movie folder.
+**Flags for Zac:** Main Channel Theme origin; tick AI box; paste card 3 link; Next Up Eps 5 and 6 unconfirmed by name; export render unfinished so Shorts and mp3 wait; run sheet is 40 stops vs 36 cap (applies to next sheet); CALENDAR NEEDED: release entry Thu 2026-12-03 if not present.
+
+### 2026-12-03 - Doom Script C cut to 10 minutes
+**Status:** DONE (open items below)
+**Trigger:** Zac lock 2026-12-03, Doom expose max 10 minutes; cut Script C in place
+**Classification:** Expose (script edit)
+**Actions taken:** script-room cut draft 07 to 08 in place, 1,368 spoken words, two writing-room passes logged, fan score 8 of 10. Shorts ideas file written. slop_check clean. docx rebuilt in place.
+**Deliverables:** WWD\reports\Doom-Expose-Script-C-Doom-Narrates.md; D:\WKP Reports\WWD Doom Expose\2026-11-30 - Doom Expose Script C Doom Narrates.docx; WWD\reports\Doom-Expose-Shorts-Ideas.md
+**Flags for Zac:** roar decision WWD-2026-12-03-01; pace unmeasured, 4 s over on paper with sting and card; date line holds only through 12-04; Percy clause needs the review live; Matt's OK on the Den plug.

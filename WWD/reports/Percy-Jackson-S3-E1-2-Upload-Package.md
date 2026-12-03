@@ -1,10 +1,10 @@
-# Percy Jackson and the Olympians Season 3, Episodes 1 and 2 Review - Upload Package
+# Percy Jackson Season 3, Episodes 1 and 2 Review - Upload Package
 
-Voices: Winter Wolf (sharp, verdict-first) and KingZ (warm, connective). Handles only. No score. Nothing posted or scheduled. You post.
+Winter Wolf and KingZ. Nothing is posted or scheduled. You post.
 
 **THE VIDEO:** `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 1 and 2\export\Percy-Jackson-S3-E1-2-Assembly-v8.mp4` (31:22). All times below fit this file. If you re-cut it, the chapter and card times move.
 
-**ONE BLOCKER BEFORE YOU UPLOAD: where did the "Tide of Heroes" music come from?** The cut uses `D:\WKP\scratch\pj-music	ide-of-heroes.wav` and nothing on disk says which tool or plan made it. Tell me, and if it is AI-made add one line under the AI line in the description.
+**ONE BLOCKER BEFORE YOU UPLOAD: where did the "Tide of Heroes" music come from?** The cut uses `D:\WKP\scratch\pj-music\tide-of-heroes.wav` and nothing on disk says which tool or plan made it. Tell me, and if it is AI-made, one line goes under the AI line in the description.
 
 ## 1. SEO Title
 
@@ -16,7 +16,6 @@ ALT (53 characters)
 ```
 Percy Jackson Season 3 Review: Who Is the Fifth Pick?
 ```
-Why the primary won: the keyword leads, and it teases the argument the hosts have (which character the Great Prophecy points at) without answering it or giving the hosts' call. The alt teases the Oracle scene that cuts before the fifth name. Both stay on the show.
 
 ## 2. Full Description (one paste-ready block)
 
@@ -106,24 +105,17 @@ If you are a copyright owner and believe material in this video has been
 used improperly, please contact us directly and we will address it promptly.
 ```
 
-The credit paragraph (Subscribe button) stays only if that overlay stays in the cut. The AI line stays while the Firefly intro stays.
+The credit paragraph near the end stays only if the Subscribe button overlay stays in the cut. The AI line stays while the Firefly intro stays.
 
-## 3. Backend Tags
+## 3. Backend Tags (454 characters)
 
 ```
 percy jackson season 3 review, percy jackson, percy jackson and the olympians, percy jackson season 3, percy jackson season 3 episode 1 and 2, the titan's curse, the titans curse, percy jackson disney plus, percy jackson review, percy jackson recap, walker scobell, leah sava jeffries, aryan simhadri, tamara smart, charlie bushnell, dafne keen, holt mccallany, david costabile, rick riordan, thalia grace, annabeth chase, tv series review, 2026 tv shows
 ```
-(Verified with Python len(): 454 characters, inside the 450 to 500 window.) Cast pairs are from fact-research's refresh (Wikipedia, Tatler Asia 2026-11-19, Rotten Tomatoes). Hermes, Poseidon, Hades, Zeus and Ares are not tagged to actors because they do not appear in Episodes 1 and 2. No "vs" tags. The author tag rests on the books being discussed, not on the hosts naming him.
 
 ## 4. Hashtags (exactly 5, same five in the description)
 
 #PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #TVReview
-
-None are channel-branded. Volume numbers were not retrieved, so "high volume" is judged from topic breadth. Swap options: #PercyJacksonAndTheOlympians, #FantasyTV.
-
-## 5. Thumbnail (Matt's, brief only)
-
-Face-off composition, a green gap between two faces and a question across the top. First choice `USE\percy-thalia-faceoff-camp.png` (viewed by graphic-design). Backups `thalia-aegis-shield-snow.png` (shield is the eye magnet, text left and right of it) and `percy-closeup-camp-tee.png` (single face, text at left). Text stack, no verdict, no score, no Next Up title: top big `WHO IS THE PROPHECY?`, second `PERCY OR THALIA?`, small corner tag `SEASON 3 EPS 1 AND 2`. Alternates `THE ORACLE PICKS FIVE` or `NOBODY DIED`. Do NOT use `poster.png` as the base: it has the Disney logo, the date November 20, the Disney+ and Hulu logos and a copyright line baked in. No Disney, Hulu or Disney+ mark on the thumbnail. Stills carry black side bars about 150 px wide, scale or crop to 1280x720 and check the edges. Full brief: Copy-Final section 6.
 
 ## 5. Thumbnail (Matt's, brief only)
 
@@ -131,30 +123,26 @@ Face-off between Percy and Thalia, a green gap between them, a question on top. 
 
 ## 6. Cards (exactly 3, all before 00:03:00)
 
-Sources: `WWD\data\video-inventory.md` (pulled 2026-11-02, stale, see Flag 7) and `REFERENCE\VIDEO-LIBRARY.md`. Times are v8 times.
-
-| Time | Destination | ID and views | Tie to what is said |
+| Time | Card | YouTube ID | What is being said |
 |---|---|---|---|
-| 00:00:20 | Card 3, FrostCast flagship: EP 122 (newest per `PROJECT-BOARD.md`, "The Doomsday hype is REAL / Hunger Games not starved at Box Office", recorded Wed 2026-11-25) | ID NOT KNOWN. Zac pastes the link or picks it in Studio. Fallback if EP 122 is not live: EP 121, then EP 120 (IDs also NOT KNOWN). Do not use EP 118 `kYsixGzX3PQ` as "newest". | Winter Wolf's "welcome back to the channel" at 00:14. Loose tie. |
-| 00:00:58 | Card 1, Percy Jackson Season 2 Finale Review | txYiPEe2Axc, 35 views | Winter Wolf: "we were already talking about that in the finale episode of season two" (about 00:58 to 01:14). Direct tie. |
-| 00:02:01 | Card 2, the "Percy Jackson and the Olympians" playlist (13 videos in the 2026-11-02 pull) | Playlist ID not captured, find it by title in Studio | Winter Wolf on Percy being the center of the story and the hosts not having read the books (about 00:02:01 to 00:02:28). Fits the series. |
+| 00:00:20 | Card 3, FrostCast EP 122 | Paste the link (not on file). If EP 122 is not live, use EP 121. | "Welcome back to the channel" |
+| 00:00:58 | Card 1, Percy Jackson Season 2 Finale Review | txYiPEe2Axc | "We were already talking about that in the finale episode of season two" |
+| 00:02:01 | Card 2, the "Percy Jackson and the Olympians" playlist | Find it by title in Studio | Percy at the center of the story |
 
 ## 7. End Screen
 
-End card: `P:\WWD Kit\Cards\End Card - Percy Jackson S3 (MP4).mp4` (12.0 s, built free by wwd-vfx, no Disney mark per the rights refresh, one frame viewed by wwd-rights and assistant-editor). In v8 it runs 00:31:10.5 to 00:31:22.5 (file 1870.467 to 1882.467 s). Put the YouTube end-screen elements on it. Tile 1: Vision Quest Review Eps 5 and 6 (`YWRdI5A_cdw`, in the library), the nearest recent series review on the channel. Tile 2: the "Series Reviews (One-offs)" playlist (40 videos, real, ID not captured, find by title). Plus the standard subscribe element. Swap options once Zac pastes links: the Vision Quest finale review or the A Knight's Tale review (IDs NOT KNOWN, so not used here).
+End card in the cut: `P:\WWD Kit\Cards\End Card - Percy Jackson S3 (MP4).mp4`, 00:31:10 to 00:31:22. Put the YouTube end-screen elements on it. Tile 1: Vision Quest Review Eps 5 and 6 (`YWRdI5A_cdw`). Tile 2: the "Series Reviews (One-offs)" playlist (find by title in Studio). Plus the subscribe element.
 
-**Next Up card:** the generic `P:\WWD Kit\Cards\Next Up - Next Review (MP4).mp4` (6.0 s, 1864.467 to 1870.467 s in v8) is in the cut. The existing `Next Up - Percy Jackson Season 3` card must NOT be used on this video (it points at this very review). The next review is NOT KNOWN from the board or calendar: nothing on the board names it. The likely next video is Percy Jackson Season 3 Episodes 3 and 4 (the two-a-week cadence, a `Season 3\EP 3 and 4` folder exists, Wikipedia and Rotten Tomatoes list Episode 3 "I Learn How to Grow Zombies" and Episode 4 "We Visit the Junkyard of the Gods" airing Friday 2026-11-27). That is a guess until Zac or Matt says so. Once confirmed, wwd-vfx builds a named card in minutes, no credits. Nothing from Episodes 3 and 4 goes into this video's copy (Wikipedia already carries a major death in Episode 4).
+Next Up card in the cut: the generic "Next Review" card at 00:31:04 (6 s). Do not swap in the "Next Up - Percy Jackson Season 3" card, it points at this very review. Tell me the next review title and I build a named card, no credits.
 
 ## 8. POST SEQUENCE (in the order you post)
 
-Release date is not set. I assumed the video goes live Sat 2026-11-28 10:00 AM ET (Episodes 3 and 4 dropped today, so sooner is better). Times are Eastern.
+I assumed the video goes live Sat 2026-11-28, 10:00 AM ET. Times are Eastern.
 
-**1. Full video publish (YouTube)**
-- Sat 11-28: best 10:00 AM ET, good 12:00 PM, late 5:00 PM. If Sun 11-29: best 10:00 AM, good 9:00 AM, late 6:00 PM. Why: Buffer names Sunday 10 AM its top long-form slot, Saturday morning is the next best on the channel table.
-- Before upload: clear Flags 1 to 4 (music source, AI box and plan, credit block, the C01 clip), tick the YouTube altered or synthetic content box, add the pinned correction after publish (file below).
+**1. Full video (YouTube).** Best Sat 10:00 AM, good 12:00 PM, late 5:00 PM. If Sunday: best 10:00 AM, good 9:00 AM, late 6:00 PM. Tick the YouTube altered or synthetic content box before publishing.
 
-**2. Facebook post (copy, Firefly prompt, hashtags)**
-- Sat 11-28: best 11:00 AM, good 2:00 PM, late 5:00 PM ET (Saturday is the quietest Facebook day per Buffer). Usual stagger is about 90 minutes after go-live, so 11:30 AM fits. Sun 11-29: 10:00 AM, 1:00 PM, 5:00 PM.
+**2. Facebook post.** Best Sat 11:00 AM (about 90 minutes after go-live), good 2:00 PM, late 5:00 PM. Sunday: 10:00 AM, 1:00 PM, 5:00 PM.
+
 ```
 Percy Jackson Season 3 Review: Percy or Thalia, which one is the Great Prophecy really pointing at? Winter Wolf and KingZ work through Episodes 1 and 2 of The Titan's Curse and argue it from the screen alone, since neither has read this book. Winter Wolf even floats a third answer, that it might be neither of them. The video warns you before the heavy spoilers start, about 8 minutes in. Who is your pick, Percy, Thalia or neither?
 
@@ -166,7 +154,7 @@ Firefly prompt (16:9, Firefly Image, content type Art, visual intensity mid, 4 v
 ```
 Four anonymous teenage silhouettes in hooded bronze cloaks stand on a snowy hilltop at dusk, backs to the viewer, facing a vast ancient Greek ruin of broken marble columns. A glowing green mist rolls between the columns. A huge bronze trident shape and a branching bolt of white lightning glow in the stormy sky above. Snowy pine forest on both sides. Bronze and sea-green color palette. Wide cinematic composition, figures in the lower left third, open glowing mist on the right. Painterly fantasy illustration, rich saturated color, crisp detail, dramatic rim light.
 ```
-Facebook V2 (3 to 5 days later, a weekday evening about 7 PM (judgment slot, not in post-times.md), new angle Annabeth's invitation):
+Facebook V2 (3 to 5 days later, a weekday evening about 7 PM, new angle Annabeth's invitation):
 ```
 Percy Jackson Season 3 Review: Annabeth gets an invitation that puts a clock on the whole friend group. In Episodes 1 and 2 of The Titan's Curse, an offer from Artemis' Hunters sits next to a rescue mission, the Oracle's quest and a new faction with orders of its own. Winter Wolf points to the ticking clocks the show starts in just two episodes. Spoiler note, the video gets into plot details from about 8 minutes in. If you were Annabeth, would you take the invitation?
 
@@ -179,8 +167,8 @@ Firefly prompt, V2 (different scene, same settings):
 A towering sea-green wave frozen mid-crash in the middle of a snowy pine forest, its three curling crests shaped like the prongs of a trident, glittering ice crystals in the spray. A single anonymous teen silhouette in a hooded cloak stands small in the lower right, holding a short bronze blade at rest, looking up at the wave. Pale gold lightning flickers far behind the trees. Soft falling snow, blue twilight, bronze highlights on the ice. Wide cinematic composition, wave filling the upper left two thirds. Painterly fantasy illustration, rich color, crisp detail.
 ```
 
-**3. Instagram post (copy, Firefly prompt, hashtags)**
-- Sat/Sun: best 10:00 AM, good 6:00 PM, late 2:00 PM ET (stagger would be 10:45 AM, inside the window). 68 followers, no reach data, so outside evidence only. Post the 16:9 thumbnail with the 16:9 Firefly picture.
+
+**3. Instagram post.** Best 10:00 AM, good 6:00 PM, late 2:00 PM (Sat or Sun). Use the 16:9 thumbnail with the 16:9 Firefly picture.
 ```
 Percy Jackson Season 3 Review: Winter Wolf expected a certain joke, then remembered this is Disney+.
 KingZ's pick is the Chapstick weapons check.
@@ -210,23 +198,20 @@ Firefly prompt, V2:
 ```
 The entire top third of the frame is a plain smooth dusky bronze to deep teal gradient sky, free of objects. Below it, a ruined ancient Greek temple of weathered marble columns on a snowy sea cliff, glowing green mist pouring through the columns, dark sea-green waves below. One anonymous teen silhouette in a hooded cloak stands on the steps in the lower right, back to the viewer. A thin bolt of gold lightning far out over the water. Cinematic photographic style, soft haze, shallow depth of field, rich sea-green and bronze color grade.
 ```
-Apply the platform AI-generated label to all four images. Credit cost NOT RETRIEVED, read it at the Generate button. Nothing generated. Nano Banana is a partner model, its commercial-safety status is NOT VERIFIED.
+Apply the platform AI-generated label to all four Firefly images. Credit cost: read it at the Generate button. Nothing generated yet.
 
-**4. Pinned correction on the YouTube video (after it is live)**
-**4. Pinned correction on the YouTube video (after it is live).** Draft: `D:\WKP\WWDeports\Percy-Jackson-S3-E1-2-Pinned-Correction-DRAFT.md`. You pin it. Confirm the Mythomagic and Bane of Olympus lines on a rewatch first.
-
-**5. Shorts and audio-only:** not built yet. Tell me the final cut and I build up to 5 Shorts with captions and the audio mp3.
+**4. Shorts and audio-only.** Not built yet. Tell me when the cut is final and I build up to 5 Shorts with captions, plus the audio mp3.
 
 ## 9. What only you can do
 
-1. Tell me where the Tide of Heroes music came from (blocks upload).
-2. Tick YouTube's altered or synthetic content box (the Firefly/Veo intro) and check your Adobe plan covers commercial use.
+1. Tell me where the "Tide of Heroes" music came from (this blocks upload).
+2. Tick YouTube's altered or synthetic content box (Firefly and Veo intro) and check your Adobe plan covers commercial use.
 3. Keep or drop the Subscribe button overlay (if kept, the credit paragraph stays in the description).
-4. Keep or drop clip C01 (a thin corner mark still shows; the spare still `annabeth-percy-winter-dance.png` replaces it).
-5. Pick the release date and confirm the Next Up title (likely Episodes 3 and 4, not confirmed; the generic card is in the cut).
-6. Paste the YouTube links for the cards and end tiles (EP 122, the Percy playlist, the Series Reviews playlist), then post and pin.
+4. Keep or drop clip C01 (a thin corner mark still shows; the still `annabeth-percy-winter-dance.png` replaces it).
+5. Pick the release date and tell me the Next Up title.
+6. Paste the YouTube links for card 3 and the playlists, then post.
 7. Tell me when the cut is final so I build the Shorts and audio.
 
 ## 10. Fair Use
 
-Pasted as the last block of the description in Section 2, unchanged. The film material line above it counts 2 short muted clips (15.0 s in total, 0.80 percent of the video), the stills, posters, book cover and one trailer frame, from wwd-rights' count of v7 (35 pictures, all different, none over 7 s; 19 Season 3 press stills, 9 Season 1 stand-ins, 2 Season 2 stills, 1 poster, 2 earlier film posters, 1 book cover, 1 trailer frame). If the final cut changes the clip or picture counts, change that line, never the disclaimer.
+The fair use disclaimer is the last block of the description in Section 2, unchanged. If the final cut changes the clip or picture counts, the film material line above it changes, never the disclaimer.

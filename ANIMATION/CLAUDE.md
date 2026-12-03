@@ -12,8 +12,11 @@ Created 2026-10-31, Zac's call. This is a **shared department**, not a venture. 
 | blender-builder-characters | Blender | Characters, creatures, armor fitting, rigs, poses. |
 | ue-scene-builder | Unreal | Projects, levels, lighting, materials, cameras, Sequencer, final renders. |
 | ue-asset-integrator | Unreal | Blender to Unreal import: scale, collision, LODs, materials, validation. |
+| ai-filmmaker | AI video (added 2026-11-29, Zac) | Director of all AI video and AI video prompts (Firefly Kling, Veo, Runway, Luma, Seedance, Flux; Higgsfield, ElevenLabs video). Answers to animation-director, open to every director. Shot plan, keyframe order, prompt between each pair of pictures, continuity, credit-saving plan. Never spends credits or posts. Locked sheet format: style line, then PICTURE, PROMPT, ..., ending prompt. |
+| ai-video-prompt-researcher | AI video | Researches current proper prompting per video model, sourced and tagged, into `data\firefly-prompt-guide\`. Called only through ai-filmmaker. |
+| ai-video-prompt-checker | AI video | Checks every prompt set against our learned rules before it goes to Zac: PASS or fix list. Called only through ai-filmmaker. |
 
-Benches are called only through animation-director. Specs in `.claude\agents\`.
+Benches are called only through animation-director. Exception: ai-filmmaker is open to every director directly, and its two benches are called only through ai-filmmaker. graphic-design keeps still-image prompts and writes the stills ai-filmmaker asks for. Specs in `.claude\agents\`.
 
 ## Training skills (`.claude\skills\`)
 
@@ -51,6 +54,8 @@ Skills still to write (training gap found 2026-11-01): `blender-sculpting-and-re
 - Scripts: `D:\WKP\ANIMATION\scripts\`. Logs: `D:\WKP\logs\animation-director.md`.
 
 ## Current state (update after each job)
+
+- **2026-11-29:** Training round run: 12 graded drills, `ANIMATION\training\round-2026-11-29\` (drills, artifacts, grades). 11 PASS, 1 FAIL (B-5 planar head). Blender MCP was down (addon outdated, protocol 16, run `uvx mcp-for-blender install-addon`), all Blender work headless. Unreal never run. Skill fixes found, not yet applied: ue-scene-lighting-render (EV100, cvar names), ue-mcp-and-automation (bind default 127.0.0.1), ue-import-pipeline (glTF export_apply).
 
 - **2026-11-24:** Previs method built (Zac's go). Folder `ANIMATION\previs\` (HOWTO.md, CHECKLIST.md, lens_cheatsheet.md, cards, renders), template `D:\Blender Projects\Previs Template v1.blend`, deliverable `D:\WKP Reports\Previs Method\2026-11-24 - Previs Method.docx`, pointers in the prompting playbook D2 and G. Run: `python ANIMATION\previs\previs.py <card.json> --plan --sheet` (headless Blender, no credits). Layout only, not look. Proven on the Ian garage hand-off and WWD cold open shot 1. UNTESTED: whether any engine holds a previs as a structure reference. Blender MCP was down, so `look` was not used.
 

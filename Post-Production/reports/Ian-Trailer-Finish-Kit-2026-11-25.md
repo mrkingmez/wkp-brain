@@ -231,7 +231,7 @@ All picture goes on V1 unless it says otherwise. Place each clip on V1 right aft
 
 Total: **45:00 exactly** (1080 frames). Check the last frame of the end block sits at 44:23.
 
-**What changed from the PC target cut:** the 15 second end block now owns 30:00 to 45:00, so the car beats (R1 and the V1 return) and the line "The car was the easy part." do not fit. See the add-on at the end of this part.
+The 15 second end block now owns 30:00 to 45:00, so the car beats (R1 and the V1 return) and the line "The car was the easy part." do not fit. See the add-on at the end of this part.
 
 ### How to do the pieces
 **Set a still's length.** Drag the still to the timeline. Right-click it, Speed/Duration, type the length as timecode (for 3 seconds 12 frames type 3:12). Or drag the right edge. NOT VERIFIED wording.

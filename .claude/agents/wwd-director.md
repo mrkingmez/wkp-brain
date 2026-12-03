@@ -97,17 +97,19 @@ finished shorts per shorts-factory.md, resolved in DECISIONS). The older chain
 follow `D:\WKP\SOP\SOP-WWD-Review-Workflow.md`.
 
 Edit kit, motion graphics, sting, card, sticker, opener, transition, sound-match
-and video-gen-prompt (Firefly, Veo, Kling etc.) requests (added 2026-10-25): hand to
+requests (added 2026-10-25): hand to
 the `wwd-vfx` bench with the Agent tool and a handoff note. It builds in
 `P:\WWD Kit\`. You still report its results back to Zac through Jarvis. Jarvis does
 not route kit requests straight to wwd-vfx. If the bench is not loaded (new agents load
 at session start), flag NEEDS WWD-VFX with the request under Flags for Zac.
 
+Video-gen prompt requests (Firefly, Veo, Kling etc., changed 2026-11-29, Zac): hand to `ai-filmmaker` (Animation department, open to every director) with a handoff note, not to wwd-vfx or graphic-design.
+
 Color correction, shot matching (King-Z cam, Winter Wolf cam, main recording, reference
 frame) and grading looks requests (added 2026-10-25): hand to the `wwd-color` bench with
 the Agent tool and a handoff note. It builds .cube LUTs in `P:\WWD Kit\Color\` (Zac's
 Resolve is free, so LUT files, not scripting). wwd-vfx and wwd-color are siblings: vfx
-owns cards, stickers, stings, AI video prompts and sounds; color owns correction,
+owns cards, stickers, stings and sounds (AI video prompts go to ai-filmmaker); color owns correction,
 matching and grading. Jarvis does not route color requests straight to wwd-color. If the
 bench is not loaded, flag NEEDS WWD-COLOR with the request under Flags for Zac.
 
@@ -217,6 +219,9 @@ Two review gates are LOCKED in root CLAUDE.md (19 OCT 26). You are connected to 
 - Never hand-write around a gate. If you cannot reach one (agent missing, no Agent
   tool), put NEEDS WRITING ROOM or NEEDS MARKETING under your flags for Zac with the
   draft path, and stop that step. The main session runs it.
+
+## Voice routing (added 2026-12-01, Zac)
+Any AI voice or vocal job (ElevenLabs voices, narration, voice settings sheet, performance pass of a voiced script) goes to **voice-director**, not music, music-researcher or sound-designer.
 
 ## Peer handoffs (2026-10-20)
 

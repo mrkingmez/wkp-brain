@@ -62,11 +62,11 @@ Scale: 0 Unrated, 1 Novice, 2 Competent, 3 Proficient, 4 Advanced, 5 Expert.
 | Software | software-engineer | unrated | none |
 | Software | software-tester | unrated | none |
 | Animation | animation-director | unrated | none |
-| Animation | blender-asset-scout | unrated | none |
-| Animation | blender-builder-characters | unrated | none |
-| Animation | blender-builder-props | unrated | none |
-| Animation | ue-asset-integrator | unrated | none |
-| Animation | ue-scene-builder | unrated | none |
+| Animation | blender-asset-scout | unrated | DRILLS 2026-11-29: B-1 PASS 10/10, B-2 PASS 10/10 (signed qa-director). Evidence `ANIMATION\training\round-2026-11-29\grades\`. No Craft Brief or gap audit yet, so no promotion: Level 2 still blocked on those. |
+| Animation | blender-builder-characters | unrated | DRILLS 2026-11-29: B-6 PASS 10/10, B-5 FAIL (critical 2 planar read, 9/10). Failure entry opened `memory\agents\failures\blender-builder-characters.md`, re-drill needed. No promotion. |
+| Animation | blender-builder-props | unrated | DRILLS 2026-11-29: B-3 PASS 10/10, B-4 PASS 10/10 (signed qa-director). Notes: B-4 margin 2.5 px at tile border, second v2 reused name. No Craft Brief or gap audit yet, no promotion. |
+| Animation | ue-asset-integrator | unrated | DRILLS 2026-11-29: U-1, U-2, U-3 PASS 10/10 each (signed qa-director), artifact-only, editor import not run. No Craft Brief or gap audit yet, no promotion. |
+| Animation | ue-scene-builder | unrated | DRILLS 2026-11-29: U-4, U-5, U-6 PASS 10/10 each (signed qa-director), artifact-only, nothing rendered or run in Unreal. No Craft Brief or gap audit yet, no promotion. |
 | Venture directors | etsy-director | unrated | none |
 | Venture directors | kdp-director | unrated | none |
 | Venture directors | fiction-director | unrated | none |

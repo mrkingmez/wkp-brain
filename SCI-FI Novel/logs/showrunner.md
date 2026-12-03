@@ -1,0 +1,1 @@
+- 2026-12-01 | stellar-showrunner | faceless Shorts channel research via market-research (yt-dlp pulls, YouTube policy pages); report SCI-FI Novel/reports/Faceless-Shorts-Channel-Research-2026-12-01.md + docx; no Shorts-only AI serial channel found; TikTok/Reels, thresholds NOT RETRIEVED; no post, no spend

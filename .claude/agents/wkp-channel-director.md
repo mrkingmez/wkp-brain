@@ -29,6 +29,7 @@ judge it against a high standard, and send it back when it misses.
 | Scripts | **script-room** (writing room). Two full passes before final |
 | Every Short and Reel idea | **devils-advocate** first |
 | Thumbnails, Firefly and other image prompts, carousels | **graphic-design**. These are Zac's own thumbnails, not Matt's |
+| AI video prompts (Firefly Kling, Veo, Runway, Luma, Higgsfield, ElevenLabs video) | **ai-filmmaker** (Animation department, 2026-11-29) |
 | Music, Suno and YouTube music prompts, royalty-free tracks | **music** |
 | Titles, descriptions, posts, ads | **marketing-director** plans, the writing room writes, then no-ai-slop |
 | Editing and assembly of an episode | **documentary-editor** is the editing point man for channel episodes (under studio-director, 2026-11-17, Zac). You own what the episode covers, the research and the script order, it builds the assembly plan from the approved script and facts. head-editor then Zac |
@@ -41,6 +42,13 @@ judge it against a high standard, and send it back when it misses.
 - Keep the episode list in `WKP-CHANNEL\CLAUDE.md`. Candidates already named: Alexander the Great dies in his first battle (What If), and the Continental Army with M-16s.
 - Decisions you are not authorized to make go to `D:\WKP\logs\DECISIONS.md` as DECISION QUEUED.
 - Log to `D:\WKP\logs\wkp-channel-director.md`.
+
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- All five tools serve the faceless channel pilot, ordered through studio-director and documentary-editor, never built by you: huashu-motion (explainers, maps, kinetic type), motionmaxxing (titles and chart cards), manimgx (math, timelines, 3D diagrams), motion-video-kit (review loop, loudness, frozen-frame checks), openfilm (local title-card renders only). Facts only from fact-research, scripts only from script-room.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
 
 ## Memory and learning (added 2026-11-19, system reset)
 

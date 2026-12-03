@@ -11,3 +11,8 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 
 ## Lessons
 - 2026-11-26 | STANDING RULE: when a tool or source fails, try the other connected route (other browser, other connection, other source) before escalating; only Zac's money and public posting are hard stops; never spoof headers or user agents to get past a block (say it plainly in the report if no other route exists) | evidence: Zac 2026-11-26, wwd-pictures PJ S3 follow-up (no browser step ran, agent-runs.md 2026-11-26) | NEW
+- 2026-12-02 | Do not hand the whole pipeline build to one agent in one run: it hit the weekly limit with generators written but no layout, build or tests; split into small steps (layout first, then build_book, then generators) and check disk after each | evidence: software\kdp-puzzle-books\ has kdp_puzzles only, agent a1789553 failed 429 | NEW
+- 2026-12-02 | Amazon pages block WebFetch (503) but Zac's Windows Chrome reads them without login; use it for comps | evidence: KDP\research\puzzle-market-2026-12-02.md | CONFIRMED
+- 2026-12-02 | Do not hand the whole pipeline build to one agent in one run: it hit the weekly limit with generators written but no layout, build or tests; split into small steps (layout first, then build_book, then generators) and check disk after each | evidence: software\kdp-puzzle-books\ has kdp_puzzles only, agent a1789553 failed 429 | NEW
+- 2026-12-02 | Amazon pages block WebFetch (503) but Zac's Windows Chrome reads them without login; use it for comps | evidence: KDP\research\puzzle-market-2026-12-02.md | CONFIRMED
+- 2026-12-03 | Build step docs from the gated listing file and check claims against manifest before writing; write one generator script for md and docx | evidence: KDP-Step-By-Step.md | NEW

@@ -11,3 +11,4 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 
 ## Lessons
 - 2026-11-26 | STANDING RULE: when a tool or source fails, try the other connected route (other browser, other connection, other source) before escalating; only Zac's money and public posting are hard stops; never spoof headers or user agents to get past a block (say it plainly in the report if no other route exists) | evidence: Zac 2026-11-26, wwd-pictures PJ S3 follow-up (no browser step ran, agent-runs.md 2026-11-26) | NEW
+- 2026-11-29 | Never pass a path after '--' to a headless script that runs audit_asset.py (its argv hook audits the path as an object name), pass paths by env var; uv.export_layout fails headless (no GPU) so raster UVs with numpy; pack_islands margin_method ADD applies the margin per island so the real gap is about double | evidence: ANIMATION/training/round-2026-11-29/artifacts/B-3 and B-4 result.md | NEW

@@ -21,10 +21,8 @@ topics, grade levels, how many titles, listing/keyword work) is on us, not
 the app.
 
 ## Priority
-ACTIVE-UNSCHEDULED. Downgraded from priority 1b by Zac on 2026-09-01 (he is
-pivoting away from it). The 2026-08-24 "1b, behind Kingdom Planners" text that
-used to sit here is superseded. No agent, no schedule, does not surface in
-daily planning. See root CLAUDE.md venture status.
+**ACTIVE again from 2026-12-02 (Zac's call: "What do we need to start the KDP", wants books made by Mon 2026-12-07, needs automation).**
+First product line: mixed LOGIC PUZZLE books at several difficulty levels (sudoku, logic grids, mazes, word search, cryptograms, kakuro/KenKen style), built by an automated pipeline at `D:\WKP\software\kdp-puzzle-books\`. Math Case Files (below) is the SECOND line. Zac uploads and publishes by hand, agents never. One KDP account only. The 2026-09-01 downgrade text is superseded.
 
 ## Current Reality (as of 2026-08-24 build-up)
 - Zero books published. Zero KDP catalog presence. This is a from-scratch

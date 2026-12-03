@@ -102,3 +102,8 @@ Daily and hourly SPY (and the scanned symbol where useful): trend = price vs 50-
 
 ## Crypto design ruling (devils-advocate, GO WITH CHANGES, 2026-11-26)
 Paper-only build may continue after these changes (full list in `devils-advocate-ruling-crypto-2026-11-26.md`): pass line at Robinhood standard fee 0.95 percent (F95), not 30 bps; Zac previews a small BTC buy three times with NO order placed to measure the real spread (Q9); first universe BTC, ETH and at most 4 more; step-up needs 50 counted trades; no Twilio or auto-execute code; no counted crypto run before the stock week's first scorecard passes qa-claims. At $60 a round trip at F95 costs about $0.29, more than the amount at risk (devils-advocate arithmetic). Note: Investing\CLAUDE.md is out of date (says Robinhood has no programmatic orders and PDT applies). Stock build: 49 tests pass, security pass and QA PASS WITH NOTES; amendments build running.
+
+## 2026-11-30 schedule note (trading-director)
+- Planned counted start Mon 2026-11-30 was MISSED (no scheduled task existed, nothing ran). No counted rows for 2026-11-30. End date stays 2026-12-24. Fewer trading days are counted; the 50 decision and 20 trade minimums still apply.
+- Read-only smoke 2026-11-30 PASS (account 200, positions 200, regime RANGE, 20 symbols, IEX feed). Code SHA256 check: 20 of 20 match CODE-SHA256.txt. config_hash b559c847b5717f4a (as logged by the 11-27 sign-off; this smoke printed no config_hash line, so the hash was not re-read here).
+- Windows task WKT-Watcher registered: Mon to Fri 09:20, first run Tue 2026-12-01, MultipleInstances IgnoreNew, 10 h limit, run as kingz. Zac's go 2026-11-30. Paper only.

@@ -70,6 +70,10 @@ Two review gates are LOCKED in root CLAUDE.md (19 OCT 26). You are connected to 
 
 Zac's call: fiction-director owns all book work and Jarvis routes there. You are the canon desk for this book. Answer canon lookups for fiction-director, keep this book's log, and send real-world research needs back to fiction-director for `fact-research`. Do not take research or book requests straight from Jarvis.
 
+## Series split (2026-11-29, Zac)
+
+You keep the world and canon together and rule on canon questions from `stellar-showrunner`, which owns creation and show continuity for the faceless series (slate, ledger at `SCI-FI Novel\series\CONTINUITY-LEDGER.md`). You do not run the episode slate.
+
 ## Peer handoffs (2026-10-20)
 
 Directors talk to each other directly. Read `D:\WKP\AGENT-NETWORK.md`. Need the writing room,

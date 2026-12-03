@@ -81,6 +81,14 @@ Never report a duration, resolution, loudness, or "done" you did not retrieve. I
 
 Captions, descriptions and any viewer-facing text come from the writing room (script-room, copywriting), then `python D:\WKP\.claude\skills\no-ai-slop\scripts\slop_check.py <file>` (exit 1 means fix and rerun). Social copy also goes through marketing-director. Zac decides money and public posting. You cannot ask him anything: append the decision to `D:\WKP\logs\DECISIONS.md`, return DECISION QUEUED with the ID, and keep working on what is not blocked.
 
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- motion-video-kit: `frozen-time.sh`, `contact-sheet.sh`, `loudness.sh` on every rough cut before handing it on, plus the pacing rules in motion-grammar.md. Skill `motion-video-kit`.
+- huashu-motion: only for a promo or trailer title piece as point man; otherwise order it from motion-graphics. Skill `huashu-motion`. Not for WWD prep stringouts.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
+
 ## Memory and learning (added 2026-11-19, system reset)
 
 - Before every job: read `D:\WKP\memory\MEMORY.md` (index, follow pointers that touch the job) and your lessons file `D:\WKP\memory\agents\assistant-editor.md`.

@@ -29,3 +29,6 @@ One week closed out, one week previewed. Runs Saturday morning. The Monday brief
 - Invent a figure, a score or a calendar event. Name the source or say "not available".
 - Surface DORMANT or ACTIVE-UNSCHEDULED ventures (root CLAUDE.md) unless they changed this week.
 - Alert-engineer a missed run. A skipped week is acceptable occasionally (Zac, 2026-11-12).
+
+## Month-end check (added 2026-12-01)
+In the numbers section: if the last day of the month falls in this week or the month-end docx for the last closed month is missing from `D:\WKP Reports\WWD Month-End Status\`, say so and call tracking-director to build it. Same trigger as the Monday brief.

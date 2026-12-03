@@ -25,7 +25,7 @@ Not a quality problem — POD quality is table stakes, everyone's baseline is si
 ## Active Plan (locked in 7/24)
 1. **Reviews**: include a polite ask-for-review note in every shipped order going forward (not incentivized — Etsy prohibits that). Goal: bury the 1-star under volume of good reviews.
 2. **Focus**: prioritize new military puzzle designs and landscape wall art/canvas designs over other themes. Don't abandon the full range, but stop spreading effort evenly.
-3. **Cadence**: digital-only going forward (locked 8/31) — no new physical (puzzle/canvas) listings. New listings are digital printables, posted within the existing 3/day, 8/week combined-shop cap. ~60 finished designs on hand include physical-format ones; those are on hold pending a physical-line decision, not being posted.
+3. **Cadence (REVERSED 2026-12-02, Zac: "puzzles are back on the menu")**: the 8/31 digital-only lock is OVER. Physical Printify puzzles are back, alongside digital printables. Zac's push order: more Christmas, Christian and Veteran designs, Christmas first because the season closes. Everything stays inside the 3/day, 8/week combined-shop cap (re-set 2026-11-27, Zac). Decision ETSY-2026-11-27-01 is CLOSED. Still needs Zac before it happens: canvas/wall-art physical line and any price change (not covered by this reversal). Nothing is listed by agents, Zac uploads. (Old text for the record: "digital-only going forward (locked 8/31), no new physical listings".)
 4. **Pricing**: hold at current levels. Margin is already thin because Zac's COGS are higher than dropship-only competitors; cutting price further would go negative.
 
 ## Related Skills

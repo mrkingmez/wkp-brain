@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "games": {
-    "401873083": {
-      "id": "401873083",
-      "kickoff": "2026-11-27T20:00Z",
-      "date": "2026-11-27",
-      "away_team": "DEN",
-      "away_score": "5",
-      "home_team": "PIT",
-      "home_score": "27",
+    "401873094": {
+      "id": "401873094",
+      "kickoff": "2026-12-01T01:15Z",
+      "date": "2026-11-30",
+      "away_team": "CAR",
+      "away_score": "38",
+      "home_team": "TB",
+      "home_score": "20",
       "state": "post",
       "status": "Final",
       "detail": "Final",
       "on_card": true,
-      "updated": "2026-11-28T01:35:33.300033+00:00"
+      "updated": "2026-12-02T05:14:50.316520+00:00"
     }
   },
   "dfs": {
     "week": 11,
     "entries": {
-      "5344796338": {
-        "entry_id": "5344796338",
+      "5344796345": {
+        "entry_id": "5344796345",
         "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
         "entry_fee": "$1",
-        "total": 96.42,
-        "all_final": false,
+        "total": 126.34,
+        "all_final": true,
         "dk_points": null,
         "dk_rank": null,
         "dk_total": null
@@ -33,18 +33,8 @@
         "entry_id": "5344796823",
         "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
         "entry_fee": "$1",
-        "total": 73.26,
-        "all_final": false,
-        "dk_points": null,
-        "dk_rank": null,
-        "dk_total": null
-      },
-      "5344796345": {
-        "entry_id": "5344796345",
-        "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-        "entry_fee": "$1",
-        "total": 70.64,
-        "all_final": false,
+        "total": 114.96,
+        "all_final": true,
         "dk_points": null,
         "dk_rank": null,
         "dk_total": null
@@ -53,8 +43,8 @@
         "entry_id": "5344796776",
         "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
         "entry_fee": "$1",
-        "total": 70.4,
-        "all_final": false,
+        "total": 170.48,
+        "all_final": true,
         "dk_points": null,
         "dk_rank": null,
         "dk_total": null
@@ -63,8 +53,8 @@
         "entry_id": "5344796795",
         "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
         "entry_fee": "$1",
-        "total": 64.14,
-        "all_final": false,
+        "total": 103.24,
+        "all_final": true,
         "dk_points": null,
         "dk_rank": null,
         "dk_total": null
@@ -73,8 +63,18 @@
         "entry_id": "5344786514",
         "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
         "entry_fee": "$1",
-        "total": 58.2,
-        "all_final": false,
+        "total": 101.52,
+        "all_final": true,
+        "dk_points": null,
+        "dk_rank": null,
+        "dk_total": null
+      },
+      "5344796338": {
+        "entry_id": "5344796338",
+        "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
+        "entry_fee": "$1",
+        "total": 135.02,
+        "all_final": true,
         "dk_points": null,
         "dk_rank": null,
         "dk_total": null
@@ -83,15 +83,15 @@
         "entry_id": "5344796753",
         "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
         "entry_fee": "$1",
-        "total": 53.86,
-        "all_final": false,
+        "total": 79.06,
+        "all_final": true,
         "dk_points": null,
         "dk_rank": null,
         "dk_total": null
       }
     },
-    "best_entry": "5344796338",
-    "best_total": 96.42,
-    "updated": "2026-11-27T22:54:15.531493+00:00"
+    "best_entry": "5344796776",
+    "best_total": 170.48,
+    "updated": "2026-12-02T05:14:19.360549+00:00"
   }
 }

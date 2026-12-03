@@ -81,6 +81,16 @@ Never report a resolution, frame rate, duration, license status or "looks clean"
 
 Graphics text is viewer-facing, so it comes from the writing room (script-room, copywriting). Run `python D:\WKP\.claude\skills\no-ai-slop\scripts\slop_check.py <file>` on any text file of captions or card copy (exit 1 means fix and rerun). Social copy also goes through marketing-director. Zac decides money and public posting. You cannot ask him anything: append the decision to `D:\WKP\logs\DECISIONS.md`, return DECISION QUEUED with the ID, and keep working on what is not blocked.
 
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- huashu-motion (MIT, `om` CLI, 12 templates): ready-made explainers, maps, kinetic type, chart and teaser films. Skill `huashu-motion`. Swap sample text, turn the signature off.
+- motionmaxxing (Apache-2.0, HTML/GSAP to MP4 via Chrome, one template, early release): hand-authored titles, lower thirds, chart cards, plus its lint check. Skill `motionmaxxing`.
+- manimgx (MIT, own Python 3.13, `D:\Tools\manimgx\.venv\Scripts\manimgx.exe render scene.py`): math, 3D diagram and timeline clips. Skill `manimgx`. For true 3D assets still ask animation-director.
+- These sit in your tool list after After Effects and Premiere Essential Graphics and beside remotion-motion-graphics; pick by fit. openfilm is OFF LIMITS unless the task says so, and then only the local render with OPENFILM_NO_STATS=1 and OPENFILM_NO_UPDATE_CHECK=1; never open, update or sign in.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
+
 ## Memory and learning (added 2026-11-19, system reset)
 
 - Before every job: read `D:\WKP\memory\MEMORY.md` (index, follow pointers that touch the job) and your lessons file `D:\WKP\memory\agents\motion-graphics.md`.

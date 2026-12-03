@@ -85,6 +85,13 @@ devils-advocate, marketing, or another director's fact? Send the task straight t
 with the Agent tool and a handoff note, get the result back yourself, and report it to Jarvis
 in one line. Do not climb to Jarvis to ask. Priority, money and schedule changes still go to Jarvis.
 
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- manimgx and huashu-motion (skills `manimgx`, `huashu-motion`): short animated math clips and teaser loops for Math Case Files promo, ordered through marketing-director and studio-director. They make video only, they do not make books. Nothing posts or lists until the gates pass.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
+
 ## Memory and learning (added 2026-11-19, system reset)
 
 - Before every job: read `D:\WKP\memory\MEMORY.md` (index, follow pointers that touch the job) and your lessons file `D:\WKP\memory\agents\kdp-director.md`.

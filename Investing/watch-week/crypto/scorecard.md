@@ -1,0 +1,68 @@
+# Crypto paper watcher scorecard
+
+Paper only. Simulated ledger on live public quotes. Not financial advice. No promise of returns.
+No edge after costs is an acceptable result. A paper pass does not mean a real pass.
+Robinhood items verified: 0 of 13 (stop support, resting limit, fee route, minimum size, pair list and the rest are NOT VERIFIED). This is a proxy result, not a Robinhood result.
+
+## Coverage
+
+Scans 46 from 2026-12-01T14:30:01Z to 2026-12-03T23:01:41Z. Watched about 20 percent of the period. OFFLINE gaps: 1. PARTIAL: under the coverage floor of 80 percent.
+
+## Ledger zac_60  (Zac can act, starting equity 60)
+
+Entries 2, closed 2, average R -5.06, trades over 1.5R lost: 2.
+
+| Cost level (bps each side) | Closed | Net USD | Wins | Survives | Label |
+|---|---|---|---|---|---|
+| F95 | 2 | -2.67 | 0 | no | STRESS: 95 bps fee plus 5 bps haircut each side. Documented exchange-routed tier, not the pass line |
+| 5 | 2 | -2.24 | 0 | no |  |
+| 10 | 2 | -2.26 | 0 | no |  |
+| 15 | 2 | -2.28 | 0 | no |  |
+| 30 | 2 | -2.35 | 0 | no | PASS LINE: the Zac-can-act ledger must be positive here (DESIGN.md section 1 item 4) |
+| 50 | 2 | -2.44 | 0 | no | STRESS, not measured |
+| 100 | 2 | -2.67 | 0 | no | STRESS, not measured |
+
+## Ledger zac  (Zac can act, starting equity 100000)
+
+Entries 2, closed 2, average R -5.06, trades over 1.5R lost: 2.
+
+| Cost level (bps each side) | Closed | Net USD | Wins | Survives | Label |
+|---|---|---|---|---|---|
+| F95 | 2 | -4452.06 | 0 | no | STRESS: 95 bps fee plus 5 bps haircut each side. Documented exchange-routed tier, not the pass line |
+| 5 | 2 | -3729.60 | 0 | no |  |
+| 10 | 2 | -3767.63 | 0 | no |  |
+| 15 | 2 | -3805.65 | 0 | no |  |
+| 30 | 2 | -3919.72 | 0 | no | PASS LINE: the Zac-can-act ledger must be positive here (DESIGN.md section 1 item 4) |
+| 50 | 2 | -4071.81 | 0 | no | STRESS, not measured |
+| 100 | 2 | -4452.05 | 0 | no | STRESS, not measured |
+
+## Ledger main  (NOT TRADEABLE BY ZAC: plumbing check, never shown above the Zac rows)
+
+Entries 3, closed 3, average R -1.08, trades over 1.5R lost: 0.
+
+| Cost level (bps each side) | Closed | Net USD | Wins | Survives | Label |
+|---|---|---|---|---|---|
+| F95 | 3 | -2394.04 | 0 | no | STRESS: 95 bps fee plus 5 bps haircut each side. Documented exchange-routed tier, not the pass line |
+| 5 | 3 | -1196.93 | 0 | no |  |
+| 10 | 3 | -1259.94 | 0 | no |  |
+| 15 | 3 | -1322.94 | 0 | no |  |
+| 30 | 3 | -1511.96 | 0 | no | PASS LINE: the Zac-can-act ledger must be positive here (DESIGN.md section 1 item 4) |
+| 50 | 3 | -1763.98 | 0 | no | STRESS, not measured |
+| 100 | 3 | -2394.03 | 0 | no | STRESS, not measured |
+
+## Buy and hold BTC over the same days (the first comparison)
+
+Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -11.85 percent (2026-12-01T14:30:01Z to 2026-12-03T23:01:41Z).
+
+## Counting
+
+Counted decisions (score 70 or higher, once per setup run): 3. Plumbing check needs 20, an edge claim needs 50 counted trades.
+Decision lines by action: DROPPED 2, EXIT 7, FILL 7, NO_SETUP 38, OFFLINE 1, REVISION 331, SCAN 46, SIGNAL 3, SIGNAL_QUEUED 9, SKIP 1
+Top skip and unknown reasons: GAP (2); score 38.0 under 70, no trade (1)
+Cost to risk at F95 on evaluated setups: median 1.04 R (a value over 1 R means the documented fee alone exceeds the planned risk).
+
+## Open now
+
+zac_60: 0 open, 0 waiting, cash 57.65
+zac: 0 open, 0 waiting, cash 96080.28
+main: 0 open, 0 waiting, cash 98677.06

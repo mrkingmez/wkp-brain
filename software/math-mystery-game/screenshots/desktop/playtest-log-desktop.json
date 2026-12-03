@@ -1,0 +1,40 @@
+{
+  "errors": [],
+  "requests": [
+    "file:///D:/WKP/software/math-mystery-game/dist/math-mystery-full.html",
+    "file:///D:/WKP/software/math-mystery-game/dist/math-mystery-full.html"
+  ],
+  "steps": [
+    "ok: home screen shows the title",
+    "ok: home screen lists case folders",
+    "screenshot 01-home",
+    "ok: case intro opens",
+    "screenshot 02-intro",
+    "ok: board shows 6 suspects",
+    "screenshot 03-board-start",
+    "ok: clue sheet opens",
+    "ok: empty answer gets a gentle message",
+    "screenshot 04-clue-sheet-typed",
+    "ok: wrong answer is refused",
+    "screenshot 05-clue-wrong",
+    "ok: hint 1 shows",
+    "screenshot 06-clue-hint",
+    "ok: right answer reveals the evidence",
+    "screenshot 07-clue-solved",
+    "ok: one suspect cleared after clue 1",
+    "screenshot 08-board-after-clue-1",
+    "ok: five suspects cleared after five clues (got 5)",
+    "screenshot 09-board-all-clues (full page)",
+    "ok: accuse asks to confirm",
+    "screenshot 10-accuse-confirm",
+    "ok: win screen names Walt Brandt",
+    "screenshot 11-win (full page)",
+    "ok: game saved as finished",
+    "ok: best score saved: 530",
+    "ok: score on screen matches the engine: 530",
+    "ok: best score survives a reload",
+    "screenshot 12-reopen-after-win",
+    "ok: no network requests at all (0)",
+    "ok: no console errors or exceptions"
+  ]
+}

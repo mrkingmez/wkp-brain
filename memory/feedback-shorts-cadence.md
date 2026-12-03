@@ -12,3 +12,9 @@ Zac, 2026-11-11, furious, said "for the final time": for FrostCast video shorts,
 **Why:** The scheduler script (schedule_week.py) still ran the old 31-slot heatmap and "IG +45, FB +90 after YouTube" stagger, and CLAUDE.md still said "31-slot volume locked", so the agents kept proposing the wrong plan. He had told us before and it did not stick.
 
 **How to apply:** Before any shorts plan, read the cadence in root CLAUDE.md step 7. A week needs about 23 to 28 clips cleared for FB and IG (7 of them also go to YouTube). If fewer clear, say so and fix the pool, do not shrink the cadence. Never use the 31-slot SLOTS table. Links: [[feedback-own-the-operation]].
+
+
+**Thursday always one (Zac 2026-12-03):** Thursday is ONE clip in the evening (about 6 PM, FB, IG, YT of the same clip), never two, even under the 2-a-day FB/IG cadence that runs Friday to Wednesday. **Why:** the EP 123 plan put two clips on Thursday and he said "Thursday is always one in the evening." **How to apply:** build_plan_csv.py and any plan CSV must show one Thursday clip.
+
+## LOCKED 2026-12-03 (Zac, final, supersedes everything above)
+YouTube ONE a day Thursday to Wednesday. FB and IG: Thursday ONE evening clip (~6 PM), Friday to Tuesday FOUR a day each, Wednesday TWO. 23 per platform a week, so a week needs 23 clips with approved copy. **Why:** I changed the schedule without being told and he said "stop changing shit. When I say I like something that is how I want it until I tell you different." **How to apply:** never cancel or move posts he did not name; add only. Build the plan to this exact cadence.

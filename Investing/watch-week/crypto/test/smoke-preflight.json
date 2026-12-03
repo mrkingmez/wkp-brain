@@ -1,0 +1,55 @@
+{
+ "ts_utc": "2026-12-01T02:17:32Z",
+ "config_hash": "c79888402483654f",
+ "pairs": {
+  "BTC-USD": {
+   "bid": 59881.8,
+   "ask": 59881.81,
+   "quote_time": "2026-12-01T02:17:30Z",
+   "quote_age_s": 0.56,
+   "spread_bps": 0.002,
+   "kraken_mid": 59846.7,
+   "quote_healthy": true,
+   "quote_reason": null,
+   "candles_returned": 131,
+   "first_bar": "2026-11-25T16:00:00Z",
+   "last_bar_returned": "2026-12-01T02:00:00Z",
+   "settled_window_ok": true,
+   "settled_window_reason": null,
+   "includes_unfinished_bar": true
+  },
+  "ETH-USD": {
+   "bid": 1676.52,
+   "ask": 1676.75,
+   "quote_time": "2026-12-01T02:17:30Z",
+   "quote_age_s": 0.53,
+   "spread_bps": 1.372,
+   "kraken_mid": 1675.77,
+   "quote_healthy": true,
+   "quote_reason": null,
+   "candles_returned": 131,
+   "first_bar": "2026-11-25T16:00:00Z",
+   "last_bar_returned": "2026-12-01T02:00:00Z",
+   "settled_window_ok": true,
+   "settled_window_reason": null,
+   "includes_unfinished_bar": true
+  },
+  "SOL-USD": {
+   "bid": 72.94,
+   "ask": 72.96,
+   "quote_time": "2026-12-01T02:17:31Z",
+   "quote_age_s": 1.08,
+   "spread_bps": 2.742,
+   "kraken_mid": 72.96000000000001,
+   "quote_healthy": true,
+   "quote_reason": null,
+   "candles_returned": 131,
+   "first_bar": "2026-11-25T16:00:00Z",
+   "last_bar_returned": "2026-12-01T02:00:00Z",
+   "settled_window_ok": true,
+   "settled_window_reason": null,
+   "includes_unfinished_bar": true
+  }
+ },
+ "skew_seconds": -1.872938
+}

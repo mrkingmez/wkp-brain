@@ -101,3 +101,6 @@ Zac got his OpusClip affiliate link on 2026-11-12 (he applied under WWD-2026-11-
 
 ## Amazon Associates, joined [2026-11-12]
 Zac says WWD is now part of the Amazon Associates program (he signed up himself). Not in the repo yet: the tracking ID, which account it sits under, and the approval terms. Rules to apply: Amazon requires a clear affiliate disclosure on every page or post that carries a link ("As an Amazon Associate I earn from qualifying purchases" or close wording, in the post itself), links only in places Amazon allows (not in emails, offline, or on certain social posts without checking the Operating Agreement), and Amazon can close accounts that do not make 3 qualifying sales in 180 days (from earlier research, verify on Amazon). Any public copy with an Amazon link goes through marketing-director, then slop_check.py and no-ai-slop, and posting needs Zac's yes. Use for Den Files book links (WWD-2026-11-05-02) once an episode has a book.
+
+## ElevenLabs affiliate (Zac 2026-12-02)
+Enrolled. Link: https://try.elevenlabs.io/qz8bnlt67g5m (PartnerStack, 22% for 12 months on Starter to Scale). Never buy Zac's own plan through it (self-referral banned). Disclosure: "independent affiliates of ElevenLabs".

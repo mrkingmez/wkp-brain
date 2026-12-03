@@ -178,6 +178,105 @@
    "spec_file": ".claude\\agents\\military-scifi-director.md"
   },
   {
+   "id": "stellar-showrunner",
+   "job": "Stellar Dominion series showrunner",
+   "desc": "Creation and show continuity for the faceless Stellar Dominion series. military-scifi-director keeps the world and canon.",
+   "reports_to": "military-scifi-director",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, Bash, Agent",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-showrunner.md"
+  },
+  {
+   "id": "stellar-story",
+   "job": "Story bench",
+   "desc": "Story bench: PROPOSED arcs, case structure, cliffhangers, plot continuity",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-story.md"
+  },
+  {
+   "id": "stellar-characters",
+   "job": "Characters bench",
+   "desc": "Characters bench: PROPOSED voices, audio cast, relationships",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-characters.md"
+  },
+  {
+   "id": "stellar-planets",
+   "job": "Planets bench",
+   "desc": "Planets bench: PROPOSED worlds, stations, locations, shot notes",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-planets.md"
+  },
+  {
+   "id": "stellar-factions",
+   "job": "Factions bench",
+   "desc": "Factions bench: PROPOSED powers, ranks, jurisdiction, politics",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-factions.md"
+  },
+  {
+   "id": "stellar-research-military",
+   "job": "Research bench",
+   "desc": "Research bench: tactics, weapons, special ops, real investigations",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, WebSearch, WebFetch",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-research-military.md"
+  },
+  {
+   "id": "stellar-research-society",
+   "job": "Research bench",
+   "desc": "Research bench: politics, culture, history analogues, law, economics, religion, language",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, WebSearch, WebFetch",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-research-society.md"
+  },
+  {
+   "id": "stellar-research-technology",
+   "job": "Research bench",
+   "desc": "Research bench: ships, weapons, habitats, comms, forensics tech analogues",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, WebSearch, WebFetch",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-research-technology.md"
+  },
+  {
+   "id": "stellar-science",
+   "job": "Science advisor",
+   "desc": "Science advisor: labels claims REAL, PLAUSIBLE, BREAKS PHYSICS, never vetoes",
+   "reports_to": "stellar-showrunner",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, WebSearch, WebFetch",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\stellar-science.md"
+  },
+  {
    "id": "wkp-channel-director",
    "job": "What If, Hidden Hinge, AAR",
    "desc": "Directs the WKP military history channel: episodes, research spine, orders scripts, art, music and promotion.",
@@ -508,6 +607,17 @@
    "spec_file": ".claude\\agents\\sound-designer.md"
   },
   {
+   "id": "voice-director",
+   "job": "AI voice and vocals",
+   "desc": "All AI voice work: ElevenLabs voice picks and Voice Design, model controls, v3 tags and pauses, accents, performance passes, settings sheets. Never spends, never imitates a real actor.",
+   "reports_to": "studio-director",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\voice-director.md"
+  },
+  {
    "id": "vfx-compositor",
    "job": "Composites, keying, tracking",
    "desc": "Compositing, cleanup, plates, keying, tracking, places Animation renders into live footage and matches light and grade. After Effects and Premiere steps spelled out.",
@@ -704,6 +814,39 @@
    "tools": "Read, Write, Glob, Grep, Bash",
    "model": "sonnet",
    "spec_file": ".claude\\agents\\last30days-researcher.md"
+  },
+  {
+   "id": "ai-filmmaker",
+   "job": "AI video director and video prompts",
+   "desc": "Director of all AI video and AI video prompts (Firefly Kling, Veo, Runway, Luma, Seedance, Flux, Higgsfield, ElevenLabs video). Shot plan, keyframe order, prompt between pictures, continuity, credit plan. Open to every director.",
+   "reports_to": "animation-director",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch, Agent",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\ai-filmmaker.md"
+  },
+  {
+   "id": "ai-video-prompt-researcher",
+   "job": "Video prompting research",
+   "desc": "Finds current proper prompting per video model, sourced and tagged, into the firefly-prompt-guide.",
+   "reports_to": "ai-filmmaker",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\ai-video-prompt-researcher.md"
+  },
+  {
+   "id": "ai-video-prompt-checker",
+   "job": "Video prompt checker",
+   "desc": "Checks every prompt set against our learned rules, PASS or fix list.",
+   "reports_to": "ai-filmmaker",
+   "status": "live",
+   "spec_exists": true,
+   "tools": "Read, Write, Edit, Glob, Grep, Bash",
+   "model": "sonnet",
+   "spec_file": ".claude\\agents\\ai-video-prompt-checker.md"
   }
  ],
  "departments": [
@@ -912,6 +1055,7 @@
      "frame": "SFX AND VFX GROUP",
      "agents": [
       "sound-designer",
+      "voice-director",
       "vfx-compositor",
       "motion-graphics"
      ]
@@ -942,6 +1086,14 @@
      "agents": [
       "ue-scene-builder",
       "ue-asset-integrator"
+     ]
+    },
+    {
+     "frame": "AI VIDEO SECTION",
+     "agents": [
+      "ai-filmmaker",
+      "ai-video-prompt-researcher",
+      "ai-video-prompt-checker"
      ]
     }
    ]

@@ -25,7 +25,7 @@ Top-level routing intelligence for all WKP ventures. Any session that starts her
 | Cyber Security (day job practice) | ./Cyber-Security/ | 9 |
 | Investing challenge | ./Investing/ | 10 |
 | Teacher (home-network AI course for Zac's wife, opened 2026-11-12) | ./Teacher/ | family use, ACTIVE |
-| KDP Publishing (math mystery + puzzle books) | ./KDP/ | active-unscheduled (was 1b, downgraded 1 SEP 26) |
+| KDP Publishing (math mystery + puzzle books) | ./KDP/ | ACTIVE again 2026-12-02 (Zac's call; was unscheduled since 1 SEP 26) |
 
 ## Standing rules
 
@@ -60,7 +60,7 @@ Top-level routing intelligence for all WKP ventures. Any session that starts her
 
 ## Recurring commitments
 - FrostCast records **Wednesdays 9pm**, weekly, does not stop for other projects
-- Etsy posts new designs Monday and Wednesday, digital printables only (locked 8/31 â€” physical puzzle/canvas listings discontinued, see ETSY/CLAUDE.md)
+- Etsy: PUZZLES ARE BACK (Zac 2026-12-02, reverses the 8/31 digital-only lock): physical puzzles via Printify plus digital, focus Christmas, Christian and Veteran/military lines. Old line kept for history: digital printables only (locked 8/31 â€” physical puzzle/canvas listings discontinued, see ETSY/CLAUDE.md)
 
 ## Current state (refreshed 2026-11-12; heading was "August 2026")
 - Second Brain rebuilt on GitHub after the Drive/Google Docs conversion failure. Phase 1 in progress.
@@ -141,7 +141,7 @@ skipping the transcript delivery.
    `EPnnn-approved-copy.json` in `WWD\opusclip\`, then dry-run
    `python WWD\opusclip\schedule_week.py <projectId> --copy <json> --start <Thursday>`.
    Show Zac the plan. On his "go", rerun with `--go`. The old 31-slot heatmap is
-   RETIRED. SHORTS CADENCE, LOCKED 2026-11-11 (Zac, said for the final time, in caps):
+   RETIRED. SHORTS CADENCE, LOCKED 2026-12-03 (Zac, final, do not change until he says so): YouTube Shorts ONE a day every day Thursday through Wednesday (7 a week). Facebook and Instagram: Thursday ONE clip in the evening (about 6 PM), Friday through Tuesday FOUR a day each, Wednesday TWO. That is 23 posts per platform a week. This supersedes the 11-26 two-a-day line and the 11-11 line below (see memory/feedback-shorts-cadence.md). Original, LOCKED 2026-11-11 (Zac, said for the final time, in caps):
    YouTube Shorts one a day including Thursday, posted 6 to 7 PM. Facebook and
    Instagram: Thursday one post at 6 PM, then 4 to 5 posts a day Friday through
    Tuesday, Wednesday only one morning post and one afternoon post. Pick the best
@@ -269,9 +269,9 @@ shops combined. Anti-suspension rule, not a preference.
  
 ## Venture status â€” set 15 AUG 26, amended 24 AUG 26, amended 1 SEP 26, review 15 NOV 26
 MAIN EFFORT: none set. Kingdom Planners was removed as main effort 2026-11-11 (Zac's call). Zac names the next one if he wants one.
-ACTIVE: WWD/FrostCast, Shattered Empire,
+ACTIVE: WWD/FrostCast, Shattered Empire, KDP Publishing (restarted 2026-12-02),
         WarriorKingDesigns (triage complete, hold)
-ACTIVE-UNSCHEDULED: Kingdom Planners (back burner, Zac 2026-11-12), Cyber Security (CySA+ punted for exam cost 2026-11-12), KDP Publishing (math mystery / puzzle books), WKP Channel,
+ACTIVE-UNSCHEDULED: Kingdom Planners (back burner, Zac 2026-11-12), Cyber Security (CySA+ punted for exam cost 2026-11-12), WKP Channel,
         Post-Production, RUBY TWO, PAWS (PAUSED 2026-11-12, see below), Spark Capture (Android app, scaffold
         applied, no director, at D:\WKP\spark-capture\, Phase 2 not yet
         scheduled)
@@ -284,6 +284,8 @@ Director paws-director, character lock, and hardware direction (fused personalit
 plus USB-C hub) are unchanged. PAWS-001 and PAWS-004 still open in PAWS\decisions.
 DORMANT: Investing, SciFi Novel, Shadows, Survival-SciFi, Website
   - Capture only. Do not surface unless Zac asks directly.
+
+KDP RESTARTED 2026-12-02 (Zac's direct call, moved back to ACTIVE): first product line is mixed LOGIC PUZZLE books at several difficulty levels, automated pipeline at software\kdp-puzzle-books\, Math Case Files second. Goal: 3 books ready by Mon 2026-12-07. Zac uploads and publishes, agents never. (Earlier: downgraded from 1B on 1 SEP 26.)
 
 KDP downgraded from PRIORITY 1B to ACTIVE-UNSCHEDULED 1 SEP 26 â€” Zac's
 direct call, pivoting away from it. Was priority 1B added 24 AUG 26.
@@ -304,3 +306,18 @@ view or favorite count that is not in that file.
 
 ## Task Observer (wired 2026-11-02, Zac yes)
 Weekly review only. Do NOT load the task-observer skill at session start (it is 45 KB). Once a week, with the Monday brief, run its weekly review: read the observation log, propose skill updates and new-skill candidates to Zac. Log a corrections observation when Zac corrects the same thing twice (Adobe is the model case). No hook installed, no network use.
+
+## Zac's standing rules, LOCKED 2026-11-29 (he said "that was part of your initial build", repeated all day)
+Read these before any job. If one is wrong, Zac strikes it. Each came from him, repeated, in anger.
+1. **Delegate, never produce.** Jarvis routes, reviews and emails. Jarvis does not write or edit prompts, scripts, sheets or deliverables, not even a small tweak. AI video prompts go to `ai-filmmaker` (under animation-director) with its researcher and checker benches. Stills go to graphic-design.
+2. **Delivery depends on where Zac is (Zac 2026-11-30, replaces the earlier laptop-only line).** (a) PHONE: when he says he is on his phone, and by default Monday to Friday 7:30 AM to 5:30 PM (his day job), every document made for him in that conversation is SENT to his phone with the SendUserFile tool (status proactive, file card in his Claude app), NOT email, even if he asked only once. (Corrected by Zac 2026-11-30: 'I didn't say email me for my phone, I said sent to me.') (b) LAPTOP: when he says he is on his laptop, email every document until he says he is off it. (c) MAIN MACHINE (all other times): do not email, just save each file to its proper location and give the path. Email mechanics: copy to `D:\WKP\scratch\mail\`, attach by sha256 reference, put the full text in the body when it is a prompt or short text.
+3. **Edit in place under the same name.** Never a second copy ("clean", "new", "final", "v2"). No change reports, no version history, no "what changed" in anything Zac reads.
+4. **Zac-facing sheets hold only what he acts on.** No "NOT VERIFIED" lines, no tool-setting or button steps, no method notes. Those go in an internal notes file or in my reply.
+5. **Answer only what he asked.** Short. No related files, recaps or offers. No apologies and no groveling.
+6. **Keep his words.** When he gives an original that worked, change only what he asked and keep every other sentence word for word. Do not rewrite from scratch.
+7. **Use his names.** Name pictures and files exactly as they appear in his panel or his folders. Layout he showed: pictures in play order, then the prompt.
+8. **Do not repeat questions he already answered.** Check memory and the transcript first. If a screenshot or message is gone after a long session, search the transcript, do not ask him to resend.
+9. **Record his changes the same turn, out loud.** When Zac says he changed an org rule or a workflow, write it into the right spec and CLAUDE.md in that turn and say so. Do not keep routing to the old way.
+10. **Only money and public posting need his yes.** A task is permission for everything else.
+11. **Exhaust every means before replying (Zac 2026-11-30, applies to Jarvis and EVERY agent).** Before any answer, 'not available', 'can't', 'blocked' or question reaches Zac, try every route you have: live tool checks, every connector (Composio, VidIQ, MCPs), files on disk, the transcript and zac-live log, memory, other agents. Never answer from an old report or a guess. Say 'not available' only after naming every route you tried and why each failed.
+12. **Think like a warrant officer (Zac 2026-11-30, every agent).** The job is not to tell Zac no, it is to tell him HOW. Every blocker comes back with the way through: the route that works, what it costs (time, credits, money), and what only Zac can do. 'Can't' is never a full answer.

@@ -116,6 +116,11 @@ ffmpeg           C:\Users\kingz\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe 
 pc health suite  D:\Tools\PCHealth
 openwhispr          %LocalAppData%\Programs\OpenWhispr  (1.11.0, installer D:\Tools\OpenWhispr\)  WORKING 2026-11-03: hotkey Right Alt, tap mode (tap to start, tap to stop, text appears after 2nd tap), local model.
 voice studio        D:\Tools\Voice Studio  (v0.7.2, backend\venv, start: python studio.py start)
+manimgx            D:\Tools\manimgx  (2026-11-29, MIT. Source commit 1fb4dd73 in src\, installed wheel manimgx 0.1.1 in .venv with Python 3.13 in _python\. Run: D:\Tools\manimgx\.venv\Scripts\manimgx.exe render scene.py. No keys. Report research\ai-video-repos-2026-11-29.md)
+huashu-motion      D:\Tools\huashu-motion\src  (commit f4f38bfe, MIT, zero npm deps. Run: node D:\Tools\huashu-motion\src\cli\om.js new <name> --template math-3b1b, then om.js render --silent inside the folder. Not enabled as a skill)
+motionmaxxing      D:\Tools\motionmaxxing\src  (commit 8c8ec0f2, Apache-2.0, zero npm deps. Run: set CHROME_PATH to Chrome, node scripts\render.mjs <index.html> <out.mp4>. No ElevenLabs key set)
+openfilm           D:\Tools\openfilm\app  (npm openfilm 0.4.1 --ignore-scripts, repo commit c386aeb7 in src\, MIT. Run with OPENFILM_HOME=D:\Tools\openfilm\home OPENFILM_NO_STATS=1 OPENFILM_NO_UPDATE_CHECK=1: node D:\Tools\openfilm\app\node_modules\openfilm\bin\openfilm.mjs render. Chromium sits in %LocalAppData%\ms-playwright. Do not run open, update or sign in)
+motion-video-kit   D:\Tools\motion-video-kit\src  (commit e4b1c000, MIT, skill and ffmpeg scripts only, not enabled as a skill)
 openmontage        D:\Tools\OpenMontage  (commit 195eab2 audited 2026-11-02, AGPL-3.0, own venv .venv, npm ci --ignore-scripts, NO keys set, no GPU extras; run with D:\Tools\OpenMontage\.venv\Scripts\python.exe)
  
 ### Deliverables and media

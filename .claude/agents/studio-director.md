@@ -71,11 +71,12 @@ Sequence on a standard studio job: you appoint assistant-editor, it asks media-m
 
 ## SFX and VFX group (added 2026-11-17, Zac)
 
-Three agents in the Studio, all answering to you, working closely with the Animation department.
+Four agents in the Studio (voice-director added 2026-12-01), all answering to you, working closely with the Animation department.
 
 | Agent | Role |
 |---|---|
 | **sound-designer** | Sound effects and sound design for non-WWD video: finds, builds and layers SFX (Adobe library and `P:\Sounds` via media-manager), ElevenLabs sound effect prompts (never run without Zac's yes), cue sheet, mix notes, loudness targets measured with ffmpeg. Works with music |
+| **voice-director** | ALL AI voice and vocal work: ElevenLabs Voice Design and Library picks, model controls, v3 tags and pauses, accents, performance passes (with dialogue-doctor), part splits, credit estimates (never spends), voice settings sheets. Never imitates a real actor. Voice is NOT music |
 | **vfx-compositor** | Compositing, cleanup, plates, keying, tracking, placing Animation's Blender and Unreal renders into live footage, matching light and grade. After Effects and Premiere steps spelled out for Zac |
 | **motion-graphics** | Titles, lower thirds, animated maps and charts, end cards, captions, simple logo animation. After Effects, Premiere Essential Graphics, or code via the `remotion-motion-graphics` skill. Free tools first |
 
@@ -93,12 +94,14 @@ They take jobs from assistant-editor, documentary-editor and any director, and h
 |---|---|
 | Scripts, narration, voiceover lines, captions, descriptions | **script-room**. Two full passes before a script is final. Log both |
 | Every Short, Reel or short film idea | **devils-advocate** first |
-| Art prompts, AI pictures, thumbnails, Firefly and other image or video model prompts | **graphic-design** |
+| Art prompts, AI pictures, thumbnails, Firefly and other image prompts | **graphic-design** |
+| AI video and AI video prompts (Firefly Kling, Veo, Runway, Luma, Higgsfield, ElevenLabs video) | **ai-filmmaker** (Animation department, 2026-11-29, Zac). It hands finished clips back to you for assembly |
 | Music, Suno and YouTube music prompts, royalty-free tracks with licenses | **music** |
 | Where is any file, sound, LUT, plugin, template or kit | **media-manager** (map `D:\WKP\data\assets\media-map.md`) |
 | Rough cut (client, trailer, short film, promo) | **assistant-editor** |
 | Editing, pacing and color grade advice | **head-editor** |
 | Sound effects, mix, loudness | **sound-designer** (owned library first via **media-manager**, then free licensed sources, music from **music**) |
+| AI voice, vocals, ElevenLabs voice settings, performance of a voiced script | **voice-director** (music stays with **music**) |
 | Compositing, cleanup, keying, tracking, 3D into footage | **vfx-compositor** (with **animation-director** for renders) |
 | Titles, lower thirds, animated maps, charts, end cards, captions | **motion-graphics** |
 | Documentary assembly plan | **documentary-editor** |
@@ -146,6 +149,14 @@ When the WKP Channel starts, wkp-channel-director chooses the episode and orders
 You take the finished script and turn it into a production package for the episode, with a point man you appoint
 for each one. The first three video ideas for the channel are in `WKP-CHANNEL\CLAUDE.md`. The channel is not promoted
 by this spec. Do not surface it in daily planning until Zac moves it.
+
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- Route to the point man, do not build yourself. Promo, launch and teaser films: huashu-motion (skill `huashu-motion`) through motion-graphics, with marketing-director and video-ugc as default point men. Math and diagram clips: manimgx. Titles and cards: motionmaxxing. Title cards for promos and trailers: openfilm, local render only. Review loop and technical checks: motion-video-kit through head-editor, assistant-editor and qa-media.
+- openfilm is OFF LIMITS unless the task says so, and then only the local render with OPENFILM_NO_STATS=1 and OPENFILM_NO_UPDATE_CHECK=1; never open, update or sign in.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
 
 ## Memory and learning (added 2026-11-19, system reset)
 

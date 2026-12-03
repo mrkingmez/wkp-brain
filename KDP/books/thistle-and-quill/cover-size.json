@@ -1,0 +1,18 @@
+{
+ "pages": 110,
+ "trim": "8.5x11",
+ "paper": "white",
+ "spine_in": 0.2477,
+ "width_in": 17.4977,
+ "height_in": 11.25,
+ "trim_w_in": 8.5,
+ "trim_h_in": 11.0,
+ "bleed_in": 0.125,
+ "spine_text_ok": true,
+ "px_300dpi": [
+  5249,
+  3375
+ ],
+ "pdf": "D:\\WKP\\KDP\\books\\thistle-and-quill\\cover-guide.pdf",
+ "png": "D:\\WKP\\KDP\\books\\thistle-and-quill\\cover-guide.png"
+}

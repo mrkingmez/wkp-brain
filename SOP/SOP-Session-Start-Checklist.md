@@ -45,3 +45,11 @@ Log rows in `logs\agent-runs.md` and `logs\jarvis-delegation.md`. Commit locally
 
 ## 5. Project board (added 2026-11-21, Zac)
 Step 0 of every session, before the staged jobs: open `REFERENCE\PROJECT-BOARD.md`. Check its "last updated" date. Older than 7 days, or the FrostCast latest episode does not match the newest `L:\...\Frost-Cast/EP <n>` folder: refresh it (chief-of-staff) before any other job. Then check that `REFERENCE\VIDEO-LIBRARY.md` has a row for every FrostCast episode folder on disk (media-manager). Wednesday after the chain: add the episode to the library and bump the board.
+
+
+## Live session log (added 2026-11-29, Zac: no more hand-off documents)
+Hooks in `C:\Users\kingz\.claude\settings.json` keep Zac's words on disk so a compact or new session loses nothing.
+- Every genuine Zac prompt is appended by `C:\Users\kingz\.claude\hooks\log_zac_message.py` (UserPromptSubmit) to `D:\WKP\logs\zac-live\YYYY-MM-DD.md` (time, text, saved image file paths). Agent hand-backs and system notices are skipped.
+- On session start, resume, clear and compact (SessionStart) and after compaction (PostCompact), `restore_zac_context.py` prints a digest into context: Zac's standing rules from root CLAUDE.md plus the last 40 log entries (yesterday's too if today has few), under 6,000 characters.
+- Rule for Jarvis: before asking Zac anything, grep `logs\zac-live\` for the answer. Never ask him to resend a screenshot or repeat a decision without looking there first.
+- Limits: the log holds typed text and image file paths, not the images themselves. If the hooks stop firing, check the hooks block in settings.json (backup `D:\WKP\scratch\settings.json.bak-2026-11-29`).

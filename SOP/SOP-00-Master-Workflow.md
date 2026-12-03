@@ -77,3 +77,9 @@ No money, no posting, no git push, no Adobe settings, never move or delete Zac's
 
 ## Project board and reference library (added 2026-11-21, Zac)
 Every job starts by reading `REFERENCE\PROJECT-BOARD.md` and `REFERENCE\NAMES-AND-SPELLING.md` and checking `REFERENCE\LOCKS.md`. Past videos, IDs and package paths are in `REFERENCE\VIDEO-LIBRARY.md` and `.csv`; terms in `REFERENCE\GLOSSARY.md`. Workers ask their director, directors ask the board, then chief-of-staff, before Zac. Owners: chief-of-staff (board, locks, names, glossary), media-manager (video library; a row when a video goes live or is finalized and every Wednesday after the FrostCast chain). Every director updates its board row when it starts or finishes a job. Stale after 7 days. Wednesday chain gains a step: add the episode to VIDEO-LIBRARY and bump PROJECT-BOARD. Rules: `REFERENCE\README.md`.
+
+## Exhaust every means before replying (Zac 2026-11-30, every agent)
+Before any answer, 'not available', 'can't', 'blocked' or question reaches Zac, try every route you have: live tool checks, every connector (Composio, VidIQ, MCPs), files on disk, the transcript and zac-live log, memory, other agents. Never answer from an old report or a guess. Say 'not available' only after naming every route you tried and why each failed.
+
+## Think like a warrant officer (Zac 2026-11-30, every agent)
+The job is not to tell Zac no, it is to tell him HOW. Every blocker comes back with the way through: the route that works, what it costs (time, credits, money), and what only Zac can do. 'Can't' is never a full answer.

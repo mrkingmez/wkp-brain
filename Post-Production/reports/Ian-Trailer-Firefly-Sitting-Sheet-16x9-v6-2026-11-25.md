@@ -4,25 +4,10 @@
 
 This sheet works on its own. Everything you need is in it: prompts, settings, file names, steps, rules, checks and what to send back. You do not need the repo, the PC, or Claude Code open.
 
-## What changed in v6 (W1 is now the caught-cheating bonfire, 2026-11-25)
-- **Only W1 changed.** Your correction: her hair is RED, and the scene is the bonfire where Brandon catches her cheating. He is extremely angry, she looks shocked at him. The old "turning away" W1 is gone (kept in the log folder as prompt-v3-turning-away.txt).
-- **New W1 scene:** one red-haired young woman, the only woman, faces the camera in three-quarter view, eyes wide, mouth open, shocked, staring at Brandon. Brandon is a lean young man in a plain work jacket at the frame edge on camera right, in profile, rigid, fists clenched, jaw set, face hard with fury in the firelight. The anger is in his body and profile: no shouting close-up, no violence, no weapon, nothing graphic or sexual. A second young man stands beside her, cropped at the shoulder by the frame, hands apart and visible, just enough to read as "caught". Far behind, soft and blurred, tall male silhouettes by two old dark pickups. Late 1990s pasture, night, orange firelight.
-- **Brandon's face is not matched.** He is in profile here, as he is from behind in H1, so no face has to match between stills.
-- **Five W1 redo lines** (below): extra woman, hair not red, anger too mild, anger too cartoonish, a third man or a crowd closes in.
-- R3-16x9, R3b-16x9, H1, B1, panel facts, settings and the fence rules are unchanged from v5.
-
-## What changed in v5 (H1 parents too young, 2026-11-25)
-- **Only H1 changed.** You said the parents read too young. The cause was ours: when we trimmed H1 we dropped the age words, so Nano Banana made them young. The age words are back as plain positive words: soldier about twenty-three, mother early to mid sixties with gray-streaked hair and soft lines at the eyes, father mid to late sixties with gray hair, a lined weathered face and a slight stoop. Still no faces turned to the camera (mother in profile, father seen at an angle).
-- **To make room (716 characters now, was 723)** these words went, one at a time: "Take only ... entirely new" became "Use the first image only for color grade and grain, the scene is new"; "young" before soldier; "smooth plain chest"; "three-quarter back view"; "short dark hair"; "olive"; "eyes closed"; "floral blouse"; "small" (house and flag); "hanging from a porch post" became "on the porch"; "the yard and street empty". "Only" stays in "three people only".
-- **New H1 redo line** (below): parents still look young.
-- R3, R3b, B1, W1, panel facts, settings and fence rules are unchanged from v4.
-
-## What changed in v4 (your second hand-off correction, 2026-11-25)
-- **Two misses fixed.** (1) WHO gives: the BOY hands the wrench, the OLDER MAN receives it. In v3 the older man held the wrench. (2) POSTURE: the older man lies on his back on a creeper under a LOW car that sits on the ground. He is not standing under a jacked-up car. Only his forearm and open palm reach out from beneath the rocker panel; the rest of him is in black shadow under the car.
+## How these prompts work
 - **The camera is at floor level, side-on.** The older man's open palm enters from CAMERA LEFT, palm up. The boy's one hand enters from CAMERA RIGHT carrying the wrench handle-first (jaw first toward the palm), with a clear gap of air between jaw and palm. Exactly two hands, cropped at the forearm.
 - **The free Blender previs was rebuilt to pose the figures the way the scene does** (gray stand-in lying on its back under a low car body, boy sitting on the floor with only his arm reaching in, camera 0.12 m off the floor). Seven of seven layout checks PASS. Picture: `ANIMATION\previs\renders\ian-r3-handoff-sideon-v5\shot_captioned.png` on the PC. Layout only, not look. What the stand-ins still cannot show: an open palm turned up (the hand is a block), a creeper, the oily underside, the lamp, grease, or a real wrench jaw. Those are carried by the prompt words only.
 - **R3b is the same exchange** with the grown young man's larger hand instead of the boy's. The older man's palm, the wrench, the lamp and the camera do not move between the two stills, so the 2 second Premiere Cross Dissolve changes only the giving hand.
-- **Kept as is:** H1, B1, W1, panel facts, fence rules, settings. For the record: v3 rewrote the geometry as side-on forearms (wrong giver); v2 removed the negative box and strength slider, set up to three references, and chose Nano Banana with plain-sentence prompts.
 - **No negative box exists**, so every negative block is gone. Each prompt works alone. Each card now has a short REJECT list instead: things to look for when you eyeball the four variations.
 - **No strength slider**, so every Composition and Style strength instruction is gone. References are now **up to three attached images**, and the prompt says in plain words what each one is for.
 - **The chain** is now: R3-16x9 (text only), R3b-16x9 (R3-16x9 winner attached as reference 1), H1 (R3b winner), B1 (H1 winner), W1 (B1 winner). One reference each, up to three allowed.

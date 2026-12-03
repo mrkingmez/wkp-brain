@@ -48,13 +48,67 @@ Verified 2026-11-20 (Wrench Turner words draft 02, Post-Production\projects\ian-
 - "The wrench still fit his hand", "His hands knew the car", "he was the Wrench Turner": no owners. "His hands remembered/knew" is a common mechanic-prose phrase family, not a lift.
 - Book-market premise neighbor: Tom Fowler, The Mechanic (John Tyler thriller, 2020), Army veteran with PTSD working as a classic car mechanic. Relevant to store blurbs and keywords, not trailer words.
 
+Verified 2026-11-30 (Wrench Turner script draft-01, writing-room\ian-trailer-script-2026-11-30\originality-01.md):
+- "Not everyone waited": no trailer/tagline/book owner. Beat = Dear John letter trope (Dear John 2010 tagline on record: "Love brought them together. Will fate tear them apart?"). "Not everyone came home": no film tagline owner, memorial commonplace. Sgt. Will Gardner 2019 tagline "sometimes the battle follows you home".
+- Ball rolling alone in an empty frame as the final shot is still the Shining/Changeling ghost-ball read; the no-child fence makes it worse.
+
 Verified 2026-11-11 (EP120 shorts copy, writing-room\ep120-shorts\originality-01.md):
 - Adam Driver "Star Wars is over" (Rich Eisen, Nov 2026) = trade headline wording: Netflix Junkie "It's Over", Geeks and Gamers "Declares Star Wars Career Is Over", Cosmic Book News "Adam Driver Done With Star Wars".
 - "Was Adam Driver the only one who tried" and "who follows Hugh Jackman as Wolverine": searched, no owning headline, fan commonplace only.
 - "Most realistic war movies / hardest to watch" = ranked-list vocabulary (Slashfilm, Cinemablend, WatchMojo). Generic, not a lift.
 - For shorts copy batches, the main failure is template sameness across clips (question-mark titles, "[host] on why", "the one X"), not lifted headlines. Count constructions per platform.
 
+Verified 2026-11-30 (Doom expose drafts 01, writing-room\doom-expose\originality-01.md):
+- "Doom is really about Reed, not the world" = fan consensus: ScreenRant "Would Rather Destroy A Universe Than Forgive Mr. Fantastic", SlashFilm feud explained, Looper 11 reasons, TV Tropes YMMV DoctorDoom2019 (no interest in ruling the world), Prince Python Substack (Secret Wars, fixated on beating Reed). Counter "Doom as good ruler" = ComingSoon "Doom Wanted to Stop Fascism". No YouTube essay with this exact spine confirmed.
+- Secret Wars 2015 Doom "Yes" admission: most cited Doom beat (Book Riot 2016-01-18, Kotaku 2015, BamSmackPow). Issue 8 vs 9 disputed between sources.
+- One World Under Doom 9 will plus "take good care of my world" used as Reed-thesis proof: not found elsewhere as of 2026-11-30.
+- "X was a Tuesday" villain shrug = M. Bison, Street Fighter 1994 (KYM). Narrator contradicted by text = Arrested Development "The Narrator" (KYM). Doom-voiced "reacts" YouTube bits exist around Doomsday (Dr. Doom Reacts, RDCWorld Short).
+- "The world was the scoreboard", "ask who he wants watching": no owner found.
+
+Verified 2026-11-30 (Doom expose drafts 02, originality-02.md):
+- One World Under Doom read through Reed IS in print: ComicBook.com "Doom cures the Thing" piece (OWUD as Doom erasing his Secret Wars admission) and Ryan North via FandomWire/Polygon (mask = cannot accept Reed). Only the OWUD 9 ENDING as verdict remains unclaimed.
+- Fantastic Four 84 (March 1969) is titled "The Name Is Doom!". "Doom. Victor von Doom." = "Bond. James Bond." shape; over that cover it is unmissable.
+- Doomquest (2026) is a Doom and Reed story (AIPT reviews 2026-05-27, 2026-06-24).
+
+Verified 2026-12-01 (Doom expose rewrite, locked expose format, writing-room\doom-expose\originality-01-rewrite.md):
+- Doom "who is / explained / powers" lane for Doomsday: Nerdist history, WhatCulture, Popverse guide, Beebom, SuperHeroHype, Looper (How Powerful, 13 versions, videos), WatchMojo Supervillain Origins, Fiction Horizon ("the One Character Flaw That Could Undo Him Completely"), Sideshow Doom vs Thanos (Thanos more raw power, Doom outwits), Netflix Junkie, VS Battles.
+- Doom narrating his own origin = Books of Doom (Brubaker 2005) device.
+- "Genius" plus "suit" with Downey cast = Avengers 2012 Stark lines (general knowledge, not retrieved).
+- Not found: a Doom ranking split by borrowed power vs own power.
+
+Verified 2026-12-01 (Doom expose pass 2, writing-room\doom-expose\expose-pass2-originality.md):
+- Marvel's own Doom-voiced promos for Doomsday: Latveria welcome video (Inside the Magic, Jan 2026), "All of you have lived stolen lives. Now, you must give them back" special look (SYFY). Neighbor for any Doom-narrated bit.
+- Wikipedia Doom creation: Lee quote "eloquent in its simplicity, magnificent in its implied menace"; Kirby design = Grim Reaper/Death plus Man in the Iron Mask.
+- marvel.com bio: Doom "refuses to accept [Reed] as a fellow genius, let alone an equal".
+
+Verified 2026-12-01 (Doom Script C pass 1, writing-room\doom-expose\c-pass1-originality.md):
+- Marvel's Latveria welcome is a Marvel Super Heroes: What The--?! stop-motion webisode (tourism gag, Doomland, Lake Doom). Builds Doom up; never reviews his versions.
+- marvel.com Books of Doom line: "Doom even shared part of the tale himself, as others filled in the gaps with their oral history".
+- 2015 Doom "we do not talk about it" = Kebbell's own avoidance (JoBlo, ComicBookMovie), commonplace. 2005 Doom as "petulant CEO" = CinemaBlend critic consensus.
+- No Doom-in-character video ranking his own film versions found.
+- Villain "let me introduce myself" sits near Sympathy for the Devil opening lyric; only "allow me" wording triggers it.
+
+Verified 2026-12-02 (Doom Script C draft 04, writing-room\doom-expose\d04-originality-01.md):
+- Stock Doom boast fans know is "Doom needs no man!" (Kotaku Secret Wars piece); "Doom needs no one. Doom wants no one." exact Astonishing Tales 8 wording NOT confirmed.
+- Squirrel Girl beat Doom, later "it was a Doombot" = Marvel Super-Heroes vol 3 #8 (1992) retcon per Comics Archeology; the standard fan joke.
+- Love vs fear ending "both" = Michael Scott, The Office S2 "The Fight" ("Easy. Both."), Machiavelli Prince ch 17 underneath.
+- Villain justifying many origins = Killing Joke "multiple choice" past (1988); "a man of my size" shape = Whitman "I contain multitudes".
+- "I build nations", "The mask stays on", a song opening "let me introduce myself": no owner found.
+
+Verified 2026-12-02 (Doom Script C draft 05, d05-originality-02.md):
+- Death Battle S2 Darth Vader vs Doctor Doom ends on "it was a Doombot"; Doom vs Vader "Vader serves Palpatine" is the stock forum argument (Straight Dope, ComicVine).
+- Star Wars/Marvel: Hope Assembles (Kevin Smith, David Marquez), launches Jan 2027, Doom aligns with Vader and the Empire, Doom vs Vader variant covers.
+- Doomsday leaked line: Harbour "You... are Tony Stark" (Aug 2026, later walked back).
+- "I am Doom" is a stock comics Doom line (fan sources); under a Downey cold open it reads as "I am Iron Man".
+- "Doom does not ask twice": exact phrase, no owner. Doom and Valeria vs Snape and Lily: no source makes it.
+
+Verified 2026-12-03 (Doom Script C draft 08 cut, writing-room\doom-cut-10min\originality-01.md):
+- Avengers: Doomsday D23 "special look": Doom raises Sentinels, line reported as "Hell answers to me, for I am Doom" (AV Club, ThePrint; secondary only). Any "I am Doom" in a Doomsday-framed piece now echoes the trailer too.
+- Doomsday trailer: Sue Storm "Victor was always the smartest guy in every room" (Slashfilm); mother-and-son tapestry read (SYFY); Den of Geek Iron Man 2008 Jericho pose callback; SYFY headline "Doom Even More Powerful Than Thanos".
+
 Verified 2026-11-12 (Opus affiliate how-to, writing-room\opus-push\originality-01.md):
 - "One episode, N shorts/posts" = Opus Clip's own homepage tagline "1 long video, 10 viral clips" (opus.pro) plus the repurposing-blog headline genre built on it. On an Opus affiliate video it reads as the vendor ad. Check hook, loop close, thumbnail and titles together.
 - A "score out of ten" on screen over Opus footage gets read as Opus's own virality score.
+- Opus vendor vocabulary: help center Virality Score lists "hook" as a factor; blog "The Science of Hooks", "8 Things All Viral TikToks Do in the First 3 Seconds". A host's own clip rules phrased as hook/first-3/loop read as Opus's feature list. (2026-12-02)
+- VPN sponsor read: "coffee shops, hotels, airports public wifi, encrypts your connection" = Surfshark's own use-case copy (surfshark.com/use-cases/wifi-vpn) and the pitch Tom Scott's 2019 NordVPN-sponsored VPN video debunked (title seen only via secondary source). (2026-12-02, scratch\sponsor-reads\pass1-originality.md)
 - Disclosure boilerplate ("we get commissions for purchases made through this link") is plain on purpose. Not a finding.

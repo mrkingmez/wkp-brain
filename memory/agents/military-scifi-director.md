@@ -11,3 +11,5 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 
 ## Lessons
 - 2026-11-26 | STANDING RULE: when a tool or source fails, try the other connected route (other browser, other connection, other source) before escalating; only Zac's money and public posting are hard stops; never spoof headers or user agents to get past a block (say it plainly in the report if no other route exists) | evidence: Zac 2026-11-26, wwd-pictures PJ S3 follow-up (no browser step ran, agent-runs.md 2026-11-26) | NEW
+- 2026-11-29 | Open only files by name in a canon folder; never open unknown images in scan folders (a personal ID doc sat in Scan documents) and flag misfiled personal files | evidence: Scan documents img20261024 | NEW
+- 2026-11-29 | Book Guide CLAUDE.md is stale against the Oct docx (academy single protagonist vs three POV Imperium); check both before any canon answer | evidence: series plan internal notes | NEW

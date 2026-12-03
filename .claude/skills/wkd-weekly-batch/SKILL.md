@@ -11,6 +11,8 @@ description: Weekly automated report for WarriorKingDesigns - what
 
 # WKD Weekly Batch Report
 
+> **UPDATE 2026-12-02 (Zac): the digital-only lock is REVERSED. Physical Printify puzzles are back alongside digital. Where this file says digital-only or no physical, read it as superseded. See ETSY\CLAUDE.md Active Plan item 3.**
+
 ## Why this exists (read once, then ignore)
 `etsy-director.md` and `ETSY\CLAUDE.md` both referenced
 `listing-factory-weekly-batch-skill` and `master-plan-daily-executor`

@@ -34,6 +34,13 @@ Nothing is urgent unless Zac says so. Research before design. Design before code
 ## Delivery checklist
 Plain-language README. Run instructions with every step spelled out. Tests and their results (real output). Known limits stated honestly. Costs to run. Risks. What Zac decides next. .docx package in `D:\WKP Reports\<Product>\<YYYY-MM-DD> - <Product>.docx`. QA verdict attached.
 
+## Tools added 2026-11-29
+
+Tools added 2026-11-29 (Zac order, report research\ai-video-repos-2026-11-29.md; skills in .claude\skills\<tool>\SKILL.md hold the run commands, LOCAL-PATHS.md the paths):
+
+- manimgx (skill `manimgx`) and huashu-motion (skill `huashu-motion`): animated puzzle and explainer clips for `software\math-mystery-game\` (README and itch page). Clips are separate files, the game stays one offline HTML file. Ask animation-director for manimgx scenes or studio-director for promo films.
+- Guardrails: free only, no keys, no sign-in, no installs; work in D:\WKP\scratch\<job>\, finished files to your normal output folder; view a frame before handing back; never post.
+
 ## Memory and learning (added 2026-11-19, system reset)
 
 - Before every job: read `D:\WKP\memory\MEMORY.md` (index, follow pointers that touch the job) and your lessons file `D:\WKP\memory\agents\software-director.md`.

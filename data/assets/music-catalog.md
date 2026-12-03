@@ -406,3 +406,6 @@ Nobody here can hear audio. Mood and genre come from file names only, labeled th
 | wrong-part-of-town_G1Y1BISd.mp3 | 219.2 | Storyblocks-style ID suffix (plan proof not on disk) |
 | x-games-full-01_fJGRqUN_.mp3 | 193.4 | unknown |
 | yesterday_zkDX1S4d.mp3 | 298.7 | Storyblocks-style ID suffix (plan proof not on disk) |
+
+## ElevenLabs generations, 2026-11-25 (Percy Jackson intro and outro)
+P:\WWD Kit\MusiclevenLabs 2026-11-25 (Percy Jackson intro and outro)\: intro-A.mp3, intro-B.mp3 (6 s heroic sting takes), intro-6s.wav (cut), outro-A.mp3, outro-B.mp3 (18 s outro takes), outro.wav (cut), tide-of-heroes.wav (11-26), intro_mix (Trident Tide intro 2026-11-23).wav. Made on Zac's paid ElevenLabs plan (flow Bg1ZiCukUWmdddoh5UUI). Copied out of scratch 2026-12-01 so they are not lost.
