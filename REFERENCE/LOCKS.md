@@ -67,7 +67,7 @@ Owner: chief-of-staff. Built 2026-11-21 from root `CLAUDE.md` (R), `WWD\CLAUDE.m
 ## WWD upload package locks
 | Lock | Date | Source |
 |---|---|---|
-| Package order: Title, Description, Tags, Hashtags, Thumbnail, Cards, End Screen, Post Sequence. Exactly 3 cards, card 3 always FrostCast, all before 3:00, only link to videos in the library | 2026-11-02 | W; wwd-review-pipeline SKILL.md |
+| Package order: Title, Description, Tags, Hashtags, Thumbnail, Cards, End Screen, Post Sequence. Exactly 3 cards, card 3 always FrostCast, all before 5:00 and none in the intro (first card no earlier than about 1:30, spaced about a minute apart; Zac 2026-12-03, 'too early in the video'), only link to videos in the library | 2026-11-02 | W; wwd-review-pipeline SKILL.md |
 | Exactly 5 YouTube hashtags, all high-volume, never channel-branded | 2026-10-19 | W |
 | Upload package and shorts captions are ONE doc. Chapters only inside the full description. Fair use disclaimer is the last section. Two titles, SEO/GEO | 2026-10-18 | W |
 | Review Shorts: 5 max per review, all finished, burned-in captions. Posting windows flexible, timed from the full video going live | 2026-10-14, 2026-10-18 | W; shorts-factory.md |
@@ -129,3 +129,6 @@ Never build an upload package (Doom, reviews, any video) until Zac says the edit
 
 ## Doom expose runtime: 10 minutes max (Zac 2026-12-03)
 Finished video is 10 minutes or less ("I thought we agreed no more than 10"). Script C draft 07 is about 2,800 spoken words (about 24 min) and must be cut to about 1,400 words. No earlier record of this cap in LOCKS or the logs, so it is locked now on his word.
+
+## Zac does not need Matt's approval for on-brand WWD work (Zac 2026-12-03)
+Zac is co-owner of WWD. For anything on brand (the Doom faceless expose, its format, the Den plug, new formats that fit the channel) he decides alone. Never list "Matt's OK" as a blocker or an open item for on-brand work. Matt is still the owner of WWD thumbnails, and anything that is OFF brand or changes the partnership, money split or LLC still goes through Zac first.

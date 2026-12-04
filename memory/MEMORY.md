@@ -78,3 +78,6 @@ learnings go here.
 - [Review run sheet density](topics/review-run-sheet-density.md) - WWD reviews are two-shot: ~25 to 32 pictures, ~5 clips, 6 to 8 page run sheet; faceless density only for exposes (Zac 2026-12-01)
 - [ElevenLabs standard](../data/elevenlabs-guide/STANDARD.md) - model-by-model controls (v3 no Speed/Similarity/Boost, v4 Stability+Similarity only), Voice Design prompt and safety rules, v3 tags, script-for-TTS rules; four failures in LESSONS.md beside it (Zac 2026-12-01)
 - [Do not cut on-air claims](feedback-dont-cut-onair-claims.md) - audio cuts keep Zac/Matt claims unless provably false; "not found" is never grounds to cut (Zac 2026-12-02, Buffett)
+- [Check posted before building](feedback-check-posted-before-building.md) - a where-is question is not a build order; confirm the video is not already live before Shorts (Zac 2026-12-03, Percy 3-4)
+- [No Matt approval on-brand](feedback-no-matt-approval-on-brand.md) - Zac is WWD co-owner, on-brand work needs no Matt OK, never list it as a blocker (Zac 2026-12-03)
+- [Ian ball stays](project-ian-ball-stays.md) - ball shot stays; only wants smile on back-to-work shot, credits back ~12/23 and 12/27 (Zac 2026-12-04)

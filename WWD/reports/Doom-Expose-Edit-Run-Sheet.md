@@ -2,7 +2,7 @@
 
 **Built on the 10-minute Script C (Doom narrates), for wwd-director.** Faceless character expose: the voice is the spine, pictures and clips ride on it, full frame on V1, nothing on camera.
 
-**Every time on this sheet is an ESTIMATE.** Keyed to the voice file at 140 words a minute from the real word count of each line (1,368 spoken words, voice 0:06 to 9:52 after the 6 s sting, end card to 9:58). The pauses written in the script are not counted, so the real voice will run longer. When the real voice exists: lay it on A1, let Premiere transcribe it, search each stop's words, and slide the stop to where the words land.
+**Every time on this sheet is an ESTIMATE.** Keyed to the voice file at 140 words a minute from the real word count of each line (1,355 spoken words, voice 0:06 to 9:47 after the 6 s sting, end card to 9:53). The pauses written in the script are not counted, so the real voice will run longer. When the real voice exists: lay it on A1, let Premiere transcribe it, search each stop's words, and slide the stop to where the words land.
 
 Script: `D:\WKP\WWD\reports\Doom-Expose-Script-C-Doom-Narrates.md`. Picture track already assembled, silent: `L:\Winter Wolfs Den review show\EXPOSE\Doom\export\Doom Expose Picture Track v1.mp4`.
 
@@ -15,7 +15,7 @@ Folders. Movie folder `L:\Winter Wolfs Den review show\EXPOSE\Doom\`. Pictures `
 - Clips: 11 clips, 74.0 s in all, each 6.0 to 7.2 s, muted, at least one full spoken line between any two. Rights asked for about 20 clips in a 24 minute cut, so a 10 minute cut sits well inside that.
 - Nothing over the intro sting: the 6 s sting plays alone, the voice starts at 0:06.
 - Music at the 6 s sting and the outro only. No bed under the voice. Sound effects ride on the transitions, plus one spoken moment marked Sound effect.
-- Transitions: 83 of 91 picture, clip and card stops open on a designed Modern transition with its own paired owned sound, never the same move twice in a row. Plain Film Dissolve, Dip To Black and Cross Dissolve only on heavy beats (a father dying, a mother in Hell, a love lost, a child lost). Cross Dissolve on 2 stops. Hard cut on 1 stop (the first clip straight off the sting).
+- Transitions: 82 of 90 picture, clip and card stops open on a designed Modern transition with its own paired owned sound, never the same move twice in a row. Plain Film Dissolve, Dip To Black and Cross Dissolve only on heavy beats (a father dying, a mother in Hell, a love lost, a child lost). Cross Dissolve on 2 stops. Hard cut on 1 stop (the first clip straight off the sting).
 - No em dashes, no verdicts or scores on any card, no bleeping.
 
 ## Paste into the video description
@@ -47,7 +47,7 @@ All moves are Premiere built-ins from the Modern Transitions set, no extra downl
 | Panel Wipe Impacts | Video Transitions > Modern Transitions > Transformers > Panel Wipe Impacts | 12f | 03 - Hit Impact Short 02.wav | -20 dB | 3 |
 | Page Peel Impacts | Video Transitions > Modern Transitions > Transformers > Page Peel Impacts | 16f | 06 - Whoosh Short 01.wav | -20 dB | 3 |
 | Clock Wipe Impacts | Video Transitions > Modern Transitions > Essentials > Clock Wipe Impacts | 14f | 13 - Whoosh Short 03.wav | -22 dB | 3 |
-| Zoom Blur Impacts | Video Transitions > Modern Transitions > Lights & Blurs > Zoom Blur Impacts | 10f | 20 - Hit Impact Short 03.wav | -20 dB | 3 |
+| Zoom Blur Impacts | Video Transitions > Modern Transitions > Lights & Blurs > Zoom Blur Impacts | 10f | 20 - Hit Impact Short 03.wav | -20 dB | 2 |
 | Stretch Impacts | Video Transitions > Modern Transitions > Essentials > Stretch Impacts | 8f | 04 - Hit Impact Metal 01.wav | -20 dB | 3 |
 | Split Impacts | Video Transitions > Modern Transitions > Transformers > Split Impacts | 12f | 26 - Whoosh Multiple 03.wav | -22 dB | 3 |
 | Mirror Impacts | Video Transitions > Modern Transitions > Transformers > Mirror Impacts | 12f | 27 - Whoosh Warble 03.wav | -22 dB | 3 |
@@ -94,7 +94,7 @@ File: `L:\Winter Wolfs Den review show\EXPOSE\Doom\clips\Doom-01-reveal-RDJ-unma
 Hard cut in, hard cut out. Why: cold open straight off the sting.
 
 ### 3. 0:13 - 0:17  |  PNG 48 (Avengers: Doomsday (2026) poster)  |  search: "Doomsday opens Friday"
-Said: Doom: "Doomsday opens Friday, December eighteenth. Less than three weeks from now. The ..."
+Said: Doom: "Doomsday opens Friday, December eighteenth. Less than two weeks from now. The ..."
 Picture `USE\doom-doomsday-poster-mask-eyes.png` to 0:17 (4.6 s). Motion: push in, 100% to 114%. Caption: Avengers: Doomsday (2026) poster
 File: `L:\Winter Wolfs Den review show\EXPOSE\Doom\USE\doom-doomsday-poster-mask-eyes.png`
 In: Directional Blur Impacts 8f. Out: hard cut.
@@ -704,48 +704,35 @@ Card `L:\Winter Wolfs Den review show\EXPOSE\Doom\Cards\Card - Den Plug (MP4).mp
 In: Panel Wipe Impacts 12f. Out: hard cut.
 Effects panel > Video Transitions > Modern Transitions > Transformers > Panel Wipe Impacts. Sound: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\03 - Hit Impact Short 02.wav` at -20 dB, whole file, placed on the first frame of the transition.
 
-### 87. 9:12 - 9:18  |  OWNED PICTURE (The Winter Wolf's Den logo)  |  search: "the news they"
-Said: Doom: "the news, they hold the debates, and they review the movies and ..."
-Picture `Reports\WWD-logo-transparent.png` to 9:18 (5.9 s). Motion: pull out, 114% to 100%. Caption: The Winter Wolf's Den logo
+### 87. 9:12 - 9:26  |  OWNED PICTURE (The Winter Wolf's Den logo)  |  search: "the news they"
+Said: Doom: "the news, they hold the debates, and they review the movies and the series. Two mortals, KingZ and Winter Wolf, who argue like generals over a map, and are, now and then, correct."
+Picture `Reports\WWD-logo-transparent.png` to 9:26 (14.0 s). Motion: pull out, 114% to 100%, slow. Caption: The Winter Wolf's Den logo
 File: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Reports\WWD-logo-transparent.png`
 In: Page Peel Impacts 16f. Out: hard cut.
 Effects panel > Video Transitions > Modern Transitions > Transformers > Page Peel Impacts. Sound: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\06 - Whoosh Short 01.wav` at -20 dB, whole file, placed on the first frame of the transition.
 
-### 88. 9:18 - 9:26  |  OWNED PICTURE (Percy Jackson, season three title plate (WWD review intro))  |  search: "Two mortals KingZ"
-Said: Doom: "Two mortals, KingZ and Winter Wolf, who argue like generals over a ..."
-Picture `P:\WWD Kit\Percy Jackson Intro\Intro - Percy Jackson S3 Firefly Title (final frame).png` to 9:26 (8.1 s). Motion: drift toward upper right, 104% to 118%. Caption: Percy Jackson, season three title plate (WWD review intro)
-File: `P:\WWD Kit\Percy Jackson Intro\Intro - Percy Jackson S3 Firefly Title (final frame).png`
-In: Clock Wipe Impacts 14f. Out: hard cut.
-Effects panel > Video Transitions > Modern Transitions > Essentials > Clock Wipe Impacts. Sound: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\13 - Whoosh Short 03.wav` at -22 dB, whole file, placed on the first frame of the transition.
-
-### 89. 9:26 - 9:32  |  CARD (Next Up - Percy Jackson Season 3)  |  search: "Their latest Percy"
-Said: Doom: "Their latest, Percy Jackson, season three, episodes three and four. Tell no ..."
-Card `P:\WWD Kit\Cards\Next Up - Percy Jackson Season 3 (MP4).mp4` (5.6 s). No added motion, the card is built to move.
-In: Zoom Blur Impacts 10f. Out: hard cut.
-Effects panel > Video Transitions > Modern Transitions > Lights & Blurs > Zoom Blur Impacts. Sound: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\20 - Hit Impact Short 03.wav` at -20 dB, whole file, placed on the first frame of the transition.
-
-### 90. 9:32 - 9:41  |  PNG 46 (Avengers: Doomsday (2026) poster)  |  search: "So You have"
+### 88. 9:26 - 9:35  |  PNG 46 (Avengers: Doomsday (2026) poster)  |  search: "So You have"
 Said: Doom: "So. You have had my story. Every crown, and every loss I ..."
 Picture `USE\doom-doomsday-poster-stained-glass.png` to 9:41 (9.0 s). Motion: pan right to left, held at 112%. Caption: Avengers: Doomsday (2026) poster
 File: `L:\Winter Wolfs Den review show\EXPOSE\Doom\USE\doom-doomsday-poster-stained-glass.png`
 In: Stretch Impacts 8f. Out: hard cut.
 Effects panel > Video Transitions > Modern Transitions > Essentials > Stretch Impacts. Sound: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\04 - Hit Impact Metal 01.wav` at -20 dB, whole file, placed on the first frame of the transition.
 
-### 91. 9:41 - 9:46  |  PNG 47 (Avengers: Doomsday (2026) poster)  |  search: "Avengers Doomsday The"
+### 89. 9:35 - 9:41  |  PNG 47 (Avengers: Doomsday (2026) poster)  |  search: "Avengers Doomsday The"
 Said: Doom: "Avengers: Doomsday. The eighteenth of December. Doom does not ask twice. So ..."
 Picture `USE\doom-doomsday-poster-green-face.png` to 9:46 (5.4 s). Motion: push in, 100% to 114%. Caption: Avengers: Doomsday (2026) poster
 File: `L:\Winter Wolfs Den review show\EXPOSE\Doom\USE\doom-doomsday-poster-green-face.png`
 In: Split Impacts 12f. Out: hard cut.
 Effects panel > Video Transitions > Modern Transitions > Transformers > Split Impacts. Sound: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\26 - Whoosh Multiple 03.wav` at -22 dB, whole file, placed on the first frame of the transition.
 
-### 92. 9:46 - 9:52  |  USE VIDEO (clip 20, Avengers: Doomsday (2026), Official Trailer)  |  search: "is not a"
+### 90. 9:41 - 9:47  |  USE VIDEO (clip 20, Avengers: Doomsday (2026), Official Trailer)  |  search: "is not a"
 Said: Doom: "is not a request. You will not have my face. The mask ..."
 **USE VIDEO:** `Doom-20-doomsday-armor-closeup.mp4` from `00:00:00:00` to `00:00:06:04` (6.17 s, muted). Caption: Avengers: Doomsday (2026), Official Trailer
 File: `L:\Winter Wolfs Den review show\EXPOSE\Doom\clips\Doom-20-doomsday-armor-closeup.mp4`. Source: Marvel Entertainment, Avengers: Doomsday Official Trailer (2026-07-20) (id irVNGjRFZGk), in 00:00:18:00 to 00:00:24:04.
 In: Mirror Impacts 12f. Out: hard cut.
 Effects panel > Video Transitions > Modern Transitions > Transformers > Mirror Impacts. Sound: `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\27 - Whoosh Warble 03.wav` at -22 dB, whole file, placed on the first frame of the transition.
 
-### 93. 9:52 - 9:58  |  CARD (End Card - Doctor Doom Expose)  |  search: "on"
+### 91. 9:47 - 9:53  |  CARD (End Card - Doctor Doom Expose)  |  search: "on"
 Said: Doom: "on. ..."
 Card `L:\Winter Wolfs Den review show\EXPOSE\Doom\Cards\End Card - Doctor Doom Expose (MP4).mp4` (first 6.0 s of the 12 s card). No added motion, the card is built to move. Outro music `L:\Winter Wolfs Den review show\EXPOSE\Doom\Sounds\77 - outro 20s (cut from dark-skies-of-doom).wav` starts here, fade the last 3 s.
 In: Ray Impacts 12f. Out: hard cut.
@@ -754,8 +741,7 @@ Effects panel > Video Transitions > Modern Transitions > Lights & Blurs > Ray Im
 ## Still open
 
 1. **Record the voice, then re-key.** Every time here is an estimate at 140 words a minute with no pauses counted. Lay the real voice on A1, search each stop's words, slide the stop. If the real voice runs past 9:52, shorten the end card first, then trim a picture at the longest stops.
-2. **6 pictures run past 9 s** (the faceless limit is 10 s): stop 36, 9.4 s; stop 40, 9.4 s; stop 41, 9.4 s; stop 66, 9.4 s; stop 71, 9.9 s; stop 75, 9.4 s.
-3. **Percy Jackson plug (the Den section):** "Their latest, Percy Jackson, season three, episodes three and four" is only true once that review is live, and the Next Up card used is the season-three card. If the review is not out when this posts, cut the last two stops of the Den section and the clause.
-4. **Credit line and one rights call:** paste the credit line at the top into the description; the share-alike reach of the CC BY-SA photo is an attorney question for the channel.
-5. **Music rights are MEDIUM until you confirm the plan** behind the sting and outro files (Storyblocks-style names, no receipt on disk).
-6. **Designed moves repeat.** 83 designed transitions on 36 moves, never the same move twice in a row.
+2. **7 pictures run past 9 s** (the faceless limit is 10 s): stop 36, 9.4 s; stop 40, 9.4 s; stop 41, 9.4 s; stop 66, 9.4 s; stop 71, 9.9 s; stop 75, 9.4 s. **Stop 87, the WWD logo, is 14.0 s**, over the 10 s limit: it carries the last Den lines. It moves slowly the whole way. If you want it shorter, cut it at the word "correct" and drop the logo on the card instead.
+3. **Credit line and one rights call:** paste the credit line at the top into the description; the share-alike reach of the CC BY-SA photo is an attorney question for the channel.
+4. **Music rights are MEDIUM until you confirm the plan** behind the sting and outro files (Storyblocks-style names, no receipt on disk).
+5. **Designed moves repeat.** 81 designed transitions on 36 moves, never the same move twice in a row.

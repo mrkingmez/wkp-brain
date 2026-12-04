@@ -119,13 +119,13 @@ percy jackson season 3 review, percy jackson, percy jackson and the olympians, p
 
 The giant bronze Talos looming over a tiny Percy, a question on top. Use `USE\talos-giant-junkyard-ep304.png` with `USE\percy-talos-giant-legs-junkyard-ep304.png` for scale (backup `USE\aphrodite-car-trailer.png`). Text: `35 STORIES TALL` then `DID THEY RUSH IT?`, small corner tag `SEASON 3 EPS 3 AND 4`. No Disney, Hulu or Disney+ mark.
 
-## 6. Cards (exactly 3, all before 00:03:00)
+## 6. Cards (exactly 3, all before 00:05:00, none in the intro)
 
 | Time | Card | YouTube ID | What is being said |
 |---|---|---|---|
-| 00:00:15 | Card 3, newest FrostCast | Paste the link of the newest FrostCast on the channel (EP 122, or EP 123 if it is live). | "Well, we're back to talk. Episodes three and four" |
-| 00:00:55 | Card 1, Percy Jackson Season 2 Finale Review | txYiPEe2Axc | "They were literally dealing with the Oracle to get it back in play" |
-| 00:01:50 | Card 2, the "Percy Jackson and the Olympians" playlist | Find it by title in Studio | "Percy and Thalia trying to move this thing up into the attic" |
+| 00:01:50 | Card 2, the "Percy Jackson and the Olympians" playlist | Find it by title in Studio | "Percy and Thalia trying to move this thing back up into the attic" |
+| 00:03:15 | Card 1, Percy Jackson Season 2 Finale Review | txYiPEe2Axc | "Tell us more about the Quest of Five" |
+| 00:04:25 | Card 3, newest FrostCast | Paste the link of the newest FrostCast on the channel (EP 123 if it is live, otherwise EP 122). | "I think it even has the Spruce Goose there" |
 
 ## 7. End Screen
 
@@ -199,11 +199,15 @@ The entire top third of the frame is a plain smooth dusky bronze to deep teal gr
 ```
 Apply the platform AI-generated label to all four Firefly images.
 
-**4. Shorts 1 to 5.** Each short is a post for YouTube Shorts, Instagram and Facebook the same day. Spoiler short is last. Video files are built when your export finishes.
+**4. Shorts 1 to 5.** Finished vertical Shorts (1080x1920, burned-in captions, hook text, cover frame), built from your final export. Each short is a post for YouTube Shorts, Instagram and Facebook the same day. Spoiler short is last. Files are in `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\`.
 
-### Short 1: The Aphrodite casting argument (22:52 to 24:01)
+### Short 1: The Aphrodite casting argument (22:55 to 23:42)
 Post: Fri 2026-12-04. Best 12:00 PM, good 4:00 PM, late 8:00 PM.
-Cover picture: `USE\aphrodite-car-trailer.png`
+File: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip1_aphrodite_casting.mp4`
+Cover: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip1_aphrodite_casting_cover.png` (picture `USE\aphrodite-car-trailer.png`)
+Length: 47.4 s, 22:55 to 23:42 of the full video
+Opens on: "Dude, this show has had pretty inspired casting". Ends on: "...we need someone with some acting chops."
+Check before posting: Names real actors as casting options (opinion).
 On-screen hook:
 ```
 WHO SHOULD PLAY APHRODITE?
@@ -214,172 +218,194 @@ Percy Jackson Season 3: Who Should Play Aphrodite?
 ```
 YouTube description:
 ```
-Percy Jackson Season 3: Winter Wolf brings his own shortlist for Aphrodite in Episodes 3 and 4 of The Titan's Curse, and KingZ pushes back on one name. Full review on the channel.
+Winter Wolf and KingZ argue over the Aphrodite casting in The Titan's Curse, and one name on the shortlist gets shot down. Full review on the channel.
 
 #PercyJackson #PercyJacksonSeason3 #TheTitansCurse
 ```
 Instagram caption:
 ```
-Percy Jackson Season 3: Winter Wolf has a shortlist for Aphrodite and he is not shy about it.
-Episodes 3 and 4 of The Titan's Curse, and a casting call he would redo.
-KingZ pushes back on one name.
+Who should play Aphrodite?
+Percy Jackson Season 3 got the casting right almost everywhere.
+This one, not so sure.
+There is a shortlist, and one name gets pushback.
 Who is your pick?
+Full review on YouTube, link in bio.
 
-#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #Aphrodite #Demigods
+#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #FantasyFans
 ```
 Facebook caption:
 ```
-Percy Jackson Season 3: Winter Wolf has a shortlist for Aphrodite and KingZ pushes back on one name, so who would you have picked? Full review on the channel.
+Percy Jackson Season 3 nailed a lot of the casting, but Aphrodite has Winter Wolf and KingZ arguing. A shortlist comes out, one name gets pushed back on, and we want your pick in the comments. Full review on the channel.
 
-#PercyJackson #TheTitansCurse #DisneyPlus
+#PercyJackson #TheTitansCurse
 ```
 Tick: [ ] YT  [ ] IG  [ ] FB
 
-### Short 2: The Oracle attic gag (01:50 to 02:31)
+### Short 2: The Oracle attic gag (01:33 to 02:25)
 Post: Sat 2026-12-05. Best 12:00 PM, good 4:00 PM, late 8:00 PM.
-Cover picture: `USE\percy-thalia-faceoff-camp.png`
+File: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip2_oracle_attic_bonk.mp4`
+Cover: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip2_oracle_attic_bonk_cover.png` (picture `USE\percy-thalia-faceoff-camp.png`)
+Length: 52.5 s, 01:33 to 02:25 of the full video
+Opens on: "Dude, I like that. There's a certain level of charm". Ends on: "...three, two, one, bonk."
+Check before posting: Contains on-air profanity, kept as recorded.
 On-screen hook:
 ```
 YOU CAN SEE THE BONK COMING
 ```
 YouTube title:
 ```
-Percy Jackson Season 3: The Oracle Attic Gag Ends in a Bonk
+Percy Jackson Season 3: You Can See the Bonk Coming
 ```
 YouTube description:
 ```
-Percy Jackson Season 3: Winter Wolf walks through the Oracle attic scene in Episode 3 of The Titan's Curse, where Percy and Thalia pull her up through the attic door while Sally shouts from off screen. Full review on the channel.
+Percy and Thalia haul the Oracle back up to the attic in The Titan's Curse, and the beam is right there. Full review on the channel.
 
 #PercyJackson #PercyJacksonSeason3 #TheTitansCurse
 ```
 Instagram caption:
 ```
-Percy Jackson Season 3: an Oracle, an attic door and a bonk you can see coming.
-Percy and Thalia haul her up while Sally shouts from off screen.
-Winter Wolf counts it down before it lands.
-Did you see the bonk coming?
+You can see the bonk coming.
+Percy Jackson Season 3, Percy and Thalia, one Oracle, one attic.
+Thalia calls out from off screen that she is not heavy.
+Then the countdown starts.
+Three, two, one.
+Full review on YouTube, link in bio.
 
-#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #Oracle #FantasyTV
+#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #FantasyFans
 ```
 Facebook caption:
 ```
-Percy Jackson Season 3: Winter Wolf calls the Oracle attic gag in Episode 3 and counts down to the bonk, so did you see it coming? Full review on the channel.
+Part of why Percy Jackson Season 3 works is the light touch, and the Oracle attic scene is the proof. Winter Wolf and KingZ saw the bonk coming long before it landed. Did you? Full review on the channel.
 
-#PercyJackson #TheTitansCurse #DisneyPlus
+#PercyJackson #TheTitansCurse
 ```
 Tick: [ ] YT  [ ] IG  [ ] FB
 
-### Short 3: Talos is 35 stories tall (30:44 to 32:00)
+### Short 3: Talos is 35 stories tall (30:45 to 31:38)
 Post: Sun 2026-12-06. Best 10:00 AM, good 1:00 PM, late 6:00 PM.
-Cover picture: `USE\talos-giant-junkyard-ep304.png`
+File: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip3_talos_how_tall.mp4`
+Cover: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip3_talos_how_tall_cover.png` (picture `USE\percy-talos-giant-legs-junkyard-ep304.png`)
+Length: 53.4 s, 30:45 to 31:38 of the full video
+Opens on: "He's about, I would say, 35 stories tall". Ends on: "...more menacing, or confident."
+Check before posting: Caption reads 'worm eye vision' as heard on air.
 On-screen hook:
 ```
 HOW TALL IS TALOS?
 ```
 YouTube title:
 ```
-Percy Jackson Season 3: How Big Is Talos?
+Percy Jackson Season 3: How Tall Is Talos?
 ```
 YouTube description:
 ```
-Percy Jackson Season 3: KingZ sizes up Talos from Episode 4 of The Titan's Curse, and Winter Wolf praises how the low camera angles sell a giant. Full review on the channel.
+KingZ sizes up Talos in The Titan's Curse, the heel door gets a mention, and Winter Wolf praises the camera work that sells a giant. Full review on the channel.
 
 #PercyJackson #PercyJacksonSeason3 #TheTitansCurse
 ```
 Instagram caption:
 ```
-Percy Jackson Season 3: Talos is about 35 stories tall.
-KingZ says he would be the size of the Achilles tendon.
-Winter Wolf praises the low camera angles that sell it.
-How big is too big for TV?
+How tall is Talos?
+Percy Jackson Season 3 built a giant robot and then shot it from the ground.
+Low angles, foot stomps, head and hand shots.
+KingZ has a size estimate and a name for the technique.
+Full review on YouTube, link in bio.
 
-#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #Talos #GreekMythology
+#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #FantasyFans
 ```
 Facebook caption:
 ```
-Percy Jackson Season 3: Talos is about 35 stories tall, and the show barely shows all of him while Winter Wolf and KingZ break down how the camera sells a giant. Full review on the channel.
+Talos in Percy Jackson Season 3 is huge, and the camera does a lot of the work. KingZ breaks down how big he thinks it is and where the weak point is, while Winter Wolf talks up the low angles. How did the giant land for you? Full review on the channel.
 
-#PercyJackson #TheTitansCurse #DisneyPlus
+#PercyJackson #TheTitansCurse
 ```
 Tick: [ ] YT  [ ] IG  [ ] FB
 
-### Short 4: Is the show rushing the book? (16:36 to 17:20)
+### Short 4: Is the show rushing the book? (17:00 to 17:39)
 Post: Mon 2026-12-07. Best 8:00 AM, good 1:00 PM, late 7:00 PM.
-Cover picture: `USE\bianca-nico-camp-doorway.png`
+File: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip4_rushing_the_book.mp4`
+Cover: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip4_rushing_the_book_cover.png` (picture `USE\bianca-nico-camp-doorway.png`)
+Length: 38.5 s, 17:00 to 17:39 of the full video
+Opens on: "They are just burning through material". Ends on: "...there's not a gas station bathroom at camp."
+Check before posting: None.
 On-screen hook:
 ```
-IS THE SHOW RUSHING THE BOOK?
+IS THE SEASON RUSHING THE BOOK?
 ```
 YouTube title:
 ```
-Percy Jackson Season 3: Is The Season Rushing The Book?
+Percy Jackson Season 3: Is the Season Rushing the Book?
 ```
 YouTube description:
 ```
-Percy Jackson Season 3: Winter Wolf thinks Episodes 3 and 4 of The Titan's Curse are burning through the book too fast, especially around Bianca and Nico. Full review on the channel.
+Winter Wolf and KingZ think The Titan's Curse is burning through material to fit eight episodes, and the Nico scene sets off an argument. Full review on the channel.
 
 #PercyJackson #PercyJacksonSeason3 #TheTitansCurse
 ```
 Instagram caption:
 ```
-Percy Jackson Season 3: eight episodes, one big book, and Winter Wolf thinks something got squeezed.
-He suspects the show is burning through material to fit.
-His problem is Bianca and Nico.
-Is he right?
+Is the season rushing the book?
+Percy Jackson Season 3 has eight episodes to get it all in.
+Something feels jarring around Bianca and Nico.
+Then comes the argument about how Nico got there.
+Full review on YouTube, link in bio.
 
-#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #RickRiordan #TVReview
+#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #FantasyFans
 ```
 Facebook caption:
 ```
-Percy Jackson Season 3: Winter Wolf thinks The Titan's Curse is being squeezed into eight episodes, with Bianca and Nico taking the hit, so are you with him? Full review on the channel.
+Eight episodes is not a lot of room for The Titan's Curse. Winter Wolf and KingZ feel the story getting squeezed, especially with Bianca and Nico, and then argue over how Nico shows up at all. Book readers, what did you think? Full review on the channel.
 
-#PercyJackson #TheTitansCurse #DisneyPlus
+#PercyJackson #TheTitansCurse
 ```
 Tick: [ ] YT  [ ] IG  [ ] FB
 
-### Short 5 (SPOILER, post last): The Episode 4 ending (36:36 to 37:37)
+### Short 5: The Episode 4 ending (SPOILER, post last) (36:59 to 37:39)
 Post: Tue 2026-12-08. Best 8:00 AM, good 1:00 PM, late 7:00 PM. Not before 72 hours after the full video.
-Cover picture: `USE\bianca-injured-fur-collar-ep304.png`
+File: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip5_ep4_ending_no_laughs.mp4`
+Cover: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\shorts\clip5_ep4_ending_no_laughs_cover.png` (picture `USE\bianca-injured-fur-collar-ep304.png`)
+Length: 39.3 s, 36:59 to 37:39 of the full video
+Opens on: "We get a big scene at the end of episode four". Ends on: "...she comes back as a whatever."
+Check before posting: Spoiler for the end of Episode 4. Say so in the post.
 On-screen hook:
 ```
 NOTHING WAS PLAYED FOR LAUGHS
 ```
 YouTube title:
 ```
-Percy Jackson Season 3: The Episode 4 Ending Plays It Straight
+Percy Jackson Season 3: Episode 4 Ending (Spoilers)
 ```
 YouTube description:
 ```
-Percy Jackson Season 3 spoilers for Episode 4 of The Titan's Curse. Winter Wolf compares the tone of the ending to a Harry Potter turning point. Full review on the channel.
+Spoiler warning for the end of Episode 4. Winter Wolf and KingZ talk about a scene that was not played for laughs, and a Harry Potter comparison comes up. Full review on the channel.
 
 #PercyJackson #PercyJacksonSeason3 #TheTitansCurse
 ```
 Instagram caption:
 ```
-Percy Jackson Season 3 spoilers for Episode 4.
-Winter Wolf says nothing in that ending was played for laughs.
-He ties its tone to a Harry Potter turning point.
-Did it work for you?
+SPOILER WARNING for Percy Jackson Season 3, Episode 4.
+Nothing in this scene was played for laughs.
+It points to the books aging up.
+A Harry Potter comparison comes up.
+Full review on YouTube, link in bio.
 
-#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #SpoilerAlert #TVReview
+#PercyJackson #PercyJacksonSeason3 #TheTitansCurse #DisneyPlus #FantasyFans
 ```
 Facebook caption:
 ```
-Percy Jackson Season 3 spoilers for Episode 4: Winter Wolf says nothing in that ending was played for laughs and ties its tone to a Harry Potter turning point. Full review on the channel.
+Spoiler warning: this one covers the end of Episode 4 of Percy Jackson Season 3. Winter Wolf and KingZ talk about a scene that gets no jokes, no triumph and a very different tone. Watch the episode first if you have not. Full review on the channel.
 
-#PercyJackson #TheTitansCurse #DisneyPlus
+#PercyJackson #TheTitansCurse
 ```
 Tick: [ ] YT  [ ] IG  [ ] FB
 
-**5. Audio-only.** The AUDIO mp3 is built when your export finishes.
+**5. Audio-only.** The AUDIO mp3 is built: `L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 3 and 4\AUDIO\Percy Jackson Season 3 EP 3 and 4 WALL-E underthesea.mp3` (2887.0 s, 192 kbps).
 
 ## 9. What only you can do
 
 1. Tell me where the outro theme (Main Channel Theme) came from, tool or library.
 2. Tick YouTube's altered or synthetic content box (the Firefly and Veo intro). If your intro was not made with Firefly, delete that line from the description.
 3. Pick the release date and tell me if the next review is not Eps 5 and 6.
-4. Paste the YouTube link for card 3 and find the two playlists in Studio, then post.
-5. Tell me when the export is finished so I build the Shorts and the audio.
+4. Paste the YouTube link for card 3 and find the two playlists in Studio, then post. The Shorts and the audio are built and waiting (Section 8).
 
 ## 10. Fair Use
 

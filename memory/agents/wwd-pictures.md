@@ -63,3 +63,7 @@ Run sheet came out 23 pages, 67 stops, 47 pictures, 7 clips, 22 paired transitio
 - Cover search by title can return the wrong subject (Avengers and FF covers); view every candidate on a labeled contact sheet before resizing.
 - Write the beat table from the voice file to disk before pulling more; count density against the 7 s cap up front (24 min voice needs about 200 stops). Faceless EXPOSE runs short of pictures even with 136, so say so in the handback.
 - Rights: Vader and MF DOOM beats become text cards, no photos pulled.
+
+## 2026-12-03 Doom Vader beat alternates
+- 2026-12-03 | For a crossover beat, run WebSearch first for the exact pairing (it found the Star Wars/Marvel Hope Assembles covers with Doom and Vader together), then pull the covers from the Marvel Fandom API (titles=File:..., prop=imageinfo) at 1265x1920; Commons Vader search gave only cosplay and a mislabeled sculptor photo (Brian Muir file shows a man on a phone, no Vader), so view every Commons candidate before ranking | evidence: scratch\doom-v3\vader-alts, dHash min 16 vs 146 USE+_spare | NEW
+- 2026-12-03 | A news-site article banner (comicbookmovie og:image) can show a different cover than the headline; open it before trusting it | evidence: cbm-banner.jpg was Wolverine and Black Widow | NEW

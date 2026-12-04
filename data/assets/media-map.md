@@ -57,7 +57,7 @@ Built by `wwd-vfx` and `wwd-color`. Per show subfolder.
 | Cards | `P:\WWD Kit\Cards` | 12 | VERIFIED |
 | Stickers | `P:\WWD Kit\Stickers` | 8 | VERIFIED |
 | Host tags | `P:\WWD Kit\Host Tags` | 5 | VERIFIED |
-| Transitions | `P:\WWD Kit\Transitions` (Blood Pour.mov) | 1 | VERIFIED |
+| Transitions | `P:\WWD Kit\Transitions` (Blood Pour.mov; `Rip Down The Middle\` = Ian photo tear, 4 MP4 + wav + README, added 2026-12-03, a standalone photo-rip shot, not a transition) | 2 | VERIFIED |
 | Color (LUTs, UNTESTED per README) | `P:\WWD Kit\Color` (Clayface Bold and Safe .cube, WinterWolf-to-KingZ match .cube, README - UNTESTED.txt) | 9 | VERIFIED |
 | Per show | `Clayface` 6, `Crystal Lake` 9, `Godzilla` 3, `Street Fighter` 19, `Veterans Day` 7, `Vision Quest` 16 | | VERIFIED |
 

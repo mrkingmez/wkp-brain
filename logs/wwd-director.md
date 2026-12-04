@@ -724,3 +724,37 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Actions taken:** script-room cut draft 07 to 08 in place, 1,368 spoken words, two writing-room passes logged, fan score 8 of 10. Shorts ideas file written. slop_check clean. docx rebuilt in place.
 **Deliverables:** WWD\reports\Doom-Expose-Script-C-Doom-Narrates.md; D:\WKP Reports\WWD Doom Expose\2026-11-30 - Doom Expose Script C Doom Narrates.docx; WWD\reports\Doom-Expose-Shorts-Ideas.md
 **Flags for Zac:** roar decision WWD-2026-12-03-01; pace unmeasured, 4 s over on paper with sting and card; date line holds only through 12-04; Percy clause needs the review live; Matt's OK on the Den plug.
+
+### 2026-12-03 20:15 - Percy Jackson S3 Eps 3 and 4 SHORTS and AUDIO
+**Status:** DONE (one blocked step, see flags)
+**Trigger:** Zac 2026-12-03: build the Percy Eps 3 and 4 Shorts and AUDIO now, final export WALL-E underthesea.mp4 (2887.0 s)
+**Classification:** Review (post-edit shorts)
+**Elapsed:** about 60 minutes
+**Actions taken:** ffprobe final export (1920x1080 30 fps, 2887.0 s); silence map (842 gaps) and word times; picked 5 clips from the final transcript; built 5 Shorts with build_short.py, two-pass loudnorm; marketing-director copy through copywriting desk, slop_check exit 0 on copy and package; package md updated in place (Shorts blocks, audio, new card rule); AUDIO mp3 extracted.
+**Deliverables:** movie folder shorts\clip1 to clip5 (.mp4 plus _cover.png), AUDIO\Percy Jackson Season 3 EP 3 and 4 WALL-E underthesea.mp3; WWD\reports\Percy-Jackson-S3-E3-4-Upload-Package.md; movie-folder docx updated; copy at scratch\percy-e34-shorts\copy-final.md.
+**Flags for Zac:** the docx in D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E3 and 4 Upload Package\ is open in Word (lock file), so it could not be overwritten. Close Word, then copy D:\WKP\scratch\percy-e34-shorts\pkg.docx over it. No qa-director pass run. Nothing posted or scheduled.
+
+### 2026-12-03 21:30 - Doom picture track: Next Up cut, transition glitch fix, Vader alternates
+**Status:** DONE
+**Trigger:** Zac watched the Doom picture track (9:58): cut Next Up, fix the transition issue near the end, why Darth Vader
+**Classification:** Review/expose (post-watch fix)
+**Elapsed:** about 35 minutes
+**Actions taken:** backup to scratch\doom\backup\2026-12-03-before-nextup-cut; frame-diff over 500 s to end plus frame sheets at every seam stop 80 to 93; removed Next Up stop, stretched logo and Percy plate to cover the still-spoken Percy line, kept track 598.3 s; swapped glitchy xfade approximations (distance, hblur, Flash); re-rendered in place under the same name; timing lists, run sheet md and docx updated; wwd-pictures found Vader alternates.
+**Deliverables:** L:\Winter Wolfs Den review show\EXPOSE\Doom\export\Doom Expose Picture Track v1.mp4 and both Timing List csvs; WWD\reports\Doom-Expose-Edit-Run-Sheet.md; docx in D:\WKP Reports\WWD Doom Expose\ and the Doom movie folder; alternates in D:\WKP\scratch\doom-v3\vader-alts\
+**Flags for Zac:** Percy voice line still in Script C so duration did not shrink; Vader card kept, no swap made.
+
+### 2026-12-03 21:55 - [wwd-vfx] Ian photo tear shot
+**Status:** DONE
+**Trigger:** Zac: rip right down the middle, retargeted to the Ian photo tear as its own shot (no transition, nothing revealed)
+**Actions taken:** rip_photo.py built (free); source photo Raw Footage\picture old.png (father holding Brandon as a boy, past only); rendered 16:9 and 9:16, 5 s, 24 fps; mixed owned tear sounds; README for Premiere; media-map line added. No generic Doom version built.
+**Deliverables:** P:\WWD Kit\Transitions\Rip Down The Middle\ (4 MP4, wav, README.md); copies and script in D:\WKP\Post-Production\projects\ian-trailer\rip\
+**Flags for Zac:** audio not heard by anyone; the tear passes through the dad's right shoulder, the boy stays on the left half; tear shape changes with --seed.
+
+### 2026-12-03 23:20 - Doom expose Percy plug cut and menacing roar
+**Status:** DONE
+**Trigger:** Zac rulings 2026-12-03: keep "I am Doom" but menacing; cut the whole Percy Jackson plug (Next Up does not belong in an expose); re-time and re-render the picture track.
+**Classification:** Review / expose (on-brand, Zac decides alone)
+**Elapsed:** about 40 minutes
+**Actions taken:** backups to scratch\doom\backup\2026-12-03-percy-cut (track, both timing lists, run sheet md and docx, script md and docx, plan.csv). Script C edited in place: Percy line and "Tell no one." cut, "I am Doom." with low, slow, certain direction, 1,368 to 1,355 words (9:41 at 140 wpm); slop_check exit 0; script-room join check PASS. Picture track: Percy plate stop removed, logo stop extended to 14.0 s, later stops shifted 5.571 s, rebuilt stops 87 to 91, assembled 592.700 s. Run sheet md and docx updated (91 stops). Voice-director note appended to its lessons file.
+**Deliverables:** WWD\reports\Doom-Expose-Script-C-Doom-Narrates.md and docx in D:\WKP Reports\WWD Doom Expose\ (copy in EXPOSE\Doom\Reports); run sheet md and docx; L:\Winter Wolfs Den review show\EXPOSE\Doom\export\Doom Expose Picture Track v1.mp4 and both timing lists.
+**Flags for Zac:** logo stop is 14.0 s (over the 10 s limit, slow pull out). ElevenLabs paste text on disk is an older draft, voice-director regenerates. Asset list and rights note still list the Percy card and plate. Nothing posted or spent.

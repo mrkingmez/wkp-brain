@@ -148,4 +148,6 @@ Cleveland (CIN): gusts 44 mph, rain likely, worst on the board. Tennessee (WAS):
 - Official NFL practice reports as published by the league: the practice column comes from the nflverse feed and is Wednesday's. Thursday's lands this afternoon.
 - College injuries, ratings and weather.
 - Thursday practice reports (not out yet).
-- Web-confirmed depth charts and snap roles beyond the dated news items cited (We
+- Web-confirmed depth charts and snap roles beyond the dated news items cited (WebSearch returned other seasons again; Google News RSS worked).
+- Dead cap: no drops proposed this run.
+- Week 12 card grading and tracker predictions.csv rows for Week 13 (not written; lock is Thursday, the logger refuses post-kickoff rows, say the word and I log them before kickoff).

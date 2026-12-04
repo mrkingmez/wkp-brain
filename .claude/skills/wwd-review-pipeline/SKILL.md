@@ -165,7 +165,7 @@ ORDER: header, 1 Title, 2 Full Description (chapters inside), 3 Tags, 4 Hashtags
 6 Cards (exactly 3), 7 End Screen, 8 POST SEQUENCE, 9 Flags, 10 Fair Use (always last).
 
 **6 Cards: ALWAYS exactly 3.** Card 3 is ALWAYS FrostCast (the flagship show). Cards 1 and 2 are
-the best related videos that REALLY EXIST. All three sit before 00:03:00 (average watch time),
+the best related videos that REALLY EXIST. All three sit before 00:05:00 (Zac 2026-12-03: before the 5 minute mark) and NONE in the intro: first card no earlier than about 00:01:30, spaced about a minute apart, each on a line that fits the linked video (average watch time),
 tied to something said in that window. wwd-director must know every video and playlist on the
 channel: the source of truth is WWD\data\video-inventory.md (refresh from VidIQ each run).
 NEVER tell Zac to put a card or end-screen tile on a video or playlist that is not in that

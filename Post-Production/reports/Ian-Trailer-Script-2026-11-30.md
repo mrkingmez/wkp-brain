@@ -1,6 +1,6 @@
 # The Wrench Turner trailer: script for the Premiere edit
 
-Cards: white, bold, soft shadow, two lines at most. 64 pt on 9:16, 54 pt on 16:9. Never over the hands or the wrench. / marks the line break. No VO in either cut.
+Cards: white, bold, soft shadow, two lines at most. 64 pt on 9:16, 54 pt on 16:9. Never over the hands or the wrench. / marks the line break. The voice-over for the 49.9 s cut lives in Ian-Trailer-VO-Script-2026-12-03.md.
 
 ## 45 second version
 
