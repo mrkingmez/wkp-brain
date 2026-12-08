@@ -54,3 +54,10 @@ data/dfs-friend/
 Fantasy-Football/dashboard/*.err
 Fantasy-Football/dashboard/*.out
 Fantasy-Football/dashboard/poller.pid
+
+# added 2026-12-07: production media stays local (some files exceed GitHub 100 MB)
+Post-Production/projects/**/*.mp4
+Post-Production/projects/**/*.mov
+Post-Production/projects/**/*.wav
+Post-Production/projects/ian-trailer/v1-fixes/chk2/
+Post-Production/projects/ian-trailer/v1-fixes/frames/

@@ -849,3 +849,21 @@ UPDATE 2026-12-02 (wwd-rights) to WWD-2026-12-01-01: Script C draft 07 now voice
 **Options:** A. Zac or chief-of-staff marks `ETSY-2026-11-23-01` and `ETSY-2026-12-02-01` CLOSED as superseded by the 2026-12-02 WKD reversal, and re-scopes the still-open Friday-manual-pull question to Kingdom Planners only (now 106 days lapsed, last file `data/etsy-manual-2026-08-20.md`). B. Leave both open; no action is being taken on them either way, so the only cost is log noise on future rollups re-flagging an already-resolved premise.
 **Recommendation:** A — cheap cleanup, and prevents a ninth/tenth rollup re-raising a question Zac already answered in practice on 2026-12-02, same as the trigger-prompt-drift pattern in `INFRA-2026-11-29-01`.
 **Status:** OPEN
+
+---
+
+## [IAN-2026-12-04-01] 2026-12-04 | Daily rollup | Ian trailer VO: three items only Zac can rule
+
+**Blocked:** Final VO sheet (Post-Production\reports\Ian-Trailer-VO-Script-2026-12-03.md, docx in D:\WKP Reports\Ian Book Trailer\) leaves three Zac decisions: the father line, the open, the light leak. No qa-director pass yet. Zac has no weekly tokens for another run before the weekend.
+**Options:** A. Zac rules the three items in one reply next week, then voice-director generates. B. Hold the trailer until credits return (about 12/23 and 12/27).
+**Recommendation:** A. Rulings cost nothing; generation waits on credits anyway.
+**Status:** OPEN
+
+---
+
+## [TRADING-2026-12-04-01] 2026-12-04 | Daily rollup | Crypto watcher loop stops, cause not found
+
+**Blocked:** trading-director's crypto readiness one-pager read OFFLINE gap lines in Investing\watch-week\crypto\decisions.jsonl but did not find why the loop stopped. Zac wants crypto agents working next week.
+**Options:** A. trading-director with software-director diagnoses the stops before Monday. B. Leave crypto paper-only until the stock counted run (ends 2026-12-24) finishes.
+**Recommendation:** A. Diagnosis only, no spend, no orders.
+**Status:** OPEN

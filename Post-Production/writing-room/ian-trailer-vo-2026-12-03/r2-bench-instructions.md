@@ -1,0 +1,9 @@
+# R2 bench instructions (all benches read this first)
+
+Job: rework of the Wrench Turner trailer voice-over after Zac said the script does not fit the book. Mode GENERATE (room draft). Read: D:\WKP\WRITING-ROOM.md, the brief `r2-brief.md`, the draft under review (named in your order), `slotmap.md`, and the old `draft-02.md` for contrast, all in `D:\WKP\Post-Production\writing-room\ian-trailer-vo-2026-12-03\`.
+
+Evidence you can use, unlike every earlier pass: the room has SEEN the v1 frames. LOOK at them with the Read tool: `D:\WKP\scratch\ian-vo\sheet_m.png`, `sheet_m2.png`, `sheet_c.png` (labels give the second), plus `shot-table.md` and `amazon-page.md` (public blurb, 3 reviews) in the same scratch folder, and Ian's own summary `D:\WKP\scratch\ian\wrench-turner-summary.txt`. Facts seen: the hug is his parents (older woman, older man with a hand on the soldier's head); the photo that tears is the young couple at the bonfire; the next shot is the bonfire blow-up with onlookers; the tailgate is two men, one with a hand on the other's shoulder; the ball is in the jack-stand shot only, NOT in the last work shot; the memory shot is a man and a boy at an old pickup, then hands passing a wrench.
+
+Standing rules: no em dashes; no numeric scores; BLUF first then detail; every finding cites a row ID (M1, M2, C1, C2, C3, B-rows, S-rows) or a timecode; findings only, never write replacement lines in your file for lines that are not yours (the dialogue-doctor and others may mark a PROPOSAL, a bare option, only where the brief allows). Fence in `r2-brief.md` applies. Decisions already made, do not re-litigate unless you find a fault: M1 and C3 stay; Thanksgiving week is out; the lost-friend hug line is out; "dad" is allowed only in the memory line before 00:00:09:10. Nothing was heard as audio: say so wherever timing is an estimate.
+
+Write your findings to the file named in your order. Return a 6-line BLUF and the file path.

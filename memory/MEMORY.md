@@ -81,3 +81,4 @@ learnings go here.
 - [Check posted before building](feedback-check-posted-before-building.md) - a where-is question is not a build order; confirm the video is not already live before Shorts (Zac 2026-12-03, Percy 3-4)
 - [No Matt approval on-brand](feedback-no-matt-approval-on-brand.md) - Zac is WWD co-owner, on-brand work needs no Matt OK, never list it as a blocker (Zac 2026-12-03)
 - [Ian ball stays](project-ian-ball-stays.md) - ball shot stays; only wants smile on back-to-work shot, credits back ~12/23 and 12/27 (Zac 2026-12-04)
+- [Ian VO dad line](project-ian-vo-dad-line.md) — dad line allowed on man-and-boy shot, nickname started in childhood, came back vs came home does not matter (Zac 2026-12-04)

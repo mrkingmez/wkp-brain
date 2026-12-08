@@ -1,0 +1,17 @@
+SHOT: HOOD (older man and boy under the hood, memory still, 16:9)
+ATTEMPT: 2
+DATE: 2026-12-03 (prepared), run date: ______
+ENGINE: Nano Banana (partner model in Firefly), exact menu name as shown: ______
+ASPECT RATIO: 16:9   VARIATIONS: 4   CONTENT TYPE: Photo
+PANEL MODE: reference (1 image), role written in the prompt
+REFERENCE FILES: Photograph at floor level, side- 135130 qDc.png (grade, grain, lamp, garage only)
+NEGATIVE FIELD: none (panel has none)
+PROMPT FILE: prompt.txt  WORD COUNT: 133  CHARS: 766
+LINT: PASS   PREFLIGHT: WARN PF05 accepted (boy is intended)
+ONE CHANGE FROM LAST ATTEMPT: added the sentence "Real skin texture, visible pores, true fabric weave." (attempt 1 did not look photo realistic). Redo A drops the reference, redo B swaps the grade line.
+--- ZAC FILLS ---
+SEED SHOWN: ______
+CREDIT READOUT BEFORE CLICK (copy exactly): ______
+PROMPT CUT BY PANEL (no, or where it stopped): ______
+RESULT (kept / failed): ______  FAILED BECAUSE: ______
+WINNER FILE NAME: ______

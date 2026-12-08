@@ -1,46 +1,53 @@
 # Ian Trailer Voice-Over Script
 
-How to read it: one row per moment of the trailer in play order; bold words are spoken, every other row has no voice.
+How to read it: one row per shot, in play order. Bold words are spoken. Times are hours:minutes:seconds:frames at 24 frames a second.
+Read times are given two ways: 120 words a minute (a slow drawl) and 140 words a minute (an easy normal pace).
 
-Voice: a mild drawl, plain and light, mid-range, a clean speaking voice, a slight stretch on the long vowels, unhurried, a man talking across a workbench.
+Voice: one narrator, male, a mild drawl, plain and light, mid-range, a clean speaking voice, unhurried, a man talking across a workbench.
+Always "he", never "I".
 
 ## Main cut (v1, 49.875 s, 24 fps)
 
-| ID | Start | End | Spoken words | Seconds at 140 wpm | Picture | Performance note |
-|---|---|---|---|---|---|---|
-| M1 | 00:00:00:05 | 00:00:02:19 | **He came home / from the war.** | 2.57 | Man under the car, onto the memory ball | Plain and level, a man starting a story he has told before. Small breath at the slash. |
-| M2 | 00:00:05:17 | 00:00:08:17 | **Back then, / he was the Wrench Turner.** | 3.00 | Memory shot at the truck, wrench hand-off | Warmer, a smile you can hear. Lean on "Wrench". Let "back then" hang a beat. |
-| Morph | 00:00:09:10 | 00:00:12:18 | No voice | | Morph R3 to R3b, R3b hold | Wrench clink stands alone. |
-| B1 | 00:00:12:22 | 00:00:14:15 | **Thanksgiving week, / he's home.** | 1.71 | Duffel and gloves | Easy and matter of fact, told in the present. A comma breath, not a stop. |
-| B2 | 00:00:15:23 | 00:00:18:02 | **Lost a friend / in Afghanistan.** | 2.14 | Hug | Same easy voice, a shade quieter. Let the music carry the warmth. |
-| Tear | 00:00:20:07 | 00:00:24:13 | No voice | | Photo tear | Tear sound only. |
-| C1 | 00:00:24:17 | 00:00:26:10 | **His sweetheart / didn't wait.** | 1.71 | Woman at the bonfire | The warmth drops out. Quiet, one phrase, the stop comes after "wait". |
-| Door | 00:00:26:20 | 00:00:30:12 | No voice | | Covered car, door rises | Door rumble plays alone. |
-| C2 | 00:00:30:16 | 00:00:33:16 | **His buddy in Oklahoma / couldn't let go.** | 3.00 | Two men on the tailgate | Lower and heavier, same unhurried pace. Settle on "let go" and stop. Done by 00:00:34:13. |
-| Ball | 00:00:34:13 | 00:00:37:07 | No voice | | Ball rolls toward the car | Music keeps playing under it. Room sound stays alive. |
-| C3 | 00:00:37:10 | 00:00:40:00 | **The car was / the easy part.** | 2.57 | Man working under the car | Dry, almost a shrug, said as one plain, easy phrase. Take of 2.58 s or less. |
-| Cover | 00:00:40:01 | 00:00:43:15 | No voice | | Cover | Chord on the cut. |
-| Author card | 00:00:43:15 | 00:00:45:23 | No voice | | Author card | |
-| Available now card | 00:00:45:23 | 00:00:49:01 | No voice | | Available Now plate card | Never talk over it. |
-| Fade | 00:00:49:01 | 00:00:49:21 | No voice | | Fade | |
+| Shot | In | Out | On screen | Line | Spoken | Who | Voice starts | Voice ends at 120 | Voice ends at 140 | Seconds at 120 | Seconds at 140 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 00:00:00:00 | 00:00:02:12 | Man on a creeper under the red Mustang, wrench up |  | No voice |  |  |  |  |  |  |
+| 2 | 00:00:02:12 | 00:00:02:18 | Light leak over the man under the car |  | No voice |  |  |  |  |  |  |
+| 3 | 00:00:02:18 | 00:00:04:05 | Wider garage at golden hour, his boots, a white ball on the floor |  | No voice |  |  |  |  |  |  |
+| 4 | 00:00:04:05 | 00:00:06:23 | Memory: an older man and a boy at an old pickup's open hood, night shop | M1 | **His dad / called him his wrench turner.** | Narrator | 00:00:04:12 | 00:00:08:00 | 00:00:07:12 | 3.50 | 3.00 |
+| 5 | 00:00:06:23 | 00:00:09:10 | Two hands passing a wrench under the truck | M1 | M1 ends here, then no voice | Narrator |  |  |  |  |  |
+| 6 | 00:00:09:10 | 00:00:11:06 | Wrench hand-off, tighter | | No voice | | | | | | |
+| 7 | 00:00:11:06 | 00:00:12:18 | Wrench hand-off, tightest | | No voice | | | | | | |
+| 8 | 00:00:12:18 | 00:00:15:19 | Duffel bag and work gloves on the bench | | No voice | | | | | | |
+| 9 | 00:00:15:19 | 00:00:20:07 | Porch at sunset, flag, a young soldier home, an older couple greet him | M2 | **He came back / from the war.** | Narrator | 00:00:15:24 | 00:00:18:24 | 00:00:18:14 | 3.00 | 2.57 |
+| 10 | 00:00:20:07 | 00:00:24:13 | Photo of a couple at a bonfire tears in two | | No voice | | | | | | |
+| 11 | 00:00:24:13 | 00:00:26:20 | Argument at the bonfire, the red-haired woman, the man in the brown jacket | C1 | **She had somebody else.** | Narrator | 00:00:24:17 | 00:00:26:17 | 00:00:26:10 | 2.00 | 1.71 |
+| 12 | 00:00:26:20 | 00:00:30:12 | Covered car, garage door rises | | No voice | | | | | | |
+| 13 | 00:00:30:12 | 00:00:34:13 | Two men on a tailgate at night | C2 | **He had to see / about a buddy.** | Narrator | 00:00:30:16 | 00:00:34:04 | 00:00:33:16 | 3.50 | 3.00 |
+| 14 | 00:00:34:13 | 00:00:37:07 | Mustang on jack stands, ball on the floor | | No voice | | | | | | |
+| 15 | 00:00:37:07 | 00:00:40:01 | Man under the Mustang again, wrench up | C3 | **The car was / the easy part.** | Narrator | 00:00:36:20 | 00:00:39:20 | 00:00:39:10 | 3.00 | 2.57 |
+| 16 | 00:00:40:01 | 00:00:43:15 | Book cover | | No voice | | | | | | |
+| 17 | 00:00:43:15 | 00:00:45:23 | Author card | | No voice | | | | | | |
+| 18 | 00:00:45:23 | 00:00:49:01 | Website card | | No voice | | | | | | |
+| 19 | 00:00:49:01 | 00:00:49:21 | Website card fades to black | | No voice | | | | | | |
 
-Total spoken: 39 words. It sits under 70 because only about 64 words of room exist at drawl pace once the morph, the tear, the door rise, the ball shot and the cover stay silent.
+Spoken: 30 words. 14.54 seconds of voice at 120, 12.86 at 140.
 
-## Tighter alt (only if the pictures are reordered later: ball shot out, tailgate before the garage, cover only)
+## Hard limits
 
-M1, M2, B1, B2 and C1 stay as above. Only the end changes.
+- C1 must end by 00:00:26:18 at the latest.
+- C2 must end by 00:00:34:13.
+- C3 must end by 00:00:40:00. It starts at 00:00:36:20, over the end of the light leak and the jack stands, so a take of 3.17 s or less fits.
 
-| ID | Start | End | Spoken words | Seconds at 140 wpm | Picture |
-|---|---|---|---|---|---|
-| C2 | 00:00:27:05 | 00:00:30:05 | **His buddy in Oklahoma / couldn't let go.** | 3.00 | Two men on the tailgate |
-| Door | 00:00:30:21 | 00:00:32:19 | No voice | | Covered car, door rises |
-| C3 | 00:00:32:19 | 00:00:35:09 | **The car was / the easy part.** | 2.57 | Covered car, across the cut onto the man working |
-| Cover | 00:00:37:07 | 00:00:40:21 | No voice | | Cover, push in, fade |
+## Tighter alt (for a 15 second cut only)
+
+| Line | Spoken | Who | Seconds at 120 | Seconds at 140 |
+|---|---|---|---|---|
+| M1 | **His dad / called him his wrench turner.** | Narrator | 3.50 | 3.00 |
+| M2 | **He came back / from the war.** | Narrator | 3.00 | 2.57 |
+| C3 | **The car was / the easy part.** | Narrator | 3.00 | 2.57 |
+
+Start times get set on the 15 second cut.
 
 ## Zac decides
 
-1. "Wrench Turner" spoken aloud in M2: your yes from Ian covered captions. Does it cover the title said out loud too?
-2. Is the sweetheart, the lost friend or the buddy based on someone real Ian knows?
-3. The closer take: 2.58 s or less starting at 00:00:37:10, or 2.54 s or less starting at 00:00:37:11. Or move the chord a few frames later so the line gets a breath after "part".
-4. Music keeps playing under the ball shot: yes?
-5. The AI line Ian pastes names only the scenes. Yes to the writing room rewording it so it covers the voice too?
+Nothing open.

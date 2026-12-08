@@ -1,5 +1,7 @@
 # Doctor Doom Expose: Upload Package Idea
 
+**SUPERSEDED 2026-12-05 by `Doom-Expose-Upload-Package.md` (full package for Script C, Doom narrates).** Kept for history only.
+
 Winter Wolf and KingZ. Nothing is posted or scheduled. You post. Built before the cut is recorded, so chapter times, the go-live date and the music credit are placeholders until the real cut exists. Video: the Doctor Doom character expose, Version A (two hosts), about 8 minutes, from the final script and the run sheet.
 
 Doomsday date: a live web search on 2026-11-30 showed Avengers: Doomsday opening in the US on Friday, 18 December 2026. Recheck on the day you post. The cold open says "less than three weeks away", which is true only through 3 December 2026.

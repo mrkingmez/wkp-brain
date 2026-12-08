@@ -6,7 +6,7 @@ Robinhood items verified: 0 of 13 (stop support, resting limit, fee route, minim
 
 ## Coverage
 
-Scans 58 from 2026-12-01T14:30:01Z to 2026-12-04T02:02:19Z. Watched about 24 percent of the period. OFFLINE gaps: 1. PARTIAL: under the coverage floor of 80 percent.
+Scans 321 from 2026-12-01T14:30:01Z to 2026-12-08T04:07:50Z. Watched about 51 percent of the period. OFFLINE gaps: 3. PARTIAL: under the coverage floor of 80 percent.
 
 ## Ledger zac_60  (Zac can act, starting equity 60)
 
@@ -52,14 +52,14 @@ Entries 3, closed 3, average R -1.08, trades over 1.5R lost: 0.
 
 ## Buy and hold BTC over the same days (the first comparison)
 
-Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -13.59 percent (2026-12-01T14:30:01Z to 2026-12-04T02:02:19Z).
+Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -22.58 percent (2026-12-01T14:30:01Z to 2026-12-08T04:07:50Z).
 
 ## Counting
 
-Counted decisions (score 70 or higher, once per setup run): 3. Plumbing check needs 20, an edge claim needs 50 counted trades.
-Decision lines by action: DROPPED 2, EXIT 7, FILL 7, NO_SETUP 47, OFFLINE 1, REVISION 331, SCAN 58, SIGNAL 3, SIGNAL_QUEUED 9, SKIP 1
-Top skip and unknown reasons: GAP (2); score 38.0 under 70, no trade (1)
-Cost to risk at F95 on evaluated setups: median 1.04 R (a value over 1 R means the documented fee alone exceeds the planned risk).
+Counted decisions (score 70 or higher, once per setup run): 13. Plumbing check needs 20, an edge claim needs 50 counted trades.
+Decision lines by action: DROPPED 2, EXIT 7, FILL 7, NO_SETUP 227, OFFLINE 3, REVISION 331, SCAN 321, SIGNAL 3, SIGNAL_QUEUED 9, SKIP 22
+Top skip and unknown reasons: watch day (Mon) (10); weekend or low-liquidity hours (4); score 33.0 under 70, no trade (3); GAP (2); score 38.0 under 70, no trade (2); score 68.0 under 70, no trade (1); score 67.2 under 70, no trade (1); score 61.2 under 70, no trade (1)
+Cost to risk at F95 on evaluated setups: median 0.60 R (a value over 1 R means the documented fee alone exceeds the planned risk).
 
 ## Open now
 

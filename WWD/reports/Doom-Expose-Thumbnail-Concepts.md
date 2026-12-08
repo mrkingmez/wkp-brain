@@ -25,7 +25,7 @@ Reject any variation that shows a human face or real eye, any readable letters, 
 
 **Layout.** Mask in the left 45 percent, three-quarter view facing right toward the text wall. Right 50 percent is near-black. Logo bottom left. Nothing in the bottom right corner (YouTube's time stamp sits there).
 
-**Firefly prompt (paste as is):**
+**Firefly prompt (paste only the text under the --- line; the ID, KIND, ENGINE, START_FRAME and AUDIO lines above it are log labels and do not go in the panel. Same for Concepts 2 and 3):**
 
 ```prompt
 ID: DT-C1-iron-stare
@@ -132,3 +132,14 @@ Do not judge CTR until the video has about 1,000 impressions, the channel is sma
 Series and season rundowns: add one row per video and one summary row per series (median of its CTR, percent viewed, 30-second retention, subs per 1,000 views) and compare series to series.
 
 Scoreboard columns: Video, Format, Thumbnail version, Days live, Impressions, CTR, Avg percent viewed, Avg view duration, Stayed past 0:30, Subs gained, Views, Subs per 1,000 views, Verdict.
+
+## Build order (graphic-design, 2026-12-05)
+
+Check result: the three prompts pass prompt_lint (PASS x3) and the playbook and STANDARD.md rules (positive wording, one subject, under 730 characters, no references, no franchise names). Thumbnail text stays clear of the roar line "I am Doom", any score and any verdict. One fix was made: the paste line now says to paste only the text under the --- line. Tips below are tagged UNTESTED because nothing has been run on the Firefly Image model for this look.
+
+1. **Concept 1, Iron Stare, first.** Click Generate 3 times (4 pictures per click, about 12 pictures). Change nothing between clicks. Pick the best 2 to 3.
+2. **Keep** the picture where the mask is in the left third facing right, the eye slit glows green, the right half is clean black, and no letters or emblem show. Save the full-size file as `C1-keep-1.png` (and 2, 3) in the log folder.
+3. **If all 12 miss,** attempt 2 changes ONE thing only (for example, "close three-quarter portrait" becomes "close profile portrait"), same wording otherwise. After attempt 3 on one concept, move to the next concept. Do not lengthen the prompt.
+4. **Then Concept 2, Throne of One, 2 clicks (about 8 pictures), keep 1 to 2.** It is the A/B challenger and must be built too. Concept 3 only if C1 and C2 both fail, 1 to 2 clicks.
+5. **Log seeds** in `D:\WKP\data\firefly-prompt-log\doom-thumb\C1-iron-stare\`, `C2-throne-of-one\`, `C3-takes-the-mic\`: one settings-N.txt per click. Fill the PANEL block (engine as shown, seed shown, credit number copied from the Generate button before the click, seed per kept picture). Save kept pictures in the same folder, and tell graphic-design the result so a LESSONS.md row is added that turn.
+6. Photoshop text and logo come after the pick, per the steps above. Text only in code or Photoshop, never in the picture.

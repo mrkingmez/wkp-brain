@@ -19,3 +19,23 @@
 - Data failures: 0 lines.
 - End of state file, main ledger: cash 1968.64, open positions GOOGL, IWM, UNH, XOM, pending signals none.
 - End of state file, Zac-can-act ledger: cash 24274.97, open positions IWM, UNH, XOM, pending signals none.
+
+## 2026-12-04 (ET)
+- Scans: 382. Evaluation lines: 7220. Fresh: 85. COUNTED decisions: 4.
+- Actions today: EXIT 5, FILL 3, REGIME 1, SKIP 7237, TRADE 2, WATCH 2
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7220.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 6102 (in each decisions.jsonl line).
+- Data failures: 120 lines.
+- End of state file, main ledger: cash 25209.72, open positions IWM, META, XOM, pending signals none.
+- End of state file, Zac-can-act ledger: cash 50276.30, open positions IWM, XOM, pending signals META.
+
+## 2026-12-07 (ET)
+- Scans: 383. Evaluation lines: 7220. Fresh: 121. COUNTED decisions: 1.
+- Actions today: EXIT 2, FILL 1, REGIME 1, SKIP 7233, WATCH 9
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7220.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 5750 (in each decisions.jsonl line).
+- Data failures: 40 lines.
+- End of state file, main ledger: cash 49627.92, open positions META, XOM, pending signals none.
+- End of state file, Zac-can-act ledger: cash 50228.74, open positions META, XOM, pending signals none.

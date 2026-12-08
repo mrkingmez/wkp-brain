@@ -106,6 +106,18 @@ Verified 2026-12-03 (Doom Script C draft 08 cut, writing-room\doom-cut-10min\ori
 - Avengers: Doomsday D23 "special look": Doom raises Sentinels, line reported as "Hell answers to me, for I am Doom" (AV Club, ThePrint; secondary only). Any "I am Doom" in a Doomsday-framed piece now echoes the trailer too.
 - Doomsday trailer: Sue Storm "Victor was always the smartest guy in every room" (Slashfilm); mother-and-son tapestry read (SYFY); Den of Geek Iron Man 2008 Jericho pose callback; SYFY headline "Doom Even More Powerful Than Thanos".
 
+Verified 2026-12-04 (Wrench Turner VO R2, writing-room\ian-trailer-vo-2026-12-03\r2-originality-01.md):
+- "He came home from the war" opens Tom Waits "Swordfishtrombone" (Swordfishtrombones, 1983), a song about a returning soldier. Lyric neighbor, clearance lane. Earlier "no owner" notes for M1 were tagline-only.
+- Alan Jackson "Drive (For Daddy Gene)" (2002, ACM video of the year): boy and father, old pickup they fixed together, dead-father tribute, ends on the grown son with his own kids. Neighbor for any father-son-pickup memory beat.
+- Last Tour Home (2026, Freestyle Digital): withdrawn vet on an Oregon ranch, grief and secrets. Genre neighbor only.
+- No owner: "his wrench turner", "found out with everyone", "they lost a friend over there", "the car was the easy part", "home was just the start", "she had someone else" (soldier).
+
+Verified 2026-12-04 (Wrench Turner VO R2 pass 2, r2-originality-02.md):
+- "He came back from the war" sits on Darryl Worley "I Just Came Back from a War" (2006, Here and Now, No. 18 Hot Country, about a veteran struggling at home). Song-title neighbor, clearance lane; closer to a drawl register than Waits. Lyric and chorus hook not read.
+- "Ruby, Don't Take Your Love to Town" (Mel Tillis; Jennings 1967, Rogers 1969): veteran plus faithless partner register neighbor. "Somebody else" not found in it.
+- "He came back from the war" plus "She had somebody else" = Dear John letter pair stated flat (Dear John 2010).
+- No owner: "she had somebody else" (soldier), "went to Oklahoma for a buddy", "back then he was the Wrench Turner".
+
 Verified 2026-11-12 (Opus affiliate how-to, writing-room\opus-push\originality-01.md):
 - "One episode, N shorts/posts" = Opus Clip's own homepage tagline "1 long video, 10 viral clips" (opus.pro) plus the repurposing-blog headline genre built on it. On an Opus affiliate video it reads as the vendor ad. Check hook, loop close, thumbnail and titles together.
 - A "score out of ten" on screen over Opus footage gets read as Opus's own virality score.
