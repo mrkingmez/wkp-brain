@@ -81,3 +81,8 @@ How WKP defines terms. Owner: chief-of-staff. Built 2026-11-21 from `SOP\`, root
 | Main effort | The single venture Zac names as focus. Currently none |
 | ACTIVE / ACTIVE-UNSCHEDULED / DORMANT | Venture status categories in root CLAUDE.md. Only Zac moves a venture between them |
 | Project board | `REFERENCE\PROJECT-BOARD.md` |
+| Fawn Forest Investments | Zac's name for the Trading department (director trading-director). Paper only |
+| intel | Trading bench: company news, world events, economic calendar (Zac may say "intell") |
+| pattern-historian | Trading bench: historical patterns and replays with held-out months |
+| Frozen watch week | The counted paper run to 2026-12-24 (stocks and crypto). Code, config and counted files do not change |
+| Shadow regime run | Separate paper ledger testing the regime-switching rules beside the frozen watch week. Not counted toward go-live |

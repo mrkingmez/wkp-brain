@@ -1,0 +1,13 @@
+# source_sha256  copy_sha256  source -> copy (copied 2026-12-08, unmodified)
+b213bebc5c2e98b1179d997fad73e27219d0d75ab0f4723bdd353c6859ba5237  b213bebc5c2e98b1179d997fad73e27219d0d75ab0f4723bdd353c6859ba5237  software/wkt-crypto-watcher/config.yaml -> vendor/crypto/config.yaml
+e6bd7f8ae44d458f5a6659f37b61cf64aea9df19249fd653e32fbde35e8b1fa6  e6bd7f8ae44d458f5a6659f37b61cf64aea9df19249fd653e32fbde35e8b1fa6  software/wkt-crypto-watcher/wkt_crypto/risk.py -> vendor/crypto/risk.py
+f9b83ad54ef8afe2d18b94ccbfcdd8c91b39c8e0c9ad9c25236907e1fd79d34d  f9b83ad54ef8afe2d18b94ccbfcdd8c91b39c8e0c9ad9c25236907e1fd79d34d  software/wkt-alpaca-watcher/wkt/__init__.py -> vendor/stock/__init__.py
+38b4285666a2ce9fb5b3aa26cea2e0e97778099f1e5e88b6278a095ebad93b56  38b4285666a2ce9fb5b3aa26cea2e0e97778099f1e5e88b6278a095ebad93b56  software/wkt-alpaca-watcher/wkt/config.py -> vendor/stock/config.py
+24d1d04b4d0279ef4b45ba1ab3cc532a68670bdf9fc5c48b755e29ccb97618dc  24d1d04b4d0279ef4b45ba1ab3cc532a68670bdf9fc5c48b755e29ccb97618dc  software/wkt-alpaca-watcher/config.yaml -> vendor/stock/config.yaml
+6ea1450ba1e8cbc487a45097ff130a9c15fdea6327fe1527991e2a644a117ce7  6ea1450ba1e8cbc487a45097ff130a9c15fdea6327fe1527991e2a644a117ce7  software/wkt-alpaca-watcher/wkt/engine.py -> vendor/stock/engine.py
+41a257cff626588e78d47068957445007ce9dfa6f98406a62bc174ef22ee8460  41a257cff626588e78d47068957445007ce9dfa6f98406a62bc174ef22ee8460  software/wkt-alpaca-watcher/wkt/indicators.py -> vendor/stock/indicators.py
+23727d137667491e5d6fb9d096120d53295a4afca93d5fdad7acbac3d35bbf70  23727d137667491e5d6fb9d096120d53295a4afca93d5fdad7acbac3d35bbf70  software/wkt-alpaca-watcher/wkt/logio.py -> vendor/stock/logio.py
+dc7a20460ff0b87f6115735df17c7455b3cd79eb9d24c87633c5698688a2b99e  dc7a20460ff0b87f6115735df17c7455b3cd79eb9d24c87633c5698688a2b99e  software/wkt-alpaca-watcher/wkt/regime.py -> vendor/stock/regime.py
+fd739a2782068d55a0d85e37dde2518672c706c4a09cda806dffc76a57a75e23  fd739a2782068d55a0d85e37dde2518672c706c4a09cda806dffc76a57a75e23  software/wkt-alpaca-watcher/wkt/risk.py -> vendor/stock/risk.py
+1ecc96a448a0fc689dd9443d3fa913f333f4d6f39b0238b80d61c45c358e75a1  1ecc96a448a0fc689dd9443d3fa913f333f4d6f39b0238b80d61c45c358e75a1  software/wkt-alpaca-watcher/wkt/scoring.py -> vendor/stock/scoring.py
+6d458be9208ab8d43e942464feea9f2857e93bb272ef0d9b7cde221473851784  6d458be9208ab8d43e942464feea9f2857e93bb272ef0d9b7cde221473851784  software/wkt-alpaca-watcher/wkt/stats.py -> vendor/stock/stats.py

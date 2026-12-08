@@ -1,6 +1,6 @@
 # Watch week scorecard (paper only)
 
-Generated 2026-12-07 21:00 UTC. Config hash counted: b559c847b5717f4a. Source files: decisions.jsonl (31939 lines, 31939 with this hash), paper-trades.csv (26 rows, 26 with this hash). 
+Generated 2026-12-08 21:00 UTC. Config hash counted: b559c847b5717f4a. Source files: decisions.jsonl (39165 lines, 39165 with this hash), paper-trades.csv (27 rows, 27 with this hash). 
 
 Not financial advice. No real order was ever placed. Trades are our own simulated fills.
 
@@ -16,13 +16,13 @@ Not financial advice. No real order was ever placed. Trades are our own simulate
 - End rule: last day 2026-12-24. Open trades are closed at the last mark seen by the final scan (close to, not equal to, the official close).
 
 ## Counts (each traceable to lines in decisions.jsonl)
-- COUNTED decisions (score 70 or higher, once per setup): 12. TRADE 9, WATCH 3. These are the decisions that count toward the 50.
-- Evaluation lines (TRADE, SKIP, WATCH), all logged, NOT the counted number: 31800. TRADE 9, WATCH 20, SKIP 31771.
-- Fresh evaluations (a new closed bar was actually scored): 383. TRADE 9, WATCH 20, SKIP 354.
-- Fresh evaluations by regime tag: RANGE 383.
+- COUNTED decisions (score 70 or higher, once per setup): 14. TRADE 11, WATCH 3. These are the decisions that count toward the 50.
+- Evaluation lines (TRADE, SKIP, WATCH), all logged, NOT the counted number: 39000. TRADE 11, WATCH 28, SKIP 38961.
+- Fresh evaluations (a new closed bar was actually scored): 506. TRADE 11, WATCH 28, SKIP 467.
+- Fresh evaluations by regime tag: RANGE 506.
 
 ## MAIN ledger (fills at the next hourly bar open)
-- Paper trades opened: 8. Closed: 6 (of those closed by the end rule at the last mark: 0). Still open, not in P and L: 2.
+- Paper trades opened: 9. Closed: 6 (of those closed by the end rule at the last mark: 0). Still open, not in P and L: 3.
 - Win rate (net above zero, at the run's own 5 bps haircut): 1 of 6 = 16.7 percent.
 - Average R (net P and L over risk at entry): -0.453 over 6 trades.
 - Gross P and L (before slippage and fees): -535.99
@@ -52,7 +52,7 @@ Results split by regime tag at entry:
 | Regime | Trades | Wins | Net P and L |
 |---|---|---|---|
 | RANGE | 6 | 1 | -677.41 |
-- Day trades (opened and closed the same ET day): 2. Most in any rolling 5 trading days: 2 (limit 3). Most in one calendar month: 2 (limit 3). Entries refused by the PDT guard: 1. Rule text NOT confirmed, holidays not modeled.
+- Day trades (opened and closed the same ET day): 2. Most in any rolling 5 trading days: 2 (limit 3). Most in one calendar month: 2 (limit 3). Entries refused by the PDT guard: 2. Rule text NOT confirmed, holidays not modeled.
 
 Every closed trade (trace):
 
@@ -109,21 +109,21 @@ Every closed trade (trace):
 | Z0002 | IWM | D001707 (1707) | D026076 (26076) | stop | -333.9 | -358.67 | -1.036 |
 
 ## Buy-and-hold baseline (SPY, same IEX bars, from the scan marks in decisions.jsonl)
-- SPY mark 734.84 at 2026-12-01T14:30:12Z (line 21) to 720.85 at 2026-12-07T20:59:43Z (line 31938): -1.904 percent.
-- main ledger net P and L as percent of the book: -0.677 percent (versus baseline -1.904).
-- zac ledger net P and L as percent of the book: -0.306 percent (versus baseline -1.904).
+- SPY mark 734.84 at 2026-12-01T14:30:12Z (line 21) to 724.87 at 2026-12-08T20:59:43Z (line 39164): -1.357 percent.
+- main ledger net P and L as percent of the book: -0.677 percent (versus baseline -1.357).
+- zac ledger net P and L as percent of the book: -0.306 percent (versus baseline -1.357).
 
 ## Plan checks (the numbers, not a verdict)
-- Counted decisions: 12 (the plan asks for 50).
+- Counted decisions: 14 (the plan asks for 50).
 - Zac-ledger closed trades: 5. About 20 means the plumbing works, 50 or more is needed before any edge claim.
 - Zac-ledger net P and L at 30 bps each side: -927.14 (NOT positive). The plan passes only if this is positive.
 - This scorecard is evidence for the trading-director and Zac. It never says go live.
 
 ## Skip reasons (SKIP lines)
-- bar already evaluated, nothing new: 16887
+- bar already evaluated, nothing new: 22990
 - max open positions reached: 9056
-- already holding or signal pending: 5254
-- no setup on the latest closed bar: 354
-- FAIL: 220
+- already holding or signal pending: 6188
+- no setup on the latest closed bar: 467
+- FAIL: 260
 
 Checks for QA: totals above equal the sums of the table rows; decision ids resolve to decisions.jsonl lines; if results look too good, check the haircut and the stop-first assumption before believing them.

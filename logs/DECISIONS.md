@@ -897,3 +897,25 @@ UPDATE 2026-12-02 (wwd-rights) to WWD-2026-12-01-01: Script C draft 07 now voice
 **Status:** OPEN (Zac, generate-by 2026-12-16)
 
 - 2026-12-08 UPDATE to KDP-2026-12-02-01 (kdp-director): books rebuilt after buyer's-eye pass. Zac gave no pen name ruling (his 12-07 words: "something we are both proud put both our names on"). Recommendation in the Step By Step doc: one name of Zac's choice in the Author box, Claude not listed. Blank to fill in; the name goes in via "1 Put my name in the books". Still open, with proof copy order, finish and Expanded Distribution.
+
+## [TRADING-2026-12-08-01] 2026-12-08 | trading-director | Stop rule: 2 x one-hour ATR on trades held overnight
+
+**Blocked:** Nothing. Paper runs unchanged. The XLF paper loss was 2.45 times its planned risk because the stock opened 1.5 percent under a 1.05 percent stop. Stops so far are 0.7 to 2.5 percent wide for holds of up to 5 sessions. This is a locked rule (wkt-locked-rules.md), so only Zac changes it.
+**Options:** A. Keep the rule through 12-24, then test one alternative on paper (stop measured on daily ATR, smaller size). B. Change the locked rule now (restarts the counted run). C. Keep it for good.
+**Recommendation:** A.
+**Status:** OPEN (Zac)
+
+## [TRADING-2026-12-08-02] 2026-12-08 | trading-director | Crypto: the PC being off cost more than the market did
+
+**Blocked:** Crypto paper results are not usable while the watcher drops out. The Zac ledger lost 6.46R on BTC; the watcher was down about 45 hours and that ledger has no resting stop. Candles suggest about 1.1R had it been running. Related: TRADING-2026-12-04-01.
+**Options:** A. Zac leaves the main PC on and signed in; software-director adds a restart check to the crypto task AFTER 12-24 or sooner only on Zac's yes (the task is part of the frozen run). B. Stop crypto paper until the second machine can host it.
+**Recommendation:** A. Before any real crypto: confirm on Robinhood itself whether a resting stop can be set for the coin (NOT VERIFIED).
+**Status:** OPEN (Zac)
+
+## [TRADING-2026-12-08-03] 2026-12-08 | trading-director | Which "Liquid trading", and the three sites' terms
+
+**Blocked:** Nothing is pulled from any of the three. Best match is liquid.trade (title "Liquid Trading", built on Hyperliquid), medium to high confidence. Its terms bar automated access. Hyperliquid's terms bar persons residing in the United States. Forex Factory and Capitol Trades terms could not be retrieved. Detail: Investing\research\site-terms-2026-12-08.md.
+**Options:** A. Zac reads these sites himself in his browser; code uses official sources only (Fed, BEA, House Clerk). B. Zac names a different "Liquid" site for a new check.
+**Recommendation:** A. Do not open a Hyperliquid account or connect a wallet. No perpetual futures or leverage (not in the locked rules).
+**Also:** the Senate disclosure page quotes federal law barring use of congressional trade reports for a commercial purpose (5 U.S.C. 13107); whether using them to pick your own trades counts is not determined. Ask a lawyer before anything is sold or relied on from them (affects the trader-pelosi skill, not changed).
+**Status:** OPEN (Zac, confirm the site only)

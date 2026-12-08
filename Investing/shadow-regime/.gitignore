@@ -1,0 +1,4 @@
+# raw logs and state stay local, only the small scorecard is tracked
+*
+!.gitignore
+!scorecard.md

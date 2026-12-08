@@ -1,14 +1,6 @@
 {
  "bar_hashes": {
   "BTC-USD": {
-   "2026-12-03T03:00:00Z": "9b03b7c484631aa06c9316d0b307b9996f6b54dab0e7dc45e02af5dc13114631",
-   "2026-12-03T04:00:00Z": "32c0334c548c728b680c0f662237e00d15579d5d209f4a38f45cce5027130af2",
-   "2026-12-03T05:00:00Z": "6c6a833b178834086c979cb4f859c592947f316f5d064b01bceefd668e9fd4de",
-   "2026-12-03T06:00:00Z": "2c8d94ec28fd5f1ab087183ee873d6b0a09e79f6bd918c0b0a4712128d507c35",
-   "2026-12-03T07:00:00Z": "5374864c64c6e1a21aa0e028e870d3a2a4356f656ed12b853a33e7e3a0dd1864",
-   "2026-12-03T08:00:00Z": "322d4850edb64e133205d9551d56084ccc09ce792ade4b136f95c5d5fd6573b3",
-   "2026-12-03T09:00:00Z": "236e3ed0cb1b61dd487d57b72880e14a19715ec0f62d3b2f8744850f4b4539cc",
-   "2026-12-03T10:00:00Z": "0355756429c8adffeb566040e59d38cf8f9f7e1222d1ea99348d12d5f47d74b4",
    "2026-12-03T11:00:00Z": "6ced129318a940d1a1b706f046c14c86257ef2c677b9603fe5bde6c0f1681fb0",
    "2026-12-03T12:00:00Z": "3713ea5185033baec4dd81888b8d234a05c3585c7ea2d942588bf99d6aaab534",
    "2026-12-03T13:00:00Z": "6f3c210d526f31eafa937efab0c4676234aef099c9e0b87e3474d7f7b4a14eb5",
@@ -129,17 +121,17 @@
    "2026-12-08T08:00:00Z": "f3c0708492f7123ca1b6f7400c129971a98c01c9a0619dc00fe178a0a5a3a9f6",
    "2026-12-08T09:00:00Z": "1c986b4d38718438ac80a036f23ac0aabf05db68647bba6f88dae8cc4fa988a7",
    "2026-12-08T10:00:00Z": "4e01356473dad15c8e20ca31eb4d291b8af04c02883037861a0e6a0cbb485a0d",
-   "2026-12-08T11:00:00Z": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf"
+   "2026-12-08T11:00:00Z": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf",
+   "2026-12-08T12:00:00Z": "c97d375aa327303ab460399d7fa36aa922dcf3aa65d34baf998aac7de0769174",
+   "2026-12-08T13:00:00Z": "5ec116935b9895f444042f7c5aa0c6d9f2eacc47a78684bde2f39a6e71dffa2f",
+   "2026-12-08T14:00:00Z": "2049d335c774b5bf47d3e0d175119f3c8287e2a4387443d8ddfd11538f18d750",
+   "2026-12-08T15:00:00Z": "18174c240379c93a78e81bf08c3eea8b8b61bb3faea7b28569bed6686017c226",
+   "2026-12-08T16:00:00Z": "fc347780781ce8a084e5f5cb229791e0cdf1ecc6e8c2c83a1a9f9ea93699ad73",
+   "2026-12-08T17:00:00Z": "20cc3242abc6051d3c36b11b3de6988852a46df33c46728f1c26cc3452b54409",
+   "2026-12-08T18:00:00Z": "954f0d03e08877b87df9540179c586d55eedbd2e736fb76156b7ed1f32da0066",
+   "2026-12-08T19:00:00Z": "07c37890c69b62d01ce66a8a502e79badd6a877f301637a48cf09eb89027ca10"
   },
   "ETH-USD": {
-   "2026-12-03T03:00:00Z": "f48d47894e1586f2afc952bdd563dec14409bd1bbb2c1ac818df4fd0b26d2b44",
-   "2026-12-03T04:00:00Z": "9d492297688ea568b596035b7549a23918cd16114051586d63085eb15a3f649a",
-   "2026-12-03T05:00:00Z": "37fd1f26fbbecc65f6a6f9085f7d6cab25fb5972d8fed60b35e88949cdf14c38",
-   "2026-12-03T06:00:00Z": "3fa008eb119ff5b44b819f6ad774b016e2102a22c8f46d7c16874de3b71c6af4",
-   "2026-12-03T07:00:00Z": "2c292378993ed33c5b74756d7141ace960bfedd34ea3b6b75dc6e38e6c35be15",
-   "2026-12-03T08:00:00Z": "efbf3d31731566a6d0493faa69e54c968e116190c04e135b003cb029d678fcba",
-   "2026-12-03T09:00:00Z": "7544637dbe56dfd8bc527b8cabfdfac652fd169927f666fb192d031b6ffdb388",
-   "2026-12-03T10:00:00Z": "699f3307718247fd5187e89e93c6c5b5234225e37c81734ba1c431ea5f37d7a0",
    "2026-12-03T11:00:00Z": "e600c9e0f7086f2cea97cdeb2d6db542ddd7aa3b237a1d33fdd5516b287f4afa",
    "2026-12-03T12:00:00Z": "cafa1aad483feb565717daa1e97abb811b1c278387ecebdf5e57c81ba9601668",
    "2026-12-03T13:00:00Z": "93c6dff21fe542f997d8c32e10f17c34bc8e33eb2722b1e42bb058e9f6b7d571",
@@ -260,17 +252,17 @@
    "2026-12-08T08:00:00Z": "c2cf8fdc1362404b514487204b63369f1ca78cfa703c7a59be2d69044adc84e5",
    "2026-12-08T09:00:00Z": "43b10641f595fe3e4e89adc340f38e7ab44d159c934c05a32468227252e579b7",
    "2026-12-08T10:00:00Z": "bb6ff91259341ae92aa5b6ae543d1d509b69a7d5b971434ec73a295f485ffc85",
-   "2026-12-08T11:00:00Z": "fd1a32a35f42c6b026a6c20edb33a12d719c17754265f25a3cce5145e5d2d394"
+   "2026-12-08T11:00:00Z": "fd1a32a35f42c6b026a6c20edb33a12d719c17754265f25a3cce5145e5d2d394",
+   "2026-12-08T12:00:00Z": "38a20dd6ec17d9665f90724e422cabf40947d337904f4820e11e17164ee52870",
+   "2026-12-08T13:00:00Z": "a51157eb6ceb6db105b1f4fdc156d50a70a3256fc9e792304ecef0a2f7f775d8",
+   "2026-12-08T14:00:00Z": "d550015c654afe4630de25be7dfcdd63618df20850ff4730c4b8913a9a5929c7",
+   "2026-12-08T15:00:00Z": "0f471426485e1e1ecfc37b75dd59ab719be66291ca084071524dab3bf4a26a11",
+   "2026-12-08T16:00:00Z": "97d83bca6deae32722d74c51898fe7987f647457e1c933230f8956f98f949c80",
+   "2026-12-08T17:00:00Z": "bf7a93b31aa0ae2e594888998e7f3a9b474ff93427bada7d9f5474b21a4c0ff0",
+   "2026-12-08T18:00:00Z": "5b12541cfab55e637b381fa60f57f347e637e3c033a629ca144fe62476f214df",
+   "2026-12-08T19:00:00Z": "f852e5cb6d59902ddf353787e55fb69ff16a427c6d2b73fee42800e54a0f3d57"
   },
   "SOL-USD": {
-   "2026-12-03T03:00:00Z": "8e7bd4f795f010a89388b80d824e90c891893f6924adcc45bfb8edf4b5ccebb0",
-   "2026-12-03T04:00:00Z": "6c34f16c14970d9148c4c78525c669ed8bd9d415d6ecd90a1d89677528ac757a",
-   "2026-12-03T05:00:00Z": "5d6531c16e1c3e85e69f4b8cbd464fe10127c7adac5004237d9e2b8fad6fdc66",
-   "2026-12-03T06:00:00Z": "6218978b67bb0cb17336a26bd6ee46faeccd5119f08d2c20412b225012e86dfb",
-   "2026-12-03T07:00:00Z": "81f13cf25562d2f3fb1cc92b24af482d56b48f7e0261ed54622c676dd0c8413f",
-   "2026-12-03T08:00:00Z": "51b1d29047181c4bd69a8f65df3891e36f8c0978568a19be8cb11af7f18d776b",
-   "2026-12-03T09:00:00Z": "ac4b15d84f4170d7df60dbe2b5eaa4e5312980390824e4343a08727b76fca9a3",
-   "2026-12-03T10:00:00Z": "43ae8bf2e870ef907db5aa323732e00bd2690c1b485f438fa8afbe09e0eb4c1a",
    "2026-12-03T11:00:00Z": "2a2d58d8981d9683c632229a5f3d2cc7948bca02d05a07c121dbddecfd1a1ff4",
    "2026-12-03T12:00:00Z": "26c8f30a8c52872ea0fffbf4090718344ce799961891fb091c565301d2794338",
    "2026-12-03T13:00:00Z": "d7d5f211182a47cbdcbd56fa7f9b168ea748380ccd0d63b5a582a6c41f84b725",
@@ -391,101 +383,75 @@
    "2026-12-08T08:00:00Z": "4a6b6ea1a8c72a42921cbffd0b9211bbed2592b6136954733676b4d3c643fa4b",
    "2026-12-08T09:00:00Z": "7ebe7258a01e748652ee6f187b16be5ddd022dc38813f5eb7cde62c583e56b03",
    "2026-12-08T10:00:00Z": "968c229ad64f15443a765809d8e5b0ad24a37ae40f842711ba2c2e2d9a653333",
-   "2026-12-08T11:00:00Z": "250fb06334f6ae73486654021ff2aa190f917aaf46885f3883542e51f58c4c5b"
+   "2026-12-08T11:00:00Z": "250fb06334f6ae73486654021ff2aa190f917aaf46885f3883542e51f58c4c5b",
+   "2026-12-08T12:00:00Z": "e4e39e8224a3e6b181dba1885e1da4d94c172a7c842fd372e9d9e7e7d6e85f6f",
+   "2026-12-08T13:00:00Z": "88e245c8e0b90eb9bafad326697b4a172cc69f6af6af8f84b47850972c5fcded",
+   "2026-12-08T14:00:00Z": "789a3f5098b3537856551f59dac931208acbbffb105b7de7a091d39b8b097330",
+   "2026-12-08T15:00:00Z": "6f5cadf30b5ffe9071f2bd7545a0f91fc80f3acf9107fa8be935f265f828ae88",
+   "2026-12-08T16:00:00Z": "667751ba4ffd34b80ed12d2775bf9e2de67f38a186969bfcd7bed8d76d2a0fed",
+   "2026-12-08T17:00:00Z": "beb69e1b8fe4b56373ee6e3f94cdc53ad7e9feebd6347160c07a9bb6c7b21f41",
+   "2026-12-08T18:00:00Z": "6676b8cc3fd943cfa85b797c5c3c12341038528afbc0409a7078d17fc814abc7",
+   "2026-12-08T19:00:00Z": "58e07937dcc406cd1f73521925318269a32943d36bfdfb6763d581fc83c14d2a"
   }
  },
  "breaker": {
   "bad": 0,
-  "good": 71,
+  "good": 101,
   "open": false
  },
  "config_hash": "c79888402483654f",
  "ended": false,
  "journal": null,
  "last_eval_t": {
-  "BTC-USD": "2026-12-08T11:00:00Z",
-  "ETH-USD": "2026-12-08T11:00:00Z",
-  "SOL-USD": "2026-12-08T11:00:00Z"
+  "BTC-USD": "2026-12-08T19:00:00Z",
+  "ETH-USD": "2026-12-08T19:00:00Z",
+  "SOL-USD": "2026-12-08T19:00:00Z"
  },
  "last_quote_ts": {
-  "BTC-USD": "2026-12-08T13:54:54Z",
-  "ETH-USD": "2026-12-08T13:54:55Z",
-  "SOL-USD": "2026-12-08T13:54:56Z"
+  "BTC-USD": "2026-12-08T21:26:22Z",
+  "ETH-USD": "2026-12-08T21:26:20Z",
+  "SOL-USD": "2026-12-08T21:26:23Z"
  },
- "last_scan": "2026-12-08T13:54:57Z",
+ "last_scan": "2026-12-08T21:26:23Z",
  "ledgers": {
   "main": {
-   "cash": 52598.15910957771,
+   "cash": 73112.93271148298,
    "day": "2026-12-08",
    "day_start": 98677.05896319683,
    "kill_logged": false,
    "pending": {},
    "positions": {
-    "T000008": {
+    "T000010": {
      "bar_exit": null,
-     "bar_hash": "bb6ff91259341ae92aa5b6ae543d1d509b69a7d5b971434ec73a295f485ffc85",
-     "bar_t": "2026-12-08T10:00:00Z",
-     "cost_r": 0.2594,
-     "cost_r_f95": 0.8647,
-     "decision_id": "D000986",
-     "entry_raw": 1455.26,
-     "entry_ts": "2026-12-08T12:09:36Z",
+     "bar_hash": "954f0d03e08877b87df9540179c586d55eedbd2e736fb76156b7ed1f32da0066",
+     "bar_t": "2026-12-08T18:00:00Z",
+     "cost_r": 0.2296,
+     "cost_r_f95": 0.7652,
+     "decision_id": "D001058",
+     "entry_raw": 47802.02,
+     "entry_ts": "2026-12-08T20:11:07Z",
      "fee_in": 0.0,
-     "fill": 1457.44289,
-     "first_bar_t": "2026-12-08T13:00:00Z",
-     "haircut_bps": 15,
-     "last_bar_checked": null,
-     "low_liq": false,
-     "pair": "ETH-USD",
-     "parts": {
-      "base": 55,
-      "market_mood": 3.2,
-      "momentum_turn": 8,
-      "rsi_reset": 10,
-      "trend_strength": 0,
-      "volume": 0
-     },
-     "qty": 14.7116729,
-     "risk_usd": 493.385294712534,
-     "score": 76.2,
-     "setup": "trend_pullback",
-     "stop": 1423.9058953926408,
-     "target": 1541.2853765183984,
-     "tid": "T000008",
-     "touched": null,
-     "weekend": false
-    },
-    "T000009": {
-     "bar_exit": null,
-     "bar_hash": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf",
-     "bar_t": "2026-12-08T11:00:00Z",
-     "cost_r": 0.2542,
-     "cost_r_f95": 0.8472,
-     "decision_id": "D000996",
-     "entry_raw": 47511.56,
-     "entry_ts": "2026-12-08T13:09:47Z",
-     "fee_in": 0.0,
-     "fill": 47582.82734,
-     "first_bar_t": "2026-12-08T14:00:00Z",
+     "fill": 47873.72303,
+     "first_bar_t": "2026-12-08T21:00:00Z",
      "haircut_bps": 15,
      "last_bar_checked": null,
      "low_liq": false,
      "pair": "BTC-USD",
      "parts": {
       "base": 55,
-      "market_mood": 8.0,
+      "market_mood": 3.2,
       "momentum_turn": 8,
       "rsi_reset": 10,
       "trend_strength": 0,
-      "volume": 0
+      "volume": 5
      },
-     "qty": 0.51778085,
-     "risk_usd": 584.884354990836,
-     "score": 81.0,
+     "qty": 0.50906793,
+     "risk_usd": 633.2081538557248,
+     "score": 81.2,
      "setup": "trend_pullback",
-     "stop": 46453.22906499459,
-     "target": 50406.823027513536,
-     "tid": "T000009",
+     "stop": 46629.86515457712,
+     "target": 50983.36771855721,
+     "tid": "T000010",
      "touched": null,
      "weekend": false
     }
@@ -500,51 +466,27 @@
    "day_start": 96080.28078241367,
    "kill_logged": false,
    "pending": {
-    "S000004": {
-     "atr": 16.768497303679652,
-     "bar_hash": "bb6ff91259341ae92aa5b6ae543d1d509b69a7d5b971434ec73a295f485ffc85",
-     "bar_t": "2026-12-08T10:00:00Z",
-     "close": 1450.0,
-     "cost_r": 0.2594,
-     "cost_r_f95": 0.8647,
-     "created": "2026-12-08T12:09:36Z",
-     "decision_id": "D000986",
-     "id": "S000004",
+    "S000007": {
+     "atr": 621.9289377114414,
+     "bar_hash": "954f0d03e08877b87df9540179c586d55eedbd2e736fb76156b7ed1f32da0066",
+     "bar_t": "2026-12-08T18:00:00Z",
+     "close": 47592.59,
+     "cost_r": 0.2296,
+     "cost_r_f95": 0.7652,
+     "created": "2026-12-08T20:11:07Z",
+     "decision_id": "D001058",
+     "id": "S000007",
      "low_liq": false,
-     "pair": "ETH-USD",
+     "pair": "BTC-USD",
      "parts": {
       "base": 55,
       "market_mood": 3.2,
       "momentum_turn": 8,
       "rsi_reset": 10,
       "trend_strength": 0,
-      "volume": 0
+      "volume": 5
      },
-     "score": 76.2,
-     "setup": "trend_pullback",
-     "weekend": false
-    },
-    "S000005": {
-     "atr": 564.799137502706,
-     "bar_hash": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf",
-     "bar_t": "2026-12-08T11:00:00Z",
-     "close": 47851.51,
-     "cost_r": 0.2542,
-     "cost_r_f95": 0.8472,
-     "created": "2026-12-08T13:09:47Z",
-     "decision_id": "D000996",
-     "id": "S000005",
-     "low_liq": false,
-     "pair": "BTC-USD",
-     "parts": {
-      "base": 55,
-      "market_mood": 8.0,
-      "momentum_turn": 8,
-      "rsi_reset": 10,
-      "trend_strength": 0,
-      "volume": 0
-     },
-     "score": 81.0,
+     "score": 81.2,
      "setup": "trend_pullback",
      "weekend": false
     }
@@ -560,51 +502,27 @@
    "day_start": 57.6482106161608,
    "kill_logged": false,
    "pending": {
-    "S000004": {
-     "atr": 16.768497303679652,
-     "bar_hash": "bb6ff91259341ae92aa5b6ae543d1d509b69a7d5b971434ec73a295f485ffc85",
-     "bar_t": "2026-12-08T10:00:00Z",
-     "close": 1450.0,
-     "cost_r": 0.2594,
-     "cost_r_f95": 0.8647,
-     "created": "2026-12-08T12:09:36Z",
-     "decision_id": "D000986",
-     "id": "S000004",
+    "S000007": {
+     "atr": 621.9289377114414,
+     "bar_hash": "954f0d03e08877b87df9540179c586d55eedbd2e736fb76156b7ed1f32da0066",
+     "bar_t": "2026-12-08T18:00:00Z",
+     "close": 47592.59,
+     "cost_r": 0.2296,
+     "cost_r_f95": 0.7652,
+     "created": "2026-12-08T20:11:07Z",
+     "decision_id": "D001058",
+     "id": "S000007",
      "low_liq": false,
-     "pair": "ETH-USD",
+     "pair": "BTC-USD",
      "parts": {
       "base": 55,
       "market_mood": 3.2,
       "momentum_turn": 8,
       "rsi_reset": 10,
       "trend_strength": 0,
-      "volume": 0
+      "volume": 5
      },
-     "score": 76.2,
-     "setup": "trend_pullback",
-     "weekend": false
-    },
-    "S000005": {
-     "atr": 564.799137502706,
-     "bar_hash": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf",
-     "bar_t": "2026-12-08T11:00:00Z",
-     "close": 47851.51,
-     "cost_r": 0.2542,
-     "cost_r_f95": 0.8472,
-     "created": "2026-12-08T13:09:47Z",
-     "decision_id": "D000996",
-     "id": "S000005",
-     "low_liq": false,
-     "pair": "BTC-USD",
-     "parts": {
-      "base": 55,
-      "market_mood": 8.0,
-      "momentum_turn": 8,
-      "rsi_reset": 10,
-      "trend_strength": 0,
-      "volume": 0
-     },
-     "score": 81.0,
+     "score": 81.2,
      "setup": "trend_pullback",
      "weekend": false
     }
@@ -617,30 +535,26 @@
  },
  "marks": {
   "BTC-USD": {
-   "ask": 47740.04,
-   "bid": 47740.03,
-   "ts": "2026-12-08T13:54:57Z"
+   "ask": 47483.58,
+   "bid": 47483.32,
+   "ts": "2026-12-08T21:26:23Z"
   },
   "ETH-USD": {
-   "ask": 1449.01,
-   "bid": 1448.93,
-   "ts": "2026-12-08T13:54:57Z"
+   "ask": 1432.82,
+   "bid": 1432.69,
+   "ts": "2026-12-08T21:26:23Z"
   },
   "SOL-USD": {
-   "ask": 59.98,
-   "bid": 59.97,
-   "ts": "2026-12-08T13:54:57Z"
+   "ask": 59.99,
+   "bid": 59.98,
+   "ts": "2026-12-08T21:26:23Z"
   }
  },
- "next_decision": 1009,
- "next_signal": 6,
- "next_trade": 9,
+ "next_decision": 1076,
+ "next_signal": 8,
+ "next_trade": 10,
  "runs": {
   "BTC-USD": {
-   "counted": true,
-   "setup": "trend_pullback"
-  },
-  "ETH-USD": {
    "counted": true,
    "setup": "trend_pullback"
   }

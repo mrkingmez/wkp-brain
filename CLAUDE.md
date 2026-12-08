@@ -321,3 +321,6 @@ Read these before any job. If one is wrong, Zac strikes it. Each came from him, 
 10. **Only money and public posting need his yes.** A task is permission for everything else.
 11. **Exhaust every means before replying (Zac 2026-11-30, applies to Jarvis and EVERY agent).** Before any answer, 'not available', 'can't', 'blocked' or question reaches Zac, try every route you have: live tool checks, every connector (Composio, VidIQ, MCPs), files on disk, the transcript and zac-live log, memory, other agents. Never answer from an old report or a guess. Say 'not available' only after naming every route you tried and why each failed.
 12. **Think like a warrant officer (Zac 2026-11-30, every agent).** The job is not to tell Zac no, it is to tell him HOW. Every blocker comes back with the way through: the route that works, what it costs (time, credits, money), and what only Zac can do. 'Can't' is never a full answer.
+
+## Mac as second machine (Zac 2026-12-08)
+Transcription STAYS on the main desktop. Do not move it unless it is measured faster on the Mac and Zac is told first. The Mac takes lighter jobs: reports, the KDP venture and some other ventures. Blender and Unreal on the Mac: not decided.

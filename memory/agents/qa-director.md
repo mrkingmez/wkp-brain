@@ -42,3 +42,5 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 - 2026-12-08 | In kids word searches scan fragments next to listed words as well as whole rude words, since a placed word plus filler can read badly (TENNISSUC) while every block list passes | evidence: logs\qa\2026-12-08-kdp-puzzle-books-recheck2.md note 1 | NEW
 - 2026-12-08 | Keep the last built copy in scratch after a QA pass, since it turns the next narrow re-check into a page-by-page diff that proves nothing else changed | evidence: KDP Book 2 narrow check, 8 pages differ | NEW
 - 2026-12-08 | After a type-size increase, measure the gap between the lowest drawing and the page number, since overlap scripts that only compare text miss a grid crowding the folio | evidence: KDP Book 1 Easy pages, 6 pt gap | NEW
+
+- 2026-12-08 | On a backtest summary table, check whether a latched halt cut a variant short and whether the one positive figure holds on the other ledger, since every number can trace while the table still misleads | evidence: logs/qa/2026-12-08-trading-upgrade.md N1, N2 | NEW

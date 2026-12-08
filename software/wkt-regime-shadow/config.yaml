@@ -1,0 +1,83 @@
+# Regime-switching SHADOW config. Design: D:\WKP\Investing\upgrade-2026-12-08\SHADOW-DESIGN.md (v2 amendments win).
+# Fixed before any replay result. DO NOT TUNE after seeing results.
+# Base locked rules (score, tiers, stop, target, time stop, kill switch, filters) live in vendor\stock\config.yaml and
+# vendor\crypto\config.yaml, verbatim copies of the frozen watchers. The config hash covers all three files.
+
+mode: paper
+
+detector:
+  lookback_days: 400           # calendar days of daily bars the detector sees (same in replay and shadow)
+  sma_short: 20
+  sma_mid: 50
+  sma_long: 200
+  slope_days: 10
+  adx_period: 14
+  adx_trend_min: 20            # TREND: ADX >= this. CHOP: ADX < this
+  bb_period: 20
+  bb_k: 2.0
+  bw_pct_window: 120
+  bw_squeeze_pct: 20           # SQUEEZE needs percentile <= this, CHOP needs above
+  atr_period: 14
+  atr_median_days: 60
+  squeeze_adx_max: 25
+  range_short_days: 5
+  range_long_days: 20
+  checks_needed: 4             # of 5. Shown as "4 of 5 checks", never as a decimal
+  min_breadth_symbols: 10
+  stocks:
+    gauge: SPY
+    breadth_up_min: 0.60
+    breadth_down_max: 0.40
+    breadth_chop: [0.35, 0.65]
+    chop_slope_max_pct: 1.0
+    chop_dist_sma_mid_pct: 4.0
+    squeeze_dist_sma_short_pct: 3.0
+    max_daily_age_days: 5      # latest completed daily bar older than this = UNCLEAR
+  crypto:
+    gauge: BTC-USD
+    chop_slope_max_pct: 3.0
+    chop_dist_sma_mid_pct: 10.0
+    chop_dist_sma_short_pct: 5.0
+    squeeze_dist_sma_short_pct: 6.0
+    max_daily_age_days: 1      # the previous UTC day must be present
+    min_hours_in_latest_day: 23
+
+router:
+  TREND_UP: {setups: [trend_pullback, breakout], size_mult: 1.0}
+  CHOP: {setups: [mean_reversion], size_mult: 0.5}
+  SQUEEZE: {setups: [breakout], size_mult: 0.75}
+  TREND_DOWN: {setups: [], size_mult: 0.0}
+  UNCLEAR: {setups: [], size_mult: 0.0}
+
+volatility_size:
+  median_days: 60              # past daily bars only
+  floor: 0.5                   # multiplier = min(1, median ATR% / current ATR%), never under the floor, never above 1
+
+brakes:                        # variant C only. The locked -5 percent day and -6 percent week brakes are in the vendor configs
+  # v3 2026-12-08 11:00 ET, trading-director on Zac's word ("take concepts only"), set BEFORE any replay result existed. Do not revert.
+  drawdown_halt_pct: 10        # our value: twice the locked -5 percent daily kill switch (the social post's 20 is not used)
+  losing_days: 999             # losing-streak pause DROPPED (999 = never fires). The locked day and week brakes cover it
+  pause_trading_days: 0
+  stop_file_name: STOP
+
+costs:
+  stocks: {levels_bps: [5, 30], verdict: "30"}
+  crypto: {levels_bps: [15, 30], f95_fee_bps: 95, f95_haircut_bps: 5, verdict: "F95"}
+
+report:
+  min_trades_to_say: 30
+  etf_symbols: [SPY, QQQ, IWM, DIA, XLK, XLF, XLE, XLV]
+
+replay:
+  start: "2022-01-01"
+  end_exclusive: "2026-12-01"
+  design_years: [2022, 2023, 2024, 2025]
+  heldout_months: [2, 5, 8, 11]
+  primary_year: 2026
+
+shadow:
+  stock_first_hourly_days: 45
+  stock_first_daily_days: 430
+  crypto_first_hourly_days: 430
+  bar_settle_minutes: 15       # an hourly bar is cached only once it ended this long ago
+  max_crypto_gap_hours: 6      # a fetched candle run with a longer hole, or ending older than this, is refused

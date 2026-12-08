@@ -6,7 +6,7 @@ Robinhood items verified: 0 of 13 (stop support, resting limit, fee route, minim
 
 ## Coverage
 
-Scans 357 from 2026-12-01T14:30:01Z to 2026-12-08T13:09:47Z. Watched about 53 percent of the period. OFFLINE gaps: 3. PARTIAL: under the coverage floor of 80 percent.
+Scans 389 from 2026-12-01T14:30:01Z to 2026-12-08T21:11:19Z. Watched about 56 percent of the period. OFFLINE gaps: 3. PARTIAL: under the coverage floor of 80 percent.
 
 ## Ledger zac_60  (Zac can act, starting equity 60)
 
@@ -38,31 +38,31 @@ Entries 2, closed 2, average R -5.06, trades over 1.5R lost: 2.
 
 ## Ledger main  (NOT TRADEABLE BY ZAC: plumbing check, never shown above the Zac rows)
 
-Entries 5, closed 3, average R -1.08, trades over 1.5R lost: 0.
+Entries 6, closed 5, average R -1.09, trades over 1.5R lost: 0.
 
 | Cost level (bps each side) | Closed | Net USD | Wins | Survives | Label |
 |---|---|---|---|---|---|
-| F95 | 3 | -2394.04 | 0 | no | STRESS: 95 bps fee plus 5 bps haircut each side. Documented exchange-routed tier, not the pass line |
-| 5 | 3 | -1196.93 | 0 | no |  |
-| 10 | 3 | -1259.94 | 0 | no |  |
-| 15 | 3 | -1322.94 | 0 | no |  |
-| 30 | 3 | -1511.96 | 0 | no | PASS LINE: the Zac-can-act ledger must be positive here (DESIGN.md section 1 item 4) |
-| 50 | 3 | -1763.98 | 0 | no | STRESS, not measured |
-| 100 | 3 | -2394.03 | 0 | no | STRESS, not measured |
+| F95 | 5 | -4360.38 | 0 | no | STRESS: 95 bps fee plus 5 bps haircut each side. Documented exchange-routed tier, not the pass line |
+| 5 | 5 | -2299.12 | 0 | no |  |
+| 10 | 5 | -2407.60 | 0 | no |  |
+| 15 | 5 | -2516.09 | 0 | no |  |
+| 30 | 5 | -2841.55 | 0 | no | PASS LINE: the Zac-can-act ledger must be positive here (DESIGN.md section 1 item 4) |
+| 50 | 5 | -3275.50 | 0 | no | STRESS, not measured |
+| 100 | 5 | -4360.37 | 0 | no | STRESS, not measured |
 
 ## Buy and hold BTC over the same days (the first comparison)
 
-Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -21.75 percent (2026-12-01T14:30:01Z to 2026-12-08T13:09:47Z).
+Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -21.89 percent (2026-12-01T14:30:01Z to 2026-12-08T21:11:19Z).
 
 ## Counting
 
-Counted decisions (score 70 or higher, once per setup run): 17. Plumbing check needs 20, an edge claim needs 50 counted trades.
-Decision lines by action: DROPPED 2, EXIT 7, FILL 9, NO_SETUP 243, OFFLINE 3, REVISION 331, SCAN 357, SIGNAL 6, SIGNAL_QUEUED 15, SKIP 33
-Top skip and unknown reasons: weekend or low-liquidity hours (11); watch day (Mon) (10); score 33.0 under 70, no trade (3); already holding or waiting on this pair (3); GAP (2); score 38.0 under 70, no trade (2); score 68.0 under 70, no trade (1); score 67.2 under 70, no trade (1)
-Cost to risk at F95 on evaluated setups: median 0.65 R (a value over 1 R means the documented fee alone exceeds the planned risk).
+Counted decisions (score 70 or higher, once per setup run): 18. Plumbing check needs 20, an edge claim needs 50 counted trades.
+Decision lines by action: DROPPED 6, EXIT 9, FILL 10, NO_SETUP 262, OFFLINE 3, REVISION 331, SCAN 389, SIGNAL 8, SIGNAL_QUEUED 18, SKIP 39
+Top skip and unknown reasons: weekend or low-liquidity hours (11); watch day (Mon) (10); GAP (6); already holding or waiting on this pair (6); score 33.0 under 70, no trade (3); score 38.0 under 70, no trade (2); score 68.0 under 70, no trade (1); score 67.2 under 70, no trade (1)
+Cost to risk at F95 on evaluated setups: median 0.66 R (a value over 1 R means the documented fee alone exceeds the planned risk).
 
 ## Open now
 
-zac_60: 0 open, 2 waiting, cash 57.65
-zac: 0 open, 2 waiting, cash 96080.28
-main: 2 open, 0 waiting, cash 52598.16
+zac_60: 0 open, 1 waiting, cash 57.65
+zac: 0 open, 1 waiting, cash 96080.28
+main: 1 open, 0 waiting, cash 73112.93
