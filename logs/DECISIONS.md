@@ -895,3 +895,5 @@ UPDATE 2026-12-02 (wwd-rights) to WWD-2026-12-01-01: Script C draft 07 now voice
 **Options:** A. Generate by 2026-12-16 and ask ElevenLabs support in writing about individual use (free). B. Use the sound-effect cues plus one YouTube Audio Library bed.
 **Recommendation:** A, with B as the fallback if the answer is no. Note: WWD\reports\Award-Show-2026-Music-Plan.md.
 **Status:** OPEN (Zac, generate-by 2026-12-16)
+
+- 2026-12-08 UPDATE to KDP-2026-12-02-01 (kdp-director): books rebuilt after buyer's-eye pass. Zac gave no pen name ruling (his 12-07 words: "something we are both proud put both our names on"). Recommendation in the Step By Step doc: one name of Zac's choice in the Author box, Claude not listed. Blank to fill in; the name goes in via "1 Put my name in the books". Still open, with proof copy order, finish and Expanded Distribution.

@@ -31,6 +31,10 @@ def main(argv=None):
     a = ap.parse_args(argv)
     with open(a.config, encoding="utf-8") as f:
         cfg = json.load(f)
+    name_file = os.path.join(HERE, "author.txt")     # one place for the author name, all three books
+    if not cfg.get("author") and os.path.exists(name_file):
+        with open(name_file, encoding="utf-8-sig") as f:
+            cfg["author"] = f.read().strip()
     out = a.out or default_out(cfg["name"])
     t0 = time.time()
     try:

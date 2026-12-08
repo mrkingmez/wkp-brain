@@ -1,16 +1,16 @@
 {
- "pages": 110,
+ "pages": 112,
  "trim": "8.5x11",
  "paper": "white",
- "spine_in": 0.2477,
- "width_in": 17.4977,
+ "spine_in": 0.2522,
+ "width_in": 17.5022,
  "height_in": 11.25,
  "trim_w_in": 8.5,
  "trim_h_in": 11.0,
  "bleed_in": 0.125,
  "spine_text_ok": true,
  "px_300dpi": [
-  5249,
+  5251,
   3375
  ],
  "pdf": "D:\\WKP\\KDP\\books\\brass-key\\cover-guide.pdf",

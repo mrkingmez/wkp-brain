@@ -61,8 +61,8 @@ every puzzle's label on its page and on a later answer page; every puzzle re-ver
 - PDF/X is not produced: KDP does not ask for it (KDP-SPECS.md section 5). The files are PDF 1.3,
   grayscale, fonts embedded, no transparency.
 - Kakuro Hard and Expert and Logic Grid Expert take minutes per puzzle; no book uses them.
-- Answer keys in Book 3 are 16 to a page (about 8 pt digits). The puzzles themselves are very large.
-- The "Expert" sudoku level means the simple solving methods run out; the book says so.
+- Answer keys in Book 3 are 12 to a page. The puzzles themselves are very large.
+- "Expert" sudoku needs the longer patterns (triples, X-wing, XY-wing) but never a guess. Logic grids are also rejected if they need a guess.
 - In-book prose (stories, how-to text) was drafted by software-director and passed once through the
   writing room. Treat it as AI-generated text for the KDP content question unless Zac rewrites it.
 - No real printed proof has been checked yet.
@@ -78,3 +78,8 @@ reportlab BSD. pymupdf AGPL 3.0: fine for this local tool; if the tool itself is
 - `build_book.py`, `validator.py`, `cover_template.py`, `render_pages.py`.
 - `KDP-SPECS.md` every KDP number with the help-page URL it came from.
 - `tests\` generator tests (independent brute-force uniqueness counters) and book, validator, cover tests.
+
+## Author name and covers
+
+- `author.txt` (one line) puts the author on all title pages and covers. The copyright line stays Warrior King Productions.
+- `python make_covers.py` builds cover.pdf for each book that has front-art and back-art pictures.

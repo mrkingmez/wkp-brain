@@ -35,7 +35,7 @@ def mini_cfg(**kw):
                           {"type": "futoshiki", "level": "kids", "count": 2, "per_page": 2},
                           {"type": "wordsearch", "level": "kids", "count": 2}]}],
     }
-    cfg["sections"][0]["blocks"][1]["opts"]["theme"] = "The Pet Parade"
+    cfg["sections"][0]["blocks"][1]["opts"]["theme"] = "2d"
     cfg.update(kw)
     return cfg
 
@@ -144,7 +144,7 @@ def test_validator_catches_wrong_page_size(tmp_path):
 def test_book_configs_plan_to_target(path):
     cfg = json.load(open(path, encoding="utf-8"))
     pages, entries = book.plan_book(cfg)
-    assert len(pages) == cfg["target_pages"] == 110
+    assert len(pages) == cfg["target_pages"] and len(pages) <= 112
     assert all(e.get("key_page") for e in entries)
     assert pages[-1]["page"] in ("keys", "notes")
 
@@ -169,4 +169,25 @@ def test_built_books_validate_if_present():
     for pdf in pdfs:
         rep = validator.validate(pdf, os.path.join(os.path.dirname(pdf), "manifest.json"))
         assert rep["ok"], (pdf, rep["errors"][:5])
-        assert rep["info"]["pages"] == 110
+        assert rep["info"]["pages"] in (110, 112)
+
+
+def test_each_kids_case_has_one_closer_that_matches_its_story():
+    """The story states when it happened; only the Closer names a culprit, and it must agree."""
+    from kdp_puzzles import themes
+    cfg = json.load(open(os.path.join(ROOT, "configs", "tin-whistle.json"), encoding="utf-8"))
+    pages, entries = book.plan_book(cfg)
+    closers = [e["puzzle"] for e in entries if e["kind"] == "logicgrid" and e["puzzle"].data.get("closing")]
+    assert len(closers) == 5
+    for p, key in zip(closers, ["1d", "2d", "3d", "4d", "5d"]):
+        t = themes.KIDS[key]
+        assert p.solution["answer"] == t["q_answer"] and t["q_answer"] in t["closing"]
+        assert p.data["cats"][0]["items"][p.data["question_slot"]] == t["q_item"]
+
+
+def test_book1_stories_are_dealt_evenly_and_never_back_to_back():
+    cfg = json.load(open(os.path.join(ROOT, "configs", "thistle-and-quill.json"), encoding="utf-8"))
+    names = [d["theme"] for blk in cfg["sections"][0]["blocks"] for d in book._deal(cfg, blk, blk["count"], None)]
+    cfg.pop("_dealt")
+    assert len(names) == 60 and all(names.count(n) == 3 for n in set(names))
+    assert all(a != b for a, b in zip(names, names[1:]))

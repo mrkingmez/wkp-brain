@@ -143,7 +143,7 @@ ID: kdp-tinwhistle-front-v1
 KIND: still
 ENGINE: nano banana in Firefly
 ---
-Cheerful illustrated treehouse clubhouse built into a big oak tree on a bright sunny afternoon, with a rope ladder, round windows, a giant magnifying glass leaning on the trunk and a small tin whistle on a red cord hanging from a branch. A friendly orange fox in a detective cap peeks from between the roots. Flat vector storybook style with bold clean outlines. A bright even teal sky fills the top third with a few white clouds and plenty of empty room. Palette of teal, sunshine yellow, tomato red, navy and cream. Portrait orientation.
+Cheerful illustrated old wooden shed clubhouse behind a brick school on a bright sunny afternoon, with round windows, a giant magnifying glass leaning against the wall, a bicycle beside the door and a small tin whistle on a red cord hanging from a hook. Flat vector storybook style with bold clean outlines. A bright even teal sky fills the top third with a few white clouds and plenty of empty room. Palette of teal, sunshine yellow, tomato red, navy and cream. Portrait orientation.
 ```
 
 ### 4c. BACK art prompt (3:4)
@@ -157,17 +157,17 @@ Take only the palette and flat vector style from the first image. Cheerful story
 ```
 
 ### 4d. Spine color note
-Flat navy #14213D bar. Type in sunshine #FFC93C, one line reading top to bottom in a bold rounded sans: "Tin Whistle Puzzles" small, then the title. Same 0.088 in max type height and 0.08 in edge clearance as Book 1. Keep the fox out of the spine zone.
+Flat navy #14213D bar. Type in sunshine #FFC93C, one line reading top to bottom in a bold rounded sans: "Tin Whistle Puzzles" small, then the title. Same 0.088 in max type height and 0.08 in edge clearance as Book 1. 
 
 ### 4e. Settings to enter
 Same table as 3e. Aspect ratio 3:4. Content type Art or Illustration if offered. Credit cost NOT RETRIEVED, read at Generate button.
 
 ### 4f. Redo variants (one change each)
-- Redo A (character): change the orange fox to a gray tabby cat in the same detective cap, keeping the treehouse, magnifying glass, tin whistle, palette, style and empty sky as in the source.
-- Redo B (light): change the sunny afternoon to a golden sunset with a warm yellow sky shading to orange at the horizon, keeping the treehouse, the fox, the style, the empty sky area and the tomato and navy colors as in the source. Check the sky still has room for the title bar and keeps type contrast.
+- Redo A (character): change the bicycle to a skateboard, keeping the shed, magnifying glass, tin whistle, palette, style and empty sky as in the source.
+- Redo B (light): change the sunny afternoon to a golden sunset with a warm yellow sky shading to orange at the horizon, keeping the shed, the style, the empty sky area and the tomato and navy colors as in the source. Check the sky still has room for the title bar and keeps type contrast.
 
 ### 4g. Reject when you eyeball the variations
-Letters or numerals on the treehouse, a child's face or hands, two foxes, whistle drawn as a trumpet or a bird, scribbled mark on the sky, detail in the top third or the left 0.25 in strip.
+Letters or numerals on the shed, a child's face or hands, whistle drawn as a trumpet or a bird, scribbled mark on the sky, detail in the top third or the left 0.25 in strip.
 
 ### 4h. Type layout
 | Zone | Where | Spec |

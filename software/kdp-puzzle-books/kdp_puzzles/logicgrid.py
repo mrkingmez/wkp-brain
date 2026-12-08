@@ -117,7 +117,7 @@ def clue_text(theme, clue):
     raise ValueError(t)
 
 
-def generate(rng, level, theme_name=None, max_tries=80, themes=None):
+def generate(rng, level, theme_name=None, max_tries=400, themes=None, max_clues=None):
     N, K, ordering = LEVEL_DEF[level]
     themes = themes or THEMES
     for _ in range(max_tries):
@@ -125,13 +125,22 @@ def generate(rng, level, theme_name=None, max_tries=80, themes=None):
         theme0 = themes[tname]
         # sub-select N items per category, K categories (cat 0 first)
         cats = []
+        q_item, q_answer = theme0.get("q_item"), theme0.get("q_answer")
         for ci in range(K):
             c = dict(theme0["cats"][ci])
             if ci == 0:   # ordered category: a contiguous run, so "next to each other" and "an hour apart" stay literally true
-                s0 = rng.randrange(len(c["items"]) - N + 1)
+                starts = [s for s in range(len(c["items"]) - N + 1)
+                          if q_item is None or q_item in c["items"][s:s + N]]
+                s0 = rng.choice(starts)
+                if c["items"][0] in ("first", "1st", "Day 1", "night 1", "1"):
+                    s0 = starts[0]      # never start a count at "second" with no first
                 idx = list(range(s0, s0 + N))
             else:
                 idx = rng.sample(range(len(c["items"])), N)
+                if ci == 1 and q_answer is not None:
+                    want = c["items"].index(q_answer)
+                    if want not in idx:
+                        idx[rng.randrange(N)] = want
             c["items"] = [c["items"][i] for i in idx]
             cats.append(c)
         theme = {"intro": theme0["intro"], "cats": cats}
@@ -141,6 +150,11 @@ def generate(rng, level, theme_name=None, max_tries=80, themes=None):
             rng.shuffle(pm)
             for i in range(N):
                 sol[(k, i)] = pm[i]
+        if q_item is not None:      # a case closer: the story fixes the time and the culprit
+            slot = cats[0]["items"].index(q_item)
+            who = cats[1]["items"].index(q_answer)
+            other = next(i for i in range(N) if sol[(1, i)] == slot)
+            sol[(1, other)], sol[(1, who)] = sol[(1, who)], slot
         refs = [(k, i) for k in range(K) for i in range(N)]
 
         def random_clue():
@@ -185,14 +199,26 @@ def generate(rng, level, theme_name=None, max_tries=80, themes=None):
                 clues = rest
         if len(clues) < N + 1:
             continue
+        if max_clues and len(clues) > max_clues:
+            continue
+        if not solvable_by_deduction(N, K, clues):
+            continue
         data = {"N": N, "K": K, "theme": tname, "intro": theme["intro"], "cats": cats,
                 "clues": [list(map(lambda v: list(v) if isinstance(v, tuple) else v, cl)) for cl in clues]}
         solution = {"pos": {f"{k},{i}": v for (k, i), v in sol.items()}}
         if theme0.get("question"):
             qi = rng.randrange(N)                       # a cat-0 slot; its cat-1 match is the answer
+            if q_item is not None:
+                qi = cats[0]["items"].index(q_item)
+            if gives_away(N, clues, qi):
+                continue
             data["question"] = theme0["question"].format(item=cats[0]["items"][qi])
             data["question_slot"] = qi
             solution["answer"] = next(cats[1]["items"][i] for i in range(N) if sol[(1, i)] == qi)
+        if theme0.get("sub"):
+            data["sub"] = theme0["sub"]
+        if theme0.get("closing"):
+            data["closing"] = theme0["closing"]
         p = Puzzle("logicgrid", level, data, solution,
                    proof=f"exhaustive solver: exactly 1 solution; {len(clues)} clues, each needed")
         p.verified = verify(p)
@@ -218,6 +244,8 @@ def verify(p):
             return False
     if count_solutions(N, K, clues) != 1:
         return False
+    if not solvable_by_deduction(N, K, clues):
+        return False
     # every clue necessary
     for cl in clues:
         if count_solutions(N, K, [x for x in clues if x != cl]) == 1:
@@ -225,11 +253,85 @@ def verify(p):
     return True
 
 
+def solvable_by_deduction(N, K, clues):
+    """True if a person can finish the grid with no guessing: cross out what each clue forbids, use the
+    one-per-row rule and carry matches across blocks. No trial and error anywhere."""
+    cand = {(k, i): set(range(N)) for k in range(K) for i in range(N)}
+    for i in range(N):
+        cand[(0, i)] = {i}
+
+    def ok(t, x, y):
+        return {"same": x == y, "diff": x != y, "before": x < y, "next": abs(x - y) == 1,
+                "notnext": abs(x - y) != 1}[t]
+    changed = True
+    while changed:
+        changed = False
+        for t, a, b in clues:            # one clue at a time
+            for u, v, flip in ((a, b, False), (b, a, True)):
+                keep = {x for x in cand[u]
+                        if any((ok(t, y, x) if flip else ok(t, x, y)) and (t == "same" or x != y or u[0] != v[0]) for y in cand[v])}
+                if keep != cand[u]:
+                    cand[u] = keep
+                    changed = True
+        for k in range(1, K):
+            for i in range(N):           # a settled item takes its slot away from the others
+                if len(cand[(k, i)]) == 1:
+                    for j in range(N):
+                        if j != i and cand[(k, i)] <= cand[(k, j)]:
+                            cand[(k, j)] -= cand[(k, i)]
+                            changed = True
+            for s in range(N):           # a slot only one item can take
+                spots = [i for i in range(N) if s in cand[(k, i)]]
+                if len(spots) == 1 and len(cand[(k, spots[0])]) > 1:
+                    cand[(k, spots[0])] = {s}
+                    changed = True
+        if any(not v for v in cand.values()):
+            return False
+    return all(len(v) == 1 for v in cand.values())
+
+
+def _pair_holds(t, va, vb):
+    if t == "same":
+        return va == vb
+    if t == "diff":
+        return va != vb
+    if t == "before":
+        return va < vb
+    return (abs(va - vb) == 1) == (t == "next")
+
+
+def gives_away(N, clues, qi):
+    """True if any one or two clues, on their own, already force the answer to the question
+    (which category-1 item sits at slot qi). Every grid is tested, whatever its size."""
+    perms = list(itertools.permutations(range(N)))
+    for pair in itertools.combinations(clues, 2):
+        other = sorted({r[0] for cl in pair for r in cl[1:]} - {0, 1})
+        if len(other) > 1:
+            continue        # two clues spread over two other categories cannot pin category 1
+        base = {(0, i): i for i in range(N)}
+        found = set()
+        for p1 in perms:
+            for i in range(N):
+                base[(1, i)] = p1[i]
+            for p2 in (perms if other else [None]):
+                if p2:
+                    for i in range(N):
+                        base[(other[0], i)] = p2[i]
+                if all(_pair_holds(t, base[tuple(a)], base[tuple(b)]) for t, a, b in pair):
+                    found.add(p1.index(qi))
+                    break
+            if len(found) > 1:
+                break
+        if len(found) == 1:
+            return True
+    return False
+
+
 def text_height(p, w, fs=10):
     """Height in points the intro, clues and question need at font size fs and width w."""
     from reportlab.lib.utils import simpleSplit
     d = p.data
-    lead = fs * 1.28
+    lead = fs * (1.19 if fs >= 16 else 1.28)
     n = len(simpleSplit(d["intro"], FONT, fs, w)) * lead + 4 + lead * 1.1
     theme = {"cats": d["cats"]}
     for k, cl in enumerate(_clues(p), 1):
@@ -257,7 +359,7 @@ def draw(c, p, x, y, w, h, solution=False, fs=10, fs_label=7.5, max_cell=22, par
     cats = d["cats"]
     sol = {tuple(map(int, k.split(","))): v for k, v in p.solution["pos"].items()}
     theme = {"cats": cats}
-    lead = fs * 1.28
+    lead = fs * (1.19 if fs >= 16 else 1.28)
     c.setFillGray(0)
     yy = y + h - fs
     if not solution and parts in ("all", "text"):
@@ -283,6 +385,8 @@ def draw(c, p, x, y, w, h, solution=False, fs=10, fs_label=7.5, max_cell=22, par
             c.setFont(FONT, fs)
         yy -= 8
     if parts == "text":
+        if yy + 8 < y - 2:
+            raise ValueError(f"clue list does not fit: {p.level} {len(d['clues'])} clues, short by {y - yy - 10:.0f} pt, box {h:.0f}")
         return
     if solution and d.get("question"):
         c.setFont(FONT_B, fs)
@@ -325,6 +429,11 @@ def draw(c, p, x, y, w, h, solution=False, fs=10, fs_label=7.5, max_cell=22, par
                         if sol[(rb, ri)] == sol[(cb, ci)]:
                             c.setLineWidth(1.6)
                             c.circle(bx + ci * cell + cell / 2, by + (N - 1 - ri) * cell + cell / 2, cell * 0.3)
+                        elif d.get("show_x"):
+                            ox, oy = bx + ci * cell + cell * 0.3, by + (N - 1 - ri) * cell + cell * 0.3
+                            c.setLineWidth(0.9)
+                            c.line(ox, oy, ox + cell * 0.4, oy + cell * 0.4)
+                            c.line(ox, oy + cell * 0.4, ox + cell * 0.4, oy)
     c.setLineWidth(1)
 
 

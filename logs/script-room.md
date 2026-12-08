@@ -49,3 +49,23 @@
 2026-12-04 | PASS 2 of 2 | same job | elapsed about 2 hours wall clock (whole job) | benches on the revision ran (structure-02, dialogue-02, originality-02, clearance-02), close-out applied (draft-02, change-log) | slop_check exit 0 on Post-Production\reports\Ian-Trailer-VO-Script-2026-12-03.md (retrieved 2026-12-04), 39 spoken words by script, 0 em dashes, 41 timecodes all valid 24 fps, last line C3 ends 00:00:40:00 | Zac's 2026-12-04 ruling: the late ball shot stays | no audio heard, no frames seen | docx D:\WKP Reports\Ian Book Trailer\2026-12-03 - Ian Trailer VO Script.docx
 2026-12-04 | PASS 1 of 2 | GENERATE, Ian Wrench Turner trailer VO sheet rework (round 2), 49.9 s cut | caller Jarvis for Zac | elapsed approx 3 hours wall clock for the job, including a usage-limit pause | benches structure-01, dialogue-01, originality-01, clearance-01 on r2-draft-01 | files Post-Production\writing-room\ian-trailer-vo-2026-12-03\ (r2-draft-01, r2-structure-01, r2-dialogue-01, r2-originality-01, r2-clearance-01) | nothing posted
 2026-12-04 | PASS 2 of 2 | same job, mode GENERATE, caller Jarvis for Zac | approx 3 hours wall clock for the whole job | benches structure-02, dialogue-02, originality-02, clearance-02 on r2-draft-02, then final edit decisions-02 (r2-decisions-02) | files Post-Production\writing-room\ian-trailer-vo-2026-12-03\ and Post-Production\reports\Ian-Trailer-VO-Script-2026-12-03.md | slop_check exit 0, 0 em dashes, machine count 30 spoken words in 5 lines (M1 6, M2 7, C1 4, C2 7, C3 6), docx rebuilt in place D:\WKP Reports\Ian Book Trailer\2026-12-03 - Ian Trailer VO Script.docx (19 shot rows, 3 Zac decides items) | web search for the C2 line found no match | supersedes the two earlier 2026-12-04 Ian VO rows that cite 39 words | no audio heard, nothing posted
+
+- 2026-12-08 kdp-director order: one inline SCRUB pass on KDP in-book prose and listing descriptions (20 findings, applied). Second pass not run.
+
+## 2026-12-08 script-room, KDP back covers
+Mode SCRUB, one inline pass (public copy), no benches spawned. Source: COVERS dict in software\kdp-puzzle-books\make_covers.py, truth check against KDP\books\listing-copy-2026-12-02.md. Neither file edited.
+
+Lines read:
+- thistle-and-quill: "A gate left open. A teapot gone missing. A village where nobody saw the whole thing." / "Welcome to Thistlecombe. You bring the pencil." / "60 mysteries, Easy to Hard" / "Large print clues and roomy grids" / "Full answers in the back"
+- tin-whistle: "Somebody swapped the sign on the clubhouse door, and nobody is owning up." / "Five cases. Each one ends with a Closer puzzle that names who did it." / "Sudoku, logic grids, mazes and more" / "No guessing needed" / "Answers in the back"
+- brass-key: "One puzzle. One page. Big, clear numbers." / "All 100 grids are big, and each gets a page to itself." / "25 each: Easy, Medium, Hard, Expert" / "No puzzle needs a guess" / "Answers in the back"
+
+Findings:
+- thistle-and-quill: OK, agrees with the listing. "Large print" type size NOT VERIFIED (not checked in the PDF).
+- tin-whistle: OK, agrees with the listing.
+- brass-key: one change. Line 2 repeats line 1 (page, big), and the back words never say sudoku.
+  OLD "All 100 grids are big, and each gets a page to itself."
+  NEW "100 sudoku puzzles with room to pencil in notes."
+  Other four lines OK. Change not applied here (caller applies).
+
+No em dashes seen (manual read). slop_check.py NOT RUN (no shell tool in this run).

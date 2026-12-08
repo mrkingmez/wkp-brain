@@ -10,6 +10,7 @@ import os
 import random
 
 from reportlab.lib.utils import simpleSplit
+from reportlab.pdfbase.pdfmetrics import stringWidth
 from reportlab.pdfgen import canvas as rl_canvas
 
 from . import registry, specs, themes
@@ -30,7 +31,9 @@ def make_puzzle(kind, level, rng, opts=None, max_regen=25):
         try:
             if kind == "logicgrid":
                 p = mod.generate(rng, level, themes=THEME_SETS[opts.get("themes", "COZY")],
-                                 theme_name=opts.get("theme"))
+                                 theme_name=opts.get("theme"), max_clues=opts.get("max_clues"))
+            elif kind == "wordsearch" and opts.get("theme"):
+                p = mod.generate(rng, level, theme=opts["theme"])
             else:
                 p = mod.generate(rng, level)
         except PuzzleGenerationError as e:
@@ -116,7 +119,7 @@ def page_title(c, g, n, cfg, _):
 
 def page_copyright(c, g, n, cfg, _):
     x, y, w, h = g.box(n)
-    holder = cfg.get("author") or cfg["copyright_holder"]
+    holder = cfg["copyright_holder"]
     lines = [cfg["title"] + (": " + cfg["subtitle"] if cfg.get("subtitle") else ""),
              cfg.get("series", ""),
              "",
@@ -190,7 +193,8 @@ def page_example(c, g, n, cfg, item):
     """A solved sample logic grid, so a first-time solver can see what a finished grid looks like."""
     x, y, w, h = g.box(n)
     p = item["_puzzle"]
-    size = cfg.get("body_size", 13)
+    p.data["show_x"] = item.get("show_x", False)
+    size = item.get("size", cfg.get("body_size", 13))
     yy = y + h - 30
     yy = para(c, item["title"], x, yy, w, FONT_B, 24, 30)
     c.line(x, yy + 12, x + w, yy + 12)
@@ -198,9 +202,12 @@ def page_example(c, g, n, cfg, item):
     for t in item["body"]:
         yy = para(c, t, x, yy, w, FONT, size, size * 1.38) - size * 0.4
     mod = registry.TYPES[p.kind]
-    half = (yy - y) * 0.5
+    need = mod.text_height(p, w, size - 1)
+    half = yy - y - need - 22
+    if half < 150:
+        raise ValueError("solved example does not fit its page")
     mod.draw(c, p, x, y + half, w, yy - y - half, solution=False, fs=size - 1, parts="text")
-    mod.draw(c, p, x, y, w, half - 6, solution=True, fs=size - 1, fs_label=10, max_cell=26, parts="grid")
+    mod.draw(c, p, x, y, w, half - 6, solution=True, fs=size - 1, fs_label=11, max_cell=30, parts="grid")
 
 
 def page_notes(c, g, n, cfg, item):
@@ -241,7 +248,7 @@ def page_puzzles(c, g, n, cfg, item):
     word = cfg.get("label", "Puzzle")
     if len(ents) == 1:
         e = ents[0]
-        sub = e["puzzle"].data.get("theme") if e["kind"] == "logicgrid" else None
+        sub = (e["puzzle"].data.get("sub") or e["puzzle"].data.get("theme")) if e["kind"] == "logicgrid" else None
         if item.get("part") == "grid":
             sub = (sub + ", the grid") if sub else None
         top = header(c, g, n, cfg, f"{word} {e['num']}", _right(cfg, e), sub)
@@ -279,6 +286,8 @@ def _draw(c, e, x, y, w, h, solution, style, part):
             gw, gh, _, _ = mod.grid_size(e["puzzle"], kw["fs_label"], kw["max_cell"])
             mod.draw(c, e["puzzle"], x, y + max(0, h - gh - 20), w, min(h, gh + 20), solution=False, **kw)
             notes_top = y + max(0, h - gh - 20) - 24
+            if notes_top - y < 58:          # no room for at least two ruled lines: no bare heading
+                return
             c.setFont(FONT_B, 13)
             c.drawString(x, notes_top, "Notes")
             c.setLineWidth(0.5)
@@ -300,26 +309,36 @@ def logic_key(c, p, x, y, w, h, fs=10):
     N, K, cats = d["N"], d["K"], d["cats"]
     pos = {tuple(map(int, k.split(","))): v for k, v in p.solution["pos"].items()}
     order = [1] + [k for k in range(K) if k != 1]
-    colw = w / K
-    lead = fs * 1.5
-    yy = y + h - fs
-    c.setFont(FONT_B, fs)
-    for j, k in enumerate(order):
-        c.drawString(x + j * colw, yy, cats[k]["name"])
-    yy -= 4
-    c.setLineWidth(0.5)
-    c.line(x, yy, x + w, yy)
-    yy -= lead - 2
-    c.setFont(FONT, fs)
+    table = [[cats[k]["name"] for k in order]]
     for i in range(N):
         slot = pos[(1, i)]
-        for j, k in enumerate(order):
-            item = next(cats[k]["items"][t] for t in range(N) if pos[(k, t)] == slot)
-            c.drawString(x + j * colw, yy, str(item))
+        table.append([str(next(cats[k]["items"][t] for t in range(N) if pos[(k, t)] == slot)) for k in order])
+    while True:      # shrink only if the widest words cannot sit side by side
+        widths = [max(stringWidth(r[j], FONT_B if n == 0 else FONT, fs) for n, r in enumerate(table)) for j in range(K)]
+        if sum(widths) + 7 * (K - 1) <= w or fs <= 8:
+            break
+        fs -= 0.5
+    gap = min(30, (w - sum(widths)) / max(1, K - 1))
+    xs = [x + sum(widths[:j]) + gap * j for j in range(K)]
+    lead = fs * 1.4
+    yy = y + h - fs
+    for n, row in enumerate(table):
+        c.setFont(FONT_B if n == 0 else FONT, fs)
+        for j, t in enumerate(row):
+            c.drawString(xs[j], yy, t)
+        if n == 0:
+            c.setLineWidth(0.5)
+            c.line(x, yy - 4, x + w, yy - 4)
+            yy -= 4
         yy -= lead
     if d.get("question"):
         c.setFont(FONT_B, fs)
         c.drawString(x, yy - 2, "Answer: " + p.solution["answer"])
+        yy -= lead
+    if d.get("closing"):
+        yy = para(c, d["closing"], x, yy - 2, w, FONT_I, fs, fs * 1.25)
+    if yy + fs * 1.4 < y - 4:
+        raise ValueError("answer table does not fit its box")
 
 
 def page_keys(c, g, n, cfg, item):
@@ -376,18 +395,36 @@ def expand_sections(cfg):
         blocks = []
         for b in cfg["case_blocks"]:
             b = json.loads(json.dumps(b))
-            if b.get("opts", {}).get("theme") == "$case":
-                b["opts"]["theme"] = case["theme"]
+            th = b.get("opts", {}).get("theme", "")
+            if th.startswith("$case:"):            # logic grid file number N of this case
+                b["opts"]["theme"] = case["files"][int(th[6:]) - 1]
+            elif th == "$words":
+                b["opts"]["theme"] = case["words"]
             blocks.append(b)
         out.append({"pages": [story], "blocks": blocks})
     return out
 
 
+def _deal(cfg, blk, count, rng):
+    """Deal logic grid stories so every story is used once before any story comes back."""
+    opts = blk.get("opts") or {}
+    if blk["type"] != "logicgrid" or opts.get("theme") or not cfg.get("deal_themes"):
+        return [opts] * count
+    names = sorted(THEME_SETS[opts.get("themes", "COZY")])
+    random.Random(cfg["seed"] + 11).shuffle(names)
+    start = cfg.setdefault("_dealt", 0)
+    cfg["_dealt"] = start + count
+    return [dict(opts, theme=names[(start + i) % len(names)]) for i in range(count)]
+
+
 def plan_book(cfg, log=print):
     """Return (pages, entries). pages: list of page dicts in order. entries: puzzle entries."""
     register_fonts()
+    cfg = dict(cfg)
+    cfg.pop("_dealt", None)
     rng = random.Random(cfg["seed"])
     pages, entries = [], []
+    asked = set()      # (story, question, answer) already printed
     num = 0
 
     def add(pg):
@@ -407,9 +444,16 @@ def plan_book(cfg, log=print):
             per = blk.get("per_page", 1)
             spread = blk.get("spread", False)
             made = []
-            for _ in range(count):
+            for opts in _deal(cfg, blk, count, rng):
                 num += 1
-                p = make_puzzle(kind, level, rng, blk.get("opts"))
+                for _ in range(40):
+                    p = make_puzzle(kind, level, rng, opts)
+                    qa = (p.data.get("theme"), p.data.get("question"), p.solution.get("answer")) if kind == "logicgrid" else None
+                    if qa is None or qa not in asked or p.data.get("closing"):
+                        break
+                else:
+                    raise PuzzleGenerationError(f"{kind} {level}: could not avoid a repeated question and answer")
+                asked.add(qa)
                 e = {"num": num, "kind": kind, "level": level, "puzzle": p}
                 entries.append(e)
                 made.append(e)

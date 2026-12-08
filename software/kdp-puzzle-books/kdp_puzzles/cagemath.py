@@ -158,9 +158,35 @@ def generate(rng, level):
     raise PuzzleGenerationError(f"cagemath {level}")
 
 
+def simple_solvable(n, cages, givens):
+    """Can a child finish it by looking at one row, column or cage at a time? No guessing."""
+    import itertools
+    giv = dict(givens) if isinstance(givens, dict) else {i: v for i, v in enumerate(givens) if v}
+    dom = [{int(giv[i])} if i in giv else set(range(1, n + 1)) for i in range(n * n)]
+    lines = [[r * n + c for c in range(n)] for r in range(n)] + [[r * n + c for r in range(n)] for c in range(n)]
+    cons = [(ln, lambda t: len(set(t)) == n) for ln in lines]
+    cons += [(cg["cells"], lambda t, cg=cg: _eval_cage(list(t), cg["op"]) == cg["target"]) for cg in cages]
+    changed = True
+    while changed:
+        changed = False
+        for cells, ok in cons:
+            sup = [set() for _ in cells]
+            for t in itertools.product(*[dom[i] for i in cells]):
+                if ok(t):
+                    for k, v in enumerate(t):
+                        sup[k].add(v)
+            for k, i in enumerate(cells):
+                if sup[k] != dom[i]:
+                    dom[i] = sup[k]
+                    changed = True
+    return all(len(x) == 1 for x in dom)
+
+
 def verify(p):
     d = p.data
     n = d["n"]
+    if p.level == "kids" and not simple_solvable(n, d["cages"], d["givens"]):
+        return False
     s = p.solution["grid"]
     if count_solutions(n, d["cages"], d["givens"]) != 1:
         return False

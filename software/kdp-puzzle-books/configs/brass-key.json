@@ -8,34 +8,91 @@
  "year": 2026,
  "trim": "8.5x11",
  "bleed": false,
- "target_pages": 110,
+ "target_pages": 112,
  "seed": 20261203,
  "label": "Puzzle",
  "body_size": 16,
- "margins_in": {"inside": 0.75, "outside": 0.5, "top": 0.5, "bottom": 0.5},
+ "margins_in": {
+  "inside": 0.75,
+  "outside": 0.5,
+  "top": 0.5,
+  "bottom": 0.5
+ },
  "front": [
-  {"page": "title"},
-  {"page": "copyright"},
-  {"page": "howto", "title": "How to Play", "size": 15, "types": ["sudoku"], "levels": {"sudoku": ["easy", "medium", "hard", "expert"]}}
+  {
+   "page": "title"
+  },
+  {
+   "page": "copyright"
+  },
+  {
+   "page": "howto",
+   "title": "How to Play",
+   "size": 17,
+   "types": [
+    "sudoku"
+   ],
+   "levels": {
+    "sudoku": [
+     "easy",
+     "medium",
+     "hard",
+     "expert"
+    ]
+   }
+  }
  ],
  "howto_text": {
-  "sudoku": {"text": [
-   "Fill every empty square with a number from 1 to 9 so that each row, each column and each of the nine outlined 3 by 3 boxes holds every number from 1 to 9 exactly once.",
-   "Each puzzle has exactly one answer. Work in pencil. Look for a square where only one number can fit, and fill it in. Each number you place makes the next one easier to find.",
-   "The puzzles get harder as you go. The answers are in the back of the book, sixteen to a page."]}
+  "sudoku": {
+   "text": [
+    "Fill every empty square with a number from 1 to 9 so that each row, each column and each of the nine outlined 3 by 3 boxes holds every number exactly once.",
+    "Each puzzle has exactly one answer, and you never need to guess. Work in pencil. Look for a square where only one number can fit, and fill it in.",
+    "The puzzles get harder as you go. The answers are in the back of the book, twelve to a page."
+   ]
+  }
  },
- "level_desc": {"sudoku": {
-   "easy": "Many starting numbers. Every step is the only number that fits a square.",
+ "level_desc": {
+  "sudoku": {
+   "easy": "Many starting numbers. Every step is a square where only one number fits.",
    "medium": "Fewer starting numbers. Look for the one place a number can go in a row, column or box.",
-   "hard": "Needs pairs and lines of possible numbers. Still no guessing.",
-   "expert": "The fewest starting numbers. The simple methods run out, so expect to try a number and check it, or use advanced methods."}},
- "key_grid": {"sudoku": [4, 4]},
+   "hard": "Pencil small numbers in the corners. Pairs and lines of those notes open the way.",
+   "expert": "Keep full notes. You will need longer patterns, such as triples and X-wing, but never a guess."
+  }
+ },
+ "key_grid": {
+  "sudoku": [
+   3,
+   4
+  ]
+ },
  "sections": [
-  {"blocks": [
-   {"type": "sudoku", "level": "easy", "count": 25, "per_page": 1},
-   {"type": "sudoku", "level": "medium", "count": 25, "per_page": 1},
-   {"type": "sudoku", "level": "hard", "count": 25, "per_page": 1},
-   {"type": "sudoku", "level": "expert", "count": 25, "per_page": 1}
-  ]}
+  {
+   "blocks": [
+    {
+     "type": "sudoku",
+     "level": "easy",
+     "count": 25,
+     "per_page": 1
+    },
+    {
+     "type": "sudoku",
+     "level": "medium",
+     "count": 25,
+     "per_page": 1
+    },
+    {
+     "type": "sudoku",
+     "level": "hard",
+     "count": 25,
+     "per_page": 1
+    },
+    {
+     "type": "sudoku",
+     "level": "expert",
+     "count": 25,
+     "per_page": 1
+    }
+   ]
+  }
  ]
 }

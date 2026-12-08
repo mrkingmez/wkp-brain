@@ -1,8 +1,11 @@
 """Word search. Each listed word must occur exactly once in the finished grid (all 8 directions
 checked); filler letters are re-rolled if they form a blocklisted string."""
+import random
 import string
 from .core import Puzzle, PuzzleGenerationError, FONT, FONT_B
-from .wordlists import THEMES, BLOCKLIST
+from .wordlists import THEMES, BLOCKLIST, EXTRA_BLOCK
+
+ALL_BLOCKED = BLOCKLIST + EXTRA_BLOCK
 
 # level: (size, word count, directions, min word length, max word length)
 DIRS_ALL = [(0, 1), (1, 0), (1, 1), (-1, 1), (0, -1), (-1, 0), (-1, -1), (1, -1)]
@@ -40,19 +43,42 @@ def all_occurrences(grid, n, word):
     return cnt
 
 
-def _bad_fill(grid, n, protected):
-    """True if a blocklisted string appears that is not fully inside one placed word."""
+def _bad_hit(grid, n, blocked=BLOCKLIST):
+    """Cells of the first blocklisted string found reading in any of the 8 directions, else None."""
     for r in range(n):
         for c in range(n):
             for dr, dc in DIRS_ALL:
-                for b in BLOCKLIST:
+                for b in blocked:
                     L = len(b)
                     er, ec = r + dr * (L - 1), c + dc * (L - 1)
                     if not (0 <= er < n and 0 <= ec < n):
                         continue
                     if all(grid[r + dr * k][c + dc * k] == b[k] for k in range(L)):
-                        return True
-    return False
+                        return [(r + dr * k, c + dc * k) for k in range(L)]
+    return None
+
+
+def _bad_fill(grid, n, protected):
+    return _bad_hit(grid, n) is not None
+
+
+def _polish(g2, grid, n, words):
+    """Clear every blocked string by changing filler letters only, using a private random source so the
+    book's other puzzles stay exactly as they were. Returns the grid, or None if it cannot be cleared."""
+    own = random.Random("".join("".join(row) for row in g2))
+    out = [row[:] for row in g2]
+    for _ in range(3000):
+        hit = _bad_hit(out, n, ALL_BLOCKED)
+        if not hit:
+            if all(all_occurrences(out, n, w) == 1 for w in words):
+                return out
+            hit = [(a, b) for a in range(n) for b in range(n) if out[a][b] != g2[a][b]]
+        free = [(a, b) for a, b in hit if not grid[a][b]]
+        if not free:
+            return None
+        for a, b in free:
+            out[a][b] = own.choice(string.ascii_uppercase)
+    return None
 
 
 def generate(rng, level, theme=None, max_tries=200):
@@ -105,10 +131,20 @@ def generate(rng, level, theme=None, max_tries=200):
                 for c in range(n):
                     if not g2[r][c]:
                         g2[r][c] = rng.choice(string.ascii_uppercase)
+            for _ in range(500):          # re-roll only the filler letters inside a bad string
+                hit = _bad_hit(g2, n)
+                free = [(a, b) for a, b in hit or [] if not grid[a][b]]
+                if not free:
+                    break
+                for a_, b_ in free:
+                    g2[a_][b_] = rng.choice(string.ascii_uppercase)
             if _bad_fill(g2, n, placed):
                 continue
             if all(all_occurrences(g2, n, w) == 1 for w in words):
-                g = ["".join(row) for row in g2]
+                clean = _polish(g2, grid, n, words)
+                if clean is None:
+                    raise PuzzleGenerationError(f"wordsearch {level}: blocked string inside the placed words")
+                g = ["".join(row) for row in clean]
                 p = Puzzle("wordsearch", level, {"n": n, "grid": g, "words": sorted(words), "theme": tname},
                            {"cells": {w: placed[w] for w in words}},
                            proof="each word occurs exactly once in all 8 directions; no blocklisted string in the grid")
@@ -122,6 +158,8 @@ def verify(p):
     n = p.data["n"]
     g = p.data["grid"]
     grid = [list(r) for r in g]
+    if _bad_hit(grid, n, ALL_BLOCKED):
+        return False
     for w in p.data["words"]:
         if all_occurrences(grid, n, w) != 1:
             return False

@@ -32,9 +32,9 @@
    "size": 14,
    "body": [
     "The Tin Whistle Detective Club meets in an old shed behind the school. It has one rule: a good detective never guesses. A good detective works it out.",
-    "This book holds five cases. Each case starts with a short story page. Then come the puzzles: sudoku, mazes, logic grids, number puzzles and word searches. Solve them in order and you will have worked the whole case.",
-    "The logic grids hold the biggest clues. Each one ends with a question, and the answer tells you who was there when it happened.",
-    "Stuck? Every puzzle has exactly one answer, and you never need to guess. Take a break, then look again. The answers are in the back of the book if you need to check."
+    "This book holds five cases. Each case starts with a story page. Then come sudoku, mazes, logic grids, number puzzles and word searches.",
+    "The logic grids are the case files. Files 1 to 3 are about things going on around the case. The last puzzle in each case is the Closer, and it tells you who did it.",
+    "Stuck? Every puzzle has exactly one answer, and you never need to guess. Take a break, then look again. The answers are in the back of the book if you want to check."
    ]
   },
   {
@@ -64,6 +64,22 @@
     "futoshiki",
     "wordsearch"
    ]
+  },
+  {
+   "page": "example",
+   "type": "logicgrid",
+   "level": "kids",
+   "opts": {
+    "themes": "KIDS",
+    "theme": "1a",
+    "max_clues": 5
+   },
+   "title": "Try This First: A Solved Logic Grid",
+   "size": 13,
+   "show_x": true,
+   "body": [
+    "Here is a small logic grid that is already solved. A circle means yes. An X means no."
+   ]
   }
  ],
  "howto_text": {
@@ -78,7 +94,7 @@
    "text": [
     "Read the story and the clues. Then use the grid to work out who goes with what.",
     "Put an X in a box when two things do NOT go together. Put an O when they DO. When you mark an O, every other box in that row and column of the block gets an X.",
-    "When the grid is done, answer the question at the bottom of the clues. That answer is your clue for the case."
+    "When the grid is done, answer the question under the clues. Then turn to the solved grid on the Try This First page to see how it should look."
    ]
   },
   "maze": {
@@ -89,7 +105,7 @@
   "cagemath": {
    "text": [
     "Fill each row and each column with the numbers 1 to 4, each number once.",
-    "Heavy lines make cages. The numbers in a cage must add up to the small number in its corner. A few boxes are filled in to start."
+    "Heavy lines make cages. The numbers in a cage must add up to the small number in its corner. A cage that is only one box tells you its number, so write it in first."
    ]
   },
   "futoshiki": {
@@ -127,7 +143,7 @@
    "count": 1,
    "opts": {
     "themes": "KIDS",
-    "theme": "$case"
+    "theme": "$case:1"
    },
    "style": {
     "fs": 14,
@@ -158,7 +174,7 @@
    "count": 1,
    "opts": {
     "themes": "KIDS",
-    "theme": "$case"
+    "theme": "$case:2"
    },
    "style": {
     "fs": 14,
@@ -169,7 +185,10 @@
   {
    "type": "wordsearch",
    "level": "kids",
-   "count": 1
+   "count": 1,
+   "opts": {
+    "theme": "$words"
+   }
   },
   {
    "type": "maze",
@@ -194,7 +213,7 @@
    "count": 1,
    "opts": {
     "themes": "KIDS",
-    "theme": "$case"
+    "theme": "$case:3"
    },
    "style": {
     "fs": 14,
@@ -210,20 +229,9 @@
   {
    "type": "wordsearch",
    "level": "easy",
-   "count": 1
-  },
-  {
-   "type": "logicgrid",
-   "level": "kids",
    "count": 1,
    "opts": {
-    "themes": "KIDS",
-    "theme": "$case"
-   },
-   "style": {
-    "fs": 14,
-    "fs_label": 12,
-    "max_cell": 40
+    "theme": "$words"
    }
   },
   {
@@ -236,63 +244,107 @@
    "level": "kids6",
    "count": 2,
    "per_page": 2
+  },
+  {
+   "type": "logicgrid",
+   "level": "kids",
+   "count": 1,
+   "opts": {
+    "themes": "KIDS",
+    "theme": "$case:4"
+   },
+   "style": {
+    "fs": 14,
+    "fs_label": 12,
+    "max_cell": 40
+   }
   }
  ],
  "cases": [
   {
    "kicker": "Case 1",
    "title": "The Swapped Sign",
-   "theme": "The Swapped Sign",
    "body": [
-    "On Monday morning the sign on the clubhouse door said CLUB CLOSED, in big wobbly letters. The real sign, the one with the tin whistle painted on it, was gone.",
-    "Nobody would own up. But every member had been to the shed that week, one on each day, and each brought a snack.",
-    "Your job: work through the puzzles in this case. The logic grids will tell you who was at the shed on the day the sign was swapped."
+    "On Thursday afternoon the sign on the clubhouse door suddenly said CLUB CLOSED, in big wobbly letters. The real sign, the one with the tin whistle painted on it, was gone.",
+    "Nobody would own up. But every member had been to the shed that week on different days.",
+    "Your job: work through the puzzles. The Closer at the end of the case will tell you who swapped the sign."
    ],
-   "size": 14
+   "size": 14,
+   "files": [
+    "1a",
+    "1b",
+    "1c",
+    "1d"
+   ],
+   "words": "School"
   },
   {
    "kicker": "Case 2",
    "title": "The Pet Parade",
-   "theme": "The Pet Parade",
    "body": [
-    "The town pet parade was going well until one pet slipped its lead and ran off with the judge's straw hat. Was it a goat, a pony or a very bold rabbit?",
-    "The judge wants her hat back. She wants to know whose pet took it. The club has been asked to help.",
-    "Work the puzzles in this case. The logic grids will tell you who walked in line right where the hat thief walked."
+    "The town pet parade was going well until one pet slipped its leash and ran off with the judge's straw hat. Nobody got a good look at which pet it was.",
+    "The judge wants her hat back. She saw only one thing: the thief walked third in line.",
+    "Work the puzzles. The Closer will tell you whose pet took the hat."
    ],
-   "size": 14
+   "size": 14,
+   "files": [
+    "2a",
+    "2b",
+    "2c",
+    "2d"
+   ],
+   "words": "Animals"
   },
   {
    "kicker": "Case 3",
    "title": "Lost at Space Camp",
-   "theme": "Lost at Space Camp",
    "body": [
-    "At summer space camp, every camper built a model rocket. On launch week, the best rocket of all disappeared from the launch table.",
-    "Each camper had one turn at the table, on a different day, and each painted a planet on the camp mural.",
-    "Work the puzzles in this case. The logic grids will tell you which camper was at the table on the day the rocket vanished."
+    "At summer space camp, every camper helped build a model rocket. On the fourth day of launch week, the rocket disappeared from the launch table.",
+    "Nobody is upset yet, but launch time is coming.",
+    "Work the puzzles. The Closer will tell you who moved the rocket."
    ],
-   "size": 14
+   "size": 14,
+   "files": [
+    "3a",
+    "3b",
+    "3c",
+    "3d"
+   ],
+   "words": "Space"
   },
   {
    "kicker": "Case 4",
    "title": "The Missing Trophy",
-   "theme": "The Missing Trophy",
    "body": [
-    "The spelling bee is on Monday. On Saturday, the shiny trophy vanished from the school hall.",
-    "Some children came in to practice on the stage, one each hour, and each one practiced a very tricky word.",
-    "Work the puzzles in this case. The logic grids will tell you who was on stage when the trophy went missing."
+    "The spelling bee is on Monday. On Saturday at 11 am, the shiny trophy vanished from the school hall.",
+    "Several children came in that day to get ready.",
+    "Work the puzzles. The Closer will tell you who took the trophy, and why."
    ],
-   "size": 14
+   "size": 14,
+   "files": [
+    "4a",
+    "4b",
+    "4c",
+    "4d"
+   ],
+   "words": "School"
   },
   {
    "kicker": "Case 5",
    "title": "The Muddy Soccer Ball",
-   "theme": "The Muddy Soccer Ball",
    "body": [
-    "Crash! A muddy soccer ball knocked a flowerpot off the wall by the school gate. The principal found the pieces, and a very muddy ball.",
-    "After school, some players took turns kicking a ball against the wall, ten minutes each.",
-    "Work the puzzles in this case. The logic grids will tell you who was kicking the ball when the pot broke. Then the club can close its fifth case."
+    "Crash! At twenty minutes past three, a soccer ball knocked a flowerpot off the wall by the school gate. The principal found the pieces and a very muddy ball.",
+    "The players had been taking turns at the wall, ten minutes each.",
+    "Work the puzzles. The Closer will tell you who kicked the ball. Then the club can close its fifth case."
    ],
-   "size": 14
+   "size": 14,
+   "files": [
+    "5a",
+    "5b",
+    "5c",
+    "5d"
+   ],
+   "words": "Sports"
   }
  ],
  "show_type": true

@@ -1,8 +1,11 @@
 """Sudoku 4x4, 6x6 (kids) and 9x9 (easy..expert). Unique by exhaustive solver.
 
 Difficulty = hardest technique the logic solver needs:
- 1 naked singles, 2 + hidden singles, 3 + naked pairs / pointing pairs, 4 = needs guessing.
+ 1 naked singles, 2 + hidden singles, 3 + naked pairs / pointing pairs,
+ 4 + box-line, hidden pairs, triples, X-wing, XY-wing (still no guessing), 5 = needs guessing.
 """
+from itertools import combinations
+
 from .core import Puzzle, PuzzleGenerationError, FONT, FONT_B
 
 BOX = {4: (2, 2), 6: (2, 3), 9: (3, 3)}   # box rows, box cols
@@ -127,8 +130,60 @@ def solve_one(grid, n, rng=None):
     return g if rec() else None
 
 
+def _advanced(n, g, cand):
+    """One round of the Expert methods. True if any candidate was removed."""
+    rows, cols, boxes, peers = units(n)
+    prog = False
+
+    def drop(cells, mask):
+        nonlocal prog
+        for j in cells:
+            if g[j] == 0 and cand[j] & mask:
+                cand[j] &= ~mask
+                prog = True
+    for u in rows + cols:                       # box-line reduction
+        for v in range(1, n + 1):
+            spots = [i for i in u if g[i] == 0 and cand[i] >> v & 1]
+            for b in boxes:
+                if len(spots) > 1 and all(i in b for i in spots):
+                    drop([j for j in b if j not in u], 1 << v)
+    for u in rows + cols + boxes:
+        empt = [i for i in u if g[i] == 0]
+        for k in (2, 3):
+            for cells in combinations(empt, k):  # naked pairs and triples
+                m = 0
+                for i in cells:
+                    m |= cand[i]
+                if bin(m).count("1") == k:
+                    drop([j for j in empt if j not in cells], m)
+            vals = [v for v in range(1, n + 1) if any(cand[i] >> v & 1 for i in empt)]
+            for vs in combinations(vals, k):     # hidden pairs and triples
+                m = sum(1 << v for v in vs)
+                cells = [i for i in empt if cand[i] & m]
+                if len(cells) == k:
+                    for i in cells:
+                        if cand[i] & ~m:
+                            cand[i] &= m
+                            prog = True
+    for lines, across in ((rows, cols), (cols, rows)):   # X-wing
+        for v in range(1, n + 1):
+            pos = [tuple(k for k, i in enumerate(ln) if g[i] == 0 and cand[i] >> v & 1) for ln in lines]
+            for a, b in combinations(range(n), 2):
+                if len(pos[a]) == 2 and pos[a] == pos[b]:
+                    for k in pos[a]:
+                        drop([j for j in across[k] if j not in lines[a] and j not in lines[b]], 1 << v)
+    bi = [i for i in range(n * n) if g[i] == 0 and bin(cand[i]).count("1") == 2]
+    for p in bi:                                 # XY-wing
+        for q, r in combinations([i for i in bi if i in peers[p]], 2):
+            z = cand[q] & cand[r]
+            if (bin(z).count("1") == 1 and not z & cand[p] and bin(cand[p] & cand[q]).count("1") == 1
+                    and bin(cand[p] & cand[r]).count("1") == 1 and cand[p] & cand[q] != cand[p] & cand[r]):
+                drop([j for j in peers[q] & peers[r] if j not in (p, q, r)], z)
+    return prog
+
+
 def grade(grid, n):
-    """Hardest technique level (1..4) needed; 4 means logic alone gets stuck."""
+    """Hardest technique level (1..5) needed; 5 means logic alone gets stuck."""
     rows, cols, boxes, peers = units(n)
     full = (1 << (n + 1)) - 2
     g = list(grid)
@@ -154,7 +209,7 @@ def grade(grid, n):
         for i in range(n * n):
             if g[i] == 0:
                 if cand[i] == 0:
-                    return 4
+                    return 5
                 if cand[i] & (cand[i] - 1) == 0:
                     place(i, cand[i].bit_length() - 1)
                     prog = True
@@ -202,10 +257,13 @@ def grade(grid, n):
                             prog = True
         if prog:
             continue
-        return 4
+        hardest = 4
+        if _advanced(n, g, cand):
+            continue
+        return 5
 
 
-def generate(rng, level, max_tries=300):
+def generate(rng, level, max_tries=1500):
     n, target, lo, hi = SIZE_LEVELS[level]
     for _ in range(max_tries):
         sol = solve_one([0] * (n * n), n, rng)

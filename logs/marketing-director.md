@@ -124,3 +124,32 @@ in either deliverable publishes without Zac's sign-off — drafts only.
 2026-11-05 market-research: YouTube Shopping brief done (research/wwd-monetization/youtube-shopping.md), decisions WWD-2026-11-05-07, 08 queued.
 2026-11-27 | marketing-director | Judgment pass on software/math-mystery-game/itch-page-copy.md: added grades 3 to 5 to line one, $3 price to full pack sentence, cleaned the time-estimate line, swapped weak tag for singleplayer. No unbacked claims, no spoilers. slop_check exit 0. Nothing published.
 2026-12-04 | market-research | power bank kiosk Augusta venue study done, top finding: avoid Broad St until about Mar 2027, first test Grovetown or Evans independent bar | research\power-bank-kiosk\03-augusta-area-venues.md
+
+- 2026-12-08 kdp-director order: judgment pass on three KDP listings, PASS WITH NOTES, seven edits applied.
+
+## 2026-12-08 marketing-director, KDP back covers
+Source read: COVERS dict in software\kdp-puzzle-books\make_covers.py, checked against KDP\books\listing-copy-2026-12-02.md. slop_check exit 0 on the 15 lines; judgment pass below.
+
+Thistle and Quill: OK
+- A gate left open. A teapot gone missing. A village where nobody saw the whole thing.
+- Welcome to Thistlecombe. You bring the pencil.
+- 60 mysteries, Easy to Hard
+- Large print clues and roomy grids
+- Full answers in the back
+
+Tin Whistle: OK
+- Somebody swapped the sign on the clubhouse door, and nobody is owning up.
+- Five cases. Each one ends with a Closer puzzle that names who did it.
+- Sudoku, logic grids, mazes and more
+- No guessing needed
+- Answers in the back
+
+Brass Key: OK
+- One puzzle. One page. Big, clear numbers.
+- 100 sudoku puzzles with room to pencil in notes.
+- 25 each: Easy, Medium, Hard, Expert
+- No puzzle needs a guess
+- Answers in the back
+
+Verdict: all three pass the marketing gate, no changes. Claims match the listing copy, hooks lead, no answer given away.
+Not checked: rendered covers, interiors, print proof. Note outside the back covers: the Brass Key listing says 112 pages, TASKS.md (2026-12-02) says 110 pages each; check against the current interior.

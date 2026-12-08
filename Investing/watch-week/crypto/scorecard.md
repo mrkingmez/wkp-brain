@@ -6,7 +6,7 @@ Robinhood items verified: 0 of 13 (stop support, resting limit, fee route, minim
 
 ## Coverage
 
-Scans 353 from 2026-12-01T14:30:01Z to 2026-12-08T12:09:36Z. Watched about 53 percent of the period. OFFLINE gaps: 3. PARTIAL: under the coverage floor of 80 percent.
+Scans 357 from 2026-12-01T14:30:01Z to 2026-12-08T13:09:47Z. Watched about 53 percent of the period. OFFLINE gaps: 3. PARTIAL: under the coverage floor of 80 percent.
 
 ## Ledger zac_60  (Zac can act, starting equity 60)
 
@@ -38,7 +38,7 @@ Entries 2, closed 2, average R -5.06, trades over 1.5R lost: 2.
 
 ## Ledger main  (NOT TRADEABLE BY ZAC: plumbing check, never shown above the Zac rows)
 
-Entries 4, closed 3, average R -1.08, trades over 1.5R lost: 0.
+Entries 5, closed 3, average R -1.08, trades over 1.5R lost: 0.
 
 | Cost level (bps each side) | Closed | Net USD | Wins | Survives | Label |
 |---|---|---|---|---|---|
@@ -52,17 +52,17 @@ Entries 4, closed 3, average R -1.08, trades over 1.5R lost: 0.
 
 ## Buy and hold BTC over the same days (the first comparison)
 
-Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -21.31 percent (2026-12-01T14:30:01Z to 2026-12-08T12:09:36Z).
+Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -21.75 percent (2026-12-01T14:30:01Z to 2026-12-08T13:09:47Z).
 
 ## Counting
 
-Counted decisions (score 70 or higher, once per setup run): 16. Plumbing check needs 20, an edge claim needs 50 counted trades.
-Decision lines by action: DROPPED 2, EXIT 7, FILL 8, NO_SETUP 242, OFFLINE 3, REVISION 331, SCAN 353, SIGNAL 4, SIGNAL_QUEUED 12, SKIP 30
-Top skip and unknown reasons: weekend or low-liquidity hours (11); watch day (Mon) (10); score 33.0 under 70, no trade (3); GAP (2); score 38.0 under 70, no trade (2); score 68.0 under 70, no trade (1); score 67.2 under 70, no trade (1); score 61.2 under 70, no trade (1)
-Cost to risk at F95 on evaluated setups: median 0.62 R (a value over 1 R means the documented fee alone exceeds the planned risk).
+Counted decisions (score 70 or higher, once per setup run): 17. Plumbing check needs 20, an edge claim needs 50 counted trades.
+Decision lines by action: DROPPED 2, EXIT 7, FILL 9, NO_SETUP 243, OFFLINE 3, REVISION 331, SCAN 357, SIGNAL 6, SIGNAL_QUEUED 15, SKIP 33
+Top skip and unknown reasons: weekend or low-liquidity hours (11); watch day (Mon) (10); score 33.0 under 70, no trade (3); already holding or waiting on this pair (3); GAP (2); score 38.0 under 70, no trade (2); score 68.0 under 70, no trade (1); score 67.2 under 70, no trade (1)
+Cost to risk at F95 on evaluated setups: median 0.65 R (a value over 1 R means the documented fee alone exceeds the planned risk).
 
 ## Open now
 
-zac_60: 0 open, 1 waiting, cash 57.65
-zac: 0 open, 1 waiting, cash 96080.28
-main: 1 open, 0 waiting, cash 77235.64
+zac_60: 0 open, 2 waiting, cash 57.65
+zac: 0 open, 2 waiting, cash 96080.28
+main: 2 open, 0 waiting, cash 52598.16

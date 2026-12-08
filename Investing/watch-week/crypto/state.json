@@ -1,7 +1,6 @@
 {
  "bar_hashes": {
   "BTC-USD": {
-   "2026-12-03T02:00:00Z": "a7523ec1a059177057af55b592430c24d1d501f697f06fc341ca746d1073d4f6",
    "2026-12-03T03:00:00Z": "9b03b7c484631aa06c9316d0b307b9996f6b54dab0e7dc45e02af5dc13114631",
    "2026-12-03T04:00:00Z": "32c0334c548c728b680c0f662237e00d15579d5d209f4a38f45cce5027130af2",
    "2026-12-03T05:00:00Z": "6c6a833b178834086c979cb4f859c592947f316f5d064b01bceefd668e9fd4de",
@@ -129,10 +128,10 @@
    "2026-12-08T07:00:00Z": "0e794c33629f41e28239b542b1ec16357115d6cae63cb711833284c2d3998644",
    "2026-12-08T08:00:00Z": "f3c0708492f7123ca1b6f7400c129971a98c01c9a0619dc00fe178a0a5a3a9f6",
    "2026-12-08T09:00:00Z": "1c986b4d38718438ac80a036f23ac0aabf05db68647bba6f88dae8cc4fa988a7",
-   "2026-12-08T10:00:00Z": "4e01356473dad15c8e20ca31eb4d291b8af04c02883037861a0e6a0cbb485a0d"
+   "2026-12-08T10:00:00Z": "4e01356473dad15c8e20ca31eb4d291b8af04c02883037861a0e6a0cbb485a0d",
+   "2026-12-08T11:00:00Z": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf"
   },
   "ETH-USD": {
-   "2026-12-03T02:00:00Z": "f8db9b1115d60435882377a0069d1dcba9a16a447198a3d7b786bb7bdacd1013",
    "2026-12-03T03:00:00Z": "f48d47894e1586f2afc952bdd563dec14409bd1bbb2c1ac818df4fd0b26d2b44",
    "2026-12-03T04:00:00Z": "9d492297688ea568b596035b7549a23918cd16114051586d63085eb15a3f649a",
    "2026-12-03T05:00:00Z": "37fd1f26fbbecc65f6a6f9085f7d6cab25fb5972d8fed60b35e88949cdf14c38",
@@ -260,10 +259,10 @@
    "2026-12-08T07:00:00Z": "45c21f1c47a08ae7ebbcda0477d13754c4571b9dbdf7991166e76d51e012f32c",
    "2026-12-08T08:00:00Z": "c2cf8fdc1362404b514487204b63369f1ca78cfa703c7a59be2d69044adc84e5",
    "2026-12-08T09:00:00Z": "43b10641f595fe3e4e89adc340f38e7ab44d159c934c05a32468227252e579b7",
-   "2026-12-08T10:00:00Z": "bb6ff91259341ae92aa5b6ae543d1d509b69a7d5b971434ec73a295f485ffc85"
+   "2026-12-08T10:00:00Z": "bb6ff91259341ae92aa5b6ae543d1d509b69a7d5b971434ec73a295f485ffc85",
+   "2026-12-08T11:00:00Z": "fd1a32a35f42c6b026a6c20edb33a12d719c17754265f25a3cce5145e5d2d394"
   },
   "SOL-USD": {
-   "2026-12-03T02:00:00Z": "995fdff5ed3c84f3870eb9e078f4a0c73346ab001d34f2937dbf39048cb42fbd",
    "2026-12-03T03:00:00Z": "8e7bd4f795f010a89388b80d824e90c891893f6924adcc45bfb8edf4b5ccebb0",
    "2026-12-03T04:00:00Z": "6c34f16c14970d9148c4c78525c669ed8bd9d415d6ecd90a1d89677528ac757a",
    "2026-12-03T05:00:00Z": "5d6531c16e1c3e85e69f4b8cbd464fe10127c7adac5004237d9e2b8fad6fdc66",
@@ -391,31 +390,32 @@
    "2026-12-08T07:00:00Z": "bb441ef78f066e686912069b1ae79b50f9d8d50368c9443c68554338a740e892",
    "2026-12-08T08:00:00Z": "4a6b6ea1a8c72a42921cbffd0b9211bbed2592b6136954733676b4d3c643fa4b",
    "2026-12-08T09:00:00Z": "7ebe7258a01e748652ee6f187b16be5ddd022dc38813f5eb7cde62c583e56b03",
-   "2026-12-08T10:00:00Z": "968c229ad64f15443a765809d8e5b0ad24a37ae40f842711ba2c2e2d9a653333"
+   "2026-12-08T10:00:00Z": "968c229ad64f15443a765809d8e5b0ad24a37ae40f842711ba2c2e2d9a653333",
+   "2026-12-08T11:00:00Z": "250fb06334f6ae73486654021ff2aa190f917aaf46885f3883542e51f58c4c5b"
   }
  },
  "breaker": {
   "bad": 0,
-  "good": 65,
+  "good": 70,
   "open": false
  },
  "config_hash": "c79888402483654f",
  "ended": false,
  "journal": null,
  "last_eval_t": {
-  "BTC-USD": "2026-12-08T10:00:00Z",
-  "ETH-USD": "2026-12-08T10:00:00Z",
-  "SOL-USD": "2026-12-08T10:00:00Z"
+  "BTC-USD": "2026-12-08T11:00:00Z",
+  "ETH-USD": "2026-12-08T11:00:00Z",
+  "SOL-USD": "2026-12-08T11:00:00Z"
  },
  "last_quote_ts": {
-  "BTC-USD": "2026-12-08T12:24:38Z",
-  "ETH-USD": "2026-12-08T12:24:39Z",
-  "SOL-USD": "2026-12-08T12:24:36Z"
+  "BTC-USD": "2026-12-08T13:39:52Z",
+  "ETH-USD": "2026-12-08T13:39:53Z",
+  "SOL-USD": "2026-12-08T13:39:50Z"
  },
- "last_scan": "2026-12-08T12:24:39Z",
+ "last_scan": "2026-12-08T13:39:54Z",
  "ledgers": {
   "main": {
-   "cash": 77235.63589508615,
+   "cash": 52598.15910957771,
    "day": "2026-12-08",
    "day_start": 98677.05896319683,
    "kill_logged": false,
@@ -454,6 +454,40 @@
      "tid": "T000008",
      "touched": null,
      "weekend": false
+    },
+    "T000009": {
+     "bar_exit": null,
+     "bar_hash": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf",
+     "bar_t": "2026-12-08T11:00:00Z",
+     "cost_r": 0.2542,
+     "cost_r_f95": 0.8472,
+     "decision_id": "D000996",
+     "entry_raw": 47511.56,
+     "entry_ts": "2026-12-08T13:09:47Z",
+     "fee_in": 0.0,
+     "fill": 47582.82734,
+     "first_bar_t": "2026-12-08T14:00:00Z",
+     "haircut_bps": 15,
+     "last_bar_checked": null,
+     "low_liq": false,
+     "pair": "BTC-USD",
+     "parts": {
+      "base": 55,
+      "market_mood": 8.0,
+      "momentum_turn": 8,
+      "rsi_reset": 10,
+      "trend_strength": 0,
+      "volume": 0
+     },
+     "qty": 0.51778085,
+     "risk_usd": 584.884354990836,
+     "score": 81.0,
+     "setup": "trend_pullback",
+     "stop": 46453.22906499459,
+     "target": 50406.823027513536,
+     "tid": "T000009",
+     "touched": null,
+     "weekend": false
     }
    },
    "week": "2026-12-07",
@@ -487,6 +521,30 @@
       "volume": 0
      },
      "score": 76.2,
+     "setup": "trend_pullback",
+     "weekend": false
+    },
+    "S000005": {
+     "atr": 564.799137502706,
+     "bar_hash": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf",
+     "bar_t": "2026-12-08T11:00:00Z",
+     "close": 47851.51,
+     "cost_r": 0.2542,
+     "cost_r_f95": 0.8472,
+     "created": "2026-12-08T13:09:47Z",
+     "decision_id": "D000996",
+     "id": "S000005",
+     "low_liq": false,
+     "pair": "BTC-USD",
+     "parts": {
+      "base": 55,
+      "market_mood": 8.0,
+      "momentum_turn": 8,
+      "rsi_reset": 10,
+      "trend_strength": 0,
+      "volume": 0
+     },
+     "score": 81.0,
      "setup": "trend_pullback",
      "weekend": false
     }
@@ -525,6 +583,30 @@
      "score": 76.2,
      "setup": "trend_pullback",
      "weekend": false
+    },
+    "S000005": {
+     "atr": 564.799137502706,
+     "bar_hash": "0db028fadf2e3a476a243bf05a2b7cf8a3d401e5d7347274bc498e0bd69f00cf",
+     "bar_t": "2026-12-08T11:00:00Z",
+     "close": 47851.51,
+     "cost_r": 0.2542,
+     "cost_r_f95": 0.8472,
+     "created": "2026-12-08T13:09:47Z",
+     "decision_id": "D000996",
+     "id": "S000005",
+     "low_liq": false,
+     "pair": "BTC-USD",
+     "parts": {
+      "base": 55,
+      "market_mood": 8.0,
+      "momentum_turn": 8,
+      "rsi_reset": 10,
+      "trend_strength": 0,
+      "volume": 0
+     },
+     "score": 81.0,
+     "setup": "trend_pullback",
+     "weekend": false
     }
    },
    "positions": {},
@@ -535,27 +617,27 @@
  },
  "marks": {
   "BTC-USD": {
-   "ask": 47894.01,
-   "bid": 47894.0,
-   "ts": "2026-12-08T12:24:39Z"
+   "ask": 47534.53,
+   "bid": 47534.52,
+   "ts": "2026-12-08T13:39:54Z"
   },
   "ETH-USD": {
-   "ask": 1455.82,
-   "bid": 1455.76,
-   "ts": "2026-12-08T12:24:39Z"
+   "ask": 1442.25,
+   "bid": 1442.15,
+   "ts": "2026-12-08T13:39:54Z"
   },
   "SOL-USD": {
-   "ask": 60.37,
-   "bid": 60.36,
-   "ts": "2026-12-08T12:24:39Z"
+   "ask": 59.86,
+   "bid": 59.84,
+   "ts": "2026-12-08T13:39:54Z"
   }
  },
- "next_decision": 993,
- "next_signal": 4,
- "next_trade": 8,
+ "next_decision": 1008,
+ "next_signal": 6,
+ "next_trade": 9,
  "runs": {
   "BTC-USD": {
-   "counted": false,
+   "counted": true,
    "setup": "trend_pullback"
   },
   "ETH-USD": {

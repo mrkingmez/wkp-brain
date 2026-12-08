@@ -145,10 +145,35 @@ def generate(rng, level):
     raise PuzzleGenerationError(f"futoshiki {level}")
 
 
+def simple_solvable(n, givens, ineq):
+    """Can a child finish it by looking at one row, column or sign at a time? No guessing."""
+    import itertools
+    dom = [{givens[i]} if givens[i] else set(range(1, n + 1)) for i in range(n * n)]
+    lines = [[r * n + c for c in range(n)] for r in range(n)] + [[r * n + c for r in range(n)] for c in range(n)]
+    cons = [(ln, lambda t: len(set(t)) == n) for ln in lines]
+    cons += [([a, b], lambda t: t[0] < t[1]) for a, b in ineq]
+    changed = True
+    while changed:
+        changed = False
+        for cells, ok in cons:
+            sup = [set() for _ in cells]
+            for t in itertools.product(*[dom[i] for i in cells]):
+                if ok(t):
+                    for k, v in enumerate(t):
+                        sup[k].add(v)
+            for k, i in enumerate(cells):
+                if sup[k] != dom[i]:
+                    dom[i] = sup[k]
+                    changed = True
+    return all(len(x) == 1 for x in dom)
+
+
 def verify(p):
     d = p.data
     n = d["n"]
     s = p.solution["grid"]
+    if p.level == "kids" and not simple_solvable(n, d["givens"], d["ineq"]):
+        return False
     if count_solutions(n, d["givens"], d["ineq"]) != 1:
         return False
     if any(d["givens"][i] and d["givens"][i] != s[i] for i in range(n * n)):
