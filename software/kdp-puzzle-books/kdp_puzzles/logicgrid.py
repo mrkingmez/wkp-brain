@@ -396,7 +396,7 @@ def draw(c, p, x, y, w, h, solution=False, fs=10, fs_label=7.5, max_cell=22, par
     top = yy + fs if solution or parts == "grid" else yy
     avail_h = top - y
     cell = min((w - lab_w) / ((K - 1) * N), (avail_h - lab_h) / ((K - 1) * N), max_cell)
-    if cell < 9:
+    if cell < max(9, fs_label * 1.1):
         raise ValueError("logic grid does not fit its box")
     gw = lab_w + (K - 1) * N * cell
     gx = x + (w - gw) / 2 + lab_w

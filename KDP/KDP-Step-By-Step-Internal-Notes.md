@@ -37,3 +37,6 @@ Two-clue test now semantic and on every grid; broad block list with filler repai
 
 ## QA third pass 12-08: item D fixed
 LSD, SUC, SUK plus more drug, slur and body strings in EXTRA_BLOCK (filler letters only change). Book 2 rebuilt: 110 pages, only 5 word search grids differ.
+
+## Large print, 12-08
+Book 1 grid labels, level tag, story title, page numbers, how-to level list and solved example raised to 16 pt; Book 3 level tag and page numbers to 16 pt (digits 36 pt). Smallest Book 1 grid cell 22 pt. Still under 16: title page series line, copyright page, Notes headings, answer pages. 16 pt is common convention, not a retrieved KDP rule.

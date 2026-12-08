@@ -183,7 +183,7 @@ def page_howto(c, g, n, cfg, item):
             yy = para(c, "Levels in this book", x, yy, w, FONT_B, size, size * 1.38)
             for lv in levels:
                 desc = cfg.get("level_desc", {}).get(kind, {}).get(lv) or registry.LEVEL_DESC[kind][lv]
-                yy = para(c, f"{registry.LEVEL_LABEL[lv]}: {desc}", x + 12, yy, w - 12, FONT, size - 1, (size - 1) * 1.36)
+                yy = para(c, f"{registry.LEVEL_LABEL[lv]}: {desc}", x + 12, yy, w - 12, FONT, max(size - 1, cfg.get("min_size", 0)), max(size - 1, cfg.get("min_size", 0)) * 1.36)
         yy -= size
     if yy < y:
         raise ValueError(f"how-to page {item['types']} overflows")
@@ -202,12 +202,13 @@ def page_example(c, g, n, cfg, item):
     for t in item["body"]:
         yy = para(c, t, x, yy, w, FONT, size, size * 1.38) - size * 0.4
     mod = registry.TYPES[p.kind]
-    need = mod.text_height(p, w, size - 1)
+    fs = max(size - 1, cfg.get("min_size", 0))
+    need = mod.text_height(p, w, fs)
     half = yy - y - need - 22
     if half < 150:
         raise ValueError("solved example does not fit its page")
-    mod.draw(c, p, x, y + half, w, yy - y - half, solution=False, fs=size - 1, parts="text")
-    mod.draw(c, p, x, y, w, half - 6, solution=True, fs=size - 1, fs_label=11, max_cell=30, parts="grid")
+    mod.draw(c, p, x, y + half, w, yy - y - half, solution=False, fs=fs, parts="text")
+    mod.draw(c, p, x, y, w, half - 6, solution=True, fs=fs, fs_label=max(11, cfg.get("min_size", 0)), max_cell=30, parts="grid")
 
 
 def page_notes(c, g, n, cfg, item):
@@ -229,12 +230,13 @@ def header(c, g, n, cfg, label, right, sub=None):
     c.setFillGray(0)
     c.setFont(FONT_B, 17)
     c.drawString(x, top - 17, label)
-    c.setFont(FONT, 13)
+    hs = cfg.get("head_size", 13)       # 16 in the large print books
+    c.setFont(FONT, hs)
     c.drawRightString(x + w, top - 16, right)
     c.setLineWidth(0.8)
     c.line(x, top - 25, x + w, top - 25)
     if sub:
-        c.setFont(FONT_I, 13)
+        c.setFont(FONT_I, hs)
         c.drawString(x, top - 44, sub)
         return top - 54
     return top - 33
@@ -514,7 +516,7 @@ def render(cfg, pages, out_pdf):
         if n > 1 and pg["page"] != "title":
             fx, fy = g.folio_xy(n)
             c.setFillGray(0)
-            c.setFont(FONT, 11)
+            c.setFont(FONT, cfg.get("folio_size", 11))
             c.drawCentredString(fx, fy, str(n))
         c.showPage()
     c.save()

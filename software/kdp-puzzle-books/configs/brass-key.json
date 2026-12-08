@@ -1,4 +1,7 @@
 {
+ "head_size": 16,
+ "min_size": 16,
+ "folio_size": 16,
  "name": "brass-key",
  "title": "Extra Large Print Sudoku",
  "subtitle": "100 Easy to Expert Puzzles, One Big Grid Per Page, Answers in the Back",

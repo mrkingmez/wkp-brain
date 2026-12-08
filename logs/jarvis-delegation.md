@@ -21,3 +21,5 @@ One line per piece of work Jarvis did inline: date, what, why (platform limit, 3
 - 2026-12-07 (inline): added media ignore rules to .gitignore and moved two bad-path stray files (Doom run sheet notes to WWDeports, a tester output to scratch) so the commit Zac asked for would push. Why inline: repo housekeeping.
 
 - 2026-12-08 (inline): stopped tracking Investing\watch-week\decisions.jsonl in git (file stays on disk, gzip copy in snapshots\) per trading-director size estimate. Why inline: repo housekeeping for the push Zac ordered.
+
+- 2026-12-08 (inline): added tentative "Frozen Wolfie Awards" event 12-30 9 PM to the Winter Wolf's Den calendar and listed it back to confirm. Why inline: one calendar entry flagged by wwd-director.
