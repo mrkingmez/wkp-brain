@@ -919,3 +919,9 @@ UPDATE 2026-12-02 (wwd-rights) to WWD-2026-12-01-01: Script C draft 07 now voice
 **Recommendation:** A. Do not open a Hyperliquid account or connect a wallet. No perpetual futures or leverage (not in the locked rules).
 **Also:** the Senate disclosure page quotes federal law barring use of congressional trade reports for a commercial purpose (5 U.S.C. 13107); whether using them to pick your own trades counts is not determined. Ask a lawyer before anything is sold or relied on from them (affects the trader-pelosi skill, not changed).
 **Status:** OPEN (Zac, confirm the site only)
+
+## TRADING-2026-12-08-04 (trading-director): trend ledger exits differ from the locked rules
+The paper trend ledger (software\wkt-trend-ledger\RULES.md) uses a trailing exit instead of the 2.5R target and no 0-100 score. It keeps the locked 3-day crypto time stop, 2x ATR stop (bounded 5 to 15 percent) and 4-position cap. A 3-day limit can cut a long meme run short; flags.csv records the best price over 7 days so that cost can be seen.
+**Options:** A. Leave as is and review after about 30 closed trades. B. Change the time stop for this ledger only.
+**Recommendation:** A.
+**Status:** OPEN (Zac)

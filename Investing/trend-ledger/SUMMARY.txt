@@ -1,0 +1,13 @@
+TREND COIN PAPER LEDGER (paper only, nothing was bought)
+Last check: 2026-12-08 16:38
+Coins on Robinhood list: 92 (list dated 2026-12-08 16:38)
+
+Flagged and ENTERED: 1  (failed 0, fizzled 0, ran 0, still watching 1)
+Flagged, on Robinhood, NOT entered: 0  (failed 0, fizzled 0, ran 0, still watching 0)
+Surged but NOT on Robinhood list: 12  (failed 0, fizzled 0, ran 0, still watching 12)
+
+Closed paper trades: 0  winners 0, losers 0
+Total after fees and spread, $10 each: $0.00
+Open now: ENA
+
+Recent notes:

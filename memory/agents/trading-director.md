@@ -22,3 +22,5 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 - 2026-12-08 | Save long data pulls symbol by symbol with retries; an all-in-memory pull lost its work on one connection reset | evidence: replay\pull_data.py first run | NEW
 - 2026-12-08 | A paper loss far past -1R is an execution condition (overnight gap, PC off), so check the fill bar and the watcher's OFFLINE lines before blaming the signal | evidence: XLF Z0003, crypto T000004 | NEW
 - 2026-12-08 | When a report shows one favorable cell (one cost level, one ledger, one period), put the unfavorable neighbors in the same bullet, and list every open decision, not just the new one | evidence: logs\qa\2026-12-08-trading-upgrade.md N0 to N2 | NEW
+
+- 2026-12-08 | For a many-coin watch, one bulk public call (Coinbase /products/stats) plus quotes only for flagged and held coins keeps load light; the public Robinhood currency_pairs list gives the coin set with no keys and no account connector | evidence: trend ledger first run 16:38 | NEW

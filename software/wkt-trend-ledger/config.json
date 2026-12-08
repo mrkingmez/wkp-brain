@@ -1,0 +1,13 @@
+{
+ "exclude": ["BTC","ETH","SOL","USDC","USDG","PAXG","USDT","DAI","PYUSD","EURC"],
+ "surge_change_pct": 15, "surge_alt_change_pct": 8, "surge_volume_ratio": 3,
+ "record_floor_usd": 100000, "liquidity_floor_usd": 1000000,
+ "max_spread_pct": 1.0, "max_chase_24h_pct": 40, "max_chase_1h_pct": 10, "max_above_flag_pct": 10, "max_below_high_pct": 7,
+ "recheck_hours": 12, "cooldown_hours": 48,
+ "stake_usd": 10.0, "max_open": 4,
+ "atr_mult": 2.0, "stop_min_pct": 5, "stop_max_pct": 15,
+ "trail_arm_pct": 15, "trail_give_pct": 20, "time_stop_days": 3,
+ "fee_pct_each_side": 0.95, "slippage_pct_each_side": 0.30,
+ "ran_pct": 20, "failed_pct": 10, "judge_hours": 72, "follow_days": 7,
+ "max_new_checks": 12, "pause_seconds": 0.4, "gap_minutes": 45
+}
