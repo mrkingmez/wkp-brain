@@ -9,6 +9,8 @@ Built 2026-11-21 by chief-of-staff for Zac's project board order. The full machi
 - "Live status NOT VERIFIED" means a file exists and a package or TASKS note exists, but no source says it was published.
 - Titles for EP 119 to 121 come from the downloaded file names (the live titles), so they should match YouTube, but this was not checked against YouTube.
 
+**2026-12-07 (chief-of-staff, media-manager owns this file):** IDs above and for the 2026-11 and 12 rows were read from public YouTube pages (oEmbed and watch page). The 2026-11-21 notes saying Zac must paste links for EP 119 to 121, Vision Quest 7 and 8, Godzilla and A Knight's Tale are answered.
+
 ## Columns
 title, series, episode, date, date_basis, status, youtube_id, local_path, upload_package_path, source, notes
 
@@ -18,24 +20,27 @@ title, series, episode, date, date_basis, status, youtube_id, local_path, upload
 ## Latest FrostCast (read from disk 2026-11-21, EP 123 added 2026-12-02 by wwd-director)
 | EP | Recorded | Title (from file name) | ID |
 |---|---|---|---|
-| 123 | Wed 2026-12-02 | We're gonna miss you Sir Michael Caine / Star Fighter Trailer FIRST look | NOT KNOWN |
-| 122 | Wed 2026-11-25 | The Doomsday hype is REAL / Hunger Games not starved at Box Office | NOT KNOWN |
-| 121 | Wed 2026-11-18 | The name's Edwa-- er Bond / Snyderverse 2.0 | NOT KNOWN |
-| 120 | Wed 2026-11-11 | James Gunn is James GONE | NOT KNOWN |
-| 119 | Wed 2026-11-04 | Godzilla UNLEASHES on the Box Office | NOT KNOWN |
+| 123 | Wed 2026-12-02 | We're gonna miss you Sir Michael Caine / Star Fighter Trailer FIRST look | hU3iGCwiaWg |
+| 122 | Wed 2026-11-25 | The Doomsday hype is REAL / Hunger Games not starved at Box Office | zzNH6ZbC8u8 |
+| 121 | Wed 2026-11-18 | The name's Edwa-- er Bond / Snyderverse 2.0 | JmPNdwy7hR4 |
+| 120 | Wed 2026-11-11 | James Gunn is James GONE | RSr9ArupH2o |
+| 119 | Wed 2026-11-04 | Godzilla UNLEASHES on the Box Office | VevRb1Ep9Wc |
 | 118 | published 2026-10-29 | James Gunn fires back after Clayface "Flop" | kYsixGzX3PQ |
 
-Next: **EP 124, Wed 2026-12-09, 9 PM** (every Wednesday; calendar NOT VERIFIED). Newest FrostCast ID we hold is EP 118, so any card 3 must say "newest not in inventory" and use the real latest episode number above.
+Next: **EP 124, Wed 2026-12-09, 9 PM** (every Wednesday; calendar NOT VERIFIED). Newest FrostCast ID held is EP 123 `hU3iGCwiaWg` (2026-12-07).
 
 ## In production or just finished (not in the live list)
 
 | title | series | date | status | youtube_id |
 |---|---|---|---|---|
-| Godzilla UNLEASHES on the Box Office / FrostCast Episode 119 | FrostCast | 2026-11-04 | Recorded; live status NOT VERIFIED | NOT KNOWN |
-| Vision Quest Review EP 7 | WWD Vision Quest review | NOT KNOWN | Finished and uploaded per TASKS.md; publish date and ID NOT VERIFIED | NOT KNOWN |
-| Vision Quest Review EP 8 (finale) | WWD Vision Quest review | 2026-11-19 | Live (Zac, 2026-11-19) | NOT KNOWN |
-| Godzilla Minus Zero Review - All Hail the King! | WWD review | NOT KNOWN | Upload package built; posted or not NOT VERIFIED (TASKS.md still lists release date and posting as open) | NOT KNOWN |
-| A Knight's Tale (first watch review) | WWD review | NOT KNOWN | LIVE on YouTube per Zac 2026-11-21, posts scheduled by Zac. Export 36:36.7 on disk, AUDIO mp3 and 5 Shorts built, none scheduled by agents | NOT KNOWN |
+| EXPOSE: Doom (Who Is Doctor Doom?) | WWD EXPOSE | 2026-12-05 | Live, social posted, no Shorts needed (Zac 2026-12-07) | PTLXT5YJnS8 |
+| Percy Jackson S3 Eps 3 and 4 review | WWD review | 2026-12-03 | Live | AjQK_o0JlBI |
+| Percy Jackson S3 review, "Percy or Thalia?" (Eps 1 and 2) | WWD review | 2026-11-27 | Live | 38ou8utxshQ |
+| Godzilla UNLEASHES on the Box Office / FrostCast Episode 119 | FrostCast | 2026-11-05 | Live on YouTube (checked 2026-12-07) | VevRb1Ep9Wc |
+| Vision Quest Review EP 7 | WWD Vision Quest review | 2026-11-10 | Live on YouTube (checked 2026-12-07) | gwv6654mGHc |
+| Vision Quest Review EP 8 (finale) | WWD Vision Quest review | 2026-11-19 | Live on YouTube (checked 2026-12-07) | rVYD-z1HfW4 |
+| Godzilla Minus Zero Review - All Hail the King! | WWD review | 2026-11-09 | Live on YouTube (checked 2026-12-07) | 6FEWEYu7l_E |
+| A Knight's Tale (first watch review) | WWD review | 2026-11-21 | Live on YouTube (checked 2026-12-07) | 3ScoZRtR1lI |
 | Den Files EP 1: Fire in the Sky | Den Files | 2026-11-22 | NOT RECORDED. Script drafted (v3). Not released. The old 2026-10-01 target passed. | n/a |
 
 

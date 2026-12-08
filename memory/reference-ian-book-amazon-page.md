@@ -13,3 +13,5 @@ Related: [[project-ian-trailer-secret]], [[project-ian-trailer-settled]].
 
 Story facts from Zac (2026-11-25, from reading the book): the sweetheart is Brandon's HIGH SCHOOL sweetheart who CHEATED on him while he was away at war; that is the heartbreak. Funny beat: Brandon rides a bull through town after getting drunk, to get through it. Trailer use: W1 (young woman turning away across a bonfire, late 1990s pasture party) reads as the heartbreak, not a romance; keep it bittersweet. The bull ride is a possible lighter beat, not planned, needs a decision. Not the secret: the fence is still that Brandon is a father and the kid near the end is his.
 W1 detail (Zac 2026-11-25): the sweetheart has RED hair. The W1 scene is the bonfire where Brandon catches her cheating: Brandon furious (extremely angry), she looks shocked toward him. Replaces the old "turning away" W1.
+
+STATUS 2026-12-07: the trailer is DELIVERED ($50 received, [[project-ian-trailer-free]]). Nothing here is open work; kept as reference for any later Wrench Turner job. The spoiler fence still applies to anything public.

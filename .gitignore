@@ -61,3 +61,6 @@ Post-Production/projects/**/*.mov
 Post-Production/projects/**/*.wav
 Post-Production/projects/ian-trailer/v1-fixes/chk2/
 Post-Production/projects/ian-trailer/v1-fixes/frames/
+
+# added 2026-12-07: grows past GitHub 100 MB before 12-24. Stays on disk; gzip copies go in Investing/watch-week/snapshots/
+Investing/watch-week/decisions.jsonl

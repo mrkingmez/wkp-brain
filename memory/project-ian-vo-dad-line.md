@@ -9,3 +9,5 @@ Zac 2026-12-04: yes to the dad line "His dad / called him his wrench turner." on
 
 **Why:** the old script put the nickname after the war. **How to apply:** keep the dad line, never reorder childhood after the war, do not re-ask the came back versus came home question. Related: [[project-ian-trailer-secret]], [[project-ian-trailer-settled]].
 Update 2026-12-04 evening: the war line now sits on the porch hug (00:00:15:24), the dad line is first on the boy memory (00:00:04:12); shot 1 has no voice.
+
+STATUS 2026-12-07: the trailer is DELIVERED ($50 received, [[project-ian-trailer-free]]). Nothing here is open work; kept as reference for any later Wrench Turner job. The spoiler fence still applies to anything public.

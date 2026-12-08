@@ -12,3 +12,5 @@ Zac, 2026-11-12: the secret in "Wrench Turner" is NOT that the main character's 
 **Why:** Draft 3.1 and 3.2 misread it, built a "father's hands or boots or no father at all" question (POST-2026-11-11-01), and held clips V4 to V6 for nothing. Zac: "It like you do not understand anything."
 
 **How to apply:** In the trailer, captions and hashtags, never show or hint a child of present-day Brandon, no kids or baby items near him, no "dad" wording. Brandon's own father in memory shots is allowed. Old fence still holds (Logan, Holly, Lauren, the pregnancy, the daughter, the grandson, the accident). Read the story guide or Ian's materials before writing about plot, do not guess. Links: [[project-ian-trailer-free]], [[feedback-own-the-operation]].
+
+STATUS 2026-12-07: the trailer is DELIVERED ($50 received, [[project-ian-trailer-free]]). Nothing here is open work; kept as reference for any later Wrench Turner job. The spoiler fence still applies to anything public.

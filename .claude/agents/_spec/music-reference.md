@@ -65,3 +65,11 @@ Sources: terms.law/ai-output-rights/suno, suno.com/hub/copyright-free-music, dyn
 - incompetech (SOURCED, FAQ): CC BY 4.0, credit "Licensed under Creative Commons: By Attribution 4.0", YouTube monetization allowed.
 - Candidate free tracks checked today (page text, not heard): see `SOP\leveling\drills\music-drill-1.md`. AI-labelled Pixabay track found by keyword search: "Cinematic Horror Intro" (tag "Ai Generated"), rejected.
 - Full brief: `memory\agents\briefs\music-craft-brief.md`.
+
+- 2026-12-07: incompetech catalog is searchable at https://incompetech.com/music/royalty-free/pieces.json (official, 1,443 tracks: instruments, bpm, length, feel, isrc). Instruments field can omit percussion. Track pages render empty to WebFetch; filmmusic.io gave a TLS error. CC BY 4.0, YouTube monetization allowed with credit in description (faq.html). Content ID: add credit, then dispute (youtube-contentid.html). Tavern candidates, not heard: Midnight Tale (guitar, lute, 73), Suonatore di Liuto (lute, 70), Teller of the Tales (lute, guitar, 130). No lute or tavern track found by file name in the owned library.
+
+## 2026-12-07 (Wolfie Awards job)
+- LIVE streams (SOURCED, support.google.com/youtube/answer/3367684): a match can place a placeholder, interrupt or end the stream, even for licensed content unless the channel is allowlisted. For live shows use only own generated music or Adobe SFX; YouTube Audio Library is stated claim-free (live not mentioned). Keep incompetech (pre-registered in Content ID), Scott Buckley and Content ID registered Pixabay tracks off live air.
+- Adobe SFX license IS on disk: P:\Sounds\Sound FX\Adobe\<category>\LICENSE.pdf (use, modify, distribute; no stand-alone distribution). The Adobe music loop folders have no such PDF.
+- Receipts: data\assets\music-license-receipts\2026-12-07-award-show-webfetch.md
+- Cue family built: P:\WWD Kit\Wolfie Awards 2026\Sounds\ (AWD-01 to 08, about -16 to -17.5 LUFS, not heard).

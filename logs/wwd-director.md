@@ -767,3 +767,16 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Actions taken:** read board (stale, last 11-27), LOCKS, NAMES; chapters, cards and Short windows keyed to the real voice words (segs.json) and the voice-timed picture track; devils-advocate on 5 Shorts (all GO WITH CHANGES, applied); marketing-director and script-room wrote copy (judgment pass 9 edits, Shorts revised once); graphic-design wrote 4 social Firefly prompts and confirmed the thumbnail prompts; slop_check exit 0; tags 484; description 4,984 chars; docx built, backticks 0, em dash 0.
 **Deliverables:** WWD\reports\Doom-Expose-Upload-Package.md; D:\WKP Reports\WWD Upload Packages\Doctor Doom Expose Upload Package\2026-12-05 - Doctor Doom Expose Upload Package.docx; copy in L:\Winter Wolfs Den review show\EXPOSE\Doom\Reports\; internal notes WWD\reports\Doom-Expose-Package-Internal-Notes.md
 **Flags for Zac:** go-live slot (default Tue 12-08 2 PM), EP 123 link for card 3, AI box, sting and outro receipts, ElevenLabs music tier (Individual Use Only on Creator), Downey clip attorney question WWD-2026-12-01-01, thumbnail build queued (not generated), Shorts built after export. CALENDAR NEEDED: none.
+
+2026-12-07 music: FrostCast 11 s tavern open music brief written to D:\WKP\scratch\frostcast-open\music.md. Pick: incompetech "Midnight Tale" (CC BY 4.0, weekly credit line), pending Zac audition and track page receipt. No spend, no downloads.
+- 2026-12-07 wwd-rights: Status done. Trigger: wwd-director handoff, award show reuse. Deliverable: WWD\reports\Award-Show-2026-Rights-Note.md. Flags: template HIGH until cleared, two wavs no license, WWE and winner reels HIGH, DECISIONS WWD-2026-12-07-02.
+- 2026-12-07 music: Status done. Trigger: wwd-director handoff, Wolfie Awards music. Deliverable: WWD\reports\Award-Show-2026-Music-Plan.md; cues in P:\WWD Kit\Wolfie Awards 2026\Sounds\. DECISIONS WWD-2026-12-07-03. Flag: today's FrostCast open pick (incompetech Midnight Tale) is Content ID pre-registered, recheck if it plays on a live stream.
+
+### 2026-12-08 07:45 - Award show: analysis, plan, nominee sheet
+**Status:** DONE (planning); build not started
+**Trigger:** Zac 12-07: analyze the Award Show stuff folder, how do we do better; nominees at the 12-08 meeting.
+**Classification:** Review (WWD show planning)
+**Elapsed:** about 23:05 to 23:25 on 12-07 (benches, analysis, usage limit hit), then about 25 minutes on 12-08
+**Actions taken:** folder analyzed; EP 75 aired show transcribed and probed; graphic-design 11 prompts; animation-director 3D plan; devils-advocate FIX FIRST then follow-up on interview guest; wwd-rights note (two wavs unlicensed, sticker on hold); script-room outline pass 1; music plan plus 7 SFX cues; Gmail receipt search (none for the wavs; Meshy Pro receipt 2025-12-24)
+**Deliverables:** D:\WKP Reports\WWD Award Show\ (Nominee Sheet, Plan, Prompts docx); WWDeports\Award-Show-2026-*.md
+**Flags for Zac:** CALENDAR NEEDED Tue 12/29 9 PM dry run and Wed 12/30 9 PM show. Script-room pass 2 after he picks the guest, due 12/13. Phone delivery by main session. No qa-director pass. No commit, nothing spent or posted.

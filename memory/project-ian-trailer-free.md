@@ -1,6 +1,6 @@
 ---
 name: project-ian-trailer-free
-description: "Ian Griffin book trailer (The Wrench Turner) is a free favor for a friend, not a paid job"
+description: "Ian Griffin book trailer (The Wrench Turner): friend job, DELIVERED 2026-12-04, $50 received (Zac 2026-12-07)"
 metadata:
   node_type: memory
   type: project
@@ -8,8 +8,10 @@ metadata:
   modified: 2026-11-10T16:54:51.496Z
 ---
 
-Zac told Jarvis on 2026-11-10: Ian is a friend and he is doing the trailer for free.
+**Status: DELIVERED. $50 received (Zac 2026-12-07: "The trailer is delivered and we made $50 dollars").** Zac said on 2026-12-04 it had been delivered.
 
-**Why:** closes the price-path question ($550, $350 friend rate, free). It also means the trailer is not a cash source for his money problem.
+History: Zac, 2026-11-10, said Ian is a friend and the trailer was being done for free.
 
-**How to apply:** never put the Ian trailer on a money-path list or draft an invoice or quote for it. Keep it low effort and capped, since it earns nothing. Rank it behind paid options when Zac asks where to spend hours for cash. See [[project-money-search]].
+**Why:** keeps the record straight: it started as an unpaid favor and ended with $50.
+
+**How to apply:** no open trailer work, do not list any Ian trailer item as due. The $50 counts as money earned. Do not draft invoices or quotes to Ian, and do not treat this as a going rate. See [[project-ian-trailer-secret]].

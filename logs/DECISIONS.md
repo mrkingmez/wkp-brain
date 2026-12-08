@@ -867,3 +867,31 @@ UPDATE 2026-12-02 (wwd-rights) to WWD-2026-12-01-01: Script C draft 07 now voice
 **Options:** A. trading-director with software-director diagnoses the stops before Monday. B. Leave crypto paper-only until the stock counted run (ends 2026-12-24) finishes.
 **Recommendation:** A. Diagnosis only, no spend, no orders.
 **Status:** OPEN
+
+## [TRADING-2026-12-07-01] 2026-12-07 | trading-director | Watch week likely short of 50 decisions on 2026-12-24
+
+**Blocked:** 12 of 50 counted decisions tonight; at the current pace about 38 to 47 by 12-24. The end date is inside the hashed config, so extending restarts the counts (the plan's 'extends day by day' line does not work as built).
+**Options:** A. Let the run finish, then start a fresh four week paper run on 2026-12-28. B. Stop at 12-24.
+**Recommendation:** A. Paper only. Change nothing before 12-24. Not urgent before then.
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-07-01] 2026-12-07 | ai-filmmaker | ReelDon likeness in the FrostCast opening
+
+**Blocked:** Nothing is blocked. His three photos are in the opening folder but no consent for an AI likeness is on record, so he is built as an original hooded character (face in shadow).
+**Options:** A. Keep the original hooded design. B. Zac gets ReelDon's yes, then M4 and his boards are redone from his photos.
+**Recommendation:** A unless ReelDon asks for his own face. Matt's brief already hoods him and identifies him by the film-reel crest.
+**Status:** OPEN (Zac, no deadline)
+
+## [WWD-2026-12-07-02] 2026-12-07 | wwd-rights | Award show reuse: template license and two unlicensed wavs
+**Question:** May the 2025 award show assets be reused for the 2026 show? Attorney or Envato Support question: does one Envato Market Regular License (VideoHive 9203744, bought 2018) cover a second annual show under the series clause (connected, within 1 year of the first installment)?
+**Blocked:** Final build with the template, the two stock-ID wavs and the Wolfie Award Nominee sticker (fanfare baked in). Other build work is not blocked.
+**Options:** A. Ask Envato in writing and find the wav receipts first. B. Replace the template graphics and wavs with new or owned ones. C. Buy a new license if the item is still sold (item page answered 410 Gone, so it may no longer be sold; price not retrieved; any spend needs Zac's yes). Zac facts needed: final air date (series window ends before 2026-12-31) and whether the template was used on anything before the 2025 show.
+**Recommendation:** A now, B if no written yes or no receipt by 2026-12-16. Note: WWD\reports\Award-Show-2026-Rights-Note.md.
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-07-03] 2026-12-07 | music | Wolfie Awards theme: ElevenLabs credits and the "Individual Use Only" line
+**Question:** May Zac generate the one award theme on the paid ElevenLabs month (about 1,550 credits a take, up to 3 takes, no new money), and use it on the monetized WWD live show although Creator music is "For Individual Use Only" (undefined) and WWD is a partnership?
+**Blocked:** Melodic theme and nominee bed only. Adobe sound-effect cues are built in P:\WWD Kit\Wolfie Awards 2026\Sounds\.
+**Options:** A. Generate by 2026-12-16 and ask ElevenLabs support in writing about individual use (free). B. Use the sound-effect cues plus one YouTube Audio Library bed.
+**Recommendation:** A, with B as the fallback if the answer is no. Note: WWD\reports\Award-Show-2026-Music-Plan.md.
+**Status:** OPEN (Zac, generate-by 2026-12-16)

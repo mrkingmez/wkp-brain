@@ -24,3 +24,5 @@ Zac, 2026-11-17, said the same things repeatedly; do not re-ask any of these.
 **How to apply:** read this and the Ian files before asking anything. Decide, state the decision, move.
 
 - 2026-11-20 (Zac): Draft 3.3 follows Zac's own order (under the car, dream of the boy helping, back under the car, homecoming hug, brotherhood and sweetheart glimpses, garage, back under the car). Added the wrench HAND-OFF morph: R3 crossfades into a new still R3b (young pre-service Brandon's hand takes the wrench from the older hand), composed to match R3. The trailer must not repeat the cover story's garage-door rise. Plan: `Post-Production\reports\Ian-Wrench-Turner-Trailer-Draft3-3.md`.
+
+STATUS 2026-12-07: the trailer is DELIVERED ($50 received, [[project-ian-trailer-free]]). Nothing here is open work; kept as reference for any later Wrench Turner job. The spoiler fence still applies to anything public.

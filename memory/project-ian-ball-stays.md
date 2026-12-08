@@ -13,3 +13,5 @@ Only change he wants: the end reverse shot of Brandon going back to work, redone
 **How to apply:** never re-raise cutting the ball. Smile reshoot goes to ai-filmmaker with the exact credit cost when credits return. Related: [[project-ian-trailer-secret]], [[project-ian-trailer-settled]].
 
 UPDATE 2026-12-04: Zac will finish and ship the trailer with what exists. The smile reshoot is dropped for this release; do not wait on credits for it.
+
+STATUS 2026-12-07: the trailer is DELIVERED ($50 received, [[project-ian-trailer-free]]). Nothing here is open work; kept as reference for any later Wrench Turner job. The spoiler fence still applies to anything public.
