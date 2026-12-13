@@ -25,3 +25,9 @@ Benches: none (director built it, headless Blender 5.2.4 only, Blender MCP down)
 
 ## 2026-12-07 | ai-filmmaker | FrostCast opening build package
 Delivered to D:\WKP Reports\WWD FrostCast Opening\ (docx and prompts txt). Source and internal notes in WWD\reports\. Prompt checker PASS. No qa-director pass. Nothing generated, spent, posted or committed. Open: WWD-2026-12-07-01 (ReelDon likeness, not blocking).
+
+## 2026-12-09 | WWD (Zac order) | Frozen Wolfie 3D trophy v1
+Benches: none called, built headless by animation-director (Blender MCP down). Reused Meshy sculpt (log row added), crystal material, rebuilt base. Audit: fig 119.9k tris, 22 and 42 non-manifold edges at chest fur tufts, no loose, UV density spread wide (Meshy atlas). Gate notes in the report. Files in D:\Blender Projects\. No qa-director pass, no UE import test, nothing spent or posted.
+
+## 2026-12-09 | WWD (Zac) | Trophy v2 crystal
+Re-material clear faceted glass, v2 blend, renders and exports overwritten same names, neutral and head close-up added. Not re-audited, no second QA, no Unreal import. Floor still a soft pale pool.

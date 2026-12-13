@@ -1,0 +1,1920 @@
+{
+ "envs": {
+  "MIN@NE": {
+   "spread_home": -4.5,
+   "total": 40.0,
+   "NE": {
+    "plays": 60.29336555642418,
+    "dropbacks": 34.5738,
+    "att": 31.0922,
+    "carries": 25.71955,
+    "comp": 20.5868,
+    "pass_yds": 229.15505025307374,
+    "rush_yds": 109.70737830031109,
+    "ints": 0.87875,
+    "ptd": 1.15775,
+    "rtd": 0.7876,
+    "fgm": 1.35785,
+    "xpm": 1.8307,
+    "sacks": 3.4816
+   },
+   "MIN": {
+    "plays": 59.46396306951081,
+    "dropbacks": 33.98435,
+    "att": 31.59895,
+    "carries": 25.47785,
+    "comp": 20.1845,
+    "pass_yds": 222.09198412063822,
+    "rush_yds": 105.14702110360857,
+    "ints": 0.7325,
+    "ptd": 1.5754,
+    "rtd": 0.84935,
+    "fgm": 1.69035,
+    "xpm": 2.2802,
+    "sacks": 2.3854
+   },
+   "_pts": {
+    "NE": 17.990051282691745,
+    "MIN": 22.467329662519678
+   }
+  },
+  "TB@BAL": {
+   "spread_home": 2.5,
+   "total": 43.5,
+   "BAL": {
+    "plays": 60.277526868066026,
+    "dropbacks": 31.72875,
+    "att": 29.89205,
+    "carries": 28.5489,
+    "comp": 19.0146,
+    "pass_yds": 222.93891324607796,
+    "rush_yds": 124.77581634389199,
+    "ints": 0.8083,
+    "ptd": 1.2649,
+    "rtd": 1.2616,
+    "fgm": 1.736,
+    "xpm": 2.3735,
+    "sacks": 1.8367
+   },
+   "TB": {
+    "plays": 63.51341922124103,
+    "dropbacks": 35.1089,
+    "att": 32.66915,
+    "carries": 28.4037,
+    "comp": 20.67355,
+    "pass_yds": 233.06201874961695,
+    "rush_yds": 124.6987654965024,
+    "ints": 0.7548,
+    "ptd": 1.23955,
+    "rtd": 1.01455,
+    "fgm": 1.56225,
+    "xpm": 2.1174,
+    "sacks": 2.43975
+   },
+   "_pts": {
+    "BAL": 23.08458054416288,
+    "TB": 20.629108391146566
+   }
+  },
+  "NO@CAR": {
+   "spread_home": 5.5,
+   "total": 45.5,
+   "CAR": {
+    "plays": 61.78835346759012,
+    "dropbacks": 35.07215,
+    "att": 32.3007,
+    "carries": 26.7171,
+    "comp": 20.4943,
+    "pass_yds": 241.151097423496,
+    "rush_yds": 116.54576421854617,
+    "ints": 0.5742,
+    "ptd": 1.5912,
+    "rtd": 1.15645,
+    "fgm": 1.9251,
+    "xpm": 2.58095,
+    "sacks": 2.77145
+   },
+   "NO": {
+    "plays": 64.23772932234236,
+    "dropbacks": 38.0753,
+    "att": 35.6926,
+    "carries": 26.162,
+    "comp": 22.3604,
+    "pass_yds": 224.99145358110238,
+    "rush_yds": 116.66128625218147,
+    "ints": 0.8038,
+    "ptd": 1.19545,
+    "rtd": 0.97705,
+    "fgm": 1.5102,
+    "xpm": 2.0431,
+    "sacks": 2.3827
+   },
+   "_pts": {
+    "CAR": 25.501680247273832,
+    "NO": 20.074763086135306
+   }
+  },
+  "ATL@CLE": {
+   "spread_home": 3.0,
+   "total": 36.0,
+   "CLE": {
+    "plays": 62.4527702915348,
+    "dropbacks": 35.7676,
+    "att": 33.5018,
+    "carries": 26.68545,
+    "comp": 21.52885,
+    "pass_yds": 256.2461953075341,
+    "rush_yds": 113.07541851580628,
+    "ints": 0.5519,
+    "ptd": 1.1563,
+    "rtd": 0.9819,
+    "fgm": 1.49235,
+    "xpm": 2.0137,
+    "sacks": 2.2658
+   },
+   "ATL": {
+    "plays": 62.424953972456464,
+    "dropbacks": 35.4131,
+    "att": 32.68485,
+    "carries": 27.0128,
+    "comp": 19.7536,
+    "pass_yds": 211.40191376232767,
+    "rush_yds": 121.89153451122509,
+    "ints": 0.96205,
+    "ptd": 1.02555,
+    "rtd": 0.7962,
+    "fgm": 1.26965,
+    "xpm": 1.70975,
+    "sacks": 2.72825
+   },
+   "_pts": {
+    "CLE": 19.878952033976784,
+    "ATL": 16.896915660904636
+   }
+  },
+  "TEN@DET": {
+   "spread_home": 9.5,
+   "total": 53.5,
+   "DET": {
+    "plays": 64.37426250789242,
+    "dropbacks": 35.1921,
+    "att": 32.96855,
+    "carries": 29.18145,
+    "comp": 21.98725,
+    "pass_yds": 291.47585028320503,
+    "rush_yds": 131.33570878636766,
+    "ints": 0.6436,
+    "ptd": 1.9008,
+    "rtd": 1.5182,
+    "fgm": 2.35545,
+    "xpm": 3.21235,
+    "sacks": 2.22355
+   },
+   "TEN": {
+    "plays": 60.90377940378047,
+    "dropbacks": 37.5549,
+    "att": 34.5217,
+    "carries": 23.34855,
+    "comp": 22.95945,
+    "pass_yds": 229.9007476304604,
+    "rush_yds": 95.01951470526355,
+    "ints": 0.61325,
+    "ptd": 1.47745,
+    "rtd": 0.9097,
+    "fgm": 1.64785,
+    "xpm": 2.24495,
+    "sacks": 3.0332
+   },
+   "_pts": {
+    "DET": 31.484866651795024,
+    "TEN": 22.06354624184642
+   }
+  },
+  "CHI@MIA": {
+   "spread_home": -15.5,
+   "total": 40.5,
+   "MIA": {
+    "plays": 58.626146433241736,
+    "dropbacks": 34.53875,
+    "att": 31.94475,
+    "carries": 24.09015,
+    "comp": 18.95405,
+    "pass_yds": 212.31245656986275,
+    "rush_yds": 105.59445711723035,
+    "ints": 0.8,
+    "ptd": 0.77295,
+    "rtd": 0.6226,
+    "fgm": 0.9687,
+    "xpm": 1.31395,
+    "sacks": 2.594
+   },
+   "CHI": {
+    "plays": 65.26788039350092,
+    "dropbacks": 33.93195,
+    "att": 31.954,
+    "carries": 31.34095,
+    "comp": 20.5926,
+    "pass_yds": 254.37898496518736,
+    "rush_yds": 131.44469463521057,
+    "ints": 0.73785,
+    "ptd": 1.5724,
+    "rtd": 1.47995,
+    "fgm": 2.1114,
+    "xpm": 2.8749,
+    "sacks": 1.97795
+   },
+   "_pts": {
+    "MIA": 12.912783272812668,
+    "CHI": 28.08504446180997
+   }
+  },
+  "DEN@NYJ": {
+   "spread_home": -2.5,
+   "total": 42.5,
+   "NYJ": {
+    "plays": 60.18615042586588,
+    "dropbacks": 34.8394,
+    "att": 32.1995,
+    "carries": 25.34715,
+    "comp": 20.9053,
+    "pass_yds": 225.26325953419143,
+    "rush_yds": 107.900494190638,
+    "ints": 0.59595,
+    "ptd": 1.2772,
+    "rtd": 0.8952,
+    "fgm": 1.50285,
+    "xpm": 2.0409,
+    "sacks": 2.6399
+   },
+   "DEN": {
+    "plays": 62.32430110214005,
+    "dropbacks": 35.22435,
+    "att": 32.56525,
+    "carries": 27.0989,
+    "comp": 20.4174,
+    "pass_yds": 214.23707921232068,
+    "rush_yds": 106.42291012370805,
+    "ints": 0.55865,
+    "ptd": 1.4463,
+    "rtd": 1.0222,
+    "fgm": 1.70295,
+    "xpm": 2.32205,
+    "sacks": 2.6591
+   },
+   "_pts": {
+    "NYJ": 20.170787946759923,
+    "DEN": 22.680798380598837
+   }
+  },
+  "IND@PHI": {
+   "spread_home": 3.0,
+   "total": 42.0,
+   "PHI": {
+    "plays": 60.80316279089989,
+    "dropbacks": 33.0742,
+    "att": 30.86155,
+    "carries": 27.7281,
+    "comp": 18.48115,
+    "pass_yds": 216.71707242715593,
+    "rush_yds": 118.01180786769118,
+    "ints": 0.61285,
+    "ptd": 1.1136,
+    "rtd": 1.3439,
+    "fgm": 1.69065,
+    "xpm": 2.31115,
+    "sacks": 2.21265
+   },
+   "IND": {
+    "plays": 61.52157803535679,
+    "dropbacks": 34.9123,
+    "att": 32.54475,
+    "carries": 26.6089,
+    "comp": 19.0637,
+    "pass_yds": 207.56397579719484,
+    "rush_yds": 112.2762879887656,
+    "ints": 0.80275,
+    "ptd": 1.06955,
+    "rtd": 1.07025,
+    "fgm": 1.47145,
+    "xpm": 2.01095,
+    "sacks": 2.36755
+   },
+   "_pts": {
+    "PHI": 22.57191831934109,
+    "IND": 19.640990712161656
+   }
+  },
+  "HOU@WAS": {
+   "spread_home": -3.0,
+   "total": 45.0,
+   "WAS": {
+    "plays": 61.0266872323576,
+    "dropbacks": 34.34385,
+    "att": 31.71015,
+    "carries": 26.6843,
+    "comp": 20.0646,
+    "pass_yds": 231.52723779236376,
+    "rush_yds": 107.57431707416451,
+    "ints": 0.5597,
+    "ptd": 1.1841,
+    "rtd": 1.099,
+    "fgm": 1.5629,
+    "xpm": 2.14955,
+    "sacks": 2.6337
+   },
+   "HOU": {
+    "plays": 63.08608318972283,
+    "dropbacks": 36.56575,
+    "att": 34.2335,
+    "carries": 26.5207,
+    "comp": 21.73795,
+    "pass_yds": 255.7522542447947,
+    "rush_yds": 98.26435341443755,
+    "ints": 0.66715,
+    "ptd": 1.54785,
+    "rtd": 1.0778,
+    "fgm": 1.79195,
+    "xpm": 2.46765,
+    "sacks": 2.33225
+   },
+   "_pts": {
+    "WAS": 21.03907650740262,
+    "HOU": 24.000167088634335
+   }
+  },
+  "LAC@LV": {
+   "spread_home": 2.5,
+   "total": 43.5,
+   "LV": {
+    "plays": 59.82395743750307,
+    "dropbacks": 34.77125,
+    "att": 32.7346,
+    "carries": 25.05455,
+    "comp": 20.43205,
+    "pass_yds": 253.93018379433173,
+    "rush_yds": 86.25787918032722,
+    "ints": 0.7862,
+    "ptd": 1.49345,
+    "rtd": 1.0332,
+    "fgm": 1.72885,
+    "xpm": 2.36935,
+    "sacks": 2.03665
+   },
+   "LAC": {
+    "plays": 62.64340238895282,
+    "dropbacks": 35.34165,
+    "att": 32.70805,
+    "carries": 27.3009,
+    "comp": 19.6653,
+    "pass_yds": 223.36295194138148,
+    "rush_yds": 123.23772374550732,
+    "ints": 0.8345,
+    "ptd": 1.27745,
+    "rtd": 0.9539,
+    "fgm": 1.5384,
+    "xpm": 2.09485,
+    "sacks": 2.6336
+   },
+   "_pts": {
+    "LV": 23.10949270407661,
+    "LAC": 20.453866269925744
+   }
+  },
+  "KC@CIN": {
+   "spread_home": -2.5,
+   "total": 48.0,
+   "CIN": {
+    "plays": 62.715753983033075,
+    "dropbacks": 39.8259,
+    "att": 37.29855,
+    "carries": 22.89145,
+    "comp": 25.57425,
+    "pass_yds": 267.6419632432648,
+    "rush_yds": 87.03889292338859,
+    "ints": 0.7273,
+    "ptd": 1.5666,
+    "rtd": 0.9033,
+    "fgm": 1.73135,
+    "xpm": 2.3197,
+    "sacks": 2.52735
+   },
+   "KC": {
+    "plays": 62.332633270554105,
+    "dropbacks": 36.3284,
+    "att": 33.44485,
+    "carries": 26.00315,
+    "comp": 21.73025,
+    "pass_yds": 240.96482308347206,
+    "rush_yds": 119.42817977849063,
+    "ints": 0.55755,
+    "ptd": 1.65135,
+    "rtd": 1.09395,
+    "fgm": 1.89545,
+    "xpm": 2.5793,
+    "sacks": 2.88355
+   },
+   "_pts": {
+    "CIN": 22.892660001756838,
+    "KC": 25.34335828348703
+   }
+  },
+  "NYG@SEA": {
+   "spread_home": 7.5,
+   "total": 40.5,
+   "SEA": {
+    "plays": 60.32334097008188,
+    "dropbacks": 31.3525,
+    "att": 29.42975,
+    "carries": 28.97055,
+    "comp": 19.1302,
+    "pass_yds": 214.44117893429012,
+    "rush_yds": 127.8303579091447,
+    "ints": 0.7703,
+    "ptd": 1.3381,
+    "rtd": 1.28815,
+    "fgm": 1.8113,
+    "xpm": 2.4738,
+    "sacks": 1.92275
+   },
+   "NYG": {
+    "plays": 61.47001703223627,
+    "dropbacks": 34.25865,
+    "att": 31.7146,
+    "carries": 27.21045,
+    "comp": 19.23305,
+    "pass_yds": 202.9782487771273,
+    "rush_yds": 101.29947200226962,
+    "ints": 0.7855,
+    "ptd": 0.94345,
+    "rtd": 0.87275,
+    "fgm": 1.25935,
+    "xpm": 1.70255,
+    "sacks": 2.54405
+   },
+   "_pts": {
+    "SEA": 24.107848585101806,
+    "NYG": 16.681261772089638
+   }
+  },
+  "LA@SF": {
+   "spread_home": 6.0,
+   "total": 46.5,
+   "SF": {
+    "plays": 60.96586709470344,
+    "dropbacks": 33.05055,
+    "att": 30.9444,
+    "carries": 27.9128,
+    "comp": 21.0049,
+    "pass_yds": 246.7990818638922,
+    "rush_yds": 127.04985401232553,
+    "ints": 0.6986,
+    "ptd": 1.5678,
+    "rtd": 1.2845,
+    "fgm": 1.9499,
+    "xpm": 2.68235,
+    "sacks": 2.10615
+   },
+   "LA": {
+    "plays": 64.23452992684257,
+    "dropbacks": 36.83715,
+    "att": 34.6137,
+    "carries": 27.3974,
+    "comp": 22.8071,
+    "pass_yds": 233.96952121998387,
+    "rush_yds": 120.25555688938088,
+    "ints": 0.81025,
+    "ptd": 1.28305,
+    "rtd": 0.9466,
+    "fgm": 1.54585,
+    "xpm": 2.0911,
+    "sacks": 2.22345
+   },
+   "_pts": {
+    "SF": 26.224431140578712,
+    "LA": 20.448527407274945
+   }
+  },
+  "BUF@GB": {
+   "spread_home": -2.5,
+   "total": 49.5,
+   "GB": {
+    "plays": 60.15252298104351,
+    "dropbacks": 35.16865,
+    "att": 32.87495,
+    "carries": 24.9902,
+    "comp": 20.9698,
+    "pass_yds": 245.90607002005862,
+    "rush_yds": 88.90865051775849,
+    "ints": 0.7073,
+    "ptd": 1.3885,
+    "rtd": 1.1518,
+    "fgm": 1.77265,
+    "xpm": 2.3912,
+    "sacks": 2.2937
+   },
+   "BUF": {
+    "plays": 63.186471790007154,
+    "dropbacks": 33.15065,
+    "att": 30.7446,
+    "carries": 30.03235,
+    "comp": 19.1574,
+    "pass_yds": 215.85716744357362,
+    "rush_yds": 135.62235300827018,
+    "ints": 0.9004,
+    "ptd": 1.35605,
+    "rtd": 1.47935,
+    "fgm": 1.9353,
+    "xpm": 2.6696,
+    "sacks": 2.40605
+   },
+   "_pts": {
+    "GB": 23.564676945890753,
+    "BUF": 25.981168475443077
+   }
+  },
+  "PIT@JAX": {
+   "spread_home": 6.5,
+   "total": 38.5,
+   "JAX": {
+    "plays": 62.05656992157062,
+    "dropbacks": 34.34675,
+    "att": 31.7783,
+    "carries": 27.7088,
+    "comp": 19.97995,
+    "pass_yds": 235.08348737374692,
+    "rush_yds": 107.35458684272527,
+    "ints": 0.81365,
+    "ptd": 1.3699,
+    "rtd": 1.0923,
+    "fgm": 1.7053,
+    "xpm": 2.31385,
+    "sacks": 2.56845
+   },
+   "PIT": {
+    "plays": 62.5053786083729,
+    "dropbacks": 37.8359,
+    "att": 35.6584,
+    "carries": 24.67485,
+    "comp": 22.24045,
+    "pass_yds": 236.81531859602077,
+    "rush_yds": 100.51203003082354,
+    "ints": 0.78805,
+    "ptd": 1.0962,
+    "rtd": 0.67495,
+    "fgm": 1.23545,
+    "xpm": 1.66455,
+    "sacks": 2.1775
+   },
+   "_pts": {
+    "JAX": 22.700006250171707,
+    "PIT": 16.351656836213255
+   }
+  }
+ },
+ "dropped_out": [
+  [
+   "MIN",
+   "Josh Oliver"
+  ],
+  [
+   "MIN",
+   "Tyler Batty"
+  ],
+  [
+   "MIN",
+   "Donovan Jackson"
+  ],
+  [
+   "MIN",
+   "Demond Claiborne"
+  ],
+  [
+   "MIN",
+   "Myles Price"
+  ],
+  [
+   "MIN",
+   "Kenny Dyson Jr."
+  ],
+  [
+   "MIN",
+   "Andrew Van Ginkel"
+  ],
+  [
+   "MIN",
+   "C.J. Ham"
+  ],
+  [
+   "MIN",
+   "Bo Richter"
+  ],
+  [
+   "MIN",
+   "Isaiah Rodgers"
+  ],
+  [
+   "NE",
+   "Tanner Arkin"
+  ],
+  [
+   "NE",
+   "Kindle Vildor"
+  ],
+  [
+   "NE",
+   "Eric Gregory"
+  ],
+  [
+   "NE",
+   "TreVeyon Henderson"
+  ],
+  [
+   "NE",
+   "A.J. Brown"
+  ],
+  [
+   "NE",
+   "Quintayvious Hutchins"
+  ],
+  [
+   "NE",
+   "Jeremiah Pharms Jr."
+  ],
+  [
+   "NE",
+   "Dell Pettus"
+  ],
+  [
+   "NE",
+   "Elliott Davison"
+  ],
+  [
+   "NE",
+   "Drake Maye"
+  ],
+  [
+   "TB",
+   "Josh Hayes"
+  ],
+  [
+   "TB",
+   "David Sills"
+  ],
+  [
+   "TB",
+   "Benjamin Morrison"
+  ],
+  [
+   "TB",
+   "Kenny Gainwell"
+  ],
+  [
+   "TB",
+   "Josh Williams"
+  ],
+  [
+   "BAL",
+   "Tyler Huntley"
+  ],
+  [
+   "BAL",
+   "Carl Jones"
+  ],
+  [
+   "BAL",
+   "Lamar Jackson"
+  ],
+  [
+   "BAL",
+   "Rayshawn Jenkins"
+  ],
+  [
+   "BAL",
+   "Tavius Robinson"
+  ],
+  [
+   "BAL",
+   "David Olajiga"
+  ],
+  [
+   "BAL",
+   "Jovaughn Gwyn"
+  ],
+  [
+   "BAL",
+   "Chris Moore"
+  ],
+  [
+   "BAL",
+   "Durham Smythe"
+  ],
+  [
+   "BAL",
+   "Tyler Loop"
+  ],
+  [
+   "NO",
+   "Treyton Welch"
+  ],
+  [
+   "NO",
+   "Zamir White"
+  ],
+  [
+   "NO",
+   "Jayden Price"
+  ],
+  [
+   "NO",
+   "Fadil Diggs"
+  ],
+  [
+   "NO",
+   "Dillon Radunz"
+  ],
+  [
+   "NO",
+   "Jalen Cropper"
+  ],
+  [
+   "NO",
+   "Tyler Shough"
+  ],
+  [
+   "NO",
+   "Christen Miller"
+  ],
+  [
+   "NO",
+   "Kevin Austin Jr."
+  ],
+  [
+   "NO",
+   "Jonah Williams"
+  ],
+  [
+   "NO",
+   "Moliki Matavao"
+  ],
+  [
+   "CAR",
+   "Ja'Seem Reed"
+  ],
+  [
+   "CAR",
+   "Ja'Markis Weston"
+  ],
+  [
+   "CAR",
+   "Isaiah Simmons"
+  ],
+  [
+   "CAR",
+   "Jaycee Horn"
+  ],
+  [
+   "CAR",
+   "LaBryan Ray"
+  ],
+  [
+   "CAR",
+   "Akayleb Evans"
+  ],
+  [
+   "CAR",
+   "Xavier Legette"
+  ],
+  [
+   "CAR",
+   "Taylor Moton"
+  ],
+  [
+   "CAR",
+   "Nic Scourton"
+  ],
+  [
+   "CAR",
+   "Claudin Cherelus"
+  ],
+  [
+   "CAR",
+   "Cam Jackson"
+  ],
+  [
+   "CAR",
+   "David Moore"
+  ],
+  [
+   "CAR",
+   "Nick Hampton"
+  ],
+  [
+   "ATL",
+   "Jalon Walker"
+  ],
+  [
+   "ATL",
+   "JD Bertrand"
+  ],
+  [
+   "ATL",
+   "Michael Jerrell"
+  ],
+  [
+   "ATL",
+   "Brian Robinson"
+  ],
+  [
+   "ATL",
+   "Jared Ivey"
+  ],
+  [
+   "ATL",
+   "Brian Asamoah II"
+  ],
+  [
+   "ATL",
+   "Michael Penix Jr."
+  ],
+  [
+   "ATL",
+   "Charles Snowden"
+  ],
+  [
+   "ATL",
+   "Divine Deablo"
+  ],
+  [
+   "ATL",
+   "Dylan Drummond"
+  ],
+  [
+   "ATL",
+   "Samson Ebukam"
+  ],
+  [
+   "CLE",
+   "Michael Burton"
+  ],
+  [
+   "CLE",
+   "Nathaniel Watson"
+  ],
+  [
+   "CLE",
+   "Deshaun Watson"
+  ],
+  [
+   "CLE",
+   "Carson Schwesinger"
+  ],
+  [
+   "CLE",
+   "Teven Jenkins"
+  ],
+  [
+   "CLE",
+   "KT Leveston"
+  ],
+  [
+   "CLE",
+   "Alex Wright"
+  ],
+  [
+   "TEN",
+   "Kendell Brooks"
+  ],
+  [
+   "TEN",
+   "Jaylen Harrell"
+  ],
+  [
+   "TEN",
+   "Tyjae Spears"
+  ],
+  [
+   "TEN",
+   "Kalel Mullings"
+  ],
+  [
+   "TEN",
+   "K.J. Osborn"
+  ],
+  [
+   "TEN",
+   "Michael Carter"
+  ],
+  [
+   "TEN",
+   "Tommy Townsend"
+  ],
+  [
+   "TEN",
+   "Chimere Dike"
+  ],
+  [
+   "TEN",
+   "James Williams"
+  ],
+  [
+   "TEN",
+   "James Proche"
+  ],
+  [
+   "TEN",
+   "Wan'Dale Robinson"
+  ],
+  [
+   "DET",
+   "Thomas Harper"
+  ],
+  [
+   "DET",
+   "Aidan Hutchinson"
+  ],
+  [
+   "DET",
+   "Penei Sewell"
+  ],
+  [
+   "DET",
+   "Nick Whiteside"
+  ],
+  [
+   "DET",
+   "Jack Campbell"
+  ],
+  [
+   "DET",
+   "Tom Kennedy"
+  ],
+  [
+   "DET",
+   "Jabari Small"
+  ],
+  [
+   "DET",
+   "Skyler Gill-Howard"
+  ],
+  [
+   "DET",
+   "Jimmy Rolder"
+  ],
+  [
+   "DET",
+   "Anthony Lucas"
+  ],
+  [
+   "DET",
+   "Ben Bartch"
+  ],
+  [
+   "DET",
+   "Malcolm Rodriguez"
+  ],
+  [
+   "DET",
+   "Jackson Meeks"
+  ],
+  [
+   "DET",
+   "Avonte Maddox"
+  ],
+  [
+   "CHI",
+   "Zavier Scott"
+  ],
+  [
+   "CHI",
+   "Jamree Kromah"
+  ],
+  [
+   "CHI",
+   "Kaden Davis"
+  ],
+  [
+   "CHI",
+   "Tyrique Stevenson"
+  ],
+  [
+   "CHI",
+   "Buddy Johnson"
+  ],
+  [
+   "CHI",
+   "Cole Kmet"
+  ],
+  [
+   "CHI",
+   "Beau Gardner"
+  ],
+  [
+   "CHI",
+   "Dayo Odeyingbo"
+  ],
+  [
+   "CHI",
+   "Qadir Ismail"
+  ],
+  [
+   "CHI",
+   "Kentavius Street"
+  ],
+  [
+   "CHI",
+   "Colston Loveland"
+  ],
+  [
+   "CHI",
+   "Braxton Jones"
+  ],
+  [
+   "CHI",
+   "Josh Blackwell"
+  ],
+  [
+   "CHI",
+   "Nikola Kalinic"
+  ],
+  [
+   "MIA",
+   "Bradley Pinion"
+  ],
+  [
+   "MIA",
+   "Jordan Phillips"
+  ],
+  [
+   "MIA",
+   "Ethan Bonner"
+  ],
+  [
+   "MIA",
+   "Zeek Biggers"
+  ],
+  [
+   "MIA",
+   "Matthew Butler"
+  ],
+  [
+   "MIA",
+   "Zach Sieler"
+  ],
+  [
+   "MIA",
+   "De'Von Achane"
+  ],
+  [
+   "MIA",
+   "Ronnie Harrison"
+  ],
+  [
+   "MIA",
+   "Malik Willis"
+  ],
+  [
+   "MIA",
+   "Chris Johnson"
+  ],
+  [
+   "MIA",
+   "Malik Washington"
+  ],
+  [
+   "MIA",
+   "Rodney McGraw"
+  ],
+  [
+   "MIA",
+   "Carlos Washington"
+  ],
+  [
+   "MIA",
+   "Seydou Traore"
+  ],
+  [
+   "DEN",
+   "Michael Bandy"
+  ],
+  [
+   "DEN",
+   "Kolbe Katsis"
+  ],
+  [
+   "DEN",
+   "Eyioma Uwazurike"
+  ],
+  [
+   "DEN",
+   "Sai'vion Jones"
+  ],
+  [
+   "DEN",
+   "Sean Fresch"
+  ],
+  [
+   "DEN",
+   "Cody Schrader"
+  ],
+  [
+   "DEN",
+   "Jonah Elliss"
+  ],
+  [
+   "NYJ",
+   "Sterling Shepard"
+  ],
+  [
+   "NYJ",
+   "Kingsley Jonathan"
+  ],
+  [
+   "NYJ",
+   "Payton Page"
+  ],
+  [
+   "NYJ",
+   "Nate Lynn"
+  ],
+  [
+   "NYJ",
+   "Jordan Clark"
+  ],
+  [
+   "NYJ",
+   "Jamaal Pritchett"
+  ],
+  [
+   "NYJ",
+   "Max Mitchell"
+  ],
+  [
+   "NYJ",
+   "Marcelino McCrary-Ball"
+  ],
+  [
+   "NYJ",
+   "Samuel Womack"
+  ],
+  [
+   "NYJ",
+   "Braiden McGregor"
+  ],
+  [
+   "NYJ",
+   "Arian Smith"
+  ],
+  [
+   "IND",
+   "Davon Booth"
+  ],
+  [
+   "IND",
+   "Jaylon Carlies"
+  ],
+  [
+   "IND",
+   "Caden Curry"
+  ],
+  [
+   "IND",
+   "Cameron Mitchell"
+  ],
+  [
+   "IND",
+   "Nick Westbrook-Ikhine"
+  ],
+  [
+   "IND",
+   "Mo Alie-Cox"
+  ],
+  [
+   "IND",
+   "Akeem Davis-Gaither"
+  ],
+  [
+   "IND",
+   "Kenneth Harris"
+  ],
+  [
+   "IND",
+   "Alec Pierce"
+  ],
+  [
+   "PHI",
+   "Jake Majors"
+  ],
+  [
+   "PHI",
+   "Gabe Hall"
+  ],
+  [
+   "PHI",
+   "AJ Dillon"
+  ],
+  [
+   "PHI",
+   "Tank Bigsby"
+  ],
+  [
+   "PHI",
+   "Anfernee Orji"
+  ],
+  [
+   "PHI",
+   "Keyshawn James-Newby"
+  ],
+  [
+   "PHI",
+   "Jalen Hurts"
+  ],
+  [
+   "PHI",
+   "Zack Baun"
+  ],
+  [
+   "PHI",
+   "Carson Steele"
+  ],
+  [
+   "PHI",
+   "Dontayvion Wicks"
+  ],
+  [
+   "PHI",
+   "Mason Reiger"
+  ],
+  [
+   "HOU",
+   "Jaylin Noel"
+  ],
+  [
+   "HOU",
+   "Jayden Higgins"
+  ],
+  [
+   "HOU",
+   "Azeez Al-Shaair"
+  ],
+  [
+   "HOU",
+   "George Odum"
+  ],
+  [
+   "HOU",
+   "Mario Edwards"
+  ],
+  [
+   "HOU",
+   "Dare Ogunbowale"
+  ],
+  [
+   "HOU",
+   "David Montgomery"
+  ],
+  [
+   "HOU",
+   "Dylan Horton"
+  ],
+  [
+   "HOU",
+   "Lewis Bond"
+  ],
+  [
+   "HOU",
+   "Caleb Johnson"
+  ],
+  [
+   "HOU",
+   "Jacob Hummel"
+  ],
+  [
+   "HOU",
+   "Jaden Crumedy"
+  ],
+  [
+   "HOU",
+   "Ja'Marcus Ingram"
+  ],
+  [
+   "HOU",
+   "British Brooks"
+  ],
+  [
+   "HOU",
+   "E.J. Speed"
+  ],
+  [
+   "HOU",
+   "Bryce Hall"
+  ],
+  [
+   "HOU",
+   "Sabastian Harsh"
+  ],
+  [
+   "HOU",
+   "Jawhar Jordan"
+  ],
+  [
+   "HOU",
+   "Josh Kelly"
+  ],
+  [
+   "WAS",
+   "Jeremy McNichols"
+  ],
+  [
+   "WAS",
+   "Terry McLaurin"
+  ],
+  [
+   "WAS",
+   "Jaden Bradley"
+  ],
+  [
+   "WAS",
+   "Nick DeGennaro"
+  ],
+  [
+   "WAS",
+   "Austin Keys"
+  ],
+  [
+   "WAS",
+   "Javontae Jean-Baptiste"
+  ],
+  [
+   "WAS",
+   "Leo Chenal"
+  ],
+  [
+   "WAS",
+   "Ale Kaho"
+  ],
+  [
+   "WAS",
+   "Daron Payne"
+  ],
+  [
+   "WAS",
+   "Nick Bellore"
+  ],
+  [
+   "WAS",
+   "Javon Kinlaw"
+  ],
+  [
+   "WAS",
+   "Antonio Williams"
+  ],
+  [
+   "WAS",
+   "Ricky Barber"
+  ],
+  [
+   "WAS",
+   "Jaylin Lane"
+  ],
+  [
+   "LAC",
+   "Amar Johnson"
+  ],
+  [
+   "LAC",
+   "Jalyn Armour-Davis"
+  ],
+  [
+   "LAC",
+   "Brenen Thompson"
+  ],
+  [
+   "LAC",
+   "Rodney Shelley"
+  ],
+  [
+   "LAC",
+   "Andre Carter II"
+  ],
+  [
+   "LAC",
+   "Trevor Penning"
+  ],
+  [
+   "LAC",
+   "Trey Lance"
+  ],
+  [
+   "LAC",
+   "Isas Waxter"
+  ],
+  [
+   "LAC",
+   "Rashawn Slater"
+  ],
+  [
+   "LAC",
+   "Derwin James"
+  ],
+  [
+   "LAC",
+   "Alec Ingold"
+  ],
+  [
+   "LAC",
+   "Deane Leonard"
+  ],
+  [
+   "LAC",
+   "Patrick Herbert"
+  ],
+  [
+   "LAC",
+   "Branson Taylor"
+  ],
+  [
+   "LV",
+   "Cian Slone"
+  ],
+  [
+   "LV",
+   "Deven Thompkins"
+  ],
+  [
+   "LV",
+   "Jackson Powers-Johnson"
+  ],
+  [
+   "LV",
+   "Tim Keenan III"
+  ],
+  [
+   "LV",
+   "Anthony Goodlow"
+  ],
+  [
+   "KC",
+   "L'Jarius Sneed"
+  ],
+  [
+   "KC",
+   "Ben VanSumeren"
+  ],
+  [
+   "KC",
+   "Jalen Royals"
+  ],
+  [
+   "KC",
+   "Nate Carter"
+  ],
+  [
+   "KC",
+   "Cole Christiansen"
+  ],
+  [
+   "KC",
+   "Brashard Smith"
+  ],
+  [
+   "KC",
+   "Justin Watson"
+  ],
+  [
+   "KC",
+   "Tyquan Thornton"
+  ],
+  [
+   "KC",
+   "Justin Tucker"
+  ],
+  [
+   "KC",
+   "Ethan Downs"
+  ],
+  [
+   "KC",
+   "Jared Wiley"
+  ],
+  [
+   "CIN",
+   "Cashius Howell"
+  ],
+  [
+   "CIN",
+   "Isaiah Foskey"
+  ],
+  [
+   "CIN",
+   "Bralyn Lux"
+  ],
+  [
+   "CIN",
+   "Howard Cross III"
+  ],
+  [
+   "CIN",
+   "Tanner Hudson"
+  ],
+  [
+   "CIN",
+   "Russ Yeast"
+  ],
+  [
+   "CIN",
+   "Oren Burks"
+  ],
+  [
+   "CIN",
+   "Erick All"
+  ],
+  [
+   "NYG",
+   "Jaxson Dart"
+  ],
+  [
+   "NYG",
+   "Dalen Cambre"
+  ],
+  [
+   "NYG",
+   "Chandler Martin"
+  ],
+  [
+   "NYG",
+   "Roy Robertson-Harris"
+  ],
+  [
+   "NYG",
+   "Dean Lowry"
+  ],
+  [
+   "NYG",
+   "Braxton Berrios"
+  ],
+  [
+   "NYG",
+   "Brian Burns"
+  ],
+  [
+   "NYG",
+   "Phil Mafah"
+  ],
+  [
+   "NYG",
+   "Chauncey Golston"
+  ],
+  [
+   "NYG",
+   "Rico Payton"
+  ],
+  [
+   "NYG",
+   "Charlie Jones"
+  ],
+  [
+   "NYG",
+   "Nikko Reed"
+  ],
+  [
+   "NYG",
+   "Greg Newsome II"
+  ],
+  [
+   "NYG",
+   "Tyrone Tracy Jr."
+  ],
+  [
+   "NYG",
+   "Gunner Olszewski"
+  ],
+  [
+   "NYG",
+   "Tremaine Edmunds"
+  ],
+  [
+   "NYG",
+   "Raheem Layne"
+  ],
+  [
+   "SEA",
+   "Drew Lock"
+  ],
+  [
+   "SEA",
+   "Montorie Foster Jr"
+  ],
+  [
+   "SEA",
+   "Anthony Bradford"
+  ],
+  [
+   "SEA",
+   "Jake Bobo"
+  ],
+  [
+   "SEA",
+   "George Holani"
+  ],
+  [
+   "SEA",
+   "Elijah Arroyo"
+  ],
+  [
+   "SEA",
+   "Jadarian Price"
+  ],
+  [
+   "SEA",
+   "Julian Neal"
+  ],
+  [
+   "LA",
+   "Blake Grupe"
+  ],
+  [
+   "LA",
+   "Terrance Ferguson"
+  ],
+  [
+   "LA",
+   "Alex Bachman"
+  ],
+  [
+   "LA",
+   "Dean Connors"
+  ],
+  [
+   "LA",
+   "Ethan Evans"
+  ],
+  [
+   "LA",
+   "Bill Murray"
+  ],
+  [
+   "LA",
+   "Tanner Ingle"
+  ],
+  [
+   "LA",
+   "Poona Ford"
+  ],
+  [
+   "LA",
+   "Davante Adams"
+  ],
+  [
+   "LA",
+   "Jaylen Watson"
+  ],
+  [
+   "LA",
+   "Davis Allen"
+  ],
+  [
+   "LA",
+   "Jordan Whittington"
+  ],
+  [
+   "LA",
+   "Pepe Williams"
+  ],
+  [
+   "LA",
+   "Puka Nacua"
+  ],
+  [
+   "SF",
+   "Alfred Collins"
+  ],
+  [
+   "SF",
+   "Jalen Graham"
+  ],
+  [
+   "SF",
+   "Ricky Pearsall"
+  ],
+  [
+   "SF",
+   "Ogbo Okoronkwo"
+  ],
+  [
+   "SF",
+   "Gracen Halton"
+  ],
+  [
+   "SF",
+   "Sam Okuayinonu"
+  ],
+  [
+   "SF",
+   "KhaDarel Hodge"
+  ],
+  [
+   "SF",
+   "Malik Mustapha"
+  ],
+  [
+   "SF",
+   "Brandin Cooks"
+  ],
+  [
+   "SF",
+   "Colton McKivitz"
+  ],
+  [
+   "SF",
+   "C.J. West"
+  ],
+  [
+   "SF",
+   "Jack Jones"
+  ],
+  [
+   "SF",
+   "Jake Tonges"
+  ],
+  [
+   "BUF",
+   "Phidarian Mathis"
+  ],
+  [
+   "BUF",
+   "Shaq Thompson"
+  ],
+  [
+   "BUF",
+   "Te'Cory Couch"
+  ],
+  [
+   "BUF",
+   "Josh Palmer"
+  ],
+  [
+   "BUF",
+   "Trent Sherfield"
+  ],
+  [
+   "BUF",
+   "Frank Gore Jr."
+  ],
+  [
+   "BUF",
+   "Keonta Jenkins"
+  ],
+  [
+   "BUF",
+   "Geno Stone"
+  ],
+  [
+   "BUF",
+   "Tre'Davious White"
+  ],
+  [
+   "BUF",
+   "Andre Jones Jr."
+  ],
+  [
+   "BUF",
+   "Kani Walker"
+  ],
+  [
+   "GB",
+   "Mazi Smith"
+  ],
+  [
+   "GB",
+   "Collin Oliver"
+  ],
+  [
+   "GB",
+   "Jonathan Ford"
+  ],
+  [
+   "GB",
+   "Zach Bako-Bewele"
+  ],
+  [
+   "GB",
+   "Pierre Strong"
+  ],
+  [
+   "GB",
+   "Edgerrin Cooper"
+  ],
+  [
+   "GB",
+   "Warren Brinson"
+  ],
+  [
+   "GB",
+   "Johnathan Baldwin"
+  ],
+  [
+   "GB",
+   "Jacob Monk"
+  ],
+  [
+   "GB",
+   "Josh Whyle"
+  ],
+  [
+   "GB",
+   "Drake Dabney"
+  ],
+  [
+   "GB",
+   "Jayden Reed"
+  ],
+  [
+   "GB",
+   "Coleman Owen"
+  ],
+  [
+   "GB",
+   "Javon Hargrave"
+  ],
+  [
+   "PIT",
+   "Ben Skowronek"
+  ],
+  [
+   "PIT",
+   "Brandon Johnson"
+  ],
+  [
+   "PIT",
+   "Mason McCormick"
+  ],
+  [
+   "PIT",
+   "Derrick Harmon"
+  ],
+  [
+   "PIT",
+   "Sebastian Castro"
+  ],
+  [
+   "PIT",
+   "Logan Lee"
+  ],
+  [
+   "PIT",
+   "KJ Henry"
+  ],
+  [
+   "PIT",
+   "Brandon Smith"
+  ],
+  [
+   "PIT",
+   "Jacoby Windmon"
+  ],
+  [
+   "PIT",
+   "Sebastian Joseph-Day"
+  ],
+  [
+   "PIT",
+   "DeShon Elliott"
+  ],
+  [
+   "JAX",
+   "Alijah Huzzie"
+  ],
+  [
+   "JAX",
+   "DaVon Hamilton"
+  ],
+  [
+   "JAX",
+   "Jarrian Jones"
+  ],
+  [
+   "JAX",
+   "Walker Little"
+  ],
+  [
+   "JAX",
+   "Anton Harrison"
+  ],
+  [
+   "JAX",
+   "Eric Murray"
+  ],
+  [
+   "JAX",
+   "Matt Dickerson"
+  ],
+  [
+   "JAX",
+   "BJ Green II"
+  ],
+  [
+   "JAX",
+   "Austin Trammell"
+  ]
+ ]
+}

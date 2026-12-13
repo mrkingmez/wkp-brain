@@ -55,3 +55,14 @@ Run sheet came out 23 pages, 67 stops, 47 pictures, 7 clips, 22 paired transitio
 - 18 wwd-vfx transition pairs cannot cover 180 stops. Extended to 36 Modern moves, each repeats about 4 to 5 times, never twice in a row. Say so in the handback.
 - Picture pool was the limit: 42 holds over 10 s, 12 over 12 s. Ask wwd-pictures for more verified pictures before the build, not after.
 - Never put method notes (generator paths, rebuild steps) in the Zac sheet. They go in the Internal Notes file.
+
+## 2026-12-08 Percy Jackson S3 Eps 5 and 6 (34 stops, 24 pictures, 4 clips, 3 cams, lint PASS)
+- 2026-12-08 | Re-time every stop from the per-solo word files mapped through segments.csv; the Picture-Fit and Clip-Scout times are block-level estimates (Hoover Dam line was 06:20, not 06:08), and take the speaker from the matching solo, not the CUT transcript label | evidence: scratch\pj56suild.py, 34 of 34 stops resolved | NEW
+- 2026-12-08 | Take PNG numbers from the current pictures-tags.md, not the Fit table (Fit numbers were stale: fries 36 vs 38) | evidence: Picture-Fit vs pictures-tags.md | NEW
+- 2026-12-08 | A cam stop on a CUT timeline with solo tracks means razor and enable the V2 or V3 piece; pictures go above on V4, so rewrite Before you start for every timeline instead of copying the last sheet | evidence: CUT timeline xml, V2 KingZ and V3 Winter Wolf disabled | NEW
+- 2026-12-08 | When no show Sounds folder exists, point at real trimmed files already on P: and tell wwd-director in the internal notes; never cite a folder that is not on disk | evidence: Sounds\EP 3 and 4 reused, 23 pairs | NEW
+- 2026-12-08 | Never write Python source through a bash heredoc with backslashes or newlines inside strings (broke twice again); patch with the Edit tool | evidence: build.py SyntaxError fixes | REPEAT
+- 2026-12-08 | A Next Up card built for the earlier video names the wrong show (frame check); view every kit card frame before choosing and flag the missing next-episode card to wwd-director | evidence: nu_s3.png says Episode 1, Eps 5 and 6 card names this video | NEW
+- 2026-12-09 | Size a review sheet to cut length: a 31-minute cut gets about 20 stops, 14 to 16 pictures, 3 clips; the 36-stop and 25 to 32 picture numbers are ceilings, not targets | evidence: Zac 'too many stops and too many pictures' on Percy S3 E5-6 (34 stops, 24 pictures) | NEW
+- 2026-12-10 | Item numbers must be identical on the sheet, in the file name and in pictures-tags.md (NNN - name.png, C01, S01); the Percy E5-6 sheet used tag-table numbers that were not in the files, so Zac could not find "picture 14". New rule is in the spec; never invent a sheet-only number | evidence: Zac complaint 12-10 | NEW
+- 2026-12-10 | Zac locked: no shape transitions, sound on a transition only where it earns it, light leaks, whips, blurs welcome; see feedback-transitions-modern-only.md | NEW

@@ -1,0 +1,697 @@
+{
+ "taken_at": "2026-12-09 15:00",
+ "source": "ESPN site.api.espn.com college-football (unofficial, keyless), cfb-espn-snapshot",
+ "contains_injury_data": false,
+ "injury_notice": "NO INJURY DATA: this snapshot carries no injuries, starting QBs or depth charts. Injury and QB status must come from the conference availability reports (Big Ten, SEC) read by hand and labeled SECONDARY.",
+ "calls_made": 12,
+ "not_retrieved": [],
+ "games": [
+  {
+   "game_id": "401869535",
+   "kickoff": "2026-12-04T23:00Z",
+   "state": "post",
+   "away": "JXST",
+   "home": "LIB",
+   "away_name": "Jacksonville State Gamecocks",
+   "home_name": "Liberty Flames",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "20",
+   "home_score": "17",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869546",
+   "kickoff": "2026-12-05T00:00Z",
+   "state": "post",
+   "away": "LT",
+   "home": "GASO",
+   "away_name": "Louisiana Tech Bulldogs",
+   "home_name": "Georgia Southern Eagles",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "41",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869533",
+   "kickoff": "2026-12-05T01:00Z",
+   "state": "post",
+   "away": "TTU",
+   "home": "UTAH",
+   "away_name": "Texas Tech Red Raiders",
+   "home_name": "Utah Utes",
+   "away_rank": 9,
+   "home_rank": 2,
+   "away_score": "33",
+   "home_score": "34",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869542",
+   "kickoff": "2026-12-05T01:00Z",
+   "state": "post",
+   "away": "SDSU",
+   "home": "BOIS",
+   "away_name": "San Diego State Aztecs",
+   "home_name": "Boise State Broncos",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "28",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401874049",
+   "kickoff": "2026-12-05T02:00Z",
+   "state": "post",
+   "away": "NDSU",
+   "home": "UNM",
+   "away_name": "North Dakota State Bison",
+   "home_name": "New Mexico Lobos",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "27",
+   "home_score": "30",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401858318",
+   "kickoff": "2026-12-05T17:00Z",
+   "state": "post",
+   "away": "WAKE",
+   "home": "MIA",
+   "away_name": "Wake Forest Demon Deacons",
+   "home_name": "Miami Hurricanes",
+   "away_rank": 7,
+   "home_rank": 6,
+   "away_score": "34",
+   "home_score": "31",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869536",
+   "kickoff": "2026-12-05T17:00Z",
+   "state": "post",
+   "away": "TOL",
+   "home": "BUFF",
+   "away_name": "Toledo Rockets",
+   "home_name": "Buffalo Bulls",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "17",
+   "home_score": "16",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869545",
+   "kickoff": "2026-12-05T21:00Z",
+   "state": "post",
+   "away": "TEX",
+   "home": "UGA",
+   "away_name": "Texas Longhorns",
+   "home_name": "Georgia Bulldogs",
+   "away_rank": 3,
+   "home_rank": 1,
+   "away_score": "17",
+   "home_score": "34",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869534",
+   "kickoff": "2026-12-06T01:00Z",
+   "state": "post",
+   "away": "UCLA",
+   "home": "IU",
+   "away_name": "UCLA Bruins",
+   "home_name": "Indiana Hoosiers",
+   "away_rank": 14,
+   "home_rank": 11,
+   "away_score": "21",
+   "home_score": "31",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401869532",
+   "kickoff": "2026-12-06T01:00Z",
+   "state": "post",
+   "away": "UNT",
+   "home": "UTSA",
+   "away_name": "North Texas Mean Green",
+   "home_name": "UTSA Roadrunners",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "38",
+   "home_score": "39",
+   "odds": null,
+   "leaders": {
+    "away": {},
+    "home": {}
+   }
+  },
+  {
+   "game_id": "401862844",
+   "kickoff": "2026-12-12T20:00Z",
+   "state": "pre",
+   "away": "NAVY",
+   "home": "ARMY",
+   "away_name": "Navy Midshipmen",
+   "home_name": "Army Black Knights",
+   "away_rank": null,
+   "home_rank": null,
+   "away_score": "0",
+   "home_score": "0",
+   "odds": {
+    "provider": "DraftKings",
+    "details": "NAVY -2.5",
+    "spread_home": -2.5,
+    "open_spread_home": -2.5,
+    "total": 37.5,
+    "open_total": 37.5
+   },
+   "leaders": {
+    "away": {
+     "passingLeader": {
+      "player": "Jackson Gutierrez",
+      "pos": "QB",
+      "line": "53/104, 1095 YDS, 10 TD, 2 INT"
+     },
+     "rushingLeader": {
+      "player": "Jackson Gutierrez",
+      "pos": "QB",
+      "line": "276 CAR, 1571 YDS, 23 TD"
+     },
+     "receivingLeader": {
+      "player": "Jordan Collins",
+      "pos": "TE",
+      "line": "9 REC, 331 YDS, 4 TD"
+     }
+    },
+    "home": {
+     "passingLeader": {
+      "player": "Cale Hellums",
+      "pos": "QB",
+      "line": "56/107, 574 YDS, 4 TD, 4 INT"
+     },
+     "rushingLeader": {
+      "player": "Cale Hellums",
+      "pos": "QB",
+      "line": "225 CAR, 1071 YDS, 20 TD"
+     },
+     "receivingLeader": {
+      "player": "Brady Anderson",
+      "pos": "WR",
+      "line": "11 REC, 172 YDS"
+     }
+    }
+   }
+  }
+ ],
+ "rankings": [
+  {
+   "poll": "Playoff Committee Rankings",
+   "headline": "2026 CFP Rankings: Week 15",
+   "date": "2026-12-06T08:00Z",
+   "ranks": [
+    {
+     "rank": 1,
+     "team": "UGA",
+     "record": "12-1"
+    },
+    {
+     "rank": 2,
+     "team": "UTAH",
+     "record": "13-0"
+    },
+    {
+     "rank": 3,
+     "team": "ND",
+     "record": "11-1"
+    },
+    {
+     "rank": 4,
+     "team": "WAKE",
+     "record": "12-1"
+    },
+    {
+     "rank": 5,
+     "team": "TEX",
+     "record": "10-3"
+    },
+    {
+     "rank": 6,
+     "team": "TENN",
+     "record": "10-2"
+    },
+    {
+     "rank": 7,
+     "team": "MIA",
+     "record": "11-2"
+    },
+    {
+     "rank": 8,
+     "team": "BYU",
+     "record": "10-2"
+    },
+    {
+     "rank": 9,
+     "team": "IU",
+     "record": "11-2"
+    },
+    {
+     "rank": 10,
+     "team": "TTU",
+     "record": "11-2"
+    },
+    {
+     "rank": 11,
+     "team": "IOWA",
+     "record": "10-2"
+    },
+    {
+     "rank": 12,
+     "team": "USC",
+     "record": "9-3"
+    },
+    {
+     "rank": 13,
+     "team": "ALA",
+     "record": "9-3"
+    },
+    {
+     "rank": 14,
+     "team": "OU",
+     "record": "8-4"
+    },
+    {
+     "rank": 15,
+     "team": "UCLA",
+     "record": "10-3"
+    },
+    {
+     "rank": 16,
+     "team": "ARIZ",
+     "record": "9-3"
+    },
+    {
+     "rank": 17,
+     "team": "ORE",
+     "record": "8-4"
+    },
+    {
+     "rank": 18,
+     "team": "HOU",
+     "record": "9-3"
+    },
+    {
+     "rank": 19,
+     "team": "FLA",
+     "record": "8-4"
+    },
+    {
+     "rank": 20,
+     "team": "OSU",
+     "record": "8-4"
+    },
+    {
+     "rank": 21,
+     "team": "MISS",
+     "record": "8-4"
+    },
+    {
+     "rank": 22,
+     "team": "WASH",
+     "record": "8-4"
+    },
+    {
+     "rank": 23,
+     "team": "AUB",
+     "record": "8-4"
+    },
+    {
+     "rank": 24,
+     "team": "UK",
+     "record": "8-4"
+    },
+    {
+     "rank": 25,
+     "team": "WIS",
+     "record": "8-4"
+    }
+   ]
+  },
+  {
+   "poll": "AP Top 25",
+   "headline": "2026 AP Poll: Week 15",
+   "date": "2026-12-06T08:00Z",
+   "ranks": [
+    {
+     "rank": 1,
+     "team": "UGA",
+     "record": "12-1"
+    },
+    {
+     "rank": 2,
+     "team": "UTAH",
+     "record": "13-0"
+    },
+    {
+     "rank": 3,
+     "team": "ND",
+     "record": "11-1"
+    },
+    {
+     "rank": 4,
+     "team": "WAKE",
+     "record": "12-1"
+    },
+    {
+     "rank": 5,
+     "team": "TEX",
+     "record": "10-3"
+    },
+    {
+     "rank": 6,
+     "team": "MIA",
+     "record": "11-2"
+    },
+    {
+     "rank": 7,
+     "team": "TENN",
+     "record": "10-2"
+    },
+    {
+     "rank": 8,
+     "team": "IU",
+     "record": "11-2"
+    },
+    {
+     "rank": 9,
+     "team": "TTU",
+     "record": "11-2"
+    },
+    {
+     "rank": 10,
+     "team": "BYU",
+     "record": "10-2"
+    },
+    {
+     "rank": 11,
+     "team": "IOWA",
+     "record": "10-2"
+    },
+    {
+     "rank": 12,
+     "team": "USC",
+     "record": "9-3"
+    },
+    {
+     "rank": 13,
+     "team": "ALA",
+     "record": "9-3"
+    },
+    {
+     "rank": 14,
+     "team": "ARIZ",
+     "record": "9-3"
+    },
+    {
+     "rank": 15,
+     "team": "UCLA",
+     "record": "10-3"
+    },
+    {
+     "rank": 16,
+     "team": "HOU",
+     "record": "9-3"
+    },
+    {
+     "rank": 17,
+     "team": "OU",
+     "record": "8-4"
+    },
+    {
+     "rank": 18,
+     "team": "FLA",
+     "record": "8-4"
+    },
+    {
+     "rank": 19,
+     "team": "WASH",
+     "record": "8-4"
+    },
+    {
+     "rank": 20,
+     "team": "ORE",
+     "record": "8-4"
+    },
+    {
+     "rank": 21,
+     "team": "BOIS",
+     "record": "11-2"
+    },
+    {
+     "rank": 22,
+     "team": "OSU",
+     "record": "8-4"
+    },
+    {
+     "rank": 23,
+     "team": "AUB",
+     "record": "8-4"
+    },
+    {
+     "rank": 24,
+     "team": "MISS",
+     "record": "8-4"
+    },
+    {
+     "rank": 25,
+     "team": "UNM",
+     "record": "11-2"
+    }
+   ]
+  },
+  {
+   "poll": "AFCA Coaches Poll",
+   "headline": "2026 AFCA Coaches Poll: Week 15",
+   "date": "2026-12-06T08:00Z",
+   "ranks": [
+    {
+     "rank": 1,
+     "team": "UGA",
+     "record": "12-1"
+    },
+    {
+     "rank": 2,
+     "team": "UTAH",
+     "record": "13-0"
+    },
+    {
+     "rank": 3,
+     "team": "ND",
+     "record": "11-1"
+    },
+    {
+     "rank": 4,
+     "team": "WAKE",
+     "record": "12-1"
+    },
+    {
+     "rank": 5,
+     "team": "TENN",
+     "record": "10-2"
+    },
+    {
+     "rank": 6,
+     "team": "MIA",
+     "record": "11-2"
+    },
+    {
+     "rank": 7,
+     "team": "IU",
+     "record": "11-2"
+    },
+    {
+     "rank": 8,
+     "team": "TEX",
+     "record": "10-3"
+    },
+    {
+     "rank": 9,
+     "team": "TTU",
+     "record": "11-2"
+    },
+    {
+     "rank": 10,
+     "team": "BYU",
+     "record": "10-2"
+    },
+    {
+     "rank": 11,
+     "team": "IOWA",
+     "record": "10-2"
+    },
+    {
+     "rank": 12,
+     "team": "USC",
+     "record": "9-3"
+    },
+    {
+     "rank": 13,
+     "team": "ALA",
+     "record": "9-3"
+    },
+    {
+     "rank": 14,
+     "team": "UCLA",
+     "record": "10-3"
+    },
+    {
+     "rank": 15,
+     "team": "ARIZ",
+     "record": "9-3"
+    },
+    {
+     "rank": 16,
+     "team": "HOU",
+     "record": "9-3"
+    },
+    {
+     "rank": 17,
+     "team": "MISS",
+     "record": "8-4"
+    },
+    {
+     "rank": 18,
+     "team": "OU",
+     "record": "8-4"
+    },
+    {
+     "rank": 19,
+     "team": "FLA",
+     "record": "8-4"
+    },
+    {
+     "rank": 20,
+     "team": "ORE",
+     "record": "8-4"
+    },
+    {
+     "rank": 21,
+     "team": "WASH",
+     "record": "8-4"
+    },
+    {
+     "rank": 22,
+     "team": "OSU",
+     "record": "8-4"
+    },
+    {
+     "rank": 23,
+     "team": "BOIS",
+     "record": "11-2"
+    },
+    {
+     "rank": 24,
+     "team": "UK",
+     "record": "8-4"
+    },
+    {
+     "rank": 25,
+     "team": "AUB",
+     "record": "8-4"
+    }
+   ]
+  }
+ ],
+ "pass_leaders": {
+  "UTAH": {
+   "player": "Devon Dampier",
+   "line": "23/40, 401 YDS, 4 TD, 1 INT",
+   "kickoff": "2026-12-05T01:00Z"
+  },
+  "JXST": {
+   "player": "Caden Creel",
+   "line": "24/33, 192 YDS",
+   "kickoff": "2026-12-04T23:00Z"
+  },
+  "GASO": {
+   "player": "Max Johnson",
+   "line": "19/31, 309 YDS, 2 TD, 1 INT",
+   "kickoff": "2026-12-05T00:00Z"
+  },
+  "BOIS": {
+   "player": "Maddux Madsen",
+   "line": "15/29, 183 YDS, 1 INT",
+   "kickoff": "2026-12-05T01:00Z"
+  },
+  "UNM": {
+   "player": "Luke Moga",
+   "line": "23/44, 232 YDS, 1 TD, 1 INT",
+   "kickoff": "2026-12-05T02:00Z"
+  },
+  "UGA": {
+   "player": "Gunner Stockton",
+   "line": "20/25, 255 YDS, 1 TD",
+   "kickoff": "2026-12-05T21:00Z"
+  },
+  "MIA": {
+   "player": "Darian Mensah",
+   "line": "28/32, 222 YDS, 2 TD",
+   "kickoff": "2026-12-05T17:00Z"
+  },
+  "UCLA": {
+   "player": "Ty Dieffenbach",
+   "line": "23/44, 169 YDS, 1 TD, 1 INT",
+   "kickoff": "2026-12-06T01:00Z"
+  },
+  "TOL": {
+   "player": "John Alan Richter",
+   "line": "26/35, 250 YDS, 1 INT",
+   "kickoff": "2026-12-05T17:00Z"
+  },
+  "UTSA": {
+   "player": "Owen McCown",
+   "line": "22/33, 169 YDS, 3 TD, 1 INT",
+   "kickoff": "2026-12-06T01:00Z"
+  }
+ }
+}

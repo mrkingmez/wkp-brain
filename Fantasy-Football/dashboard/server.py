@@ -106,6 +106,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             import scoreboard_day
             self._json(200, scoreboard_day.panel())
             return
+        if self.path.split("?")[0] == "/api/bowl":
+            import bowl_panel
+            self._json(200, bowl_panel.panel())
+            return
+        if self.path.split("?")[0] == "/api/fantasy":
+            import fantasy_panel
+            self._json(200, fantasy_panel.all_())
+            return
         if self.path == "/api/dfs/lines":
             self._json(200, dfs_entries.lines())
             return

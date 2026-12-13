@@ -556,7 +556,7 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Classification:** Review (edited-cut transcript supplied)
 **Elapsed:** about 70 min wall
 **Actions taken:** found the video is the team-built Assembly (v7, then v8 after a 1.000 s trim of a leftover wrong-claim echo); raw 48:25 mp4 unused; mapped transcript chapters to the assembly plan and audio-checked 13 of 14 on v7 with faster-whisper; marketing-director (copywriting, social-media, graphic-design) wrote copy, slop_check exit 0; fact-research refresh (3 sources for episode titles, cast pairs, Episodes 3 and 4 titles); wwd-rights refresh on v7 (HIGH 0, MEDIUM 5); assistant-editor v8 render; marketing-director pinned correction draft; I assembled the package, tags 454 chars by len(), 5 hashtags, slop_check exit 0, docx built and copied.
-**Deliverables:** WWDeports\Percy-Jackson-S3-E1-2-Upload-Package.md, Copy-Final.md, Facts-Refresh-2026-11-27.md, Pinned-Correction-DRAFT.md, Assembly-v8-Cut-List.md; D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E1 and 2 Upload Package6-11-27 - Percy Jackson S3 E1 and 2 Upload Package.docx; copy in the movie folder.
+**Deliverables:** WWDeports\Percy-Jackson-S3-E1-2-Upload-Package.md, Copy-Final.md, Facts-Refresh-2026-11-27.md, Pinned-Correction-DRAFT.md, Assembly-v8-Cut-List.md; D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E1 and 2 Upload Package\2026-11-27 - Percy Jackson S3 E1 and 2 Upload Package.docx; copy in the movie folder.
 **Flags for Zac:** Tide of Heroes source NOT KNOWN (blocks upload); AI box and Adobe plan for the Veo intro; CC BY credit block for the subscribe overlay; clip C01 corner mark (attorney question WWD-2026-11-27-01); release date; Next Up title unknown (generic card in cut); card and end-tile IDs NOT KNOWN; shorts and AUDIO not built. devils-advocate not run (standard format). No Drive copy, nothing posted or spent.
 
 ### 2026-11-29 - Percy Jackson S3 Eps 3 and 4 intake
@@ -672,7 +672,7 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Classification:** Review
 **Elapsed:** about 15 min
 **Actions taken:** read 49:00 recording transcript; built package in locked upload order (2 titles, description with 14 chapters, tags 498 chars verified, 5 hashtags, thumbnail brief, 3 cards before 3:00, end screen, post sequence with FB/IG V1 and V2, Shorts 1 to 5 with 3 time options each); copy through script-room and marketing-director (edited in place); slop_check exit 0, zero em dashes; docx built from a fence-free copy, no backticks in XML. No fact check (Zac rule). devils-advocate not run (template reuse).
-**Deliverables:** md D:\WKP\WWDeports\Percy-Jackson-S3-E3-4-Upload-Package.md; notes ...-Package-Internal-Notes.md; docx D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E3 and 4 Upload Package6-12-01 - Percy Jackson S3 E3 and 4 Upload Package.docx plus copy in the movie folder
+**Deliverables:** md D:\WKP\WWDeports\Percy-Jackson-S3-E3-4-Upload-Package.md; notes ...-Package-Internal-Notes.md; docx D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E3 and 4 Upload Package\2026-12-01 - Percy Jackson S3 E3 and 4 Upload Package.docx plus copy in the movie folder
 **Flags for Zac:** chapters, cards and end card keyed to the recording, re-key when the edit lands (internal notes only); Next Up Eps 5 and 6 low confidence; card 3 FrostCast EP 122 ID NOT KNOWN; outro theme origin; AI box; Shorts and audio not built; nothing posted; calendar NOT VERIFIED.
 
 ### 2026-12-02 - FrostCast EP 123 show prep
@@ -780,3 +780,111 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Actions taken:** folder analyzed; EP 75 aired show transcribed and probed; graphic-design 11 prompts; animation-director 3D plan; devils-advocate FIX FIRST then follow-up on interview guest; wwd-rights note (two wavs unlicensed, sticker on hold); script-room outline pass 1; music plan plus 7 SFX cues; Gmail receipt search (none for the wavs; Meshy Pro receipt 2025-12-24)
 **Deliverables:** D:\WKP Reports\WWD Award Show\ (Nominee Sheet, Plan, Prompts docx); WWDeports\Award-Show-2026-*.md
 **Flags for Zac:** CALENDAR NEEDED Tue 12/29 9 PM dry run and Wed 12/30 9 PM show. Script-room pass 2 after he picks the guest, due 12/13. Phone delivery by main session. No qa-director pass. No commit, nothing spent or posted.
+- 2026-12-08 wwd-rights: Status done. Trigger: wwd-director handoff, award show winner videos. Actions: winner video spec appended to rights note, row 7 points to it. Deliverable: WWD\reports\Award-Show-2026-Rights-Note.md. Flags: residual MEDIUM only if hosts talk over every clip; 12/23 test stream must carry no winner footage (Music Plan item 6); DECISIONS WWD-2026-12-08-01.
+- 2026-12-08 music: award show keep or replace = REPLACE both old wavs (no receipt, live match risk); ElevenLabs theme prompt unchanged; sheet D:\WKP Reports\WWD Award Show\2026-12-08 - Award Show Music.docx. Nothing generated or spent. Open: WWD-2026-12-07-03.
+
+### 2026-12-08 23:05 - EP 124 show prep; award show winner setup and music call
+**Status:** DONE, except the award Plan docx rebuild (BLOCKED: file open in Word)
+**Trigger:** Zac 12-08 about 10:40 PM, EP 124 topic picture and "Award show is getting ready to go".
+**Classification:** FrostCast show prep; WWD show planning
+**Elapsed:** about 25 minutes
+**Actions taken:** fact-research x3 (topics, headlines, box office); show prep built (7 topics, 4 headlines); music (REPLACE both old wavs, theme prompt, new docx); wwd-rights (winner video spec, WWD-2026-12-08-01); plan md retimed to about 1:50, winner videos only; Award Show 2026 folder tree made; footage-on-disk list in internal notes. Nominee sheet checked once (Pictures, award folders, Downloads, zac-live): not received. Receipts: disk searched, none; email not re-searched, relies on 12-07 search.
+**Deliverables:** D:\WKP Reports\FrostCast Show Prep\2026-12-09 - FrostCast EP 124 Show Prep.docx; D:\WKP Reports\WWD Award Show\2026-12-08 - Award Show Music.docx; L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\
+**Flags for Zac:** close Word, then Plan docx gets rebuilt from WWD\reports\Award-Show-2026-Plan.md; send sheet photo; ElevenLabs support question and theme by 12/16. Skipped: devils-advocate and qa-director on these items. This log is over 500 lines; archive it when no other WWD run is writing.
+
+### 2026-12-08 23:00 - [wwd-vfx] Frozen Wolfie winner-video kit and assembler
+**Status:** DONE (waiting on nominee sheet and Firefly art for real content)
+**Trigger:** wwd-director handoff, build what does not depend on the nominee sheet.
+**Actions taken:** built ident 3 s, between-clips 10 s, end card 4 s, backup winner card, four-slot nominee card (all blank by default); built assembler; tested with dummy color clips carrying tones (18 s and 20 s footage cases both 45 s; clip and graphic windows -91 dB; 10 s clip, 24 s total, 4 clips, short source, overwrite all refused); frames viewed. Nothing heard.
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\Cards and Art\Winner Video Kit\ ; scripts make_wolfie_winner_kit.py and assemble_wolfie_winner.py in the photo-pull skill scripts folder.
+**Flags for Zac:** stand-in trophy art. wwd-sound to set the hit level (now peaks -3.5 dB). No qa-director pass. $0, nothing posted.
+- 2026-12-08 wwd-vfx update: fixed digits (Cambria Bold), frost no longer crosses typed text, added assemble_wolfie_winner.py --test-only (private-upload check file, silent, clips only, tested -91 dB), shot-change warning proven on a red-to-blue cut. Kit pieces re-rendered. Not done: --sound option.
+
+### 2026-12-08 23:55 - [wwd-clip-scout] Percy Jackson S3 EP 5 and 6 clip stock and placement
+**Status:** DONE
+**Trigger:** wwd-director handoff, clip stock then placement against the CUT transcript.
+**Actions taken:** Disney Plus channel searched (no Ep 5 or 6 clip or trailer; Podcast 305, 306 and Demigod Diaries 305 downloaded); Premiere Ready muted copies; every-frame shot edges; 8 single-shot clips cut and frame-checked; speech-to-text on the two podcasts for identity; CUT transcript read; 5 placed, 3 held.
+**Deliverables:** WWD\reports\Percy-Jackson-S3-E5-6-Clip-Scout.md; L:\Winter Wolfs Den review show\Raw Footage\Percey Jackson\Season 3\EP 5 and 6\clips\ (originals, Premiere Ready, Premiere Ready\Cut).
+**Flags:** no stock for the fight, joke and cliffhanger beats (gap list in the report); Atlas identity from podcast context; corner marks on every clip (wwd-rights); 34.41 s placed, 57.60 s total. No spend, nothing posted, no push.
+
+## 2026-12-08 wwd-pictures: Percy Jackson S3 EP 5 and 6 picture pull
+**Trigger:** wwd-director order, standard set then transcript fit against the CUT transcript.
+**Actions taken:** Disney press 305 and 306 galleries, IMDb ep 5 and 6 photos and captions, TMDb, Podcast 305 and 306 frames, Demigod Diaries 305 frames from the clip scout's copy, iTunes covers; resized to 1920x1080 RGBA; dup check; tags; fit table.
+**Deliverables:** WWD\reports\Percy-Jackson-S3-E5-6-Picture-Pull.md and -Picture-Fit.md; L:\...\EP 5 and 6\USE (58, with pictures-tags.md) and USE-extra (29).
+**Flags:** gaps with no picture: Bessie, flat-top Spartoi, Hades helmet, Zeus, dragon. Scratch cleanup needed (rm denied): D:\WKP\scratch\pj56 (about 1.5 GB) and scratch\pj34\new\dd305, hadesfr. No spend, nothing posted.
+
+### 2026-12-08 - [wwd-run-sheet] Percy Jackson S3 EP 5 and 6 Edit Run Sheet
+**Status:** DONE (lint PASS)
+**Trigger:** wwd-director order, timeline = Zac's CUT (31:06.5).
+**Actions taken:** read lessons, STANDARDS, LOCKS, E3-4 sheet, Picture-Fit, tags, Clip-Scout, CUT timeline xml; re-keyed all times from per-solo word files; built 34 stops (24 pictures, 4 clips, 3 cams) with a generator; lint; docx; internal notes.
+**Deliverables:** WWDeports\Percy-Jackson-S3-E5-6-Edit-Run-Sheet.md (+ -Internal-Notes.md); D:\WKP Reports\Asset Placement Run Sheets6-12-08 - Percy Jackson S3 EP 5 and 6 Edit Run Sheet.docx.
+**Flags:** Eps 7 and 8 Next Up card not built (generic card used, wwd-vfx order for director); sounds reused from the EP 3 and 4 folder (assistant-editor to copy to an EP 5 and 6 folder if wanted); first picture at 00:40 is a judgment call; Matt's flat-top picture request and spoiler cut-in not built; pages estimated not measured. No spend, nothing posted.
+
+### 2026-12-08 23:55 - Percy Jackson S3 EP 5 and 6: sync, trim, cut transcript, assets, run sheet
+**Status:** DONE except sound pull and wwd-rights (usage limit hit 23:50, resets 3:10 AM)
+**Trigger:** Zac order 12-08 about 10:40 PM: sync solo audio, cut non-show parts, then the asset pull on the cut
+**Classification:** Review (explicit sync and trim order)
+**Actions taken:** assistant-editor: sync (WW linear drift +42 ms, KZ steps), XML, preview, cut list, cut.wav. Cut transcript made (404 lines, --num-speakers 2, speaker labels unreliable, use merged.txt). wwd-pictures: 58 USE, 29 USE-extra, 30 placements. wwd-clip-scout: 8 clips, 5 placed. wwd-run-sheet: 34 stops, lint PASS, docx built; bench killed by limit during its final proof, I checked: lint PASS, 0 em dashes.
+**Deliverables:** XML and preview in the EP 5 and 6 folder (sync-cut\), cut list docx in D:\WKP Reports\WWD Cut Lists\, run sheet docx in D:\WKP Reports\Asset Placement Run Sheets\, reports in WWD\reports\Percy-*E5-6*
+**Flags for Zac:** Premiere import untested; if KZ audio looks early after import slide it 2 frames later; flagged cut candidates in the cut list; Next Up for Eps 7 and 8 not built; sound pull and rights note owed; no devils-advocate or qa-director pass yet.
+- 2026-12-09 | wwd-rights | PJ S3 E5-6 rights note written: no HIGH, 0 hard stops, open: theme origin, Veo tool, Like and Subscribe origin, no upload package yet | WWD\reports\Percy-Jackson-S3-E5-6-Rights-Note.md
+
+### 2026-12-09 - [wwd-vfx] Nominee cards for 8 awards
+**Status:** DONE
+**Trigger:** wwd-director order, fill four-slot Nominee Card per award
+**Actions taken:** built 8 cards (png plus 10 s mp4, 1920x1080, 30 fps, silent track) with make_wolfie_nominee_cards.py; viewed 02, 03, 04, 08 pngs and an 08 mp4 frame, no overflow
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\00 Playback\NN Nominees <Short>.png/.mp4; inputs Cards and Art\Nominee Cards\nominee_cards.json
+**Flags for Zac:** none beyond: not heard, no qa-director pass
+
+### 2026-12-09 - [wwd-vfx] nominee videos for 8 awards
+**Status:** DONE
+**Trigger:** wwd-director order
+**Actions taken:** nominee videos for 8 awards (16x9 and 4x5), script make_wolfie_nominee_videos.py
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\Social Nominees\n**Flags for Zac:** one title card-only, wwd-rights to check sources
+
+### 2026-12-09 - Award show: nominee sheet received, pulls and drafts
+**Status:** DONE (pull and plan stage; first winner cuts due 12/18)
+**Trigger:** Zac sent the filled nominee sheet and follow-up orders, 12-09 morning.
+**Classification:** Show (2nd Annual Frozen Wolfie Awards)
+**Actions taken:** winners marked, names kept only in the L: Award Show 2026 folder. Nominee cards (8) rebuilt alphabetical to remove order tells, plus 4x5 and 16x9 social pictures. 8 nominee videos built (16x9 and 4x5). Winner footage pulled for 8 winner videos plus the Hall of Fame tribute, rights recheck done (local note). Writing room pass 1 of 2 on the skit, bits and templates, guest pitch done. Still prompts finished by graphic-design. Social push drafts done (draft only, nothing posted). Plan md updated with nominees, "ask Warden" lines removed (Zac's call). Plan docx rebuild BLOCKED, Word has it open.
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\ (00 Playback, Social Nominees, Winner Videos, Hall of Fame, Scripts); D:\WKP Reports\WWD Award Show\2026-12-09 - Nominee Social Push Drafts.docx; D:\WKP Reports\WWD Award Show\2026-12-07 - Award Show Prompts.docx
+**Flags for Zac:** no qa-director pass yet; Word lock on the Plan docx; writing room pass 2 owed; Hall of Fame clips vs stills rights call; 12 Monkeys footage and Hidden Gem timing calls.
+
+### 2026-12-09 - [wwd-vfx] Nominee cards livelier background
+**Status:** DONE
+**Actions taken:** added --bg stage and --png-only to make_wolfie_nominee_cards.py and make_wolfie_nominee_social.py (stage_bg in make_wolfie_winner_kit.py); rebuilt 8 playback PNGs and 8 4x5 and 8 16x9 social PNGs; old ones in Cards and Art\Nominee Cards\_old2. Videos not rebuilt.
+**Flags for Zac:** look approval, then videos
+
+### 2026-12-09 night - [wwd-vfx] Nominee cards and videos, new trophy
+**Status:** DONE
+**Trigger:** wwd-director order: Zac approved the new crystal trophy; repoint the nominee kit and rebuild.
+**Actions taken:** Copied the new main ThreeQuarter and Front transparent stills into Cards and Art\Winner Video Kit\art\ as trophy_crystal_threequarter_transparent.png and trophy_crystal_front_transparent.png (old v1 file kept there; Blender folder untouched). Checked: transparent, plate blank. Repointed TROPHY_RENDER in make_wolfie_winner_kit.py (the nominee card, social and video scripts all import it). Existing cyan halo behind the trophy kept, same on every card; trophy reads on the stage, no extra glow needed. Rebuilt in place, old files to _old6: 8 playback PNGs, 8 playback MP4s, 16 social PNGs (4x5, 16x9), 16 social reveal MP4s (posters only, 14 s). Whoosh gain 0.35 to 0.6. All 24 videos probed: h264, aac, 14.0 s, 1920x1080 or 1080x1350, none 0 bytes. Frames viewed: video 01 both sizes (first poster, mid, final), final frame of 03, 06, 08. Loudness (01, 16x9): -25.5 LUFS integrated, true peak -4.7 dBFS (was -29.0 and -9.2). Could not hear audio.
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\00 Playback\ and Social Nominees\ (old in _old6 in each)
+**Flags for Zac:** Loudness stays well under -14 (mostly silent video, whoosh only). Nothing posted.
+
+### 2026-12-09 23:10 - FrostCast EP 124 chain (transcript, chapters, audio cut, library, board)
+**Status:** DONE (Messenger send and Opus shorts left to Jarvis and Zac)
+**Trigger:** Zac: "Frostcast 124 is download into its folder." Zero-question chain.
+**Classification:** FrostCast
+**Elapsed:** about 30 min (transcribe.py about 15 min on the GPU, --num-speakers 3, Zac and Matt only plus trailer audio as Guest/Unknown)
+**Actions taken:** found the one 3.1 GB mp4 in L:\...\Frost-Cast\EP 124 (no duplicate); transcript 1,580 lines; chapters 15; fact-research checked 10 claims; audio cut with 10 cuts, about 75:10 landing; library md and csv row added, board bumped (latest EP 124, next EP 125 Wed 12-16, award show 12-30).
+**Deliverables:** transcript `L:\Winter Wolfs Den review show\Frost-Cast\EP 124\RIP Frank Miller _ Godzilla Supernova_ Spaceballs 2_ Spidverser 3 TRAILERS  _ FrostCast Episode 124_transcript.txt` (cp1252 encoding); `...\EP 124\EP124-chapters.txt`; cut md and docx in `L:\Winter Wolfs Den review show\Audio\podcast Frostcast audio files\FrostCast ep 124 2026-12-09`; docx copy `D:\WKP Reports\FrostCast\2026-12-09 - FrostCast EP124 Audio Cut.docx`.
+**Flags for Zac:** DELIVER TRANSCRIPT TO MATT VIA MESSENGER (path above). Opus Clip step waits on Zac. Calendar for EP 125 not verified. Fact flags in cut doc: Brave and the Bold "dead" (box says limbo), Korea numbers, Killing Joke, David Jonsson spelling, Minus Zero vs Kong. Nothing cut on claims.
+
+### 2026-12-10 - Award show flow, music cues, promo slide
+**Status:** DONE (Music docx pending, Word lock)
+**Trigger:** Zac described per-award segment flow, asked for promo slide
+**Classification:** Review/show (Award Show 2026)
+**Actions taken:** wwd-run-sheet updated Plan md+docx and 05 Winner Line Templates with 8-step flow. music updated Music Sheet md (5 cues, build + fanfare prompts), docx pending; music-researcher checked ElevenLabs terms (Pro $99, 600k credits; Individual Use wording unchanged; live/monetized use NOT verified). graphic-design built 00 Promo Slide 16x9 and 4x5 plus caption (slop_check 0).
+**Deliverables:** WWD\reports\Award-Show-2026-Plan.md, Music-Sheet.md, Internal-Notes.md; Social Nominees\00 Promo Slide*.png, caption md; scratch\Award-Music-new.docx
+**Flags for Zac:** close Word on Music docx; show name; 9 PM date unconfirmed; FB/YT handles; rights on nominee videos and build under winner video; no QA run (budget)
+| 2026-12-10 | wwd-rights | E5-6 rights note refreshed vs export, verdict not cleared to publish (4 flags) |
+
+### 2026-12-10 23:30 - Percy Jackson S3 Eps 5 and 6: finished-review chain
+**Status:** DONE (qa-director pass pending at time of entry)
+**Trigger:** Zac rendered the finished video 12-10 about 10:25 PM, run the chain with no questions
+**Classification:** Review
+**Elapsed:** about 55 min
+**Actions taken:** posted check (WWD channel, no Eps 5-6 found; VidIQ out of credits, Composio search used). Transcribed the FINISHED render (GPU, 2 speakers, 29:06). Order run: rights note refreshed (SOP step 6), fact-research notes, Shorts bench (5 finished), then marketing-director built the package (copywriting, social-media, graphic-design, slop_check exit 0). Audio-only mp3 made early then REMOVED (new Zac lock 12-10, moved to scratch\pj56\AUDIO-moved). Fast QA on the render: 1920x1080 30 fps, AAC 48k stereo, 29:17; loudness -21.4 LUFS integrated, LRA 8.5, peak +2.5 dBFS (standard -14 LUFS, peak -1: FLAG, not fixed); 0 black frames; freezes only on pictures.
+**Deliverables:** WWD\reports\Percy-Jackson-S3-E5-6-Upload-Package.md, docx in D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E5 and 6 Upload Package\ and the movie folder, Rights-Note, Fact-Notes, shorts\ (5 clips and covers), transcript .txt beside the video. Library, board, TASKS rows updated.
+**Flags for Zac:** upload and paste the link; Matt makes the thumbnail; name the 3.5 s intro landscape footage (rights: blocks publishing until named), Veo tool, outro theme source, Subscribe animation credit block; four listen spots (00:09:30 dam height, 00:13:42, 00:17:07, 00:23:47); export is quiet and peaks over 0 dBFS; render has no Next Up card. NOTHING posted or scheduled.

@@ -20,11 +20,33 @@ Writing & Translation > Transcription
 4. bible verse list
 5. audio to text
 
-**Packages**
+**Packages** (type each row into the matching box in the Fiverr package table, left to right Basic, Standard, Premium)
 
-- Basic: name "Sermon transcript". Time-stamped transcript of one sermon, up to 30 minutes. Price $18. Delivery 3 days. Revisions 1. Number of minutes 30. Up to 1 speakers. Files: DOCX. Checkboxes: Time reference: yes. Verbatim: yes (clean read on request). Proofreading: yes. Convert file: yes.
-- Standard: name "Transcript + verse list". Time-stamped transcript plus a checked list of every Scripture reference, up to 60 minutes. Price $45. Delivery 4 days. Revisions 1. Number of minutes 60. Up to 2 speakers. Files: DOCX and TXT. Checkboxes: Same as Basic, plus checked verse list.
-- Premium: name "Full sermon package". Transcript, checked verse list and a timed outline of main points, up to 90 minutes. Price $75. Delivery 5 days. Revisions 2. Number of minutes 90. Up to 3 speakers. Files: DOCX and TXT. Checkboxes: Same as Standard, plus timed outline.
+| Row | Basic | Standard | Premium |
+|---|---|---|---|
+| Package name | Sermon transcript | Transcript + verse list | Full sermon package |
+| Description | Time-stamped transcript of one sermon, up to 30 minutes. | Time-stamped transcript plus a checked list of every Scripture reference, up to 60 minutes. | Transcript, checked verse list and a timed outline of main points, up to 90 minutes. |
+| Delivery time | 3 days | 4 days | 5 days |
+| Revisions | 1 | 1 | 2 |
+| Time reference | Yes | Yes | Yes |
+| Number of speakers | 1 | 2 | 3 |
+| Verbatim transcription | Yes | Yes | Yes |
+| Proofreading | Yes | Yes | Yes |
+| Convert file | Yes | Yes | Yes |
+| Minutes included | 30 | 60 | 90 |
+| Price | $20 | $45 | $75 |
+| Price per minute (check only, do not type) | $0.67 | $0.75 | $0.83 |
+| Files delivered | DOCX | DOCX and TXT | DOCX and TXT |
+
+**Add extra services** (click Add extra services, tick each, type price and days)
+
+| Extra | Price | Extra days |
+|---|---|---|
+| Checked Scripture verse list (Basic only) | $10 | 1 |
+| Timed outline of main points (Basic and Standard) | $15 | 1 |
+| Additional 10 minutes of audio | $5 | 1 |
+| Additional revision | $5 | 1 |
+
 
 **Description**
 
@@ -94,11 +116,33 @@ Writing & Translation > Transcription
 4. show notes
 5. interview transcript
 
-**Packages**
+**Packages** (type each row into the matching box in the Fiverr package table, left to right Basic, Standard, Premium)
 
-- Basic: name "Transcript + chapters". Speaker-labeled, time-stamped transcript and YouTube chapter list, up to 30 minutes. Price $25. Delivery 3 days. Revisions 1. Number of minutes 30. Up to 2 speakers. Files: TXT. Checkboxes: Time reference: yes. Verbatim: yes (clean read on request). Proofreading: yes. Convert file: yes.
-- Standard: name "Plus show notes". Transcript, chapters and short show notes, up to 60 minutes. Price $50. Delivery 4 days. Revisions 1. Number of minutes 60. Up to 3 speakers. Files: DOCX and TXT. Checkboxes: Same as Basic, plus show notes.
-- Premium: name "Long episode package". Transcript, chapters and show notes for long episodes, up to 120 minutes. Price $95. Delivery 5 days. Revisions 2. Number of minutes 120. Up to 4 speakers. Files: DOCX and TXT. Checkboxes: Same as Standard.
+| Row | Basic | Standard | Premium |
+|---|---|---|---|
+| Package name | Transcript + chapters | Plus show notes | Long episode package |
+| Description | Speaker-labeled, time-stamped transcript and YouTube chapter list, up to 30 minutes. | Transcript, chapters and short show notes, up to 60 minutes. | Transcript, chapters and show notes for long episodes, up to 120 minutes. |
+| Delivery time | 3 days | 4 days | 5 days |
+| Revisions | 1 | 1 | 2 |
+| Time reference | Yes | Yes | Yes |
+| Number of speakers | 2 | 3 | 4 |
+| Verbatim transcription | Yes | Yes | Yes |
+| Proofreading | Yes | Yes | Yes |
+| Convert file | Yes | Yes | Yes |
+| Minutes included | 30 | 60 | 120 |
+| Price | $25 | $50 | $95 |
+| Price per minute (check only, do not type) | $0.83 | $0.83 | $0.79 |
+| Files delivered | TXT | DOCX and TXT | DOCX and TXT |
+
+**Add extra services** (click Add extra services, tick each, type price and days)
+
+| Extra | Price | Extra days |
+|---|---|---|
+| Show notes (Basic only) | $10 | 1 |
+| Additional 10 minutes of audio | $10 | 1 |
+| Additional speaker label work, per speaker over the package limit | $10 | 1 |
+| Additional revision | $5 | 1 |
+
 
 **Description**
 
@@ -159,7 +203,7 @@ make SRT and VTT caption files for your video from clear English speech
 
 **Category**
 
-Subtitles & Captions (parent category NOT VERIFIED, likely Video & Animation; search the dropdown for 'Subtitles')
+Subtitles & Captions (search the category dropdown for 'Subtitles')
 
 **Search tags** (5)
 
@@ -169,11 +213,33 @@ Subtitles & Captions (parent category NOT VERIFIED, likely Video & Animation; se
 4. subtitles
 5. closed captions
 
-**Packages**
+**Packages** (type each row into the matching box in the Fiverr package table, left to right Basic, Standard, Premium)
 
-- Basic: name "SRT file". SRT caption file and time-stamped transcript for a video up to 5 minutes. Price $12. Delivery 3 days. Revisions 1. Number of minutes 5. Up to 1 speakers. Files: SRT, TXT. Checkboxes: Time reference: yes. Proofreading: yes. Convert file: yes (SRT).
-- Standard: name "SRT + VTT". SRT and VTT caption files and transcript for a video up to 15 minutes. Price $25. Delivery 3 days. Revisions 1. Number of minutes 15. Up to 2 speakers. Files: SRT, VTT, TXT. Checkboxes: Same as Basic, plus VTT.
-- Premium: name "Longer video". SRT and VTT caption files and transcript for a video up to 30 minutes. Price $45. Delivery 4 days. Revisions 2. Number of minutes 30. Up to 3 speakers. Files: SRT, VTT, TXT. Checkboxes: Same as Standard.
+| Row | Basic | Standard | Premium |
+|---|---|---|---|
+| Package name | SRT file | SRT + VTT | Longer video |
+| Description | SRT caption file and time-stamped transcript for a video up to 5 minutes. | SRT and VTT caption files and transcript for a video up to 15 minutes. | SRT and VTT caption files and transcript for a video up to 30 minutes. |
+| Delivery time | 3 days | 3 days | 4 days |
+| Revisions | 1 | 1 | 2 |
+| Time reference | Yes | Yes | Yes |
+| Number of speakers | 1 | 2 | 3 |
+| Verbatim transcription | No | No | No |
+| Proofreading | Yes | Yes | Yes |
+| Convert file | Yes | Yes | Yes |
+| Minutes included | 5 | 15 | 30 |
+| Price | $10 | $25 | $45 |
+| Price per minute (check only, do not type) | $2.00 | $1.67 | $1.50 |
+| Files delivered | SRT, TXT | SRT, VTT, TXT | SRT, VTT, TXT |
+
+**Add extra services** (click Add extra services, tick each, type price and days)
+
+| Extra | Price | Extra days |
+|---|---|---|
+| VTT file added (Basic only) | $5 | 0 |
+| Additional 5 minutes of video | $5 | 1 |
+| Phrase-based line breaks | $10 | 1 |
+| Additional revision | $5 | 1 |
+
 
 **Description**
 
@@ -238,11 +304,32 @@ Writing & Translation > Transcription
 4. meeting transcript
 5. lecture transcript
 
-**Packages**
+**Packages** (type each row into the matching box in the Fiverr package table, left to right Basic, Standard, Premium)
 
-- Basic: name "Short recording". Time-stamped, speaker-labeled transcript, up to 15 minutes. Price $8. Delivery 3 days. Revisions 1. Number of minutes 15. Up to 2 speakers. Files: TXT. Checkboxes: Time reference: yes. Verbatim: yes (clean read on request). Proofreading: yes. Convert file: yes.
-- Standard: name "Standard recording". Time-stamped, speaker-labeled transcript, up to 60 minutes. Price $30. Delivery 4 days. Revisions 1. Number of minutes 60. Up to 3 speakers. Files: DOCX and TXT. Checkboxes: Same as Basic.
-- Premium: name "Long recording". Time-stamped, speaker-labeled transcript, up to 120 minutes. Price $55. Delivery 5 days. Revisions 2. Number of minutes 120. Up to 4 speakers. Files: DOCX and TXT. Checkboxes: Same as Basic.
+| Row | Basic | Standard | Premium |
+|---|---|---|---|
+| Package name | Short recording | Standard recording | Long recording |
+| Description | Time-stamped, speaker-labeled transcript, up to 15 minutes. | Time-stamped, speaker-labeled transcript, up to 60 minutes. | Time-stamped, speaker-labeled transcript, up to 120 minutes. |
+| Delivery time | 3 days | 4 days | 5 days |
+| Revisions | 1 | 1 | 2 |
+| Time reference | Yes | Yes | Yes |
+| Number of speakers | 2 | 3 | 4 |
+| Verbatim transcription | Yes | Yes | Yes |
+| Proofreading | Yes | Yes | Yes |
+| Convert file | Yes | Yes | Yes |
+| Minutes included | 15 | 60 | 120 |
+| Price | $10 | $30 | $60 |
+| Price per minute (check only, do not type) | $0.67 | $0.50 | $0.50 |
+| Files delivered | TXT | DOCX and TXT | DOCX and TXT |
+
+**Add extra services** (click Add extra services, tick each, type price and days)
+
+| Extra | Price | Extra days |
+|---|---|---|
+| Additional 10 minutes of audio | $5 | 1 |
+| Clean read version in addition to verbatim | $5 | 1 |
+| Additional revision | $5 | 1 |
+
 
 **Description**
 

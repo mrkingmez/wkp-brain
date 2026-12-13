@@ -1,798 +1,86 @@
 {
- "generated_at": "2026-12-02T05:14:18.871675+00:00",
- "week": 11,
- "games_live": false,
+ "generated_at": "2026-12-13T23:08:41.368509+00:00",
+ "week": 14,
+ "games_live": true,
  "notes": [
-  "Projected remaining is rough: the sim's DK mean times the share of the game clock left. DST has no projection.",
-  "DST fumble recoveries are the opponent's fumbles lost, and points allowed drops the opposing defense and special teams scores. Two-point conversions come from play text."
+  "No entries file in D:\\Draft Kings\\Week 14."
  ],
- "entries": [
-  {
-   "entry_id": "5344786514",
-   "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-   "entry_fee": "$1",
-   "total": 0.0,
-   "proj_remaining": 110.6,
-   "players": [
-    {
-     "slot": "QB",
-     "name": "Tyler Shough",
-     "team": "NO",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 18.7
-    },
-    {
-     "slot": "RB",
-     "name": "D'Andre Swift",
-     "team": "CHI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 14.8
-    },
-    {
-     "slot": "RB",
-     "name": "Jaylen Warren",
-     "team": "PIT",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 8:20 PM EST",
-     "flag": "not started",
-     "proj_remaining": 16.4
-    },
-    {
-     "slot": "WR",
-     "name": "CeeDee Lamb",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.5
-    },
-    {
-     "slot": "WR",
-     "name": "Chris Olave",
-     "team": "NO",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 12.6
-    },
-    {
-     "slot": "WR",
-     "name": "Jordyn Tyson",
-     "team": "NO",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 12.6
-    },
-    {
-     "slot": "TE",
-     "name": "Juwan Johnson",
-     "team": "NO",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 6.4
-    },
-    {
-     "slot": "FLEX",
-     "name": "Darren Waller",
-     "team": "CAR",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:25 PM EST",
-     "flag": "not started",
-     "proj_remaining": 7.6
-    },
-    {
-     "slot": "DST",
-     "name": "Titans",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 0.0
-    }
-   ],
-   "all_final": false,
-   "live_count": 0,
-   "not_started": 9
-  },
-  {
-   "entry_id": "5344796338",
-   "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-   "entry_fee": "$1",
-   "total": 0.0,
-   "proj_remaining": 108.4,
-   "players": [
-    {
-     "slot": "QB",
-     "name": "Jared Goff",
-     "team": "DET",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 18.4
-    },
-    {
-     "slot": "RB",
-     "name": "James Cook III",
-     "team": "BUF",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:25 PM EST",
-     "flag": "not started",
-     "proj_remaining": 18.4
-    },
-    {
-     "slot": "RB",
-     "name": "Bucky Irving",
-     "team": "TB",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 16.7
-    },
-    {
-     "slot": "WR",
-     "name": "Amon-Ra St. Brown",
-     "team": "DET",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 18.2
-    },
-    {
-     "slot": "WR",
-     "name": "Jameson Williams",
-     "team": "DET",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 11.2
-    },
-    {
-     "slot": "WR",
-     "name": "Chris Godwin Jr.",
-     "team": "TB",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 8.6
-    },
-    {
-     "slot": "TE",
-     "name": "Sam LaPorta",
-     "team": "DET",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 8.9
-    },
-    {
-     "slot": "FLEX",
-     "name": "Pat Freiermuth",
-     "team": "PIT",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 8:20 PM EST",
-     "flag": "not started",
-     "proj_remaining": 8.0
-    },
-    {
-     "slot": "DST",
-     "name": "Titans",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 0.0
-    }
-   ],
-   "all_final": false,
-   "live_count": 0,
-   "not_started": 9
-  },
-  {
-   "entry_id": "5344796345",
-   "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-   "entry_fee": "$1",
-   "total": 0.0,
-   "proj_remaining": 123.9,
-   "players": [
-    {
-     "slot": "QB",
-     "name": "Josh Allen",
-     "team": "BUF",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:25 PM EST",
-     "flag": "not started",
-     "proj_remaining": 22.1
-    },
-    {
-     "slot": "RB",
-     "name": "James Cook III",
-     "team": "BUF",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:25 PM EST",
-     "flag": "not started",
-     "proj_remaining": 18.4
-    },
-    {
-     "slot": "RB",
-     "name": "Javonte Williams",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 20.0
-    },
-    {
-     "slot": "WR",
-     "name": "Carnell Tate",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 14.2
-    },
-    {
-     "slot": "WR",
-     "name": "Khalil Shakir",
-     "team": "BUF",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:25 PM EST",
-     "flag": "not started",
-     "proj_remaining": 11.2
-    },
-    {
-     "slot": "WR",
-     "name": "Caleb Douglas",
-     "team": "MIA",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:05 PM EST",
-     "flag": "not started",
-     "proj_remaining": 9.6
-    },
-    {
-     "slot": "TE",
-     "name": "Gunnar Helm",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 6.9
-    },
-    {
-     "slot": "FLEX",
-     "name": "Tony Pollard",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.5
-    },
-    {
-     "slot": "DST",
-     "name": "Saints",
-     "team": "NO",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 0.0
-    }
-   ],
-   "all_final": false,
-   "live_count": 0,
-   "not_started": 9
-  },
-  {
-   "entry_id": "5344796753",
-   "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-   "entry_fee": "$1",
-   "total": 0.0,
-   "proj_remaining": 120.6,
-   "players": [
-    {
-     "slot": "QB",
-     "name": "Patrick Mahomes",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.1
-    },
-    {
-     "slot": "RB",
-     "name": "Jaylen Warren",
-     "team": "PIT",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 8:20 PM EST",
-     "flag": "not started",
-     "proj_remaining": 16.4
-    },
-    {
-     "slot": "RB",
-     "name": "Tony Pollard",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.5
-    },
-    {
-     "slot": "WR",
-     "name": "George Pickens",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 16.7
-    },
-    {
-     "slot": "WR",
-     "name": "Luther Burden III",
-     "team": "CHI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 14.8
-    },
-    {
-     "slot": "WR",
-     "name": "Josh Downs",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 8.8
-    },
-    {
-     "slot": "TE",
-     "name": "Elijah Higgins",
-     "team": "ARI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:05 PM EST",
-     "flag": "not started",
-     "proj_remaining": 5.9
-    },
-    {
-     "slot": "FLEX",
-     "name": "Emmett Johnson",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 15.4
-    },
-    {
-     "slot": "DST",
-     "name": "Panthers",
-     "team": "CAR",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:25 PM EST",
-     "flag": "not started",
-     "proj_remaining": 0.0
-    }
-   ],
-   "all_final": false,
-   "live_count": 0,
-   "not_started": 9
-  },
-  {
-   "entry_id": "5344796776",
-   "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-   "entry_fee": "$1",
-   "total": 0.0,
-   "proj_remaining": 116.6,
-   "players": [
-    {
-     "slot": "QB",
-     "name": "Baker Mayfield",
-     "team": "TB",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 14.3
-    },
-    {
-     "slot": "RB",
-     "name": "Jahmyr Gibbs",
-     "team": "DET",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 24.3
-    },
-    {
-     "slot": "RB",
-     "name": "Bucky Irving",
-     "team": "TB",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 16.7
-    },
-    {
-     "slot": "WR",
-     "name": "George Pickens",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 16.7
-    },
-    {
-     "slot": "WR",
-     "name": "Luther Burden III",
-     "team": "CHI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 14.8
-    },
-    {
-     "slot": "WR",
-     "name": "Chris Godwin Jr.",
-     "team": "TB",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 8.6
-    },
-    {
-     "slot": "TE",
-     "name": "Cade Otton",
-     "team": "TB",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 7.3
-    },
-    {
-     "slot": "FLEX",
-     "name": "Tyler Allgeier",
-     "team": "ARI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:05 PM EST",
-     "flag": "not started",
-     "proj_remaining": 13.9
-    },
-    {
-     "slot": "DST",
-     "name": "Cardinals",
-     "team": "ARI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:05 PM EST",
-     "flag": "not started",
-     "proj_remaining": 0.0
-    }
-   ],
-   "all_final": false,
-   "live_count": 0,
-   "not_started": 9
-  },
-  {
-   "entry_id": "5344796795",
-   "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-   "entry_fee": "$1",
-   "total": 0.0,
-   "proj_remaining": 104.9,
-   "players": [
-    {
-     "slot": "QB",
-     "name": "Dak Prescott",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.7
-    },
-    {
-     "slot": "RB",
-     "name": "Derrick Henry",
-     "team": "BAL",
-     "pts": null,
-     "game_state": "unknown",
-     "game": "",
-     "flag": "game not found",
-     "proj_remaining": null
-    },
-    {
-     "slot": "RB",
-     "name": "Tony Pollard",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.5
-    },
-    {
-     "slot": "WR",
-     "name": "CeeDee Lamb",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.5
-    },
-    {
-     "slot": "WR",
-     "name": "George Pickens",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 16.7
-    },
-    {
-     "slot": "WR",
-     "name": "Jordyn Tyson",
-     "team": "NO",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 12.6
-    },
-    {
-     "slot": "TE",
-     "name": "Gunnar Helm",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 6.9
-    },
-    {
-     "slot": "FLEX",
-     "name": "Brevyn Spann-Ford",
-     "team": "DAL",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Mon, December 7th at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 4.0
-    },
-    {
-     "slot": "DST",
-     "name": "Saints",
-     "team": "NO",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 0.0
-    }
-   ],
-   "all_final": false,
-   "live_count": 0,
-   "not_started": 8
-  },
-  {
-   "entry_id": "5344796823",
-   "contest_name": "NFL $15K First Down [20 Entry Max] (Early Only)",
-   "entry_fee": "$1",
-   "total": 0.0,
-   "proj_remaining": 110.6,
-   "players": [
-    {
-     "slot": "QB",
-     "name": "Patrick Mahomes",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 21.1
-    },
-    {
-     "slot": "RB",
-     "name": "Emmett Johnson",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 15.4
-    },
-    {
-     "slot": "RB",
-     "name": "Tyler Allgeier",
-     "team": "ARI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 4:05 PM EST",
-     "flag": "not started",
-     "proj_remaining": 13.9
-    },
-    {
-     "slot": "WR",
-     "name": "Luther Burden III",
-     "team": "CHI",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 14.8
-    },
-    {
-     "slot": "WR",
-     "name": "Rashee Rice",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 9.6
-    },
-    {
-     "slot": "WR",
-     "name": "Jameson Williams",
-     "team": "DET",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 11.2
-    },
-    {
-     "slot": "TE",
-     "name": "Travis Kelce",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 10.4
-    },
-    {
-     "slot": "FLEX",
-     "name": "Carnell Tate",
-     "team": "TEN",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Sun, December 6th at 1:00 PM EST",
-     "flag": "not started",
-     "proj_remaining": 14.2
-    },
-    {
-     "slot": "DST",
-     "name": "Chiefs",
-     "team": "KC",
-     "pts": 0.0,
-     "game_state": "not started",
-     "game": "Thu, December 3rd at 8:15 PM EST",
-     "flag": "not started",
-     "proj_remaining": 0.0
-    }
-   ],
-   "all_final": false,
-   "live_count": 0,
-   "not_started": 9
-  }
- ],
+ "entries": [],
  "games": [
   {
-   "teams": "LAR@KC",
-   "state": "pre",
-   "detail": "Thu, December 3rd at 8:15 PM EST"
+   "teams": "LV@LAC",
+   "state": "in",
+   "detail": "3:53 - 3rd Quarter"
   },
   {
-   "teams": "ATL@DET",
-   "state": "pre",
-   "detail": "Sun, December 6th at 1:00 PM EST"
+   "teams": "SF@LAR",
+   "state": "in",
+   "detail": "10:38 - 3rd Quarter"
   },
   {
-   "teams": "CHI@JAX",
-   "state": "pre",
-   "detail": "Sun, December 6th at 1:00 PM EST"
+   "teams": "SEA@NYG",
+   "state": "in",
+   "detail": "14:14 - 3rd Quarter"
   },
   {
-   "teams": "CLE@CIN",
-   "state": "pre",
-   "detail": "Sun, December 6th at 1:00 PM EST"
+   "teams": "CIN@KC",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "TEN@WSH",
-   "state": "pre",
-   "detail": "Sun, December 6th at 1:00 PM EST"
+   "teams": "CLE@ATL",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "NO@GB",
-   "state": "pre",
-   "detail": "Sun, December 6th at 1:00 PM EST"
+   "teams": "DET@TEN",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "NYG@SF",
-   "state": "pre",
-   "detail": "Sun, December 6th at 1:00 PM EST"
+   "teams": "MIA@CHI",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "TB@LAC",
-   "state": "pre",
-   "detail": "Sun, December 6th at 1:00 PM EST"
+   "teams": "NYJ@DEN",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "DEN@MIA",
-   "state": "pre",
-   "detail": "Sun, December 6th at 4:05 PM EST"
+   "teams": "PHI@IND",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "ARI@PHI",
-   "state": "pre",
-   "detail": "Sun, December 6th at 4:05 PM EST"
+   "teams": "WSH@HOU",
+   "state": "post",
+   "detail": "Final/OT"
   },
   {
-   "teams": "MIN@CAR",
-   "state": "pre",
-   "detail": "Sun, December 6th at 4:25 PM EST"
+   "teams": "CAR@NO",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "NE@BUF",
-   "state": "pre",
-   "detail": "Sun, December 6th at 4:25 PM EST"
+   "teams": "BAL@TB",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "PIT@HOU",
+   "teams": "GB@BUF",
    "state": "pre",
-   "detail": "Sun, December 6th at 8:20 PM EST"
+   "detail": "Sun, December 13th at 8:20 PM EST"
   },
   {
-   "teams": "SEA@DAL",
+   "teams": "NE@MIN",
+   "state": "post",
+   "detail": "Final"
+  },
+  {
+   "teams": "JAX@PIT",
    "state": "pre",
-   "detail": "Mon, December 7th at 8:15 PM EST"
+   "detail": "Mon, December 14th at 8:15 PM EST"
   }
- ],
- "entries_file": "DKEntries_week11_template - FILLED.csv"
+ ]
 }

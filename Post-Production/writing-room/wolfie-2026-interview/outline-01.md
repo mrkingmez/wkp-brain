@@ -1,5 +1,7 @@
 # Wolfie Awards 2026: Oracle interview segment, OUTLINE
 
+**UPDATE 2026-12-09: superseded for drafting by the local script draft (pass 1 of 2 done, second pass after Zac picks the guest). Rulings applied there: hold to 2:00, two peeks plus final slide-out, no garbled-subtitle fallback, crystal wolf never mocked, voice-neutral. Beat 4 and 5 jokes below are CUT.**
+
 **pass 1 of 2, not final.** GENERATE mode, brief and outline only. Writer: room-writer, for script-room, for wwd-director. 2026-12-07.
 Show name used here is the format draft's working name, "The 2nd Annual Frozen Wolfie Awards" (`scratch\awards\FORMAT-DRAFT.md`). Not decided by me.
 

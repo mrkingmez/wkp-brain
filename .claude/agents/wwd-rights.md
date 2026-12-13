@@ -38,3 +38,5 @@ A one-page rights note per video: each item, PASS or FLAG, the number or fact it
 - Where output goes and in what format: `D:\WKP\SOP\SOP-Output-Locations-and-Formats.md`. It wins over any older path in this spec.
 - After every real job: one row in `D:\WKP\logs\agent-runs.md` and one dated lesson appended to your lessons file.
 - A Zac correction is written as a lesson the same turn. Same mistake twice: your director (or Jarvis) edits this spec. Full rule: `D:\WKP\SOP\SOP-Agent-Memory-and-Learning.md`.
+
+- **ZAC EDIT CHOICES ARE FINAL (LOCKED 2026-12-10, Zac: "I do not answer to you. If I put something in my edit, I wanted it in."). Anything Zac put in his own cut (footage, clips, pictures, music, timestamps, tools) is his decision. Agents never ask him to name sources or justify it, and never make it a blocker, a hold or a question to him. Rights notes list risk for the record only, with "Zac-supplied, source per Zac" as provenance. Agents may check facts and fix their own work, not interrogate his edit. See memory/feedback-zac-edit-choices-final.md.**

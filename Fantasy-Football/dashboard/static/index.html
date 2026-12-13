@@ -23,6 +23,17 @@
   <div id="inactive-banner" class="inactive-banner" hidden></div>
 
   <main class="grid">
+    <section class="panel" id="panel-bowl" style="grid-column:1/-1">
+      <h2>College Bowl Card (Sanders)</h2>
+      <div id="bowl-head" class="note">loading...</div>
+      <details open><summary>This morning's news (12/12)</summary><ul id="bowl-news"></ul></details>
+      <div id="bowl-cfp" class="note"></div>
+      <table id="bowl-table" class="dfsw-pl"></table>
+    </section>
+    <section class="panel" id="panel-fantasy" style="grid-column:1/-1">
+      <h2>Fantasy status</h2>
+      <div id="ff-body" class="note">loading...</div>
+    </section>
     <section class="panel panel-matchup" id="panel-matchup">
       <h2>Matchup</h2>
       <div class="matchup-body">
@@ -166,5 +177,6 @@
   <script src="scoreboard_day.js"></script>
   <script src="dfs_week.js"></script>
   <script src="header.js"></script>
+  <script src="bowl.js"></script>
 </body>
 </html>

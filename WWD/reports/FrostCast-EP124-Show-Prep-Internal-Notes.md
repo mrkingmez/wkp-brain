@@ -1,0 +1,7 @@
+# EP 124 show prep: internal notes (2026-12-08, wwd-director)
+Source image: L:\Winter Wolfs Den review show\Frost-Cast\FrostCast Show docs\Pictures\forstcast 124.jpg
+Facts: three parallel fact-research runs on 12-08 (topics 1-4; headlines and topic 5; box office and topic 7). Source URLs are in those hand-backs and their working pulls in D:\WKP\scratch\ep124\ .
+Key sources: comicsbeat.com/frank-miller-dead ; aljazeera.com 2026/12/9 Frank Miller ; firstshowing.net Supernova trailer 12-08 ; gizmodo.com Beyond the Spider-Verse 12-04 and 12-07 ; au.variety.com HP final trailer ; screenrant.com HP budget 10-19 ; boxofficemojo.com/weekend/2026W49 ; the-numbers.com weekend chart ; screendaily.com Doomsday Korea 12-07 ; news.sbs.co.kr 12-09 KST ; thedirect.com Brave and the Bold 12-05 ; screenrant.com Stan 12-05 ; cbr.com John Stewart suit 11-30 ; gizmodo.com Episode X casting 12-03.
+Not verified: paywalled Deadline and Variety US pages and the original EW Stan interview not opened. Colour from trailers is from press write-ups; no trailer was watched. "R.O.P." read as The Rings of Power; "Supersirt costumes" read as Man of Tomorrow shirt art with John Stewart and Supergirl. Budgets press-reported. No qa-director pass. Advisor and second quality check not run on the fact packs.
+Leave off air: a Comics Beat line tying Miller's heart disease to alcohol; an unconfirmed Wikipedia line about a 12-04 Singapore appearance.
+Winter Wolf and KingZ angles and discussion questions are prompts written by wwd-director, same layout as EP 123.

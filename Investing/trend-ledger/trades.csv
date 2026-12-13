@@ -1,2 +1,6 @@
 ﻿coin,status,time_in,price_in,why_in,time_out,price_out,why_out,result_usd_on_10,result_pct,stop_price,high_seen
-ENA,OPEN,2026-12-08 16:38,0.11096189,"up 23% in 24h, volume 2.0x normal, $7,404,264, stop -6%",,,,,,0.1039824429,0.11055
+ETC,OPEN,2026-12-13 11:37,5.058129,"up 8% in 24h, volume 3.4x normal, $1,044,491, stop -5%",,,,,,4.7900414286,5.2
+PONS,OPEN,2026-12-11 23:07,0.1357059,"up 30% in 24h, volume 1.5x normal, $1,925,952, stop -7%",,,,,,0.1260627714,0.1576
+FET,CLOSED,2026-12-10 02:52,0.09221582,"up 16% in 24h, volume 1.5x normal, $2,307,617, stop -5%",2026-12-10 17:52,0.08730729,stop,-0.71,-7.1,0.087605029,0.09416
+AERO,CLOSED,2026-12-09 09:52,0.34474113,"up 16% in 24h, volume 1.5x normal, $6,474,393, stop -5%",2026-12-09 14:07,0.32560026,stop,-0.73,-7.3,0.3275040735,0.34345
+ENA,CLOSED,2026-12-08 16:38,0.11096189,"up 23% in 24h, volume 2.0x normal, $7,404,264, stop -6%",2026-12-09 02:52,0.10366806,stop,-0.83,-8.3,0.1039824429,0.11198

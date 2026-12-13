@@ -1,4 +1,6 @@
 # Fantasy Football â€” Activity Log
+2026-12-09 | Week 14 | Lineup + Card + Bowl card Mode | first run after Wed practice reports; both cards found in cards (Week 14 Entry.xls, NCAA_Bowl_Supplemental.xls); doc Fantasy-FootballeportsWeek14-Picks-and-Lineup-and-Bowl-Card-2026-12-09-wed.md; swaps Gibbens(bye)->Strnad, Waddle->Flowers; rerun Thu
+2026-12-10 | Week 14 | Thursday 12:45 PM rerun (both cards) | doc edited in place; changes: IND Med to Low, NYG pick to SEA -7.5, Baylor High to Med, Memphis +2.5 replaces La Tech; lineup unchanged; Thursday practice reports not yet out
 
 Append-only. One entry per session where the director actually did
 something â€” a data pull, a lineup call, a pick'em recommendation, a
@@ -121,3 +123,5 @@ Lessons to test (one change at a time): (1) the exposure cap of 3 and QB cap kep
 2026-12-02 | WEEK 13 | Lineup + Card Mode (first run, Wed evening) | 2 swaps (Flournoy to Hockenson, Kinchens to Reed before Thu lock), IRFL sim 143.7; 20 ATS picks (11 fav, 9 dog), one 2-pt edge DEN -14.5 (card vs mkt -16.5), tiebreaker SEA 27 DAL 23 (50); EC none (out since Wk 6); predictions.csv not written | Fantasy-Football/reports/Week13-Picks-and-Lineup-2026-12-02-wed.md
 2026-12-03 | WEEK 13 | Thursday morning rerun (Lineup + Card, in place) | saved lineup has Hockenson in but Waddle OUT and Flournoy IN, swap Flournoy to Waddle (+1.9) and Kinchens to Reed before 8:15 PM; Moore DNP Wed (40 pct), sim 141.8 (was 143.7); CLE +7.5 now 1 pt better (CIN -6.5); picks unchanged | Fantasy-Football/reports/Week13-Picks-and-Lineup-2026-12-02-wed.md
 - 2026-12-03 Week 13 final pre-lock rerun (Lineup+Card): no new MFL trade, saved lineup unchanged (Flournoy in, Waddle out, Kinchens in); Burrow and Herbert full Thursday; sim 140.7; pick 14 flipped to LAC +6.5; Moore Thursday status not retrieved.
+- 2026-12-10 (evening) Week 14 + bowl rerun, official Thursday reports: no lineup swaps changed, no ATS pick changed. Burrow and Daniels full, Golden limited again, Gibbs 2nd DNP, LAC +3.5 now HOOK (LV -3.0), docx/md edited in place.
+2026-12-12 | WEEK 14 | Bowl card filled (Sanders), news refresh 8:50 AM ET, no ATS pick changes (30 Med, 43 stronger, 21 no edge); CFP bracket Georgia, total 46 | D:\WKP Reports\Fantasy Football\2026-12-12 - Sanders_2026_NCAA_Bowl_Supplemental.xls

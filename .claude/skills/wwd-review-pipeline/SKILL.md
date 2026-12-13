@@ -6,8 +6,7 @@ description: >-
   L:\Winter Wolfs Den review show\Raw Footage, reads the Adobe Premiere Pro transcript,
   and produces the complete upload package (SEO/GEO title, description, chapter list,
   backend tags under 500 characters, hashtags, thumbnail concept, cards, end screen,
-  Facebook and Instagram posts, posting schedule), extracts an audio-only version to
-  \AUDIO, builds up to five finished vertical Shorts/Reels (burned-in captions, hook
+  Facebook and Instagram posts, posting schedule), builds up to five finished vertical Shorts/Reels (burned-in captions, hook
   text, cover frame, per shorts-factory.md) in \shorts, and writes a per-clip title and
   caption document for YouTube, Instagram, and Facebook. Trigger phrases include "I just
   finished [title]", "run the review pipeline on [title]", "work up [title]",
@@ -452,16 +451,9 @@ used improperly, please contact us directly and we will address it promptly.
 
 ---
 
-## 4. Extract the Audio
+## 4. No audio-only version (LOCKED 2026-12-10, Zac)
 
-Create `[movie folder]\AUDIO\` and extract from the finished `.mp4`:
-
-```bash
-ffmpeg -i "Movie Title.mp4" -vn -c:a libmp3lame -b:a 192k "AUDIO/Movie Title.mp3"
-```
-
-Verify with ffprobe that the output duration matches the source within 0.5 seconds.
-Report the file path and duration in the package.
+Reviews get NO audio-only file. Do not extract an AUDIO mp3 or write an AUDIO folder. (FrostCast podcast audio is a separate job, not this skill.)
 
 ---
 
@@ -489,8 +481,7 @@ The short version:
 - Length: working target 30 to 75 seconds, floor 20 seconds. YouTube Shorts and Instagram
   Reels allow 3 minutes now. Facebook Reels length is unverified, assume 90 seconds.
 
-The audio extraction in Section 4 above is the same as shorts-factory.md Section 4. Do it
-once.
+Audio-only extraction is retired for reviews (see Section 4).
 
 ---
 ## 8. Output Summary

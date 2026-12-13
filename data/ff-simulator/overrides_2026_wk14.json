@@ -1,0 +1,8 @@
+{"players": {},
+ "qbs": {
+  "ATL": {"gsis_id": "00-0027973", "name": "Andy Dalton", "source": "ESPN depth chart 2026-12-10 (Penix on IR)"},
+  "NO": {"gsis_id": "00-0039376", "name": "Spencer Rattler", "source": "ESPN depth chart 2026-12-10 (Shough Out)"},
+  "NE": {"gsis_id": "00-0038476", "name": "Tommy DeVito", "source": "ESPN depth chart 2026-12-10 (Maye Out)"},
+  "PHI": {"gsis_id": "00-0039398", "name": "Joe Milton III", "source": "ESPN depth chart 2026-12-10 (Hurts IR)"},
+  "NYG": {"gsis_id": "00-0039923", "name": "J.J. McCarthy", "source": "ESPN depth chart 2026-12-10 (Dart IR)"}
+ }}

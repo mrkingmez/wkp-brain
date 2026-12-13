@@ -23,3 +23,7 @@ One line per piece of work Jarvis did inline: date, what, why (platform limit, 3
 - 2026-12-08 (inline): stopped tracking Investing\watch-week\decisions.jsonl in git (file stays on disk, gzip copy in snapshots\) per trading-director size estimate. Why inline: repo housekeeping for the push Zac ordered.
 
 - 2026-12-08 (inline): added tentative "Frozen Wolfie Awards" event 12-30 9 PM to the Winter Wolf's Den calendar and listed it back to confirm. Why inline: one calendar entry flagged by wwd-director.
+
+2026-12-12 | wkp-saturday-wrap (inline, scheduled 5:30 AM run) | reports/saturday/2026-12-12-saturday-wrap.md, docx in D:\WKP Reports\Saturday Wrap\ | all calendars read, YouTube feed checked, numbers from weekly-2026-12-11; no qa-director pass; not committed, not sent
+
+2026-12-12 | daily rollup (inline, jarvis skill, Zac) | logs/daily-rollup.md new section, dated line under INFRA-2026-11-12-01 | why inline: log housekeeping, no agents started

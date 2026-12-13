@@ -28,7 +28,7 @@ Tuesday 12/8 meeting. Four nominees per award. Circle the winner later, by Tue 1
 
 | Item | Write it in |
 |---|---|
-| Warden of the Year (ask them first) | |
+| Warden of the Year | |
 | Hall of Fame (not wrestling every year, Wardens can nominate) | |
 | Warden's Choice: four titles, voted in live chat on the night | |
 

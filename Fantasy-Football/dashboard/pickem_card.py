@@ -55,7 +55,8 @@ SECTION_RE = re.compile(r"^(NFL|NCAA|Monday Night Tie ?Breaker)\s*\(?\s*([^)]+)\
 # "unknown_color" rather than guessed at -- these are the only two
 # colors actually observed and confirmed by Zac so far.
 FILL_COLOR_HINTS = {
-    (0, 128, 128): "ungraded",   # Zac's "green" -- picked, not yet graded by hand
+    (0, 128, 128): "ungraded",   # old teal fill, Weeks 1-14
+    (34, 139, 34): "ungraded",   # forest green fill, bowl card 2026-12-12 (Zac: admin reads dark green as the pick; any fill still identifies the pick)
     (221, 8, 6): "loss",         # Zac recolors here by hand once he's decided the pick lost
 }
 

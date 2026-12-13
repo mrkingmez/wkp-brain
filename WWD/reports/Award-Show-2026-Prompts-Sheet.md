@@ -55,32 +55,32 @@ Reject if: chairs of different sizes, chairs floating above the floor.
 
 ## 4. Nominee card plate
 
-Poster goes in the left window, words go on the right, both added in Premiere.
+Same layout as your built playback cards in `00 Playback`: words on the left, poster window on the right, both added in Premiere. This is a background only, the finished cards stay as they are.
 
 Ratio: 16:9
 
 Picture 1: `wolfie26-stage-clean.png`
 
 ```text
-A widescreen award show background card in the colors and light of the attached stage. On the left third stands one tall upright 2 by 3 panel of smooth dark navy ice, flat to the camera, edged by a thin frosted crystal rim. The right two thirds are a calm, softly blurred deep navy hall with faint blue light beams and fine drifting snow. Clean, elegant, low detail, evenly dark behind the open area.
+A widescreen award show background card in the colors and light of the attached stage. On the right third stands one tall upright 2 by 3 panel of smooth dark navy ice, flat to the camera, edged by a thin frosted crystal rim. The left two thirds are a calm, softly blurred deep navy hall with faint blue light beams, fine drifting snow and delicate frost web patterns in the bottom corners. Clean, elegant, low detail, evenly dark behind the open area.
 ```
 Save as `wolfie26-card-nominee.png`
-Reject if: the panel is tilted or seen at an angle, a busy right side.
+Reject if: the panel is tilted or seen at an angle, a busy left side, any lettering.
 
 ## 5. Winner card plate
 
-Same layout as the nominee card so the poster never jumps. Gold marks the win. Drop the trophy master cutout on the right in Premiere.
+Same layout as the nominee card so the poster never jumps. Gold marks the win. Stand the trophy master cutout on the empty pedestal in the lower left in Premiere, about half the card's height, and type the winner's name in the upper left.
 
 Ratio: 16:9
 
 Picture 1: `wolfie26-card-nominee.png`
 
 ```text
-Change this card to the moment of winning: the ice rim around the left panel becomes bright polished gold and frost, a warm golden burst of light and rising gold sparks fill the right side, and a low round ice pedestal sits empty in the lower right.
-Keep the left panel's size, position and flat dark face, the camera and the deep navy surroundings as in the source. Keep the upper middle calm and dark.
+Change this card to the moment of winning: the ice rim around the right panel becomes bright polished gold and frost, a warm golden burst of light and rising gold sparks fill the left side, and a low round ice pedestal sits empty in the lower left.
+Keep the right panel's size, position and flat dark face, the camera and the deep navy surroundings as in the source. Keep the upper left calm and dark.
 ```
 Save as `wolfie26-card-winner.png`
-Reject if: the left panel moved or changed size, something standing on the pedestal.
+Reject if: the right panel moved or changed size, something standing on the pedestal, any lettering.
 
 ---
 
@@ -155,17 +155,17 @@ Reject if: a busy right half, a broken wolf face.
 
 ## 8. Hall of Fame plate
 
-The inductee's picture goes inside the big frame and the words go below, in Premiere.
+The inductee's picture goes inside the big frame and the words go below, in Premiere. This year's inductee has died, so the hall is hushed and reverent, and the art holds no person.
 
 Ratio: 16:9
 
 Picture 1: Folder A `stage 2.png`
 
 ```text
-A grand hall of fame in the deep navy and electric blue of the attached picture: a long straight gallery of towering ice columns, with smaller empty frost frames receding along both walls. In the center, facing the camera, hangs one large upright portrait frame of polished gold and clear ice around a smooth plain dark navy surface, lit by a single golden spotlight from above. The floor below the frame is open, glossy and calm.
+A grand hall of fame in the deep navy and electric blue of the attached picture: a long straight gallery of towering ice columns, with smaller empty frost frames receding along both walls. In the center, facing the camera, hangs one large upright portrait frame of polished gold and clear ice around a smooth plain dark navy surface, lit by a single golden spotlight from above. The floor below the frame is open, glossy and calm. Rows of small white candle flames glow low along the base of both walls, a few snowflakes drift down in stillness, and the whole hall is quiet and dignified.
 ```
 Save as `wolfie26-plate-hof.png`
-Reject if: any face or figure in a frame, a tilted center frame.
+Reject if: any face or figure anywhere in the hall, a tilted center frame, any lettering.
 
 ---
 

@@ -1,15 +1,15 @@
 # PROJECT BOARD: state of the enterprise
 
-**Last updated: 2026-12-08 by trading-director (trading rows only); rest as of 2026-12-07 by chief-of-staff** (Ian and Doom closed on Zac's word, live videos checked on YouTube; trading, Mac and opening rows by their directors the same night). Stale after 2026-12-14. If today is later than that, say "board is stale" and verify from `TASKS.md` and disk.
+**Last updated: 2026-12-10 by wwd-director (Percy E5-6 row only); software-director (Free AI studio tools row only); earlier 2026-12-08 by trading-director (trading rows only); rest as of 2026-12-07 by chief-of-staff** (Ian and Doom closed on Zac's word, live videos checked on YouTube; trading, Mac and opening rows by their directors the same night). Stale after 2026-12-14. If today is later than that, say "board is stale" and verify from `TASKS.md` and disk.
 Sources: `TASKS.md` (refreshed 2026-12-07), `logs\agent-runs.md`, `L:\Winter Wolfs Den review show\`, public YouTube pages (2026-12-07). Anything not read from a file says NOT VERIFIED.
 
 ## FrostCast (read this first, it is the one agents get wrong)
 | Item | Value | Source |
 |---|---|---|
 | Spelling | **FrostCast** (one word, capital C) | NAMES-AND-SPELLING.md |
-| Latest recorded episode | **EP 123**, Wed 2026-12-02 (title on disk: "We're gonna miss you Sir Michael Caine / Star Fighter Trailer FIRST look", Zac and Matt, 97:33). Transcript, chapters (14) and audio cut done 2026-12-02; Messenger send to Matt and Opus shorts NOT done yet (2026-12-02, wwd-director) | `L:\...\Frost-Cast\EP 123\`, `L:\...\Audio\podcast Frostcast audio files\` |
+| Latest recorded episode | **EP 124**, Wed 2026-12-09 (RIP Frank Miller / Godzilla Supernova / Spaceballs 2 / Spider-Verse trailers, Zac and Matt, 89:25). Transcript, chapters (15) and audio cut done 2026-12-09; Messenger send to Matt and Opus shorts NOT done (2026-12-09, wwd-director). Previous: **EP 123**, Wed 2026-12-02 (title on disk: "We're gonna miss you Sir Michael Caine / Star Fighter Trailer FIRST look", Zac and Matt, 97:33). Transcript, chapters (14) and audio cut done 2026-12-02; Messenger send to Matt and Opus shorts NOT done yet (2026-12-02, wwd-director) | `L:\...\Frost-Cast\EP 123\`, `L:\...\Audio\podcast Frostcast audio files\` |
 | Previous | EP 122 (Wed 2026-11-25, Zac and Matt), EP 121 (Wed 2026-11-18, Zac and Matt), EP 120 (Wed 2026-11-11, Zac and Gabby, no Matt), EP 119 (Wed 2026-11-04) | disk, root CLAUDE.md |
-| NEXT recording | **EP 124, Wed 2026-12-09, 9 PM** (every Wednesday 9 to 11 PM; Matt said on air "see you next week at 9 for episode 124"; Zac said earlier a scaled-back 30 days, schedule change NOT confirmed). Calendar invite NOT VERIFIED | EP 123 transcript, root CLAUDE.md |
+| NEXT recording | **EP 125, Wed 2026-12-16, 9 PM** (calendar NOT VERIFIED); award show Wed 2026-12-30 9 PM. (Old line: EP 124, Wed 2026-12-09, 9 PM (every Wednesday 9 to 11 PM; Matt said on air "see you next week at 9 for episode 124"; Zac said earlier a scaled-back 30 days, schedule change NOT confirmed). Calendar invite NOT VERIFIED | EP 123 transcript, root CLAUDE.md |
 | Newest FrostCast YouTube ID held | EP 123 `hU3iGCwiaWg` (also 122 `zzNH6ZbC8u8`, 121 `JmPNdwy7hR4`, 120 `RSr9ArupH2o`, 119 `VevRb1Ep9Wc`) | VIDEO-LIBRARY, 2026-12-07 |
 | Shorts | EP 122 and 123 have schedule logs in `WWD\opusclip\schedule-log\`. Transcript send to Matt for 122 and 123 NOT VERIFIED | disk, 2026-12-07 |
 | Chain steps | transcript, chapters, audio cut, Matt Messenger send (Zac confirmed EP 121 sent), shorts. Add: update VIDEO-LIBRARY and this board | root CLAUDE.md |
@@ -18,7 +18,7 @@ Sources: `TASKS.md` (refreshed 2026-12-07), `logs\agent-runs.md`, `L:\Winter Wol
 ## In production right now (as of 2026-12-07)
 | Venture and item | State | Owner | Next date |
 |---|---|---|---|
-| WWD review: Percy Jackson S3 Eps 5 and 6 | Recordings on disk 2026-12-07 (`...Season 3\EP 5 and 6\`). No transcript yet. After Zac's edited-cut transcript: asset pull and placement run sheet (2026-12-07, chief-of-staff) | wwd-director | Zac's transcript |
+| WWD review: Percy Jackson S3 Eps 5 and 6 | 2026-12-10 (wwd-director): Zac finished and rendered the video (29:17). Transcript of the render, rights note, fact notes, upload package, Shorts built. NOT posted; YouTube ID NOT KNOWN | wwd-director | Zac uploads, pastes the link, Matt makes the thumbnail |
 | WWD: EXPOSE: Doom | CLOSED. Posted and live 2026-12-05 (`PTLXT5YJnS8`), social posts done, no Shorts needed (Zac 2026-12-07). Nothing owed (2026-12-07, chief-of-staff) | wwd-director | done |
 | WWD: Den Files EP 1 (Fire in the Sky) | Not recorded (planned 11-22). Two writing room passes owed, two script rulings open | wwd-director | Zac picks a date |
 | WWD reviews now live | A Knight's Tale `3ScoZRtR1lI`, Godzilla Minus Zero `6FEWEYu7l_E`, Vision Quest 7 `gwv6654mGHc` and 8 `rVYD-z1HfW4`, Percy S3 1-2 `38ou8utxshQ` and 3-4 `AjQK_o0JlBI` (2026-12-07, chief-of-staff) | wwd-director | done |
@@ -26,15 +26,17 @@ Sources: `TASKS.md` (refreshed 2026-12-07), `logs\agent-runs.md`, `L:\Winter Wol
 | Shattered Empire Book 1 third draft | Cards for all 55 chapters built. Story Bible Answer Sheet (S1 to S207) built 2026-11-21 by fiction-director, the final authority for the edit once Zac fills it. LOCKED: teams are not being made smaller | fiction-director (canon desk shattered-empire-director) | Zac fills the Start Here 16 |
 | Fantasy IRFL and pick'em | Week 13 lineup and card built 12-02 and 12-03; grading NOT VERIFIED. No DFS week 13 (Zac) | fantasy-football-director | Week 14 first run after Wed 12-09 |
 | AI video prompts (all ventures) | `ai-filmmaker` under animation-director; used 2026-12-07 for the FrostCast opening. Never spends credits | animation-director | 12-20 |
+| Frozen Wolfie 3D trophy (Zac 2026-12-09) | v1 built, waiting on Zac (Meshy plan proof): `D:\Blender Projects\Frozen Wolfie Trophy v1.blend`, renders and exports beside it, docx in `D:\WKP Reports\WWD Award Show\`. Plate lettering, reveal and idle loops not built (2026-12-09, animation-director) | animation-director | 12-13 look lock |
 | Editor Style Sheet | Study done 2026-11-20, waiting on Zac's rulings | studio-director | none set |
 | Math Mystery browser game (itch.io) | Built 2026-11-27 (software-director), waiting on Zac to upload. 3 cases, 53 tests pass, tester and QA PASS WITH NOTES. Folder software\math-mystery-game, doc in D:\WKP Reports\Math Mystery Game | software-director | Zac uploads, date not set |
 | Teacher (wife's AI course) | In progress, runs only when Zac starts it | software-director | none set |
 | Mac second machine | 2026-12-07 setup guide written (software-director), waiting on Zac to run Steps 1 to 10. Not set up yet | software-director | Zac, date not set |
+| Free AI studio tools (ComfyUI, Wan, TRELLIS.2, ACE-Step, Real-ESRGAN, BiRefNet) | 2026-12-10 (software-director): scanned, installed in D:\AI Studio, tiny tests passed. Kokoro add-on HELD (FREEAI-2026-12-10-01). QA owed | software-director | Zac: optional Malwarebytes scan, Kokoro call |
 | FAWN FOREST INVESTMENTS (Trading, was Investing; named by Zac 2026-11-26) paper watch week + new crypto group | 2026-12-08 (trading-director): trend coin paper ledger running (task WKT-Trend-Ledger, `Investing\trend-ledger\`). upgrade built, paper only. Regime shadow running beside the frozen watch week; replay shows NO edge. New benches intel and pattern-historian. Readiness still NO, checklist 2 of 7, none signed. Open: TRADING-2026-12-08-01 to 03, -07-01, -04-01; git fix for decisions.jsonl due 12-18. Report `D:\WKP Reports\Trading Upgrade\` | trading-director | 2026-12-24 |
 | Transcription (Fiverr) | Four gig pages drafted 11-27, waiting on Zac to price and paste | Zac | none set |
 | Etsy WarriorKingDesigns Christmas, Christian, Veteran push (Zac order 2026-12-02: puzzles back, digital-only lock reversed) | Plan and copy built 2026-12-02 (etsy-director): 8 listings Wed 12/2 to Fri 12/4, week 2 needs 8 new Firefly pictures. docx in D:\WKP Reports\Etsy Christmas Christian Veteran Push\. Printify cutoff about Dec 7 to 9 standard, Dec 11 priority. Nothing listed, Zac uploads | etsy-director | Zac uploads Wed 12/2 |
 | KDP puzzle books (ACTIVE since 12-02) | 3 interiors built; one more quality pass before upload, running 2026-12-07 (Zac). Result NOT VERIFIED (2026-12-07, chief-of-staff) | kdp-director | Zac uploads after the pass |
-| WWD award show, second year | 2026-12-08 (wwd-director): plan, one-page nominee sheet and prompts in `D:\WKP Reports\WWD Award Show\`. Builds not started. Writing room pass 2 on the interview owed after Zac picks the guest | wwd-director | Nominees Tue 12-08, show Wed 12-30 |
+| WWD award show, second year | 2026-12-08 late (wwd-director): plan retimed to about 1:50, winner videos only, rights spec and winner-video folders set, music call is replace both old tracks. Nominee sheet photo not received. Plan docx rebuild waits on Word being closed | wwd-director | Winner video first cuts 12-18, show Wed 12-30 |
 
 ## Not active (do not surface unless Zac asks)
 Kingdom Planners (back burner), PAWS (paused), WKP Channel (What If, Hidden Hinge, AAR Commander), RUBY TWO, Post-Production house (editing is Zac's first focus), Cyber Security (CySA+ punted), Investing, SciFi novel, Spark Capture. Priority and category per root CLAUDE.md only.
@@ -72,3 +74,5 @@ Directors: change only your own venture row, add `(date, agent)`. Chief-of-staff
 
 - 2026-12-08 (kdp-director): KDP 3 puzzle books fixed and rebuilt (110, 110, 112 pages), upload sheet `D:\WKP Reports\KDP Puzzle Books6-12-03 - KDP Step By Step.docx`. Waits on Zac: author name, Firefly cover art, account check, proof copy. KDP is ACTIVE (the "Not active" list above is out of date). Board header is stale (11-27).
 - 2026-12-08 (software-director, for trading-director): Fawn Forest regime shadow built and started, paper only (`software\wkt-regime-shadow\`, task WKT-Regime-Shadow daily 6:30 PM, output `Investing\shadow-regime\`). Replay held-out run once: edge NOT shown in stocks or crypto. Frozen watchers unchanged.
+
+- 2026-12-08 (wwd-director): FrostCast EP 124 show prep built, `D:\WKP Reports\FrostCast Show Prep\2026-12-09 - FrostCast EP 124 Show Prep.docx`. Recording still Wed 12-09 9 PM. Frank Miller died 12-06 (announced 12-08) and is topic 1.

@@ -1,13 +1,16 @@
 TREND COIN PAPER LEDGER (paper only, nothing was bought)
-Last check: 2026-12-08 16:38
-Coins on Robinhood list: 92 (list dated 2026-12-08 16:38)
+Last check: 2026-12-13 18:07
+Coins on Robinhood list: 93 (list dated 2026-12-13 17:22)
 
-Flagged and ENTERED: 1  (failed 0, fizzled 0, ran 0, still watching 1)
-Flagged, on Robinhood, NOT entered: 0  (failed 0, fizzled 0, ran 0, still watching 0)
-Surged but NOT on Robinhood list: 12  (failed 0, fizzled 0, ran 0, still watching 12)
+Flagged and ENTERED: 5  (failed 1, fizzled 2, ran 1, still watching 1)
+Flagged, on Robinhood, NOT entered: 4  (failed 2, fizzled 1, ran 0, still watching 1)
+Surged but NOT on Robinhood list: 100  (failed 64, fizzled 5, ran 15, still watching 16)
 
-Closed paper trades: 0  winners 0, losers 0
-Total after fees and spread, $10 each: $0.00
-Open now: ENA
+Closed paper trades: 3  winners 0, losers 3
+Total after fees and spread, $10 each: $-2.27
+Open now: PONS, ETC
 
 Recent notes:
+2026-12-10 16:52 NEW on Robinhood list: PONS
+2026-12-10 19:52 run failed: URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
+2026-12-11 18:07 run failed: URLError: <urlopen error _ssl.c:993: The handshake operation timed out>

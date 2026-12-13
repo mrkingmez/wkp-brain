@@ -47,7 +47,8 @@ Owner: chief-of-staff. Built 2026-11-21 from root `CLAUDE.md` (R), `WWD\CLAUDE.m
 | Lock | Date | Source |
 |---|---|---|
 | Fun layer in every review (poster open, Wolfie sticker, alarm, horror transition with sound, closing card, sound cue map) and it must match the movie's tone | 2026-10-14 | W |
-| About half of placements get a designed Modern transition with paired sound | 2026-10-14 | W; S 7 |
+| About half of placements get a designed Modern transition (CHANGED 2026-12-10: paired sound only where it earns it, not every transition) | 2026-10-14 | W; S 7 |
+| TRANSITIONS: sound on a transition only when it earns it, many run clean. NO shape transitions (star, circle, diamond, clock, iris, checker, pinwheel, cartoony push or slide, slideshow or PowerPoint looks, kids' content look). ALLOWED: light leaks, whips, blurs, speed ramps, dips, clean modern cinematic. WWD is a real company | 2026-12-10 | Zac; WWD\STANDARDS.md, memoryeedback-transitions-modern-only.md |
 | Music is intro and outro only, no bed under talk | 2026-10-17 | W; S 9 |
 | One timeline-order run sheet, stops open with timecode, PNG or SOUND ONLY or STICKER or CAM, then the line | 2026-10-17, formats 2026-10-18 | W; S 15 |
 | Pictures are cutaways: 7 s max on screen, no picture twice in one video, a few solo cams only | 2026-10-19 | W; S 4; memory\topics\visual-media.md |
@@ -115,7 +116,7 @@ Owner: chief-of-staff. Built 2026-11-21 from root `CLAUDE.md` (R), `WWD\CLAUDE.m
 ## Review run sheet density (added 2026-12-01)
 | Lock | Date | Source |
 |---|---|---|
-| WWD review run sheet: HARD CAP 36 stops total (Zac 2026-12-02), about 25 to 30 pictures, about 5 clips, 6 to 8 pages, one line per stop, transition sounds only on designed transitions, gag SFX only on host lines. Two-shot is the base, faceless density only for EXPOSE | 2026-12-01 | Zac; WWD\CLAUDE.md, memory	opics
+| WWD review run sheet: HARD CAP 36 stops total (Zac 2026-12-02), about 25 to 30 pictures, about 5 clips, 6 to 8 pages, one line per stop, transition sounds only where they earn it (not every transition), gag SFX only on host lines. Two-shot is the base, faceless density only for EXPOSE | 2026-12-01 | Zac; WWD\CLAUDE.md, memory	opics
 eview-run-sheet-density.md |
 
 ## Nothing over the intro (Zac 2026-12-01, furious)
@@ -132,3 +133,6 @@ Finished video is 10 minutes or less ("I thought we agreed no more than 10"). Sc
 
 ## Zac does not need Matt's approval for on-brand WWD work (Zac 2026-12-03)
 Zac is co-owner of WWD. For anything on brand (the Doom faceless expose, its format, the Den plug, new formats that fit the channel) he decides alone. Never list "Matt's OK" as a blocker or an open item for on-brand work. Matt is still the owner of WWD thumbnails, and anything that is OFF brand or changes the partnership, money split or LLC still goes through Zac first.
+
+| NO audio-only (mp3) version for WWD review videos. FrostCast podcast audio is separate | 2026-12-10 | Zac; memory/feedback-no-audio-only-reviews.md |
+| ZAC EDIT CHOICES ARE FINAL (LOCKED 2026-12-10, Zac: "I do not answer to you. If I put something in my edit, I wanted it in."). Anything Zac put in his own cut (footage, clips, pictures, music, timestamps, tools) is his decision. Agents never ask him to name sources or justify it, and never make it a blocker, a hold or a question to him. Rights notes list risk for the record only, with "Zac-supplied, source per Zac" as provenance. Agents may check facts and fix their own work, not interrogate his edit. See memory/feedback-zac-edit-choices-final.md. | 2026-12-10 | Zac |

@@ -19,3 +19,6 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 
 ### 2026-12-01 - Review density (Zac, angry, Percy Jackson E3-4)
 Run sheet came out 23 pages, 67 stops, 47 pictures, 7 clips, 22 paired transition sounds. Rule: a review is two-shot based, pictures and clips only on big beats. Aim 25 to 30 pictures (cover every main character once, drop the rest from the sheet, leave files in USE), about 5 clips, designed transitions only where used and each with its own sound, gag SFX only where a host line calls for it, 6 to 8 pages, one line per stop. Fix was done in place by wwd-director (40 stops, 26 pictures, 5 clips, 12 designed transitions, lint PASS). Source: memory	opicseview-run-sheet-density.md.
+- 2026-12-09 | Short test cuts: measure after limiting, true peak from ebur128 peak=true summary; astats per-frame output floods the context, use numpy 250 ms windows instead | NEW
+- 2026-12-09 | Zac: award show music plays with no talking, G loop re-leveled to -14 LUFS, renamed AWD-G-loop-14.4s plus AWD-G-loop-60s (57.6 s); no regen needed | NEW
+- 2026-12-10 | Zac locked: no shape transitions, sound on a transition only where it earns it, light leaks, whips, blurs welcome; see feedback-transitions-modern-only.md | NEW

@@ -35,3 +35,5 @@ Report to **wwd-director** only. **wwd-vfx** builds kit audio. **music** picks m
 - Where output goes and in what format: `D:\WKP\SOP\SOP-Output-Locations-and-Formats.md`. It wins over any older path in this spec.
 - After every real job: one row in `D:\WKP\logs\agent-runs.md` and one dated lesson appended to your lessons file.
 - A Zac correction is written as a lesson the same turn. Same mistake twice: your director (or Jarvis) edits this spec. Full rule: `D:\WKP\SOP\SOP-Agent-Memory-and-Learning.md`.
+
+- **Transitions (LOCKED 2026-12-10, Zac): sound on a transition only when it earns it, many cuts and transitions run clean. NO shape transitions (Star Wipe, Clock Wipe, Iris, Checker, Pinwheel, circle, diamond, radial or cartoony Push and Slide, slideshow or PowerPoint looks, anything that reads as kids' content). Allowed and encouraged: light leaks, whips, blurs, speed ramps, dips, clean modern cinematic moves. WWD is a real company. Playbook: WWD\reports\Transition-Playbook.md.**

@@ -44,3 +44,4 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 - 2026-12-08 | After a type-size increase, measure the gap between the lowest drawing and the page number, since overlap scripts that only compare text miss a grid crowding the folio | evidence: KDP Book 1 Easy pages, 6 pt gap | NEW
 
 - 2026-12-08 | On a backtest summary table, check whether a latched halt cut a variant short and whether the one positive figure holds on the other ledger, since every number can trace while the table still misleads | evidence: logs/qa/2026-12-08-trading-upgrade.md N1, N2 | NEW
+- 2026-12-09 | On a 3D deliverable, check the report against STANDARDS G.1 line by line (measured tris, texture sizes, UV status, checklist, angles, weak points), since a docx can look finished with only the author's rough numbers in it and "Unreal-ready" claimed without an import test | evidence: logs\qa\2026-12-09-frozen-wolfie-trophy-v1.md blockers 1-3 | NEW

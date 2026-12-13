@@ -150,6 +150,7 @@ skipping the transcript delivery.
    Facebook copy per clip, gates run). Never use the 31-slot logic again. Spoiler clips go late in the week. Needs
    OPUS_API_KEY in the user environment. Do not use the Opus connector to
    schedule (it needs an approval click per post).
+   **STANDING GO, LOCKED 2026-12-10 (Zac gave the GO for the EP 124 Shorts):** the go is NEVER asked again. After the gates (script-room, marketing-director, slop check, dry-run plan) pass, the chain schedules the Shorts with `--go` on its own and reports what was scheduled, verified from the Opus API. Still: never print the key, never use the Opus connector to schedule, cadence unchanged. (memory/feedback-shorts-go-standing.md)
 
 8. **Library and board (added 2026-11-21, Zac).** After the chain, add the episode to `REFERENCE\VIDEO-LIBRARY.md` and `.csv` (media-manager; YouTube ID NOT KNOWN until Zac pastes the link) and bump `REFERENCE\PROJECT-BOARD.md` (FrostCast latest episode and next recording date). The episode number agents use anywhere comes from the board, not from an old inventory.
 

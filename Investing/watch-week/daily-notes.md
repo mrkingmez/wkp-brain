@@ -49,3 +49,33 @@
 - Data failures: 40 lines.
 - End of state file, main ledger: cash 25030.23, open positions META, UNH, XOM, pending signals none.
 - End of state file, Zac-can-act ledger: cash 50228.74, open positions META, XOM, pending signals UNH, XLV.
+
+## 2026-12-09 (ET)
+- Scans: 383. Evaluation lines: 7240. Fresh: 51. COUNTED decisions: 1.
+- Actions today: EXIT 2, FILL 3, LEDGER_SKIP 1, REGIME 1, SKIP 7258, TRADE 1, WATCH 2
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7240.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 6176 (in each decisions.jsonl line).
+- Data failures: 0 lines.
+- End of state file, main ledger: cash 24728.22, open positions META, UNH, XOM, pending signals none.
+- End of state file, Zac-can-act ledger: cash 25698.96, open positions META, UNH, XOM, pending signals none.
+
+## 2026-12-10 (ET)
+- Scans: 373. Evaluation lines: 7060. Fresh: 132. COUNTED decisions: 2.
+- Actions today: CANCEL 1, EXIT 5, FILL 1, REGIME 1, SKIP 7072, TRADE 1, WATCH 7
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7060.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 6005 (in each decisions.jsonl line).
+- Data failures: 40 lines.
+- End of state file, main ledger: cash 73557.34, open positions META, pending signals none.
+- End of state file, Zac-can-act ledger: cash 73915.87, open positions META, pending signals none.
+
+## 2026-12-11 (ET)
+- Scans: 383. Evaluation lines: 7240. Fresh: 140. COUNTED decisions: 0.
+- Actions today: EXIT 2, REGIME 1, SKIP 7255, WATCH 6
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7240.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 6176 (in each decisions.jsonl line).
+- Data failures: 0 lines.
+- End of state file, main ledger: cash 99934.16, open positions none, pending signals none.
+- End of state file, Zac-can-act ledger: cash 100024.87, open positions none, pending signals none.

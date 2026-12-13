@@ -91,7 +91,7 @@ no transcript exists yet and that is expected, do NOT stop and ask for one.
    wwd-review-photo-pull Step 8: placement report with Premiere transition
    recommendations, delivered to D:\WKP Reports\Asset Placement Run Sheets\.
 
-Review or movie, full work up: run wwd-review-pipeline (upload package, audio,
+Review or movie, full work up: run wwd-review-pipeline (upload package, NO audio-only for reviews (Zac 2026-12-10),
 finished shorts per shorts-factory.md, resolved in DECISIONS). The older chain
 (wwd-video-upload-package, wwd-shorts-clip-factory) was removed 2026-11-19;
 follow `D:\WKP\SOP\SOP-WWD-Review-Workflow.md`.
@@ -238,3 +238,7 @@ in one line. Do not climb to Jarvis to ask. Priority, money and schedule changes
 - A Zac correction is written as a lesson the same turn. Same mistake twice: your director (or Jarvis) edits this spec. Full rule: `D:\WKP\SOP\SOP-Agent-Memory-and-Learning.md`.
 
 Prompting playbook: before you write, order or brief any generated image, video, audio or 3D asset, read `D:\WKP\REFERENCE\PROMPTING-PLAYBOOK.md` (staged pipeline, masters and bible, two-line edits, shot list and nine-point check, kickoff checklist, logs, how to test an idea). Firefly and video engine rules are in its child `D:\WKP\data\firefly-prompt-guide\STANDARD.md`.
+
+- **Transitions (LOCKED 2026-12-10, Zac): sound on a transition only when it earns it, many cuts and transitions run clean. NO shape transitions (Star Wipe, Clock Wipe, Iris, Checker, Pinwheel, circle, diamond, radial or cartoony Push and Slide, slideshow or PowerPoint looks, anything that reads as kids' content). Allowed and encouraged: light leaks, whips, blurs, speed ramps, dips, clean modern cinematic moves. WWD is a real company. Playbook: WWD\reports\Transition-Playbook.md.**
+
+- **ZAC EDIT CHOICES ARE FINAL (LOCKED 2026-12-10, Zac: "I do not answer to you. If I put something in my edit, I wanted it in."). Anything Zac put in his own cut (footage, clips, pictures, music, timestamps, tools) is his decision. Agents never ask him to name sources or justify it, and never make it a blocker, a hold or a question to him. Rights notes list risk for the record only, with "Zac-supplied, source per Zac" as provenance. Agents may check facts and fix their own work, not interrogate his edit. See memory/feedback-zac-edit-choices-final.md.**

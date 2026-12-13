@@ -1,0 +1,22 @@
+{
+ "fetched_at": "2026-12-10T18:02Z",
+ "sources": {
+  "MFL_players_refresh": "2735 players",
+  "MFL_INJ": "478 rows, response timestamp 2026-12-10T17:01Z, week 14",
+  "MFL_ROSTER": "30 fantasy-IR-slot rows (note only), pulled 2026-12-10T18:02Z",
+  "NFLV_INJ": "221 rows for week 14 (weeks present: [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14)]), release updated 2026-12-10T07:00Z",
+  "NFLR_INJ": "221 rows for week 14 via nflreadpy",
+  "NFLV_ROST": "2434 week-14 roster rows, 2433 records, release updated 2026-12-10T07:02Z",
+  "ESPN_INJ": "800 rows, feed timestamp 2026-12-10T18:02Z",
+  "ESPN_TX": "106 team-transaction lines in last 10 days -> 237 player moves, feed timestamp 2026-12-10T17:21Z (dates are date-only, midnight ET)"
+ },
+ "merged_rows": 2616,
+ "raw_rows": 4420,
+ "unresolved_gsis": 60,
+ "newest_as_of": "2026-12-10T17:20Z",
+ "age_hours_of_newest": 0.7,
+ "stale_over_24h": false,
+ "conflicts": 44,
+ "trades_in": {},
+ "espn_team_check": []
+}

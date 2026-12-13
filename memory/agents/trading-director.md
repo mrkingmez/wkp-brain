@@ -24,3 +24,4 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 - 2026-12-08 | When a report shows one favorable cell (one cost level, one ledger, one period), put the unfavorable neighbors in the same bullet, and list every open decision, not just the new one | evidence: logs\qa\2026-12-08-trading-upgrade.md N0 to N2 | NEW
 
 - 2026-12-08 | For a many-coin watch, one bulk public call (Coinbase /products/stats) plus quotes only for flagged and held coins keeps load light; the public Robinhood currency_pairs list gives the coin set with no keys and no account connector | evidence: trend ledger first run 16:38 | NEW
+- 2026-12-13 | Check git ignore status before reporting a size warning (decisions.jsonl was already untracked 12-07) and count crypto OFFLINE gaps against task start time to infer PC-off | evidence: git check-ignore, gaps all end 14:30Z | NEW

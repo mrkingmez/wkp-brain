@@ -17,3 +17,8 @@ Finished `D:\WKP\software\kdp-puzzle-books\`: themes.py (cozy village and kids c
 
 ## 2026-12-08 Regime shadow (software-director, ordered by trading-director)
 Built `software\wkt-regime-shadow\`. Tester: pass 1 FAIL, pass 2 FAIL, pass 3 PASS WITH NOTES (open limits at the end of the README). Design runs 3 (one diagnostic), registered, held-out run once: edge NOT shown (`Investing\replay\out\heldout-report.md`). Shadow started 2026-12-08T17:32:23Z, two runs ok, task WKT-Regime-Shadow registered (18:30 daily). Frozen watcher trees hash identical before and after. $0, no orders, no git.
+
+## 2026-12-10 Free AI studio tools: scan, install, test (software-director, Zac order)
+Downloaded 7 approved items into D:\AI Studio\_quarantine, verified every size and sha256, scanned (Defender unavailable, ClamAV 1.5.5 portable substitute, picklescan, Authenticode), installed ComfyUI 0.48.0 and models in D:\AI Studio, ran ESRGAN, BiRefNet (native node), ACE-Step, Wan 5B and TRELLIS.2 tiny tests offline, all PASS. Kokoro files clean, its node HELD (FREEAI-2026-12-10-01). BiRefNet-Hugo node refused (trust_remote_code). Detail in researchree-ai-studio-tools-2026-12-09.md. Owed: devils-advocate, qa-director, ACE-Step rights check.
+
+[2026-12-11 software-director] Etsy AI connection research done, see TASKS.

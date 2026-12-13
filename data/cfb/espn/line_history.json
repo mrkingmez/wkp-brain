@@ -3502,5 +3502,53 @@
     "state": "pre"
    }
   ]
+ },
+ "401862844": {
+  "away": "NAVY",
+  "home": "ARMY",
+  "kickoff": "2026-12-12T20:00Z",
+  "open_spread_home": -2.5,
+  "open_total": 37.5,
+  "history": [
+   {
+    "seen": "2026-12-09 15:00",
+    "spread_home": -2.5,
+    "total": 37.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874403": {
+  "away": "KENN",
+  "home": "TLSA",
+  "kickoff": "2026-12-15T22:30Z",
+  "open_spread_home": 6.5,
+  "open_total": 53.5,
+  "history": [
+   {
+    "seen": "2026-12-10 09:00",
+    "spread_home": 7.0,
+    "total": 53.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874404": {
+  "away": "BUFF",
+  "home": "UNT",
+  "kickoff": "2026-12-16T02:00Z",
+  "open_spread_home": 11.5,
+  "open_total": 58.5,
+  "history": [
+   {
+    "seen": "2026-12-10 09:00",
+    "spread_home": 11.5,
+    "total": 57.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
  }
 }

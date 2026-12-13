@@ -28,7 +28,7 @@ Fixes in this SOP: start at intake, pull in parallel, music and kit ordered on d
 | 6 | Before package | wwd-rights | clips, stills, music | rights note | 20 min |
 | 7 | wwd-director proof | wwd-director | all above | proof against STANDARDS, one send-back max per bench, then qa-director | 15 min |
 | 8 | Zac edits and exports the final video into the movie folder | Zac | | final mp4 | Zac's time |
-| 9 | Export lands | wwd-review-pipeline (via wwd-director) builds the package frame, AUDIO and shorts; copy order: marketing-director brief, script-room copywriting writes, slop_check (mechanical), judgment pass by marketing-director or Jarvis, qa-director. The skill never hand-writes copy (its rule 16) | final mp4 plus transcript | upload package, AUDIO mp3, 5 shorts max, captions in the package | 45 min |
+| 9 | Export lands | wwd-review-pipeline (via wwd-director) builds the package frame and shorts (NO audio-only version for reviews, Zac 2026-12-10); copy order: marketing-director brief, script-room copywriting writes, slop_check (mechanical), judgment pass by marketing-director or Jarvis, qa-director. The skill never hand-writes copy (its rule 16) | final mp4 plus transcript | upload package, 5 shorts max, captions in the package | 45 min |
 | 10 | Package ready | Jarvis | | one message to Zac: what is ready, the exact posts and any spend (only those need him). Zac posts | |
 
 ## Hand-offs (no Zac in the loop)
@@ -52,3 +52,18 @@ Fixes in this SOP: start at intake, pull in parallel, music and kit ordered on d
 
 ## Sound pull alongside the run sheet (LOCKED 2026-11-21, Zac)
 When wwd-run-sheet builds the run sheet, assistant-editor pulls every sound it names into `P:\WWD Kit\<Movie>\Sounds\` at the same time (see SOP-Editing-Department.md). Zac imports from that one place. If Zac changes the run sheet, the pull is updated.
+
+## Item numbering, LOCKED 2026-12-10 (Zac: "the numbers on the run sheet and the file names must match, permanently")
+One number per item, the same on the run sheet, in the file name and in the tags file:
+- **Pictures:** every PNG is named `NNN - description.png` (three digits, number first, for example `014 - hades-carries-bianca.png`). Numbers run in play order of the sheet when it is first issued (the poster, if used, is 000). Extras in `USE-extra\` continue the same count after the last `USE\` number, so one number never means two files.
+- **Stable once issued:** after the sheet is handed to Zac a number is never reused or renumbered. A picture added later takes the next free number or a letter suffix (`014b - ...`). A picture dropped from the sheet keeps its file and number.
+- **Clips** are `C01`, `C02` ... and **sounds** `S01`, `S02` ... (in/out files `S04 in twang.wav`), same number on the sheet and in the file name.
+- **The sheet shows the exact file name** beside every number (`PNG 014 | 014 - hades-carries-bianca.png`) and `pictures-tags.md` uses the same number in its # column.
+- Name files at the pull (wwd-pictures) so the number exists before the sheet is built; wwd-run-sheet uses those numbers and never invents its own. Lint: every `PNG NNN` on the sheet must match a file starting with `NNN - `.
+- **Never rename a file Premiere has linked.** Check `L:\Winter Wolfs Den review show\Premerir\` (project and Auto-Save) for the folder path first. If linked, make numbered copies in `USE-numbered\` and keep a map CSV in `D:\WKP\scratch\<job>\`.
+
+## Transitions, LOCKED 2026-12-10 (Zac)
+- Sound on a transition only when it earns it. Many cuts and transitions run clean. No SFX on every transition.
+- NO shape transitions: Star Wipe, Clock Wipe, Iris, Checker, Pinwheel, circle, diamond, cartoony Push or Slide, slideshow or PowerPoint looks, anything that reads as kids' content.
+- Allowed and encouraged: light leaks, whips, blurs, speed ramps, dips, other clean modern cinematic moves.
+- Playbook: `WWD\reports\Transition-Playbook.md`.

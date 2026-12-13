@@ -484,6 +484,8 @@ C. Drop the idea for now — slow season, free competition already covers most o
 **Options:** A. Approve the disable command, a backup copy of `D:\WKP Reports`, and a commit and push. B. Pick some. C. Leave.
 **Recommendation:** A. All reversible, no spend. The backup is the one that matters, since lost deliverables already happened once.
 
+**2026-12-12 (daily rollup):** WKP-daily-brief is still enabled. It ran 12-12 05:30 (last result 0), next run 12-15 05:30. Zac, admin PowerShell: `Disable-ScheduledTask -TaskName "WKP-daily-brief"`
+
 **Status:** OPEN
 
 ---
@@ -924,4 +926,83 @@ UPDATE 2026-12-02 (wwd-rights) to WWD-2026-12-01-01: Script C draft 07 now voice
 The paper trend ledger (software\wkt-trend-ledger\RULES.md) uses a trailing exit instead of the 2.5R target and no 0-100 score. It keeps the locked 3-day crypto time stop, 2x ATR stop (bounded 5 to 15 percent) and 4-position cap. A 3-day limit can cut a long meme run short; flags.csv records the best price over 7 days so that cost can be seen.
 **Options:** A. Leave as is and review after about 30 closed trades. B. Change the time stop for this ledger only.
 **Recommendation:** A.
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-08-01] 2026-12-08 | wwd-rights | Music under the hosts during winner videos
+**Question:** Should the winner videos carry our music bed while the hosts talk over them? STANDARDS rule 9 says no bed under the conversation.
+**Blocked:** Nothing. The spec is written with no bed (own sound on the ident and end card only).
+**Options:** A. No bed. B. Quiet bed of our own music under the hosts, for winner videos only.
+**Recommendation:** A. Note: WWD\reports\Award-Show-2026-Rights-Note.md, "Winner video spec".
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-08-02] 2026-12-08 | Daily rollup (jarvis) | Award show: nominee sheet photo not received
+**Blocked:** wwd-director and wwd-vfx cannot build real winner-video content, first cuts (12/18) or the nominee cards until the filled nominee sheet reaches the repo. wwd-director searched Pictures, award folders, Downloads and zac-live on 12-08: not found. Kit and assembler are built with blank and stand-in art.
+**Options:** A. Zac sends a photo of the filled sheet. B. Zac names the nominees by voice and wwd-director builds the sheet.
+**Recommendation:** A (already listed in TASKS.md WWD table).
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-09-01] 2026-12-09 | Daily rollup (jarvis) | EP 124 transcript not yet sent to Matt
+**Blocked:** The Messenger send (root CLAUDE.md step 6) needs claude-in-chrome and Zac's logged-in Facebook. wwd-director left it to Jarvis. Not run in this rollup (no new work).
+**Options:** A. Jarvis runs the Messenger send next session with a PC browser check. B. Zac sends the file himself. Path: L:\Winter Wolfs Den review show\Frost-Cast\EP 124\...transcript.txt (cp1252).
+**Recommendation:** A.
+**Status:** OPEN (Jarvis)
+
+## [WWD-2026-12-09-02] 2026-12-09 | Daily rollup (jarvis) | EP 124 Opus shorts: plan waits on go
+**Blocked:** Dry run (23 clips, 53 posts) and approved copy are ready, nothing scheduled. Scheduling is public posting. Times are LOW confidence, and Sam Neill plus 5 speculation clips are unverified.
+**Options:** A. Zac says go, rerun schedule_week.py with --go, Thursday start. B. Hold for a spot check of the flagged clips.
+**Recommendation:** A, with the flagged clips dropped.
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-09-03] 2026-12-09 | Daily rollup (jarvis) | Award Show Plan docx blocked by Word lock
+**Blocked:** Plan docx rebuild from WWD\reports\Award-Show-2026-Plan.md fails while Word has the file open (lock file seen 12-09).
+**Options:** A. Zac closes Word, wwd-director rebuilds. B. Rebuild to a differently named file (against the edit-in-place rule).
+**Recommendation:** A.
+**Status:** OPEN (Zac)
+
+## [FREEAI-2026-12-10-01] 2026-12-10 | software-director | Kokoro voice add-on for ComfyUI
+**Blocked:** The only ComfyUI Kokoro node (billwuhao/ComfyUI_KokoroTTS_MW, MIT) needs a pip install of kokoro and misaki[zh, ja, en] into the embedded Python. That pulls a large unreviewed dependency tree, and kokoro or spaCy may download models at run time. Kokoro model and voice files are already scanned clean and parked in D:\AI Studio\models\kokoro.
+**Options:** A. Skip it (Kokoro stays parked, nothing else affected). B. Zac says yes, software-director installs into a separate throwaway venv first, reads the dependency list and tests offline. C. Use ElevenLabs for voices as now.
+**Recommendation:** A unless scratch narration for free is wanted, then B.
+**Status:** OPEN (Zac)
+
+## [VOICE-2026-12-10-01] 2026-12-10 | software-director | Voice talk-back: yes to a local voice prototype
+**Blocked:** Step 4 of the voice plan needs a pip install of openWakeWord (and a Whisper runner reuse) in a throwaway venv under scratch\voice. Nothing installed yet.
+**Options:** A. Try /voice and Remote Control first (free, no installs). B. Yes to the prototype venv. C. Also buy a $59 Home Assistant Voice PE (money, needs exact yes).
+**Recommendation:** A now, B after Zac sees the real latency and token cost. Plan: research\voice-talk-back-2026-12-10.md
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-10-01] 2026-12-10 | Daily rollup (jarvis) | EP 122 and 123 transcript sends to Matt unverified
+**Blocked:** TASKS "Check" row (due before 12-09) has no proof either transcript reached Matt on Messenger. Needs claude-in-chrome on the PC browser and Zac's logged-in Facebook. Not run in this rollup (no new work).
+**Options:** A. Jarvis checks the Messenger thread next session and sends any missing file with EP 124. B. Zac confirms they went.
+**Recommendation:** A.
+**Status:** OPEN (Jarvis)
+
+## [INFRA-2026-12-10-01] 2026-12-10 | Daily rollup (jarvis) | System check RED: commit and push owed
+**Blocked:** latest.txt is RED: 170 uncommitted changes, D:\WKP Reports (354 files) not in git with no second copy, reboot pending. Mac setup waits on the push. Commit and push is Jarvis's by the TASKS row, and git is outward-facing, so it waits on a go.
+**Options:** A. Zac says go, Jarvis commits and pushes (large data and parquet files are in the changed list, check size first). B. Hold.
+**Recommendation:** A, after a size check against GitHub's 100 MB limit.
+**Status:** OPEN (Zac)
+
+## [ETSY-2026-12-11-01] 2026-12-11 | software-director | Create Etsy Seller App and approve OAuth
+**Blocked:** Only Zac can register the Seller App at etsy.com/developers and approve OAuth in his browser. $0, own shop only, approved in minutes per Etsy docs. Nothing connects without it.
+**Options:** A. Create it, put keystring and secret in Windows user env vars. B. Stay manual (agents draft, Zac uploads).
+**Recommendation:** A, after reading Etsy's policy pages (research\etsy-ai-connection-2026-12-11.md).
+**Status:** OPEN (Zac)
+
+## [ETSY-2026-12-11-02] 2026-12-11 | software-director | Let agents create DRAFT listings via API
+**Blocked:** Changes the no-agent-listing rule in ETSY\CLAUDE.md. Drafts only, never active, 3 a day cap enforced in code, Zac publishes. Also optional written question to developer@etsy.com on the API terms' "analytics, machine learning" lines.
+**Options:** A. Yes drafts only. B. Read-only (orders, favorites). C. No.
+**Recommendation:** A, only after -01 and Zac reads Etsy's AI policy text.
+**Status:** OPEN (Zac)
+
+## [GOVBID-2026-12-11-01] 2026-12-11 | venture-scout | Next step on government bid reselling
+**Blocked:** Only Zac can register on SAM.gov, apply to VetCert, form an entity or contact APEX. Verdict: SKIP the reel's goods version; DO WITH CHANGES (free look) for SDVOSB services near Augusta.
+**Options:** A. Free look at SAM.gov SDVOSB Georgia listings for video, transcription, graphics (no account, $0). B. Drop it. C. Go on to VetCert and SAM.
+**Recommendation:** A, then decide on C only if real matching listings show.
+**Status:** OPEN (Zac)
+
+## [KDP-2026-12-11-01] 2026-12-11 | kdp-director | Coloring books: Amazon comp pull and price floor
+**Blocked:** Amazon data could not be pulled (Chrome extension blocks Amazon, WebFetch 503). Composio Amazon tools cost about $0.014 a call (about $0.50 to $1 for the pull), Zac's money. Also the $9.99 price floor may sit above coloring book prices (not retrieved).
+**Options:** A. Yes to the Composio pull (about $0.50 to $1). B. Re-allow Amazon in the Claude Chrome extension, free. C. Skip the pull and build on the first-call verdicts.
+**Recommendation:** B if it takes one click, else A. Hold $9.99 until the pull shows real prices.
 **Status:** OPEN (Zac)

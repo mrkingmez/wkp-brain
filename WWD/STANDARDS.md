@@ -11,7 +11,8 @@ Single checklist of Zac's locked rules for review videos. Source of truth for th
 6. **Contain/fit resize, never crop.** 1920x1080 PNG.
 
 ## Transitions (wwd-run-sheet and wwd-vfx)
-7. About half of the placements get a designed Modern transition with a paired owned sound. Plain Cross Dissolve on 3 stops at most. Never the same transition twice in a row.
+7. About half of the placements get a designed Modern transition. Add a paired owned sound only where it earns it (many run clean). Plain Cross Dissolve on 3 stops at most. Never the same transition twice in a row.
+7a. LOCKED 2026-12-10 (Zac): NO shape transitions (Star Wipe, Clock Wipe, Iris, Checker, Pinwheel, circle, diamond, cartoony Push or Slide, slideshow or PowerPoint looks, kids' content look). Allowed and encouraged: light leaks, whips, blurs, speed ramps, dips, clean modern cinematic moves. The wwd-run-sheet proof pass rejects any name on the shape list (lint script not changed yet).
 8. Match the movie. No comedy or cartoon sound over death, abuse or violence. Heavy beats stay plain and the sheet says why.
 
 ## Music and sound (music and wwd-sound)
@@ -58,3 +59,16 @@ A bench hands back only after it has run its own check and written the result li
 - Music in the owned library and sound effects come from `P:\` (Sounds\Sound FX, Sounds\Music). YouTube Audio Library music needs attribution and wwd-rights sign-off.
 - Fixed ffmpeg path is in LOCAL-PATHS.md. Color scratch for real jobs: `D:\WKP\scratch\color\` (`color-test` is for sandbox only).
 - Siblings: vfx, color, run-sheet, music, pictures, clip-scout, sound, rights. All report to wwd-director only.
+
+## Item numbering, LOCKED 2026-12-10 (Zac: "the numbers on the run sheet and the file names must match, permanently")
+One number per item, the same on the run sheet, in the file name and in the tags file:
+- **Pictures:** every PNG is named `NNN - description.png` (three digits, number first, for example `014 - hades-carries-bianca.png`). Numbers run in play order of the sheet when it is first issued (the poster, if used, is 000). Extras in `USE-extra\` continue the same count after the last `USE\` number, so one number never means two files.
+- **Stable once issued:** after the sheet is handed to Zac a number is never reused or renumbered. A picture added later takes the next free number or a letter suffix (`014b - ...`). A picture dropped from the sheet keeps its file and number.
+- **Clips** are `C01`, `C02` ... and **sounds** `S01`, `S02` ... (in/out files `S04 in twang.wav`), same number on the sheet and in the file name.
+- **The sheet shows the exact file name** beside every number (`PNG 014 | 014 - hades-carries-bianca.png`) and `pictures-tags.md` uses the same number in its # column.
+- Name files at the pull (wwd-pictures) so the number exists before the sheet is built; wwd-run-sheet uses those numbers and never invents its own. Lint: every `PNG NNN` on the sheet must match a file starting with `NNN - `.
+- **Never rename a file Premiere has linked.** Check `L:\Winter Wolfs Den review show\Premerir\` (project and Auto-Save) for the folder path first. If linked, make numbered copies in `USE-numbered\` and keep a map CSV in `D:\WKP\scratch\<job>\`.
+
+- No audio-only (AUDIO mp3) version for review videos (LOCKED 2026-12-10, Zac). FrostCast podcast audio is a separate thing.
+
+- ZAC EDIT CHOICES ARE FINAL (LOCKED 2026-12-10, Zac: "I do not answer to you. If I put something in my edit, I wanted it in."). Anything Zac put in his own cut (footage, clips, pictures, music, timestamps, tools) is his decision. Agents never ask him to name sources or justify it, and never make it a blocker, a hold or a question to him. Rights notes list risk for the record only, with "Zac-supplied, source per Zac" as provenance. Agents may check facts and fix their own work, not interrogate his edit. See memory/feedback-zac-edit-choices-final.md.

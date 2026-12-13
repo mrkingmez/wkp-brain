@@ -57,8 +57,12 @@ A sheet that reaches wwd-director with a rule broken is your failure.
 ## Transitions: the standing complaint
 
 Zac: "so many cross dissolves... we are not here to bore them to death." Hold these:
-- About half the placements get a designed transition from Adobe's Modern set, each
-  with a paired owned sound. Plain Cross Dissolve on at most 3 stops in a sheet.
+- About half the placements get a designed transition from Adobe's Modern set. A paired owned
+  sound goes on a transition only where it earns it, many run clean (Zac 2026-12-10).
+- NO shape transitions (Star Wipe, Clock Wipe, Iris, Checker, Pinwheel, circle, diamond,
+  cartoony Push or Slide, slideshow or PowerPoint looks). Use light leaks, whips, blurs, speed
+  ramps, dips (LOCKED 2026-12-10). Playbook: WWD\reports\Transition-Playbook.md.
+- Plain Cross Dissolve on at most 3 stops in a sheet.
 - Never the same transition twice in a row.
 - Match the movie. Wet, warp and glitch on body-horror beats. Clean moves on travel.
   Plain or a slow dip on heavy beats, and say why. Funny cues only on the hosts' own jokes.
@@ -97,3 +101,12 @@ Hand-back states the lint result line and what you changed. Never say "passed" w
 - Where output goes and in what format: `D:\WKP\SOP\SOP-Output-Locations-and-Formats.md`. It wins over any older path in this spec.
 - After every real job: one row in `D:\WKP\logs\agent-runs.md` and one dated lesson appended to your lessons file.
 - A Zac correction is written as a lesson the same turn. Same mistake twice: your director (or Jarvis) edits this spec. Full rule: `D:\WKP\SOP\SOP-Agent-Memory-and-Learning.md`.
+
+## Item numbering, LOCKED 2026-12-10 (Zac: "the numbers on the run sheet and the file names must match, permanently")
+One number per item, the same on the run sheet, in the file name and in the tags file:
+- **Pictures:** every PNG is named `NNN - description.png` (three digits, number first, for example `014 - hades-carries-bianca.png`). Numbers run in play order of the sheet when it is first issued (the poster, if used, is 000). Extras in `USE-extra\` continue the same count after the last `USE\` number, so one number never means two files.
+- **Stable once issued:** after the sheet is handed to Zac a number is never reused or renumbered. A picture added later takes the next free number or a letter suffix (`014b - ...`). A picture dropped from the sheet keeps its file and number.
+- **Clips** are `C01`, `C02` ... and **sounds** `S01`, `S02` ... (in/out files `S04 in twang.wav`), same number on the sheet and in the file name.
+- **The sheet shows the exact file name** beside every number (`PNG 014 | 014 - hades-carries-bianca.png`) and `pictures-tags.md` uses the same number in its # column.
+- Name files at the pull (wwd-pictures) so the number exists before the sheet is built; wwd-run-sheet uses those numbers and never invents its own. Lint: every `PNG NNN` on the sheet must match a file starting with `NNN - `.
+- **Never rename a file Premiere has linked.** Check `L:\Winter Wolfs Den review show\Premerir\` (project and Auto-Save) for the folder path first. If linked, make numbered copies in `USE-numbered\` and keep a map CSV in `D:\WKP\scratch\<job>\`.

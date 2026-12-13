@@ -20,6 +20,7 @@ title, series, episode, date, date_basis, status, youtube_id, local_path, upload
 ## Latest FrostCast (read from disk 2026-11-21, EP 123 added 2026-12-02 by wwd-director)
 | EP | Recorded | Title (from file name) | ID |
 |---|---|---|---|
+| 124 | Wed 2026-12-09 | RIP Frank Miller / Godzilla Supernova / Spaceballs 2 / Spider-Verse trailers (file name) | NOT KNOWN |
 | 123 | Wed 2026-12-02 | We're gonna miss you Sir Michael Caine / Star Fighter Trailer FIRST look | hU3iGCwiaWg |
 | 122 | Wed 2026-11-25 | The Doomsday hype is REAL / Hunger Games not starved at Box Office | zzNH6ZbC8u8 |
 | 121 | Wed 2026-11-18 | The name's Edwa-- er Bond / Snyderverse 2.0 | JmPNdwy7hR4 |
@@ -27,13 +28,14 @@ title, series, episode, date, date_basis, status, youtube_id, local_path, upload
 | 119 | Wed 2026-11-04 | Godzilla UNLEASHES on the Box Office | VevRb1Ep9Wc |
 | 118 | published 2026-10-29 | James Gunn fires back after Clayface "Flop" | kYsixGzX3PQ |
 
-Next: **EP 124, Wed 2026-12-09, 9 PM** (every Wednesday; calendar NOT VERIFIED). Newest FrostCast ID held is EP 123 `hU3iGCwiaWg` (2026-12-07).
+Next: **EP 125, Wed 2026-12-16, 9 PM** (every Wednesday; calendar NOT VERIFIED). EP 124 recorded 2026-12-09, chain done by wwd-director. Newest FrostCast ID held is EP 123 `hU3iGCwiaWg` (2026-12-07).
 
 ## In production or just finished (not in the live list)
 
 | title | series | date | status | youtube_id |
 |---|---|---|---|---|
 | EXPOSE: Doom (Who Is Doctor Doom?) | WWD EXPOSE | 2026-12-05 | Live, social posted, no Shorts needed (Zac 2026-12-07) | PTLXT5YJnS8 |
+| Percy Jackson S3 Eps 5 and 6 review (finished render, package built, not yet posted) | WWD review | 2026-12-10 | Finished 2026-12-10, waiting on Zac to upload (YouTube ID NOT KNOWN) | NOT KNOWN |
 | Percy Jackson S3 Eps 3 and 4 review | WWD review | 2026-12-03 | Live | AjQK_o0JlBI |
 | Percy Jackson S3 review, "Percy or Thalia?" (Eps 1 and 2) | WWD review | 2026-11-27 | Live | 38ou8utxshQ |
 | Godzilla UNLEASHES on the Box Office / FrostCast Episode 119 | FrostCast | 2026-11-05 | Live on YouTube (checked 2026-12-07) | VevRb1Ep9Wc |

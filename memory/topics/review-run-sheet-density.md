@@ -8,3 +8,6 @@ The intro video and the hosts' opening are there to pull viewers in. NO pictures
 
 ## Stop cap (Zac 2026-12-02)
 Over 36 stops in a review run sheet is overkill. HARD CAP: 36 stops total (pictures, clips, stickers, sound-only together). Keep it fun, but not every beat needs a picture. Leave beats uncovered when the hosts' faces carry them. Applies to wwd-director, wwd-pictures, wwd-run-sheet, wwd-sound, assistant-editor. Lint fails above 36 stops.
+
+## Scale to cut length (Zac 2026-12-09)
+Percy S3 E5-6 sheet: 34 stops, about 30 pictures, 4 clips for a 31-minute cut. Zac: "too many stops and too many pictures." The 36 cap and the 25 to 32 picture range are ceilings, not targets. For a cut near 30 minutes aim for about 20 stops, about 14 to 16 pictures, 3 clips. Leave more beats to the hosts faces.

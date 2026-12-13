@@ -1,6 +1,6 @@
 # Watch week scorecard (paper only)
 
-Generated 2026-12-08 21:00 UTC. Config hash counted: b559c847b5717f4a. Source files: decisions.jsonl (39165 lines, 39165 with this hash), paper-trades.csv (27 rows, 27 with this hash). 
+Generated 2026-12-11 21:01 UTC. Config hash counted: b559c847b5717f4a. Source files: decisions.jsonl (60785 lines, 60785 with this hash), paper-trades.csv (40 rows, 40 with this hash). 
 
 Not financial advice. No real order was ever placed. Trades are our own simulated fills.
 
@@ -16,43 +16,43 @@ Not financial advice. No real order was ever placed. Trades are our own simulate
 - End rule: last day 2026-12-24. Open trades are closed at the last mark seen by the final scan (close to, not equal to, the official close).
 
 ## Counts (each traceable to lines in decisions.jsonl)
-- COUNTED decisions (score 70 or higher, once per setup): 14. TRADE 11, WATCH 3. These are the decisions that count toward the 50.
-- Evaluation lines (TRADE, SKIP, WATCH), all logged, NOT the counted number: 39000. TRADE 11, WATCH 28, SKIP 38961.
-- Fresh evaluations (a new closed bar was actually scored): 506. TRADE 11, WATCH 28, SKIP 467.
-- Fresh evaluations by regime tag: RANGE 506.
+- COUNTED decisions (score 70 or higher, once per setup): 17. TRADE 13, WATCH 4. These are the decisions that count toward the 50.
+- Evaluation lines (TRADE, SKIP, WATCH), all logged, NOT the counted number: 60540. TRADE 13, WATCH 43, SKIP 60484.
+- Fresh evaluations (a new closed bar was actually scored): 829. TRADE 13, WATCH 43, SKIP 773.
+- Fresh evaluations by regime tag: RANGE 829.
 
 ## MAIN ledger (fills at the next hourly bar open)
-- Paper trades opened: 9. Closed: 6 (of those closed by the end rule at the last mark: 0). Still open, not in P and L: 3.
-- Win rate (net above zero, at the run's own 5 bps haircut): 1 of 6 = 16.7 percent.
-- Average R (net P and L over risk at entry): -0.453 over 6 trades.
-- Gross P and L (before slippage and fees): -535.99
-- Net P and L (after slippage and fees): -677.41 (-0.677 percent of the simulated book)
-- Max drawdown on realized net P and L: 1041.01 (1.037 percent of peak equity). Open positions and unrealized swings are not in this figure.
+- Paper trades opened: 10. Closed: 10 (of those closed by the end rule at the last mark: 0). Still open, not in P and L: 0.
+- Win rate (net above zero, at the run's own 5 bps haircut): 2 of 10 = 20.0 percent.
+- Average R (net P and L over risk at entry): -0.256 over 10 trades.
+- Gross P and L (before slippage and fees): 174.91
+- Net P and L (after slippage and fees): -65.83 (-0.066 percent of the simulated book)
+- Max drawdown on realized net P and L: 1936.01 (1.929 percent of peak equity). Open positions and unrealized swings are not in this figure.
 
 Haircut view (slippage each side recomputed from raw prices; 15 and 30 are stress levels, not measured; share counts were sized at the run's own haircut):
 
 | Slippage each side | Net P and L | Per trade | Percent of book | Positive |
 |---|---|---|---|---|
-| 5 bps | -677.42 | -112.90 | -0.677 | no |
-| 15 bps | -960.26 | -160.04 | -0.960 | no |
-| 30 bps | -1384.52 | -230.75 | -1.385 | no |
+| 5 bps | -65.84 | -6.58 | -0.066 | no |
+| 15 bps | -547.31 | -54.73 | -0.547 | no |
+| 30 bps | -1269.53 | -126.95 | -1.270 | no |
 
 Small-account sizing view: the same signals sized as if the account were $60 (fractional shares allowed, same risk tiers, same 25 percent cap; fractional stop orders and the broker's minimum order are NOT VERIFIED):
 
 | Slippage each side | Net P and L on $60 | Percent of $60 |
 |---|---|---|
-| 5 bps | -0.4155 | -0.693 |
-| 15 bps | -0.5864 | -0.977 |
-| 30 bps | -0.8428 | -1.405 |
+| 5 bps | -0.0451 | -0.075 |
+| 15 bps | -0.3358 | -0.560 |
+| 30 bps | -0.7719 | -1.286 |
 
-Sizing view detail: size bound by position cap 4, risk 2. Positions under $1 of notional (likely below a broker minimum): 0 of 6.
+Sizing view detail: size bound by position cap 7, risk 3. Positions under $1 of notional (likely below a broker minimum): 0 of 10.
 
 Results split by regime tag at entry:
 
 | Regime | Trades | Wins | Net P and L |
 |---|---|---|---|
-| RANGE | 6 | 1 | -677.41 |
-- Day trades (opened and closed the same ET day): 2. Most in any rolling 5 trading days: 2 (limit 3). Most in one calendar month: 2 (limit 3). Entries refused by the PDT guard: 2. Rule text NOT confirmed, holidays not modeled.
+| RANGE | 10 | 2 | -65.83 |
+- Day trades (opened and closed the same ET day): 3. Most in any rolling 5 trading days: 2 (limit 3). Most in one calendar month: 3 (limit 3). Entries refused by the PDT guard: 3. Rule text NOT confirmed, holidays not modeled.
 
 Every closed trade (trace):
 
@@ -64,39 +64,43 @@ Every closed trade (trace):
 | T0005 | GOOGL | D006846 (6846) | D018069 (18069) | stop | -484.6 | -506.96 | -1.022 |
 | T0007 | DIA | D017510 (17510) | D021491 (21491) | stop | -150.96 | -175.46 | -1.075 |
 | T0003 | IWM | D001707 (1707) | D030138 (30138) | stop | -333.99 | -358.59 | -1.035 |
+| T0010 | AAPL | D039195 (39195) | D044432 (44432) | stop | -277.44 | -302.01 | -1.042 |
+| T0009 | UNH | D034759 (34759) | D046694 (46694) | stop | -489.55 | -513.89 | -1.024 |
+| T0006 | XOM | D010236 (10236) | D046957 (46957) | time_stop | -54.31 | -79.1 | -0.248 |
+| T0008 | META | D018083 (18083) | D053583 (53583) | target | 1532.2 | 1506.58 | 2.478 |
 
 ## ZAC-CAN-ACT ledger (fills only at the next trading session open; go-live is judged here)
-- Paper trades opened: 7. Closed: 5 (of those closed by the end rule at the last mark: 0). Still open, not in P and L: 2.
-- Win rate (net above zero, at the run's own 5 bps haircut): 1 of 5 = 20.0 percent.
-- Average R (net P and L over risk at entry): -0.626 over 5 trades.
-- Gross P and L (before slippage and fees): -181.28
-- Net P and L (after slippage and fees): -305.58 (-0.306 percent of the simulated book)
-- Max drawdown on realized net P and L: 949.79 (0.948 percent of peak equity). Open positions and unrealized swings are not in this figure.
+- Paper trades opened: 10. Closed: 10 (of those closed by the end rule at the last mark: 0). Still open, not in P and L: 0.
+- Win rate (net above zero, at the run's own 5 bps haircut): 2 of 10 = 20.0 percent.
+- Average R (net P and L over risk at entry): -0.402 over 10 trades.
+- Gross P and L (before slippage and fees): 272.70
+- Net P and L (after slippage and fees): 24.88 (0.025 percent of the simulated book)
+- Max drawdown on realized net P and L: 1671.41 (1.668 percent of peak equity). Open positions and unrealized swings are not in this figure.
 
 Haircut view (slippage each side recomputed from raw prices; 15 and 30 are stress levels, not measured; share counts were sized at the run's own haircut):
 
 | Slippage each side | Net P and L | Per trade | Percent of book | Positive |
 |---|---|---|---|---|
-| 5 bps | -305.59 | -61.12 | -0.306 | no |
-| 15 bps | -554.21 | -110.84 | -0.554 | no |
-| 30 bps | -927.14 | -185.43 | -0.927 | no |
+| 5 bps | 24.87 | 2.49 | 0.025 | yes |
+| 15 bps | -470.79 | -47.08 | -0.471 | no |
+| 30 bps | -1214.29 | -121.43 | -1.214 | no |
 
 Small-account sizing view: the same signals sized as if the account were $60 (fractional shares allowed, same risk tiers, same 25 percent cap; fractional stop orders and the broker's minimum order are NOT VERIFIED):
 
 | Slippage each side | Net P and L on $60 | Percent of $60 |
 |---|---|---|
-| 5 bps | -0.1857 | -0.310 |
-| 15 bps | -0.3355 | -0.559 |
-| 30 bps | -0.5602 | -0.934 |
+| 5 bps | 0.0185 | 0.031 |
+| 15 bps | -0.2810 | -0.468 |
+| 30 bps | -0.7302 | -1.217 |
 
-Sizing view detail: size bound by position cap 5. Positions under $1 of notional (likely below a broker minimum): 0 of 5.
+Sizing view detail: size bound by position cap 9, risk 1. Positions under $1 of notional (likely below a broker minimum): 0 of 10.
 
 Results split by regime tag at entry:
 
 | Regime | Trades | Wins | Net P and L |
 |---|---|---|---|
-| RANGE | 5 | 1 | -305.58 |
-- Day trades (opened and closed the same ET day): 1. Most in any rolling 5 trading days: 1 (limit 3). Most in one calendar month: 1 (limit 3). Entries refused by the PDT guard: 0. Rule text NOT confirmed, holidays not modeled.
+| RANGE | 10 | 2 | 24.88 |
+- Day trades (opened and closed the same ET day): 3. Most in any rolling 5 trading days: 3 (limit 3). Most in one calendar month: 3 (limit 3). Entries refused by the PDT guard: 0. Rule text NOT confirmed, holidays not modeled.
 
 Every closed trade (trace):
 
@@ -107,23 +111,28 @@ Every closed trade (trace):
 | Z0001 | UNH | D000039 (39) | D017506 (17506) | target | 1203.92 | 1178.34 | 2.473 |
 | Z0006 | DIA | D017510 (17510) | D021492 (21492) | stop | -150.96 | -175.46 | -1.075 |
 | Z0002 | IWM | D001707 (1707) | D026076 (26076) | stop | -333.9 | -358.67 | -1.036 |
+| Z0009 | XLV | D038070 (38070) | D041951 (41951) | stop | -210.61 | -235.5 | -1.056 |
+| Z0008 | UNH | D034759 (34759) | D046695 (46695) | stop | -482.32 | -506.36 | -1.024 |
+| Z0005 | XOM | D010236 (10236) | D046959 (46959) | time_stop | -54.31 | -79.1 | -0.248 |
+| Z0010 | AAPL | D046462 (46462) | D048000 (48000) | stop | -291.9 | -316.32 | -1.04 |
+| Z0007 | META | D018083 (18083) | D060764 (60764) | target | 1493.12 | 1467.74 | 2.478 |
 
 ## Buy-and-hold baseline (SPY, same IEX bars, from the scan marks in decisions.jsonl)
-- SPY mark 734.84 at 2026-12-01T14:30:12Z (line 21) to 724.87 at 2026-12-08T20:59:43Z (line 39164): -1.357 percent.
-- main ledger net P and L as percent of the book: -0.677 percent (versus baseline -1.357).
-- zac ledger net P and L as percent of the book: -0.306 percent (versus baseline -1.357).
+- SPY mark 734.84 at 2026-12-01T14:30:12Z (line 21) to 705.90 at 2026-12-11T20:59:56Z (line 60784): -3.938 percent.
+- main ledger net P and L as percent of the book: -0.066 percent (versus baseline -3.938).
+- zac ledger net P and L as percent of the book: 0.025 percent (versus baseline -3.938).
 
 ## Plan checks (the numbers, not a verdict)
-- Counted decisions: 14 (the plan asks for 50).
-- Zac-ledger closed trades: 5. About 20 means the plumbing works, 50 or more is needed before any edge claim.
-- Zac-ledger net P and L at 30 bps each side: -927.14 (NOT positive). The plan passes only if this is positive.
+- Counted decisions: 17 (the plan asks for 50).
+- Zac-ledger closed trades: 10. About 20 means the plumbing works, 50 or more is needed before any edge claim.
+- Zac-ledger net P and L at 30 bps each side: -1214.29 (NOT positive). The plan passes only if this is positive.
 - This scorecard is evidence for the trading-director and Zac. It never says go live.
 
 ## Skip reasons (SKIP lines)
-- bar already evaluated, nothing new: 22990
-- max open positions reached: 9056
-- already holding or signal pending: 6188
-- no setup on the latest closed bar: 467
-- FAIL: 260
+- bar already evaluated, nothing new: 38662
+- max open positions reached: 12800
+- already holding or signal pending: 7949
+- no setup on the latest closed bar: 773
+- FAIL: 300
 
 Checks for QA: totals above equal the sums of the table rows; decision ids resolve to decisions.jsonl lines; if results look too good, check the haircut and the stop-first assumption before believing them.
