@@ -202,3 +202,23 @@ wwd upload packages mirror = N:\My Drive\01 Warrior King Productions\WWD\Upload 
 
 ## Reference library (2026-11-21)
 project board and reference library = D:\WKP\REFERENCE  (PROJECT-BOARD.md, NAMES-AND-SPELLING.md, GLOSSARY.md, LOCKS.md, VIDEO-LIBRARY.md and .csv, README.md; in the repo, read by every agent)
+
+## MACHINE: MAC (checked on this Mac 2026-12-13)
+Lighter jobs only (reports, KDP, some ventures). Transcription stays on the main desktop.
+
+### System
+macOS            27.0.1 (build 26A434)
+chip             Apple M1 (arm64)
+free disk        305 GB free of 460 GB on the data volume (31% used, 2026-12-13)
+
+### Core
+repo             ~/WKP  (/Users/zachking/WKP)
+memory           ~/WKP/memory  (autoMemoryDirectory in ~/.claude/settings.json)
+user settings    ~/.claude/settings.json
+
+### Tools
+git              /usr/bin/git  (2.30.1, Apple Git-130)
+gh               /opt/homebrew/bin/gh  (2.107.0)
+claude           ~/.local/bin/claude  (Claude Code 2.1.346)
+python3          /usr/bin/python3  (3.8.2, system Python)
+ffmpeg           not installed
