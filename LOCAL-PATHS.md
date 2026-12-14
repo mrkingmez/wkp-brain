@@ -222,3 +222,11 @@ gh               /opt/homebrew/bin/gh  (2.107.0)
 claude           ~/.local/bin/claude  (Claude Code 2.1.346)
 python3          /usr/bin/python3  (3.8.2, system Python)
 ffmpeg           not installed
+
+### Scheduled jobs (Mac)
+morning pull     launchd agent com.wkp.morning-pull, 6:00 AM daily (runs on wake if asleep at 6)
+                 runs: git pull --ff-only in ~/WKP. Never merges or overwrites: if the Mac has
+                 conflicting local changes it stops and logs the error.
+                 plist ~/Library/LaunchAgents/com.wkp.morning-pull.plist
+                 log   ~/Library/Logs/wkp-morning-pull.log
+                 (Zac 2026-12-13. Off: launchctl bootout gui/$(id -u)/com.wkp.morning-pull)
