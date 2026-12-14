@@ -325,3 +325,5 @@ Read these before any job. If one is wrong, Zac strikes it. Each came from him, 
 
 ## Mac as second machine (Zac 2026-12-08)
 Transcription STAYS on the main desktop. Do not move it unless it is measured faster on the Mac and Zac is told first. The Mac takes lighter jobs: reports, the KDP venture and some other ventures. Blender and Unreal on the Mac: not decided.
+
+**Keeping the PC and Mac in step (Zac 2026-12-13, from the Mac Setup Guide).** Pull before you start, push before you stop, on both machines. At session start pull the latest from GitHub. At the end commit and push. Do not work the same job on both machines at once. Leaving one machine for the other: commit and push first. On a merge conflict keep both sides' work and show Zac before pushing. Never use reset --hard or delete a folder to clear an error. Client files, D:\WKP Reports and big regenerable data stay on the PC and are not pushed.
