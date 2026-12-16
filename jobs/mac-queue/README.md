@@ -35,3 +35,4 @@ Goal, Inputs (repo files, relative paths), Steps, Output file name, Done when, D
 | No. | Job | Status |
 |---|---|---|
 | 001 | KDP coloring book 1 (Adult Scripture) scene list and page plan | open |
+| 002 | Mac check (RAM), then ComfyUI only plus one 64 MB upscale test in ~/AI-Studio. Scoped exception to the ComfyUI limit: runs ONLY when Zac names job 002 and says yes in the Mac session. Not the oldest job, so name it. | open, held for Zac's yes |

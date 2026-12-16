@@ -62,3 +62,9 @@ Zac paused the hardware purchase (cost). Built `sim\`: scout_state.py (moods, sp
 hold-the-last-mood band, banned guilt phrases), placeholder sprites, tkinter stand-in screen, 5 mock scenarios, 7 tests
 passing, window smoke-tested. PAWS-008 (Pi vs ESP32) left open; Zac leaning Pi but no purchase. Mock JSON stands in for
 PAWS-001. Not committed.
+
+## 2026-12-15 - PAWS robot build shopping list and learning path
+Type: SOURCING
+Research only, nothing bought or contacted. Read CLAUDE.md, DECISIONS.md, MAC spec (scaffold), PARTS-RESEARCH.md, 10-07 hardware report, BOM. Pulled live product pages (Adafruit, Waveshare, Freenove, DFRobot, Pololu, SparkFun, The Pi Hut), 28 rows appended to hardware\PAWS-BOM.xlsx dated 2026-12-15. Report reports\2026-12-15 - PAWS Robot Build.md, docx in D:\WKP Reports\PAWS Robot Build\. Cheapest start 42.29 dollars, top pick Freenove FNK0085, recommended first robot 79.23. Every camera board except the Freenove has an onboard mic, queued the gate. Queued PAWS-009 spend, PAWS-010 camera and mic gate, PAWS-011 restart confirm (also in logs\DECISIONS.md as PAWS-2026-12-15-01 to -03). CLAUDE.md status not changed. Not done: devils-advocate, qa-director, Seeed XIAO USD price (blocked), lead times.
+Elapsed: about 25 minutes, one session.
+Addendum 2026-12-15: Zac owns no Waveshare screens, asked where to buy the whole kit. Added buying section (11 links, Plans A to D, extras), 7 BOM rows, PAWS-012. Shipping cost at Adafruit and Waveshare NOT AVAILABLE (needs a cart). Elapsed about 20 minutes.

@@ -41,3 +41,5 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 - 2026-12-09 | award show guest pitch | evidence: pitch job done | NEW
 - 2026-12-08 | On back covers, read the back words alone and check they name the product; compare line 2 with line 1 for repeats | evidence: Brass Key back never said sudoku and said page and big twice | NEW
 - 2026-12-09 | When a multi-piece live-show job needs secrecy, give every bench the secrecy block, a LOCAL decisions file for the fix pass, and expect a usage-limit death mid fix pass: check the saved files before relaunching | evidence: award show scripts, pass 1 of 2 | NEW
+
+- 2026-12-15 | When a pitch set goes through the benches, brief the first writer with a shared-shape ban (no repeated wants, twist shapes, villain shapes, midpoint phrasing) because pass 1 found five pitches built on one template, and give every new name a web check before the final | evidence: dialogue-01, structure-01, originality-02 section 2 | NEW

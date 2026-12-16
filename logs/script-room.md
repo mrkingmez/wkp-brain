@@ -70,3 +70,6 @@ Findings:
 
 No em dashes seen (manual read). slop_check.py NOT RUN (no shell tool in this run).
 - 2026-12-09 | script-room | award show scripts, pass 1 of 2 | caller wwd-director | GENERATE | elapsed about 3 h with one usage-limit restart
+
+2026-12-15 | comic pitches | GENERATE | pass 1 | five benches (originality, clearance, dialogue, structure, devils-advocate) | elapsed about 25 min
+2026-12-15 | comic pitches | GENERATE | pass 2 | five benches (originality, clearance, dialogue, devils-advocate, clearance-03) plus final fix | elapsed about 45 min

@@ -86,3 +86,21 @@ a small fraction for the ESP32 path, changes the enclosure, and makes
 PAWS-007 moot. Full detail: reports\2026-10-07 - PAWS Hardware Research.md.
 **Note:** Child-safety blockers (no mic, no LLM, no cloud on devices a
 minor touches) apply either way.
+
+## PAWS-009 — Spend approval, robot build
+**Status:** OPEN — raised 15 DEC 2026, same as logs\DECISIONS.md PAWS-2026-12-15-01
+**Question:** Approve the exact items and total? Cheapest start 42.29 dollars (Freenove camera board, unassembled pan-tilt kit, two servos, capacitors, USB-C breakout). Plus Waveshare 1.69 screen 21.99 dollars if Zac does not hold it (64.28 total). Plus distance sensor 14.95 (79.23 total). No tax or shipping.
+**Note:** Report reports\2026-12-15 - PAWS Robot Build.md. Tell me if the two Waveshare screens are already in hand.
+
+## PAWS-010 — Camera and microphone gate for the robot
+**Status:** OPEN — raised 15 DEC 2026, same as PAWS-2026-12-15-02
+**Question:** Every camera board found except the Freenove has a microphone on the board, and a camera is data capture. Is an adult-only desk prototype, home lab only, no recording, no cloud, mic never started, acceptable? Or mic-free parts only, or no camera?
+**Note:** Hard blocker applies to any device a person under 18 could touch. Not designed around.
+
+## PAWS-011 — Confirm PAWS restart
+**Status:** OPEN — raised 15 DEC 2026, same as PAWS-2026-12-15-03
+**Question:** The restart came relayed. PAWS stays ACTIVE-UNSCHEDULED (paused 2026-11-12) until Zac says so himself. Confirm active, or keep paused.
+
+## PAWS-012 — Buy plan and screen swap
+**Status:** OPEN — raised 15 DEC 2026, same as PAWS-2026-12-15-04
+**Question:** Three orders with the locked Waveshare 1.69 screen (89.32 dollars plus shipping), or two orders with a Freenove 2.8 inch touch screen standing in on the prototype (90.13 plus Adafruit shipping)? Adafruit and Waveshare shipping costs not retrievable without a cart.

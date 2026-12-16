@@ -485,6 +485,7 @@ C. Drop the idea for now — slow season, free competition already covers most o
 **Recommendation:** A. All reversible, no spend. The backup is the one that matters, since lost deliverables already happened once.
 
 **2026-12-12 (daily rollup):** WKP-daily-brief is still enabled. It ran 12-12 05:30 (last result 0), next run 12-15 05:30. Zac, admin PowerShell: `Disable-ScheduledTask -TaskName "WKP-daily-brief"`
+**2026-12-14 (daily rollup):** Still enabled per the 23:31 system check, next run 12-15 05:30. D:\WKP Reports (368 files) still has no second copy, 71 uncommitted changes by git.
 
 **Status:** OPEN
 
@@ -981,7 +982,8 @@ The paper trend ledger (software\wkt-trend-ledger\RULES.md) uses a trailing exit
 **Blocked:** latest.txt is RED: 170 uncommitted changes, D:\WKP Reports (354 files) not in git with no second copy, reboot pending. Mac setup waits on the push. Commit and push is Jarvis's by the TASKS row, and git is outward-facing, so it waits on a go.
 **Options:** A. Zac says go, Jarvis commits and pushes (large data and parquet files are in the changed list, check size first). B. Hold.
 **Recommendation:** A, after a size check against GitHub's 100 MB limit.
-**Status:** OPEN (Zac)
+**Status:** DECIDED (Zac, 2026-12-13: commit and push)
+**2026-12-13 (daily rollup):** Option A done. Zac said "Commit and push" at 18:08, a6b4f9a committed 18:09, later commits through cacb0f0 pushed (0 ahead at 23:30). Second copy of D:\WKP Reports is not solved, tracked on the TASKS housekeeping row.
 
 ## [ETSY-2026-12-11-01] 2026-12-11 | software-director | Create Etsy Seller App and approve OAuth
 **Blocked:** Only Zac can register the Seller App at etsy.com/developers and approve OAuth in his browser. $0, own shop only, approved in minutes per Etsy docs. Nothing connects without it.
@@ -1000,9 +1002,135 @@ The paper trend ledger (software\wkt-trend-ledger\RULES.md) uses a trailing exit
 **Options:** A. Free look at SAM.gov SDVOSB Georgia listings for video, transcription, graphics (no account, $0). B. Drop it. C. Go on to VetCert and SAM.
 **Recommendation:** A, then decide on C only if real matching listings show.
 **Status:** OPEN (Zac)
+**2026-12-13 (daily rollup):** Zac asked questions on sam.gov at 21:05 and 21:16 (entity/UEI screen). No outcome or option choice is logged.
 
 ## [KDP-2026-12-11-01] 2026-12-11 | kdp-director | Coloring books: Amazon comp pull and price floor
 **Blocked:** Amazon data could not be pulled (Chrome extension blocks Amazon, WebFetch 503). Composio Amazon tools cost about $0.014 a call (about $0.50 to $1 for the pull), Zac's money. Also the $9.99 price floor may sit above coloring book prices (not retrieved).
 **Options:** A. Yes to the Composio pull (about $0.50 to $1). B. Re-allow Amazon in the Claude Chrome extension, free. C. Skip the pull and build on the first-call verdicts.
 **Recommendation:** B if it takes one click, else A. Hold $9.99 until the pull shows real prices.
 **Status:** OPEN (Zac)
+
+## [TRADING-2026-12-14-01] 2026-12-14 | trading-director | Crypto guard auto-restart is built but OFF
+
+**Blocked:** `software\wkt-crypto-guard` (task WKT-Crypto-Guard, every 5 minutes) detects a silent crypto watcher, logs gaps and writes a flag file when open paper positions sit unprotected. It can start the watcher task when it is NOT running. Restarting is OFF (`config.json` auto_restart false) because TRADING-2026-12-08-02 says a restart check on the frozen run needs Zac's yes. It never kills a running task and never edits the watcher.
+**Options:** A. Zac says yes, set auto_restart to true (one line). B. Leave it off, the guard only logs and flags.
+**Recommendation:** A. It starts the same scheduled task Zac already set up. It does nothing while the PC is off, so TRADING-2026-12-08-02 (PC on) is still open.
+**Status:** OPEN (Zac)
+
+## [INFRA-2026-12-14-01] 2026-12-14 | Daily rollup (jarvis) | Scratch is 25.7 GB, cleanup needs Zac
+**Blocked:** The 23:31 system check is YELLOW on scratch\ at 25.7 GB. Agents logged that their removals were denied (scratch\pj78 about 1.3 GB, scratch\pj56 about 1.5 GB). Permanent deletion is Zac's approval.
+**Options:** A. Zac says delete, limited to named folders listed to Zac first. B. Move old scratch into a holding folder (reversible, frees no space on D:). C. Leave it.
+**Recommendation:** A, starting with pj78 and pj56 once the Percy cuts are done.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-01] 2026-12-15 | web-director | Package prices for the new site
+**Blocked:** Prices are not on the pages until Zac sets them. Podcast Starter, Podcast Plus, Church Weekly. Research proposals only: $75-125 per episode, $175-275 per episode with 3 clips, $299-399 a month church. Fiverr gigs run $20-65, so the floor must be Zac's call.
+**Options:** A. Zac types prices into software\wkp-website\prices.json and runs build.py. B. Launch with no prices (repeats the old site's flaw).
+**Recommendation:** A before upload.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-02] 2026-12-15 | web-director | May the site name Ian or show the Wrench Turner trailer
+**Options:** A. No (current). B. Yes, with Ian's OK and the spoiler fence respected.
+**Recommendation:** A until Ian says yes.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-03] 2026-12-15 | web-director | Phone number on the site
+**Options:** A. No phone (current, email only). B. Add the number the old site showed.
+**Recommendation:** A.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-04] 2026-12-15 | web-director | Samples for the Work page (reel, one free sermon or podcast edit)
+**Blocked:** None exist. Devils-advocate: churches are not believable without one sample.
+**Options:** A. Zac does one free sample edit and supplies a clip. B. Launch with no sample.
+**Recommendation:** A.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-05] 2026-12-15 | web-director | Sole proprietor or entity
+**Options:** A. Sole proprietor, no entity wording (current). B. Entity name goes in the footer.
+**Recommendation:** A for now.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-06] 2026-12-15 | web-director | Trust facts and photo
+**Options:** Approve any of: Iraq deployment, 90 percent VA rating, years of editing, Fiverr history, "over 120 episodes", a real photo. None are on the site now.
+**Recommendation:** Photo and one line of service history; keep SDVOSB off until certified.
+**Status:** OPEN (Zac)
+
+## [PAWS-2026-12-15-01] 2026-12-15 | paws-director | Spend approval, PAWS robot build (also PAWS-009 in PAWS\decisions)
+**Blocked:** Nothing is ordered. Needs Zac's yes on exact items and total. Prices read 2026-12-15 from product pages, no tax or shipping, report `PAWS\reports\2026-12-15 - PAWS Robot Build.md`, rows in `PAWS\hardware\PAWS-BOM.xlsx`.
+**Options:** A. Cheapest start, 42.29 dollars: Freenove ESP32-S3 WROOM CAM 19.99, Adafruit unassembled pan-tilt kit 4.95, two SG92R servos 11.90, 100 microfarad capacitor pack 1.95, USB-C socket breakout 3.50. B. A plus the Waveshare 1.69 face screen (21.99), 64.28 total, or 42.29 if Zac already holds the screens. C. B plus distance sensor 14.95, 79.23 total. D. Add a spare camera board 19.99 (scaffold rule).
+**Recommendation:** A first, because the pin map and the gate (PAWS-2026-12-15-02) can fail the Freenove board. Add the screen once it is confirmed whether Zac owns it. Zac: tell me if you hold the Waveshare screens.
+**Status:** OPEN (Zac)
+
+## [PAWS-2026-12-15-02] 2026-12-15 | paws-director | Camera and microphone gate for the robot (also PAWS-010)
+**Blocked:** Every camera board found except the Freenove has a microphone on the board. A camera is data capture. The hard rule bars a microphone or data collection on any device a person under 18 could touch. I cannot clear it.
+**Options:** A. Adult-only bench prototype on Zac's desk, home lab only, face tracking on the board, no recording, no cloud, mic never started, never leaves the bench. B. Mic-free parts only, even for the prototype (Freenove, mic not confirmed from the schematic). C. Drop the camera, use distance and touch only.
+**Recommendation:** A with the Freenove board, and Zac's yes that a prototype never reaches a minor. Any shippable version needs its own gate review.
+**Status:** OPEN (Zac)
+
+## [PAWS-2026-12-15-03] 2026-12-15 | paws-director | Confirm PAWS restart (also PAWS-011)
+**Blocked:** The restart reached this desk relayed. PAWS is ACTIVE-UNSCHEDULED, paused 2026-11-12 on Zac's own call, and a relayed quote does not move a held venture. Research only was done. PAWS CLAUDE.md status line not edited.
+**Options:** A. Zac confirms PAWS is active again and says what replaces Post-Production as first focus. B. Keep paused, treat this as a research file.
+**Recommendation:** A if the spend in -01 is approved. Also still open: PAWS-001 task source, PAWS-004 hours per week.
+**Status:** OPEN (Zac)
+
+- 2026-12-15 Zac (PAWS-2026-12-15-01 info): Zac owns NO Waveshare 1.69 screens. Price the screen in: full robot is $79.23 (cheapest start $42.29 has no screen, $64.28 with screen). Still no spend yes given.
+
+## [PAWS-2026-12-15-04] 2026-12-15 | paws-director | Buy plan and screen swap for the PAWS robot (also PAWS-012)
+**Blocked:** Zac owns no Waveshare screens. Fewest orders is two (Freenove plus Adafruit) only if a Freenove 2.8 inch touch screen stands in for the locked Waveshare 1.69 on the prototype. Nothing ordered.
+**Options:** A. Three orders (Freenove, Waveshare, Adafruit), locked screen, 89.32 dollars plus Adafruit and Waveshare shipping (NOT AVAILABLE). B. Two orders (Freenove, Adafruit), 2.8 inch Freenove screen, 90.13 plus Adafruit shipping. C. One Adafruit order with the MEMENTO board, 86.05 plus shipping, analog mic on board. 
+**Recommendation:** B for a prototype, because Scout art is still being reworked and a bigger screen helps. A if the locked screen matters. Gate decision -02 still comes first.
+**Status:** OPEN (Zac)
+
+- 2026-12-15 Zac (PAWS-2026-12-15-02 camera and mic gate): YES "at first". Adult-only bench prototype, home lab network only, face tracking on the board, no recording, no cloud, no LLM. Revisit before any change (recording, network, anyone under 18). Plan pick (PAWS-2026-12-15-04) and spend still open.
+
+- 2026-12-15 Zac (PAWS-2026-12-15-02 update): Zac asked why recording would matter on his own desk prototype. RULING: local recording ALLOWED on the adult-only desk prototype (SD card or his PC). Still need his yes before: cloud upload, any LLM or outside service seeing the video, use on any device a person under 18 touches, or any use on the Columbia County network. PAWS child-safety lock unchanged for products other people use.
+
+## [KDP-2026-12-15-01] 2026-12-15 | kdp-director | COLD TOW comic as a small KDP book: go or no
+**Blocked:** Zac asked for a small paperback or ebook of the comic idea (assumed COLD TOW). Plan is TEST FIRST: color ebook of Issues 1 to 4 (about 28 images), paperback only after. Needs consent from Zac, Matt and Gabby, ownership call, and Issues 2 to 4 written. Color print costs $4.20 at 24 to 40 pages, so a $9.99 paperback nets $1.79.
+**Options:** A. Go on the ebook-first test (consent, 3-panel consistency test, then Issue 1 sample). B. Paperback first. C. No. D. A different comic.
+**Recommendation:** A. Report `KDP\reports\KDP-Comic-Book.md`.
+**Status:** OPEN (Zac)
+
+## [KDP-2026-12-15-02] 2026-12-15 | kdp-director | Comic ebook price vs the $9.99 floor
+**Blocked:** The $9.99 floor is the paperback 50 vs 60 percent cliff. The ebook 70 percent band is $2.99 to $12.99 (new 2026-07-07, KDP help G200634560).
+**Options:** A. Ebook $2.99 to $4.99, paperback stays $9.99 or more. B. Ebook $9.99 or more.
+**Recommendation:** A.
+**Status:** OPEN (Zac)
+
+## [KDP-2026-12-15-03] 2026-12-15 | kdp-director | COLD TOW consent, ownership and pen name
+**Blocked:** Consent from Zac, Matt and Gabby and who owns COLD TOW (WWD partnership, WKP or Zac) are open per clearance. Selling a book depicting them needs both before art starts. Also which pen name.
+**Recommendation:** Close before any panel is generated.
+**Status:** OPEN (Zac)
+
+## [COMIC-2026-12-15-01] 2026-12-15 | market-research | Real Amazon comps for indie comics
+**Blocked:** Amazon is blocked in the Chrome extension and WebFetch gets 503, so no price, rank or review count for any indie KDP comic was retrieved. Composio Amazon tools run about 0.014 dollars a call (figure from a 2026-12-11 lesson, not re-quoted).
+**Recommendation:** Approve a capped pull (about 30 calls, about 0.50 dollars) for 10 to 15 fantasy and urban fantasy comics. Money, so Zac's yes.
+**Status:** OPEN (Zac)
+
+## [COMIC-2026-12-15-02] 2026-12-15 | market-research | Where Issue 1 goes first
+**Blocked:** Evidence gives no support for KDP being the best first home. Free on WWD channels or Webtoon CANVAS first, KDP as the paid collection, is the lower-risk order. Webtoon CANVAS AI-art rule NOT FOUND, must be read before use.
+**Recommendation:** Zac decides after the consent and ownership paper (KDP-2026-12-15-03).
+**Status:** OPEN (Zac)
+
+- 2026-12-15 Zac (KDP-2026-12-15-01, COMIC-2026-12-15-01/-02): COLD TOW comic PARKED. Zac wants a NEW comic idea, to be decided in a big meeting (with the WWD team). Composio Amazon comp pull (about $0.50) NOT approved, do not run. No comic art, no credits. Avatars not likenesses if a comic returns. Reports kept: KDP\reports\KDP-Comic-Book.md, research\comic-market-research-2026-12-15.md.
+
+- 2026-12-15 Zac (AI Studio test drive): IF the test drive is liked, create dedicated agents to RUN the free AI studio (D:\AI Studio) so software-director is not tied up. Not started. Decide after the test-drive result. A new DIVISION would need Zac yes; agents inside an existing department (animation or studio) do not.
+
+## [AISTUDIO-2026-12-15-01] 2026-12-15 | software-director | Voice for the assassin test: no free local voice ran
+**Blocked:** The only free local voice with files on disk is Kokoro-82M (ComfyUI node ON HOLD, FREEAI-2026-12-10-01). Voice Studio (D:\Tools\Voice Studio) has Kokoro and Kitten packages installed but no TTS weights are on disk (only Whisper and pyannote in the HF cache), so any engine there means a new model download. Kokoro stock voices cannot make a designed gravelly rasp. Voice-director prepared the ElevenLabs route: Voice Design prompt (British English, male 40s, very low, gravelly, near whisper to low growl, slow) plus line "[whispers] Stone walls, sleeping guards. The castle already belongs to me." on Eleven v3.
+**Cost (estimate, not retrieved from the connector):** about 175 credits total (about 100 for Voice Design preview, about 74 for the v3 line at 1 credit per character). The exact Voice Design price is read in the ElevenLabs text box before clicking.
+**Options for Zac:** (a) yes to the credit spend, (b) approve one vetted free download for Voice Studio (Kitten TTS Mini about 79 MB or Qwen3-TTS CustomVoice about 3.5 GB, has free-text style control, Apache-2.0), (c) approve the Kokoro node (FREEAI-2026-12-10-01) for a rough scratch read.
+**Status:** OPEN (Zac)
+
+## [AISTUDIO-2026-12-15-01] CLOSED 2026-12-15 | software-director
+Zac said yes to a free Voice Studio. Tested Kitten TTS Mini and Qwen3-TTS (both Apache-2.0, official Hugging Face repos, hashes matched, ClamAV 0 infected). Qwen3-TTS kept and wired at D:\AI Studio\voice, Kitten moved to the Recycle Bin. No ElevenLabs credits, Kokoro add-on untouched. ElevenLabs Voice Design route no longer needed unless Zac wants a different voice.
+**Status:** CLOSED
+
+## [AISTUDIO-MAC-2026-12-15-01] QUEUED 2026-12-15 | software-director
+**Ask (Jarvis):** the Mac queue README hard limit says "No ComfyUI on the Mac" and "do not touch files outside ~/WKP". Job 002 (`jobs/mac-queue/002-comfyui-check-and-install.md`) is a scoped exception (ComfyUI plus one 64 MB model, only in ~/AI-Studio, only when Zac names job 002 and says yes in the Mac session). Amend the README line to name the exception, or leave it and rely on Zac's message.
+**Cost:** $0. **Not blocked:** research, job file and docx are done.
+**Status:** OPEN (Jarvis)
+
+## [AISTUDIO-MAC-2026-12-15-02] QUEUED 2026-12-15 | software-director
+**Ask (Zac, small):** job 002 installs stable torch 2.13.0, not the PyTorch nightly that ComfyUI's Mac doc recommends, because Zac's rule is pinned versions and Mac issue 15793 tested 2.12.1 and 2.13.0. If the Mac run fails on torch, the next step is a nightly, which needs a yes. Also: queue README says Mac has python3.12 and ffmpeg, LOCAL-PATHS says system 3.8.2 and no ffmpeg; the job's check settles it, Jarvis may fix the stale line.
+**Status:** OPEN (Zac, only if the run fails)
