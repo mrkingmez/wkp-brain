@@ -89,3 +89,4 @@ learnings go here.
 - [No audio-only reviews](feedback-no-audio-only-reviews.md) - WWD reviews get no audio-only mp3, FrostCast audio is separate (Zac 2026-12-10)
 - [Zac edit choices are final](feedback-zac-edit-choices-final.md) - never ask him to name or justify anything in his own edit, no blockers; rights note is info only (Zac 2026-12-10)
 - [KDP two books a week](project-kdp-two-a-week.md) - only two new KDP books a week, resets Sunday midnight; plan uploads around it (Zac 2026-12-11)
+- [Job named = approved](feedback-job-named-is-approval.md) - naming a Mac queue job is the go; never ask a second yes, run Part B right after Part A (Zac 2026-12-15)
