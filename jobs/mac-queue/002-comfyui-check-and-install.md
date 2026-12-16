@@ -1,4 +1,5 @@
-STATUS:
+STATUS: DONE 2026-12-15
+Produced ComfyUI v0.48.0 in ~/AI-Studio plus a verified 256x256 upscale on MPS; only a tiny test was run, larger workloads NOT VERIFIED.
 # 002 Mac check, then ComfyUI only plus one small upscale test
 
 ## READ FIRST: permission and order
