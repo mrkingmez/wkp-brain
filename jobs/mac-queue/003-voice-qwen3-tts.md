@@ -1,4 +1,5 @@
-STATUS: (blank until done)
+STATUS: DONE 2026-12-15
+Produced 3 wavs via Qwen3-TTS on M1 MPS (bfloat16, first attempt); sound by ear NOT VERIFIED. Guard command in this file needs options before `cmd`.
 # 003 Voice on the Mac: Qwen3-TTS, one test line
 
 ## READ FIRST: permission and order
