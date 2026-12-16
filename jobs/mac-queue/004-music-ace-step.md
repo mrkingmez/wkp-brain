@@ -1,4 +1,5 @@
-STATUS: (blank until done)
+STATUS: STOPPED 2026-12-16 at step 7, DiT load pushed this 16 GB Mac into swap (guard tripped twice); no clip.
+Installed and hash-verified ACE-Step 1.5 plus all four model folders in ~/AI-Studio; server needs acestep-5Hz-lm-1.7B even with LM off. See RESULT.
 # 004 Music on the Mac: ACE-Step 1.5, one 10 second clip
 
 ## READ FIRST: permission and order
