@@ -14,7 +14,8 @@ import validator
 from kdp_puzzles import book, specs
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CONFIGS = sorted(glob.glob(os.path.join(ROOT, "configs", "*.json")))
+CONFIGS = [p for p in sorted(glob.glob(os.path.join(ROOT, "configs", "*.json")))
+           if json.load(open(p, encoding="utf-8")).get("mode") != "coloring"]   # coloring books have their own tests
 BANNED = re.compile("ken" + "ken|mur" + "dle", re.I)   # split so this file does not match itself
 
 
@@ -167,7 +168,10 @@ def test_built_books_validate_if_present():
     books = os.path.join(os.path.dirname(os.path.dirname(ROOT)), "KDP", "books")
     pdfs = glob.glob(os.path.join(books, "*", "interior.pdf"))
     for pdf in pdfs:
-        rep = validator.validate(pdf, os.path.join(os.path.dirname(pdf), "manifest.json"))
+        mf = os.path.join(os.path.dirname(pdf), "manifest.json")
+        if os.path.exists(mf) and json.load(open(mf, encoding="utf-8")).get("mode") == "coloring":
+            continue          # coloring books are checked by coloring_validator.py
+        rep = validator.validate(pdf, mf)
         assert rep["ok"], (pdf, rep["errors"][:5])
         assert rep["info"]["pages"] in (110, 112)
 

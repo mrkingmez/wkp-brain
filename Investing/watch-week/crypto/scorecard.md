@@ -6,7 +6,7 @@ Robinhood items verified: 0 of 13 (stop support, resting limit, fee route, minim
 
 ## Coverage
 
-Scans 735 from 2026-12-01T14:30:01Z to 2026-12-13T23:06:20Z. Watched about 62 percent of the period. OFFLINE gaps: 6. PARTIAL: under the coverage floor of 80 percent.
+Scans 990 from 2026-12-01T14:30:01Z to 2026-12-17T04:07:17Z. Watched about 66 percent of the period. OFFLINE gaps: 7. PARTIAL: under the coverage floor of 80 percent.
 
 ## Ledger zac_60  (Zac can act, starting equity 60)
 
@@ -52,14 +52,14 @@ Entries 9, closed 9, average R -0.69, trades over 1.5R lost: 0.
 
 ## Buy and hold BTC over the same days (the first comparison)
 
-Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -21.09 percent (2026-12-01T14:30:01Z to 2026-12-13T23:06:20Z).
+Buy at the first good ask plus 30 bps, sell at the last good bid minus 30 bps: -25.72 percent (2026-12-01T14:30:01Z to 2026-12-17T04:07:17Z).
 
 ## Counting
 
-Counted decisions (score 70 or higher, once per setup run): 38. Plumbing check needs 20, an edge claim needs 50 counted trades.
-Decision lines by action: DROPPED 8, EXIT 19, FILL 19, NO_SETUP 491, OFFLINE 6, REVISION 496, SCAN 735, SIGNAL 15, SIGNAL_QUEUED 27, SKIP 85, STALE_MARK 9
-Top skip and unknown reasons: weekend or low-liquidity hours (32); already holding or waiting on this pair (18); watch day (Mon) (10); GAP (8); score 68.0 under 70, no trade (3); score 33.0 under 70, no trade (3); score 68.2 under 70, no trade (3); score 38.0 under 70, no trade (2)
-Cost to risk at F95 on evaluated setups: median 0.79 R (a value over 1 R means the documented fee alone exceeds the planned risk).
+Counted decisions (score 70 or higher, once per setup run): 41. Plumbing check needs 20, an edge claim needs 50 counted trades.
+Decision lines by action: DROPPED 8, EXIT 19, FILL 19, NO_SETUP 670, OFFLINE 7, REVISION 496, SCAN 990, SIGNAL 15, SIGNAL_QUEUED 27, SKIP 99, STALE_MARK 9, UNKNOWN 3
+Top skip and unknown reasons: weekend or low-liquidity hours (35); already holding or waiting on this pair (18); watch day (Mon) (10); GAP (8); score 38.0 under 70, no trade (4); score 68.0 under 70, no trade (3); score 33.0 under 70, no trade (3); score 68.2 under 70, no trade (3)
+Cost to risk at F95 on evaluated setups: median 0.81 R (a value over 1 R means the documented fee alone exceeds the planned risk).
 
 ## Open now
 

@@ -1,0 +1,11 @@
+{
+ "t_utc": "2026-12-17T04:47:17Z",
+ "event": "OK",
+ "task_state": "",
+ "restart_started": false,
+ "auto_restart_setting": false,
+ "last_scan_age_min": 9.9,
+ "stale": false,
+ "open_positions": {},
+ "unprotected": false
+}

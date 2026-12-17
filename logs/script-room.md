@@ -73,3 +73,6 @@ No em dashes seen (manual read). slop_check.py NOT RUN (no shell tool in this ru
 
 2026-12-15 | comic pitches | GENERATE | pass 1 | five benches (originality, clearance, dialogue, structure, devils-advocate) | elapsed about 25 min
 2026-12-15 | comic pitches | GENERATE | pass 2 | five benches (originality, clearance, dialogue, devils-advocate, clearance-03) plus final fix | elapsed about 45 min
+2026-12-16 comic pitches round 2 PASS 1 of 2 (draft-01, benches originality-01 clearance-01 dialogue-01 structure-01, fix to draft-02), elapsed time not recorded
+2026-12-16 comic pitches round 2 PASS 2 of 2 (draft-02, benches originality-02 clearance-02 dialogue-02 structure-02, fix to draft-03; then devils-advocate, clearance-03 name check, final assembly), elapsed time not recorded
+2026-12-16 KDP coloring book 1 (Scripture and Peace) listing copy and front matter: copywriting desk draft (brief D:\WKP\scratch\kdp-coloring-copy\brief.md), marketing-director judgment pass (3 edits: stone wall scene match, article fix, category name), slop_check exit 0 on both files. Single desk pass, NOT the two-pass script gate (not a script). qa-director not run.

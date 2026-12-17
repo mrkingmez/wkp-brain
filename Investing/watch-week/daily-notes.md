@@ -79,3 +79,33 @@
 - Data failures: 0 lines.
 - End of state file, main ledger: cash 99934.16, open positions none, pending signals none.
 - End of state file, Zac-can-act ledger: cash 100024.87, open positions none, pending signals none.
+
+## 2026-12-14 (ET)
+- Scans: 384. Evaluation lines: 7260. Fresh: 140. COUNTED decisions: 0.
+- Actions today: REGIME 1, SKIP 7278, WATCH 3
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7260.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 5770 (in each decisions.jsonl line).
+- Data failures: 40 lines.
+- End of state file, main ledger: cash 99934.16, open positions none, pending signals none.
+- End of state file, Zac-can-act ledger: cash 100024.87, open positions none, pending signals none.
+
+## 2026-12-15 (ET)
+- Scans: 382. Evaluation lines: 7220. Fresh: 140. COUNTED decisions: 1.
+- Actions today: CANCEL 2, LEDGER_SKIP 1, REGIME 1, SKIP 7234, TRADE 2, WATCH 5
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7220.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 5984 (in each decisions.jsonl line).
+- Data failures: 20 lines.
+- End of state file, main ledger: cash 99934.16, open positions none, pending signals none.
+- End of state file, Zac-can-act ledger: cash 100024.87, open positions none, pending signals META.
+
+## 2026-12-16 (ET)
+- Scans: 379. Evaluation lines: 7140. Fresh: 140. COUNTED decisions: 1.
+- Actions today: CANCEL 2, REGIME 1, SKIP 7158, TRADE 1, WATCH 3
+- Config hash on today's lines: b559c847b5717f4a. Regime tags on evaluation lines: RANGE 7140.
+- Kill switch tripped today: no. Weekly loss limit hit today: no.
+- Alpaca request ids recorded: 6077 (in each decisions.jsonl line).
+- Data failures: 20 lines.
+- End of state file, main ledger: cash 99934.16, open positions none, pending signals none.
+- End of state file, Zac-can-act ledger: cash 100024.87, open positions none, pending signals META.

@@ -106,19 +106,23 @@ def net_result(entry_fill, exit_fill, c):
     back = qty * exit_fill * (1 - fee)
     return back - c["stake_usd"], (back / c["stake_usd"] - 1) * 100
 
-def check_exit(tr, bid, now, c, gap):
+def check_exit(tr, bid, now, c, gap, low=None):
     tr["peak"] = max(tr["peak"], bid)
     tr["last_bid"] = bid
     why = None
     if bid <= tr["stop"]:
         why = "stop"
+    elif low is not None and low <= tr["stop"]:
+        why = "stop (low touched it between checks)"  # step 2: a spike through the stop and back is a real stop-out
     elif tr["peak"] >= tr["entry_fill"] * (1 + c["trail_arm_pct"] / 100) and bid <= tr["peak"] * (1 - c["trail_give_pct"] / 100):
         why = f"trailing exit ({c['trail_give_pct']}% off the high)"
     elif now - tr["t_in"] >= c["time_stop_days"] * 86400:
         why = f"time stop {c['time_stop_days']} days"
     if not why:
         return
-    fill = bid * (1 - c["slippage_pct_each_side"] / 100)
+    # step 2: a stop fills at the WORSE of the stop price and the current bid, then slippage
+    base = min(bid, tr["stop"]) if why.startswith("stop") else bid
+    fill = base * (1 - c["slippage_pct_each_side"] / 100)
     usd, pct = net_result(tr["entry_fill"], fill, c)
     tr.update(status="CLOSED", t_out=now, exit_fill=fill, why_out=why + (" (after PC/program gap)" if gap else ""),
               net_usd=round(usd, 2), net_pct=round(pct, 1))
@@ -196,6 +200,61 @@ def run(st, get, now, c, pause=time.sleep):
                 "why_in": f"up {s['chg']:.0f}% in 24h, volume {s['ratio']:.1f}x normal, ${s['usd']:,.0f}, stop -{stop:.0f}%"})
     st["last_run"] = now
 
+def exits_only(st, get, now, c, pause=time.sleep):
+    """Step 1 (2026-12-14): check ONLY the open trades' exits. No flags, no entries, no universe refresh.
+    Runs every minute from the WKT-Trend-Exits task. Same check_exit rule as the 15-minute run."""
+    last = st.get("last_exit_check", 0)
+    gap = bool(last) and now - last > c.get("exit_gap_minutes", 5) * 60
+    if gap:
+        st["notes"].append(f"{iso(now)} exit monitor OFFLINE gap since {iso(last)}: a stop in that time was not seen")
+    for tr in st["trades"]:
+        if tr["status"] == "OPEN":
+            try:
+                pause(c["pause_seconds"])
+                bid = num(get(f"{CB}/products/{tr['coin']}-USD/ticker").get("bid"))
+                low = None
+                try:
+                    since = max(last or 0, tr["t_in"])
+                    cs = get(f"{CB}/products/{tr['coin']}-USD/candles?granularity=60&start="
+                             f"{datetime.fromtimestamp(since - 60, timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}&end="
+                             f"{datetime.fromtimestamp(now, timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}")
+                    lows = [k[1] for k in cs if k[0] + 60 > since and num(k[1])]
+                    low = min(lows) if lows else None
+                except Exception:
+                    pass  # no minute candles this time: the plain bid check still runs
+                if bid:
+                    check_exit(tr, bid, now, c, gap, low)
+            except Exception as e:
+                st["notes"].append(f"{iso(now)} {tr['coin']} exit check failed ({type(e).__name__})")
+    st["last_exit_check"] = now
+
+class Lock:
+    """Single writer for state.json. The minute monitor and the 15-minute run both write it."""
+    def __init__(self, path, wait=40, stale=300):
+        self.path, self.wait, self.stale, self.fd = path, wait, stale, None
+    def __enter__(self):
+        end = time.time() + self.wait
+        while True:
+            try:
+                self.fd = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                return self
+            except FileExistsError:
+                try:
+                    if time.time() - os.path.getmtime(self.path) > self.stale:
+                        os.remove(self.path)
+                        continue
+                except OSError:
+                    pass
+                if time.time() > end:
+                    raise TimeoutError("state.lock busy")
+                time.sleep(1)
+    def __exit__(self, *a):
+        os.close(self.fd)
+        try:
+            os.remove(self.path)
+        except OSError:
+            pass
+
 def write_csv(path, header, rows):
     try:
         with open(path, "w", newline="", encoding="utf-8-sig") as fh:
@@ -238,20 +297,35 @@ def main():
         c = json.load(fh)
     out = os.path.abspath(OUT)
     os.makedirs(out, exist_ok=True)
-    path = os.path.join(out, "state.json")
-    st = new_state()
-    if os.path.exists(path):
-        with open(path) as fh:
-            st = json.load(fh)  # a damaged file stops the run; history is never overwritten with an empty one
+    only = "--exits-only" in sys.argv
     try:
-        run(st, http_get, time.time(), c)
-    except Exception as e:
-        st["notes"].append(f"{iso(time.time())} run failed: {type(e).__name__}: {str(e)[:100]}")
-    st["notes"] = st["notes"][-200:]
-    with open(path + ".tmp", "w") as fh:
-        json.dump(st, fh)
-    os.replace(path + ".tmp", path)
-    report(st, out, c)
+        lock = Lock(os.path.join(out, "state.lock"), wait=5 if only else 40)
+        lock.__enter__()
+    except TimeoutError:
+        return  # the other run is writing; this minute is skipped, the next one catches up
+    try:
+        path = os.path.join(out, "state.json")
+        st = new_state()
+        if os.path.exists(path):
+            with open(path) as fh:
+                st = json.load(fh)  # a damaged file stops the run; history is never overwritten with an empty one
+        try:
+            if only:
+                if any(t["status"] == "OPEN" for t in st["trades"]):
+                    exits_only(st, http_get, time.time(), c)
+                else:
+                    st["last_exit_check"] = time.time()
+            else:
+                run(st, http_get, time.time(), c)
+        except Exception as e:
+            st["notes"].append(f"{iso(time.time())} run failed: {type(e).__name__}: {str(e)[:100]}")
+        st["notes"] = st["notes"][-200:]
+        with open(path + ".tmp", "w") as fh:
+            json.dump(st, fh)
+        os.replace(path + ".tmp", path)
+        report(st, out, c)
+    finally:
+        lock.__exit__()
 
 if __name__ == "__main__":
     main()

@@ -335,6 +335,34 @@ Keep his face, glasses, costume, table, hearth, light and the chair design, a he
 Redo if you see: a seat facing away, the hand off the chair, a redesigned chair, a changed face or room.
 
 
+#### 25. PIC9-Chair-seat-low.png   (16:9)
+
+OPTIONAL end frame for the Ending shot (Part 3). Part 5 lists no last picture for that shot, so this gives the lowering view a place to land. Not required, and the video prompts are unchanged.
+
+Attach: 1) PIC8-Chair-out.png (the picture being edited)
+
+```
+Change: the view has lowered and moved closer, so the empty chair seat fills the lower half of the frame and he stands behind it at the top of the frame, head level, his left hand still on the top of the chair back.
+Keep his face, glasses, costume, table, hearth, light and the chair design, a heavy dark oak chair with a high back of two wide slats and a flat plank seat, as in the source. Realistic cinematic fantasy, soft painted finish, warm amber firelight against cold moonlit blue, soft volumetric light, fine film grain.
+```
+
+Redo if you see: the chair seat facing away, the hand off the chair, anything on the seat, a changed face or chair design.
+
+
+#### 26. PIC6b-ReelDon-turned.png   (16:9)
+
+OPTIONAL end frame for the hooded-man shot (Prompt 6). Part 5 lists no last picture for that shot. Not required, and the video prompts are unchanged.
+
+Attach: 1) PIC6-Oracle-ReelDon.png (the picture being edited)
+
+```
+Change: the hooded figure's head has turned toward the viewer and holds that look, face deep in the shadow of the hood, firelight glinting on the round brass badge on his chest.
+Keep the woman, her seat, the maps and scrolls, the timber post, the small dark clay cup, the room and light as in the source. Realistic cinematic fantasy, soft painted finish, warm amber firelight against cold moonlit blue, soft volumetric light, fine film grain.
+```
+
+Redo if you see: his face revealed, the badge hidden, the woman looking at the viewer, a changed room.
+
+
 ## Part 2. Shot list, with Matt's words
 
 

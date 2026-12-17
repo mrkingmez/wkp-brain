@@ -142,7 +142,7 @@ a { color: inherit; }
 .panel-scoreboard { grid-column: 1; grid-row: 2; }
 .panel-news { grid-column: 1; grid-row: 3; }
 .panel-pickem { grid-column: 2; grid-row: 1 / span 3; align-self: start; }
-.panel-dfs { grid-column: 1 / -1; grid-row: 4; }
+.panel-dfs { grid-column: 1 / -1; grid-row: 7; }
 
 @media (max-width: 960px) {
   .grid { grid-template-columns: minmax(0, 1fr); padding: 12px 12px 28px; gap: 12px; }

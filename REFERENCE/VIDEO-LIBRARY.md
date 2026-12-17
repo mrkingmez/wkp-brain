@@ -17,9 +17,10 @@ title, series, episode, date, date_basis, status, youtube_id, local_path, upload
 ## URL pattern
 `https://www.youtube.com/watch?v=<ID>`. Shorts: `https://www.youtube.com/shorts/<ID>`.
 
-## Latest FrostCast (read from disk 2026-11-21, EP 123 added 2026-12-02 by wwd-director)
+## Latest FrostCast (read from disk 2026-11-21, EP 123 added 2026-12-02, EP 125 added 2026-12-16 by wwd-director)
 | EP | Recorded | Title (from file name) | ID |
 |---|---|---|---|
+| 125 | Wed 2026-12-16 | Will Avengers Doomsday DETHRONE Spiderman Brand New Day? (file name) | NOT KNOWN |
 | 124 | Wed 2026-12-09 | RIP Frank Miller / Godzilla Supernova / Spaceballs 2 / Spider-Verse trailers (file name) | NOT KNOWN |
 | 123 | Wed 2026-12-02 | We're gonna miss you Sir Michael Caine / Star Fighter Trailer FIRST look | hU3iGCwiaWg |
 | 122 | Wed 2026-11-25 | The Doomsday hype is REAL / Hunger Games not starved at Box Office | zzNH6ZbC8u8 |
@@ -28,7 +29,7 @@ title, series, episode, date, date_basis, status, youtube_id, local_path, upload
 | 119 | Wed 2026-11-04 | Godzilla UNLEASHES on the Box Office | VevRb1Ep9Wc |
 | 118 | published 2026-10-29 | James Gunn fires back after Clayface "Flop" | kYsixGzX3PQ |
 
-Next: **EP 125, Wed 2026-12-16, 9 PM** (every Wednesday; calendar NOT VERIFIED). EP 124 recorded 2026-12-09, chain done by wwd-director. Newest FrostCast ID held is EP 123 `hU3iGCwiaWg` (2026-12-07).
+Next: **EP 126, Wed 2026-12-23, 9 PM** (every Wednesday; calendar NOT VERIFIED). EP 125 recorded 2026-12-16 (chain run by wwd-director), EP 124 recorded 2026-12-09. Newest FrostCast ID held is EP 123 `hU3iGCwiaWg` (2026-12-07).
 
 ## In production or just finished (not in the live list)
 

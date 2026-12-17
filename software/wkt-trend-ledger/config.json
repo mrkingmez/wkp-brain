@@ -9,5 +9,5 @@
  "trail_arm_pct": 15, "trail_give_pct": 20, "time_stop_days": 3,
  "fee_pct_each_side": 0.95, "slippage_pct_each_side": 0.30,
  "ran_pct": 20, "failed_pct": 10, "judge_hours": 72, "follow_days": 7,
- "max_new_checks": 12, "pause_seconds": 0.4, "gap_minutes": 45
+ "max_new_checks": 12, "pause_seconds": 0.4, "gap_minutes": 45, "exit_gap_minutes": 5
 }

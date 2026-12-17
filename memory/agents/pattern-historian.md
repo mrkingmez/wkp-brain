@@ -10,3 +10,4 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 
 ## Lessons
 - 2026-12-08 | Check replay\HOLDOUT.md against the ordered date span before running, and write down which held-out months a descriptive study has now seen. | evidence: the order's 2022-2025 span included reserved Feb, May, Aug, Nov; replay\patterns\2026-12-08-gap-study-PREREG.md | NEW
+- 2026-12-14 | When a vendored copy of the watcher feeds a study, assert its config equals the live config.yaml on every rule key, and write the prereg before the first run; a cost of 30 bps against a 2 x hourly ATR stop dominates every regime split, so always show 5 and 30 bps side by side | evidence: upgrade-2026-12-14\pattern-pullback-falling-markets.md | NEW

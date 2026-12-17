@@ -230,3 +230,7 @@ morning pull     launchd agent com.wkp.morning-pull, 6:00 AM daily (runs on wake
                  plist ~/Library/LaunchAgents/com.wkp.morning-pull.plist
                  log   ~/Library/Logs/wkp-morning-pull.log
                  (Zac 2026-12-13. Off: launchctl bootout gui/$(id -u)/com.wkp.morning-pull)
+
+## Comic book page guides (Zac 2026-12-15)
+comic page guides = P:\03 Warrior King Publishing\Working Books\Comic Book pannels\
+                 Zac: these are the GUIDE for assembling comic pages (layout, panel flow, bubble placement), not final art. Subfolders: 1 (120 blank slanted-panel pages with bubbles, 816x1056), 4BlankComicBook_8.5X11_111p_Bleed (111 blank 8.5x11 pages with bleed, closest to KDP-ready), Big-Blank-Comic-Pages-7759190, City-on-Comic-Page-19663878, Comic-Book-Creator-4088446, Comic-Cover-and-pages-Pop-15935952 (purchased stock packs, LICENSE TERMS NOT CHECKED, do not publish their art), Cover (3 PDFs). The sample page "comic book layout -color- 25.png" has watermarked stock art, layout reference only. Pages are 96 dpi, too small for print, use as layout guides; build final pages at 2550x3300 (8.5x11 at 300 dpi) or the chosen trim.

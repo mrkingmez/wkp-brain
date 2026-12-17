@@ -1,0 +1,57 @@
+{
+ "_how_to": "Set enabled to true or false on a room, then run: python build.py. A room that is false is not built: no page, no menu link, no door on Home, no sitemap line. See HOW-TO-VENTURE-ROOMS.md.",
+ "rooms": [
+  {
+   "id": "frostcast",
+   "enabled": true,
+   "menu": "FrostCast",
+   "items": [
+    {
+     "ep": 123,
+     "title": "We're gonna miss you Sir Michael Caine | Star Fighter Trailer FIRST look | FrostCast Episode 123",
+     "date": "2026-12-03",
+     "youtube_id": "hU3iGCwiaWg"
+    },
+    {
+     "ep": 122,
+     "title": "The Doomsday hype is REAL | Hunger Games not starved at Box Office | FrostCast Episode 122",
+     "date": "2026-11-26",
+     "youtube_id": "zzNH6ZbC8u8"
+    },
+    {
+     "ep": 121,
+     "title": "The name's Edwa-- er Bond | Snyderverse 2.0 | FrostCast Episode #121",
+     "date": "2026-11-19",
+     "youtube_id": "JmPNdwy7hR4"
+    },
+    {
+     "ep": 120,
+     "title": "James Gunn is James GONE | FrostCast Episode 120",
+     "date": "2026-11-12",
+     "youtube_id": "RSr9ArupH2o"
+    },
+    {
+     "ep": 119,
+     "title": "Godzilla UNLEASHES on the Box Office | FrostCast Episode 119",
+     "date": "2026-11-05",
+     "youtube_id": "VevRb1Ep9Wc"
+    }
+   ],
+   "links": []
+  },
+  {
+   "id": "books",
+   "enabled": false,
+   "menu": "Books",
+   "items": [],
+   "links": []
+  },
+  {
+   "id": "latest",
+   "enabled": false,
+   "menu": "Latest",
+   "items": [],
+   "links": []
+  }
+ ]
+}

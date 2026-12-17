@@ -18,7 +18,8 @@ One line per piece of work Jarvis did inline: date, what, why (platform limit, 3
 - 2026-12-04 Agent progress report (5:30 PM cron) run by chief-of-staff. Output: reports\Agent-Progress-and-Lessons-2026-12-04.md, docx in D:\WKP Reports\Agent Progress\.
 2026-12-05 | wkp-saturday-wrap ran (Zac, on demand) | reports/saturday/2026-12-05-saturday-wrap.md, docx in D:\WKP Reports\Saturday Wrap\ | calendar WWD+personal read; not committed
 
-- 2026-12-07 (inline): added media ignore rules to .gitignore and moved two bad-path stray files (Doom run sheet notes to WWDeports, a tester output to scratch) so the commit Zac asked for would push. Why inline: repo housekeeping.
+- 2026-12-07 (inline): added media ignore rules to .gitignore and moved two bad-path stray files (Doom run sheet notes to WWD
+eports, a tester output to scratch) so the commit Zac asked for would push. Why inline: repo housekeeping.
 
 - 2026-12-08 (inline): stopped tracking Investing\watch-week\decisions.jsonl in git (file stays on disk, gzip copy in snapshots\) per trading-director size estimate. Why inline: repo housekeeping for the push Zac ordered.
 
@@ -27,3 +28,9 @@ One line per piece of work Jarvis did inline: date, what, why (platform limit, 3
 2026-12-12 | wkp-saturday-wrap (inline, scheduled 5:30 AM run) | reports/saturday/2026-12-12-saturday-wrap.md, docx in D:\WKP Reports\Saturday Wrap\ | all calendars read, YouTube feed checked, numbers from weekly-2026-12-11; no qa-director pass; not committed, not sent
 
 2026-12-12 | daily rollup (inline, jarvis skill, Zac) | logs/daily-rollup.md new section, dated line under INFRA-2026-11-12-01 | why inline: log housekeeping, no agents started
+
+2026-12-13 | daily rollup (inline, jarvis skill, Zac) | logs/daily-rollup.md new section, INFRA-2026-12-10-01 marked DECIDED with dated line, dated line on GOVBID-2026-12-11-01 | why inline: log housekeeping, no agents started
+
+2026-12-14 | wkp-monday-brief (inline, scheduled 5:30 AM run) | reports/monday/WKP Monday Brief 2026-12-14.md, docx in D:\WKP Reports\Monday Brief\ | four calendars plus Red Wings read; weather open-meteo; numbers from weekly-2026-12-11; ESPN NHL tool returned the wrong team (calendar used); most TV not checked; hockey search found no game this week; no qa-director pass; not committed, not sent
+
+2026-12-14 | daily rollup (inline, jarvis skill, Zac) | logs/daily-rollup.md new section, dated line on INFRA-2026-11-12-01, new INFRA-2026-12-14-01 (scratch) | why inline: log housekeeping, no agents started

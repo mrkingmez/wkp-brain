@@ -23,11 +23,34 @@ def default_out(name):
     return os.path.join(os.path.dirname(os.path.dirname(HERE)), "KDP", "books", name)
 
 
+def build_coloring(cfg, out, a):
+    from kdp_puzzles import coloring
+    import coloring_validator
+    t0 = time.time()
+    try:
+        pdf, man = coloring.build(cfg, out, art_dir=a.art)
+    except (KeyError, TypeError, ValueError, AttributeError, OSError) as e:
+        print(f"BUILD FAILED: {type(e).__name__}: {e}")
+        return 2
+    print(f"built {pdf}: {man['pages']} pages, {man['scene_count']} scenes, spine {man['spine_in_white']} in "
+          f"(white paper), {time.time() - t0:.0f} s")
+    for s in man["scenes"]:
+        for w in s["art"]["warnings"]:
+            print(f"  NOTE scene {s['n']}: {w}")
+    if a.no_validate:
+        return 0
+    rep = coloring_validator.validate(pdf, os.path.join(out, "manifest.json"), a.allow_placeholders)
+    coloring_validator.print_report(rep)
+    return 0 if rep["ok"] else 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("config")
     ap.add_argument("--out", help="output folder (default <repo>\\KDP\\books\\<name>)")
     ap.add_argument("--no-validate", action="store_true")
+    ap.add_argument("--art", help="coloring books: folder holding Scripture-01.png ... (default: art_dir in the config)")
+    ap.add_argument("--allow-placeholders", action="store_true", help="coloring books: let test text and a missing author pass")
     a = ap.parse_args(argv)
     with open(a.config, encoding="utf-8") as f:
         cfg = json.load(f)
@@ -37,6 +60,8 @@ def main(argv=None):
             cfg["author"] = f.read().strip()
     out = a.out or default_out(cfg["name"])
     t0 = time.time()
+    if cfg.get("mode") == "coloring":
+        return build_coloring(cfg, out, a)
     try:
         pdf, man = book.build(cfg, out)
     except (KeyError, TypeError, ValueError, AttributeError) as e:

@@ -1,26 +1,21 @@
 {
- "generated_at": "2026-12-13T23:08:41.368509+00:00",
+ "generated_at": "2026-12-15T04:08:31.060820+00:00",
  "week": 14,
- "games_live": true,
+ "games_live": false,
  "notes": [
   "No entries file in D:\\Draft Kings\\Week 14."
  ],
  "entries": [],
  "games": [
   {
-   "teams": "LV@LAC",
-   "state": "in",
-   "detail": "3:53 - 3rd Quarter"
+   "teams": "JAX@PIT",
+   "state": "post",
+   "detail": "Final"
   },
   {
-   "teams": "SF@LAR",
-   "state": "in",
-   "detail": "10:38 - 3rd Quarter"
-  },
-  {
-   "teams": "SEA@NYG",
-   "state": "in",
-   "detail": "14:14 - 3rd Quarter"
+   "teams": "NE@MIN",
+   "state": "post",
+   "detail": "Final"
   },
   {
    "teams": "CIN@KC",
@@ -68,19 +63,24 @@
    "detail": "Final"
   },
   {
-   "teams": "GB@BUF",
-   "state": "pre",
-   "detail": "Sun, December 13th at 8:20 PM EST"
-  },
-  {
-   "teams": "NE@MIN",
+   "teams": "LV@LAC",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "JAX@PIT",
-   "state": "pre",
-   "detail": "Mon, December 14th at 8:15 PM EST"
+   "teams": "SF@LAR",
+   "state": "post",
+   "detail": "Final"
+  },
+  {
+   "teams": "SEA@NYG",
+   "state": "post",
+   "detail": "Final"
+  },
+  {
+   "teams": "GB@BUF",
+   "state": "post",
+   "detail": "Final"
   }
  ]
 }

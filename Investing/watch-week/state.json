@@ -104,9 +104,9 @@
  ],
  "config_hash": "b559c847b5717f4a",
  "day": {
-  "date": "2026-12-11",
+  "date": "2026-12-16",
   "killed": false,
-  "start_equity": 98871.06666765752
+  "start_equity": 99934.16442387326
  },
  "day_trades": [
   "2026-12-01",
@@ -137,77 +137,77 @@
   "XOM": null
  },
  "evaluated": {
-  "AAPL": "2026-12-11T19:00:00Z",
-  "AMD": "2026-12-11T19:00:00Z",
-  "AMZN": "2026-12-11T19:00:00Z",
-  "COST": "2026-12-11T19:00:00Z",
-  "DIA": "2026-12-11T19:00:00Z",
-  "GOOGL": "2026-12-11T19:00:00Z",
-  "IWM": "2026-12-11T19:00:00Z",
-  "JPM": "2026-12-11T19:00:00Z",
-  "META": "2026-12-11T19:00:00Z",
-  "MSFT": "2026-12-11T19:00:00Z",
-  "NVDA": "2026-12-11T19:00:00Z",
-  "QQQ": "2026-12-11T19:00:00Z",
-  "SPY": "2026-12-11T19:00:00Z",
-  "TSLA": "2026-12-11T19:00:00Z",
-  "UNH": "2026-12-11T19:00:00Z",
-  "XLE": "2026-12-11T19:00:00Z",
-  "XLF": "2026-12-11T19:00:00Z",
-  "XLK": "2026-12-11T19:00:00Z",
-  "XLV": "2026-12-11T19:00:00Z",
-  "XOM": "2026-12-11T19:00:00Z"
+  "AAPL": "2026-12-16T19:00:00Z",
+  "AMD": "2026-12-16T19:00:00Z",
+  "AMZN": "2026-12-16T19:00:00Z",
+  "COST": "2026-12-16T19:00:00Z",
+  "DIA": "2026-12-16T19:00:00Z",
+  "GOOGL": "2026-12-16T19:00:00Z",
+  "IWM": "2026-12-16T19:00:00Z",
+  "JPM": "2026-12-16T19:00:00Z",
+  "META": "2026-12-16T19:00:00Z",
+  "MSFT": "2026-12-16T19:00:00Z",
+  "NVDA": "2026-12-16T19:00:00Z",
+  "QQQ": "2026-12-16T19:00:00Z",
+  "SPY": "2026-12-16T19:00:00Z",
+  "TSLA": "2026-12-16T19:00:00Z",
+  "UNH": "2026-12-16T19:00:00Z",
+  "XLE": "2026-12-16T19:00:00Z",
+  "XLF": "2026-12-16T19:00:00Z",
+  "XLK": "2026-12-16T19:00:00Z",
+  "XLV": "2026-12-16T19:00:00Z",
+  "XOM": "2026-12-16T19:00:00Z"
  },
  "journal": null,
  "last_equity": 99934.16442387326,
  "last_kill_date": null,
  "marks": {
-  "AAPL": 338.925,
-  "AMD": 421.06,
-  "AMZN": 252.335,
-  "COST": 1050.68,
-  "DIA": 490.465,
-  "GOOGL": 268.865,
-  "IWM": 263.6,
-  "JPM": 303.09,
-  "META": 687.47,
-  "MSFT": 440.165,
-  "NVDA": 127.77,
-  "QQQ": 641.155,
-  "SPY": 705.9,
-  "TSLA": 349.44,
-  "UNH": 341.19,
-  "XLE": 58.78,
-  "XLF": 54.305,
-  "XLK": 156.275,
-  "XLV": 179.47,
-  "XOM": 152.335
+  "AAPL": 327.315,
+  "AMD": 456.69,
+  "AMZN": 250.625,
+  "COST": 1014.33,
+  "DIA": 480.105,
+  "GOOGL": 266.21,
+  "IWM": 258.8,
+  "JPM": 292.14,
+  "META": 679.51,
+  "MSFT": 423.23,
+  "NVDA": 123.595,
+  "QQQ": 640.605,
+  "SPY": 697.485,
+  "TSLA": 365.06,
+  "UNH": 338.83,
+  "XLE": 57.225,
+  "XLF": 53.2,
+  "XLK": 157.025,
+  "XLV": 176.465,
+  "XOM": 146.82
  },
- "next_decision": 60785,
+ "next_decision": 82477,
  "next_trade": 10,
  "pending": {},
  "positions": {},
  "regime": {
-  "date": "2026-12-11",
+  "date": "2026-12-16",
   "detail": {
-   "atr_pct": 1.8596,
-   "atr_pct_median": 0.9522,
+   "atr_pct": 1.8811,
+   "atr_pct_median": 1.0519,
    "breadth": 0.05,
    "breadth_symbols": 20,
-   "close": 703.47,
+   "close": 688.52,
    "daily_bars": 274,
-   "last_daily_bar_date": "2026-12-10",
+   "last_daily_bar_date": "2026-12-15",
    "slope_up": false,
-   "sma_fast": 750.1312,
-   "sma_slow": 735.2414
+   "sma_fast": 745.7822,
+   "sma_slow": 735.3886
   },
   "tag": "RANGE"
  },
  "starting_equity": 100000.0,
  "week": {
   "blocked": false,
-  "start": "2026-12-07",
-  "start_equity": 99317.193158757
+  "start": "2026-12-14",
+  "start_equity": 99934.16442387326
  },
  "zac": {
   "cash": 100024.87172273503,
@@ -314,9 +314,9 @@
    }
   ],
   "day": {
-   "date": "2026-12-11",
+   "date": "2026-12-16",
    "killed": false,
-   "start_equity": 98580.53298547035
+   "start_equity": 100024.87172273503
   },
   "day_trades": [
    "2026-12-04",
@@ -326,13 +326,32 @@
   "last_equity": 100024.87172273503,
   "last_kill_date": null,
   "next_trade": 10,
-  "pending": {},
+  "pending": {
+   "META": {
+    "atr": 9.703420906407265,
+    "config_hash": "b559c847b5717f4a",
+    "decision_id": "D077028",
+    "entry_ref": 667.67,
+    "parts": {
+     "base": 55,
+     "market_mood": -8.0,
+     "momentum_turn": 8,
+     "rsi_reset": 10,
+     "trend_strength": 0,
+     "volume": 5
+    },
+    "regime": "RANGE",
+    "score": 70.0,
+    "setup": "trend_pullback",
+    "signal_bar_t": "2026-12-16T15:00:00Z"
+   }
+  },
   "positions": {},
   "starting_equity": 100000.0,
   "week": {
    "blocked": false,
-   "start": "2026-12-07",
-   "start_equity": 99958.45953123356
+   "start": "2026-12-14",
+   "start_equity": 100024.87172273503
   }
  }
 }

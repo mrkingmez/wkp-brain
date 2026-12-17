@@ -1,0 +1,31 @@
+{
+ "howto": {
+  "title": "How to Use This Book",
+  "size": 13,
+  "body": [
+   "Every picture sits on a right-hand page, and the page behind it is blank so markers do not bleed through. Colored pencils and light markers work best. Try your colors on the test page first. Read the verse, then color as much or as little as you like. There are no rules and no order to follow."
+  ]
+ },
+ "testpage": {
+  "title": "Color Test Page",
+  "size": 13,
+  "body": [
+   "Try your pencils and markers here before you start a scene."
+  ]
+ },
+ "copyright_lines": [
+  "Copyright {year} {holder}. All rights reserved.",
+  "No part of this book may be copied, stored or shared without written permission, except for short quotations in a review. You may color and share finished pages for personal use.",
+  "Scripture quotations are from the World English Bible (WEB), which is in the public domain. The name is a trademark of eBible.org.",
+  "The pictures in this book were made with AI image tools."
+ ],
+ "back_cover": [
+  "PLACEHOLDER headline for the back cover",
+  "PLACEHOLDER one line of description",
+  "PLACEHOLDER bullet one",
+  "PLACEHOLDER bullet two",
+  "PLACEHOLDER bullet three"
+ ],
+ "back_line": "PLACEHOLDER optional small line for blank backs (only used when blank_back is line)",
+ "_source": "front-matter-text.md from the writing room (2026-12-16). back_cover and back_line are still placeholders: the cover words have not been written."
+}

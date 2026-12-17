@@ -54,13 +54,37 @@ def match_nfl_team(card_text: str, nfl_teams: list[dict]) -> dict | None:
     return None
 
 
-def match_cfb_team(card_text: str, cfb_events: list[dict]) -> tuple[dict, dict] | None:
+ALIASES = {"STEPHAN F AUSTIN": "STEPHEN F AUSTIN", "STEPHEN F AUSTIN": "STEPHEN F AUSTIN"}  # card typo 2026-12 (Week 14)
+
+
+def _cands(team: dict) -> list[str]:
+    return [c for c in (_norm(team.get("shortDisplayName", "")), _norm(team.get("location", "")),
+                        _norm(team.get("name", "")), _norm(team.get("nickname", "")), _norm(team.get("displayName", ""))) if c]
+
+
+def _team_hits(token: str, team: dict) -> bool:
+    token = ALIASES.get(token, token)
+    cs = _cands(team)
+    # Stephen F. Austin on ESPN is "Stephen F. Austin" -> strip dots via _norm
+    return any(c == token or (len(token) > 3 and (c in token or token in c)) for c in cs)
+
+
+def match_cfb_team(card_text: str, cfb_events: list[dict], opponent: str | None = None) -> tuple[dict, dict] | None:
     """Returns (event, competitor_team_dict) for the first event whose
     competitor matches card_text, or None. cfb_events = espn_client
     .cfb_scoreboard()['events']."""
     token = _norm(card_text)
     if not token:
         return None
+    if opponent:  # 2026-12-13: prefer the event that holds BOTH card teams (fixes Army matched to a later bowl)
+        otok = _norm(opponent)
+        for event in cfb_events:
+            comps = event.get("competitions", [{}])[0].get("competitors", [])
+            mine = [c for c in comps if _team_hits(token, c.get("team", {}))]
+            theirs = [c for c in comps if _team_hits(otok, c.get("team", {}))]
+            if mine and theirs and mine[0] is not theirs[0]:
+                return event, mine[0].get("team", {})
+    token = ALIASES.get(token, token)
     best = None
     for event in cfb_events:
         comp = event.get("competitions", [{}])[0]

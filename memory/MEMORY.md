@@ -90,3 +90,7 @@ learnings go here.
 - [Zac edit choices are final](feedback-zac-edit-choices-final.md) - never ask him to name or justify anything in his own edit, no blockers; rights note is info only (Zac 2026-12-10)
 - [KDP two books a week](project-kdp-two-a-week.md) - only two new KDP books a week, resets Sunday midnight; plan uploads around it (Zac 2026-12-11)
 - [Job named = approved](feedback-job-named-is-approval.md) - naming a Mac queue job is the go; never ask a second yes, run Part B right after Part A (Zac 2026-12-15)
+- [KDP lost account over a name](project-kdp-lost-account-name.md) - earlier KDP account lost, author name too close to another; check every name before upload, no second accounts (Zac 2026-12-15)
+- [No picture pull before recording](feedback-no-picture-pull-before-recording.md) - WWD reviews: pull pictures only after the review is recorded; no FrostCast prep without a topic list (Zac 2026-12-16)
+- [Unlimited picture generation](feedback-unlimited-picture-generation.md) - stills are free, only video waits on Firefly credits (Zac 2026-12-16)
+- [Mark tasks complete](feedback-mark-tasks-complete.md) - close TASKS rows the same turn work is done; EP 124 send was long done (Zac 2026-12-16)

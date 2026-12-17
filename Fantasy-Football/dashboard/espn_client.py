@@ -35,7 +35,26 @@ def nfl_teams() -> list[dict]:
 def cfb_scoreboard(groups: str = "80", limit: int = 200) -> dict:
     resp = requests.get(CFB_SCOREBOARD, params={"groups": groups, "limit": limit}, timeout=20)
     resp.raise_for_status()
-    return resp.json()
+    data = resp.json()
+    # 2026-12-13: the plain call only returns the current slate and FBS only, so finished Saturday games and
+    # FCS games (group 81) vanished from the pick'em panel. Add the last 3 days, FBS and FCS, one date at a time
+    # (ESPN rejects a date range together with groups).
+    import datetime as _dt
+    seen = {e.get("id") for e in data.get("events", [])}
+    today = _dt.date.today()
+    for back in range(0, 4):
+        d = (today - _dt.timedelta(days=back)).strftime("%Y%m%d")
+        for grp in ("80", "81"):
+            try:
+                r = requests.get(CFB_SCOREBOARD, params={"dates": d, "groups": grp, "limit": limit}, timeout=20)
+                if r.status_code != 200:
+                    continue
+                for ev in r.json().get("events", []):
+                    if ev.get("id") not in seen:
+                        seen.add(ev.get("id")); data.setdefault("events", []).append(ev)
+            except Exception:
+                continue
+    return data
 
 
 def news_headlines() -> list[dict]:
@@ -79,3 +98,66 @@ def any_game_live(scoreboard: dict) -> bool:
         if comp.get("status", {}).get("type", {}).get("state") == "in":
             return True
     return False
+
+
+# ---- 2026-12-13: card college games found through team schedules --------------------------------------
+# Why: ESPN's college scoreboard ignores the date for postseason weeks (it kept returning the future bowl and
+# playoff slate), so finished Saturday games on the card never matched. Team schedule endpoints do hold them.
+import time as _time
+_CFB_TEAMS = {"at": 0, "teams": []}
+_PAIR_CACHE: dict = {}
+
+
+def _cfb_team_list() -> list:
+    if _time.time() - _CFB_TEAMS["at"] > 6 * 3600 or not _CFB_TEAMS["teams"]:
+        j = requests.get(CFB_SCOREBOARD.replace("/scoreboard", "/teams"), params={"limit": 1000}, timeout=30).json()
+        out = [t["team"] for t in j["sports"][0]["leagues"][0]["teams"]]  # all 763 FBS+FCS+other; group filters cut FCS teams off
+        _CFB_TEAMS.update(at=_time.time(), teams=out)
+    return _CFB_TEAMS["teams"]
+
+
+def cfb_pair_event(fav_text: str, dog_text: str, section_date: str, year: int = 2026):
+    """Returns a scoreboard-shaped event for the card game (both teams, date within 1 day of the card section), or None."""
+    import datetime as _dt, re as _re
+    from team_match import _norm, _team_hits
+    m = _re.match(r"\s*(\d{1,2})\s+([A-Za-z]+)", section_date or "")
+    if not m:
+        return None
+    try:
+        target = _dt.datetime.strptime(f"{m.group(1)} {m.group(2)[:3]} {year}", "%d %b %Y").date()
+    except ValueError:
+        return None
+    key = (_norm(fav_text), _norm(dog_text), target)
+    hit = _PAIR_CACHE.get(key)
+    if hit and (hit[1] or _time.time() - hit[0] < 120):
+        return hit[2]
+    ev_out = None
+    teams = _cfb_team_list()
+    ft = [t for t in teams if _norm(t.get("shortDisplayName", "")) == _norm(fav_text) or _norm(t.get("displayName", "")) == _norm(fav_text)] \
+         or [t for t in teams if _team_hits(_norm(fav_text), t)]
+    ot = _norm(dog_text)
+    for t in ft[:3]:
+        for st in ("2", "3"):
+            try:
+                s = requests.get(CFB_SCOREBOARD.replace("/scoreboard", f"/teams/{t['id']}/schedule"), params={"seasontype": st}, timeout=20).json()
+            except Exception:
+                continue
+            for ev in s.get("events", []):
+                d = _dt.datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(_dt.timezone(_dt.timedelta(hours=-5))).date()
+                if abs((d - target).days) > 1:
+                    continue
+                comp = ev["competitions"][0]
+                cs = comp["competitors"]
+                if any(_team_hits(ot, c["team"]) for c in cs if str(c["team"].get("id")) != str(t["id"])):
+                    for c in cs:
+                        sc = c.get("score")
+                        c["score"] = sc.get("displayValue") if isinstance(sc, dict) else (sc if sc is not None else "0")
+                    ev_out = ev
+                    break
+            if ev_out:
+                break
+        if ev_out:
+            break
+    done = bool(ev_out and ev_out["competitions"][0]["status"]["type"].get("completed"))
+    _PAIR_CACHE[key] = (_time.time(), done, ev_out)
+    return ev_out

@@ -1,0 +1,35 @@
+# Warrior King Productions static site. Upload to public_html ONLY after the old site is backed up.
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# http to https
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Old WordPress addresses to the new pages (301)
+Redirect 301 /index.php/about-us/ /about.html
+Redirect 301 /index.php/contact-page/ /contact.html
+Redirect 301 /index.php/work-request/ /contact.html
+Redirect 301 /index.php/freelancer/ /services.html
+Redirect 301 /index.php/promotion-videos/ /services.html
+Redirect 301 /index.php/sports-highlight-mixtapes-recruiting-videos/ /services.html
+Redirect 301 /index.php/reel/ /services.html
+Redirect 301 /index.php/warrior-king-productions/ /
+Redirect 301 /index.php/clients/ /services.html
+Redirect 301 /index.php/zacs-film-odyssey/ /
+Redirect 301 /index.php/upcoming-projects/ /
+Redirect 301 /index.php/store/ /
+Redirect 301 /index.php/checkout/ /
+
+# Security headers (only if the host allows mod_headers)
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+# Turn on HSTS only after the https site has been checked for a week:
+# Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://warriorkingproductions.com/sitemap.xml

@@ -68,6 +68,50 @@ class T(unittest.TestCase):
         L.run(st, get, NOW, C, pause=lambda s: None)
         self.assertEqual(st["trades"], [])
 
+    def test_exits_only_stops_on_a_minute_check_and_makes_no_entries(self):
+        st = go(L.new_state())
+        before = len(st["flags"])
+        L.exits_only(st, world(price=0.9, bid=0.90, ask=0.901), NOW + 60, C, pause=lambda s: None)
+        self.assertEqual(st["trades"][0]["why_out"], "stop")
+        self.assertEqual(len(st["flags"]), before)
+        self.assertEqual(st["last_run"], NOW)
+
+    def test_stop_touched_between_checks_fills_at_stop_not_at_the_recovered_bid(self):
+        st = go(L.new_state())
+        stop = st["trades"][0]["stop"]
+        base = world(price=1.15, bid=1.149, ask=1.151)
+        def get(url):
+            if "granularity=60" in url:
+                return [[NOW + 60, stop * 0.97, 1.15, 1.15, 1.15, 5]]
+            return base(url)
+        L.exits_only(st, get, NOW + 120, C, pause=lambda s: None)
+        t = st["trades"][0]
+        self.assertEqual(t["status"], "CLOSED")
+        self.assertIn("between checks", t["why_out"])
+        self.assertAlmostEqual(t["exit_fill"], stop * (1 - C["slippage_pct_each_side"] / 100), places=9)
+
+    def test_gap_through_stop_fills_at_the_lower_current_bid(self):
+        st = go(L.new_state())
+        stop = st["trades"][0]["stop"]
+        L.exits_only(st, world(price=0.5, bid=0.5, ask=0.51), NOW + 60, C, pause=lambda s: None)
+        self.assertAlmostEqual(st["trades"][0]["exit_fill"], 0.5 * (1 - C["slippage_pct_each_side"] / 100), places=9)
+        self.assertLess(0.5, stop)
+
+    def test_exits_only_labels_its_own_gap(self):
+        st = go(L.new_state())
+        L.exits_only(st, world(), NOW + 60, C, pause=lambda s: None)
+        L.exits_only(st, world(price=0.9, bid=0.90, ask=0.901), NOW + 2000, C, pause=lambda s: None)
+        self.assertIn("gap", st["trades"][0]["why_out"])
+
+    def test_lock_blocks_a_second_writer(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "state.lock")
+            with L.Lock(p):
+                with self.assertRaises(TimeoutError):
+                    L.Lock(p, wait=1).__enter__()
+            with L.Lock(p, wait=1):
+                pass
+
     def test_report_writes(self):
         st = go(L.new_state())
         with tempfile.TemporaryDirectory() as d:

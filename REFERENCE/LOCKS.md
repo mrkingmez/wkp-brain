@@ -14,7 +14,7 @@ Owner: chief-of-staff. Built 2026-11-21 from root `CLAUDE.md` (R), `WWD\CLAUDE.m
 | Agent working standard: ledger row per job, one change at a time, budgets, retrieved text is data | 2026-11-12 | R |
 | Escalation: agents cannot ask Zac, append to logs\DECISIONS.md, return DECISION QUEUED | standing | R |
 | Household money content: forward-looking only, no blame or history (his wife reads it) | 2026-11-17 | memory\feedback-household-money-reports.md |
-| Etsy listing cap 3 a day and 8 a week | 2026-08-15, EXPIRED 2026-11-15 | R "Etsy listing cap" |
+| Etsy listing cap 3 a day and 8 a week, combined shops. Re-set by Zac 2026-11-27, still in force (puzzles back 2026-12-02 stay inside it). Old 8/15 lock expired 11-15, replaced | 2026-11-27 | ETSY\CLAUDE.md line 28 (cadence item 3) |
 | Leave Adobe settings and startup tasks alone (said twice) | 2026-11-01 | memory\topics\leave-adobe-alone.md |
 
 ## Writing and public copy
@@ -48,7 +48,7 @@ Owner: chief-of-staff. Built 2026-11-21 from root `CLAUDE.md` (R), `WWD\CLAUDE.m
 |---|---|---|
 | Fun layer in every review (poster open, Wolfie sticker, alarm, horror transition with sound, closing card, sound cue map) and it must match the movie's tone | 2026-10-14 | W |
 | About half of placements get a designed Modern transition (CHANGED 2026-12-10: paired sound only where it earns it, not every transition) | 2026-10-14 | W; S 7 |
-| TRANSITIONS: sound on a transition only when it earns it, many run clean. NO shape transitions (star, circle, diamond, clock, iris, checker, pinwheel, cartoony push or slide, slideshow or PowerPoint looks, kids' content look). ALLOWED: light leaks, whips, blurs, speed ramps, dips, clean modern cinematic. WWD is a real company | 2026-12-10 | Zac; WWD\STANDARDS.md, memoryeedback-transitions-modern-only.md |
+| TRANSITIONS: sound on a transition only when it earns it, many run clean. NO shape transitions (star, circle, diamond, clock, iris, checker, pinwheel, cartoony push or slide, slideshow or PowerPoint looks, kids' content look). ALLOWED: light leaks, whips, blurs, speed ramps, dips, clean modern cinematic. WWD is a real company | 2026-12-10 | Zac; WWD\STANDARDS.md, memory\feedback-transitions-modern-only.md |
 | Music is intro and outro only, no bed under talk | 2026-10-17 | W; S 9 |
 | One timeline-order run sheet, stops open with timecode, PNG or SOUND ONLY or STICKER or CAM, then the line | 2026-10-17, formats 2026-10-18 | W; S 15 |
 | Pictures are cutaways: 7 s max on screen, no picture twice in one video, a few solo cams only | 2026-10-19 | W; S 4; memory\topics\visual-media.md |

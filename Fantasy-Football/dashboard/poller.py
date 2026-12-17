@@ -384,8 +384,21 @@ def build_pickem_panel(week: int, nfl_scoreboard: dict, cfb_scoreboard_data: dic
             fav_status = _nfl_status(nfl_events, fav_team["abbreviation"]) if fav_team else None
             dog_status = _nfl_status(nfl_events, dog_team["abbreviation"]) if dog_team else None
         else:
-            fav_status = _cfb_status(match_cfb_team(g["favored"], cfb_events))
-            dog_status = _cfb_status(match_cfb_team(g["underdog"], cfb_events))
+            pair = None
+            try:
+                pair = espn_client.cfb_pair_event(g["favored"], g["underdog"], g.get("section_date"))
+            except Exception as ex:
+                log(f"cfb pair lookup failed for {g['favored']} / {g['underdog']}: {ex}")
+            if pair:
+                from team_match import _team_hits, _norm
+                comps = pair["competitions"][0]["competitors"]
+                fc = next((c for c in comps if _team_hits(_norm(g["favored"]), c["team"])), comps[0])
+                dc = next((c for c in comps if c is not fc), comps[1])
+                fav_status = _cfb_status((pair, fc["team"]))
+                dog_status = _cfb_status((pair, dc["team"]))
+            else:
+                fav_status = _cfb_status(match_cfb_team(g["favored"], cfb_events, g["underdog"]))
+                dog_status = _cfb_status(match_cfb_team(g["underdog"], cfb_events, g["favored"]))
 
         covering = None
         if fav_status and dog_status and g["spread"] is not None:

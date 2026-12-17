@@ -1140,3 +1140,60 @@ Zac said yes to a free Voice Studio. Tested Kitten TTS Mini and Qwen3-TTS (both 
 **Options:** A. Reboot the Mac to clear the 3.4 GB leftover swap, then retry the same files (cheapest, no changes). B. Retry with the maker's documented smaller-footprint settings for 16 GB machines, if the docs show one (not checked yet). C. Try the ComfyUI route instead (the PC's 10 GB all-in-one file on MPS) as the job's own named comparison path (not tested, likely heavier than the native route that already failed). D. Leave music generation on the PC only (it already works there: 20 s clip, 118 s total, 6987 MiB GPU, -20.6 LUFS).
 **Recommendation:** D for now (the PC route already works and costs nothing further), with A as the cheap thing to try first if Zac wants the Mac path proven out anyway. B and C need more digging before they are worth Zac's time.
 **Status:** OPEN (Zac)
+## [AISTUDIO-MAC-2026-12-15-03] QUEUED 2026-12-15 | software-director
+**Ask (Jarvis, small):** Mac jobs 003 to 006 written (voice, music, background removal, Wan video experiment), same format as 002, each held for Zac naming the job number. The queue README hard-limit line "No ComfyUI on the Mac" now carries a scoped exception for jobs 002 to 006 (inside ~/AI-Studio, Zac names the job, guards in `jobs/mac-queue/tools/mac_guard.py`). This answers the README half of AISTUDIO-MAC-2026-12-15-01; Jarvis may reword.
+**Findings Zac should know:** (1) the helper scripts were written and syntax-checked on the PC, never run on a Mac, each job runs a guard probe first; (2) ACE-Step's Apple route (MLX) covers the music model and decoder as well as the optional language model, job 004 reports from the server log whether MLX was really active; (3) ACE-Step ships one pickle file (silence_latent.pt, 3.8 MB) and two model .py files, hash-pinned, job 004 reads the .py files for network or process calls and stops if found; (4) job 006 expects failure on 16 GB, hard stops are free memory under 6 percent of RAM (about 1 GB, a proxy), swap growth, 10 minute stall, disk under 60 GB. TRELLIS.2 has no job (CUDA only).
+**Cost:** $0. Downloads: 003 4.52 GB, 004 about 6.3 GB (+3.7 GB LM), 005 0.44 GB, 006 18.15 GB.
+**Status:** OPEN (Jarvis)
+
+## [WEB-2026-12-15-07] 2026-12-15 | web-director | Sports editing packages and prices
+**Blocked:** Sports editing stays on the site as a service (Zac). The 2020 live site had Starter $250 (20 plays) and Redshirt $350 (35 plays), add-ons (rush $150, footage review $150 a game, extra plays $10), 5 revisions, DVDs, and videography $400 to $1,500. None of that is on the new site. Two price slots exist (sports_starter, sports_redshirt) and the packages are named "Starter highlight edit" and "Larger highlight edit" with no play counts.
+**Options:** A. Zac sets prices and play counts in prices.json and copy. B. Reuse the old package shape and numbers. C. Keep the slots empty at launch.
+**Recommendation:** A, and say whether videography (filming games) is offered again (currently listed under what is not done).
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-08] 2026-12-15 | web-director | Voice: "we" or "I"
+**Blocked:** Zac's own brief says "we". Devils-advocate: one man with no staff, so "we" overpromises. Now: Home, Factory and room copy say "we"; Services, Contact and About say "I".
+**Options:** A. Keep the mix. B. All "I". C. All "we" (Zac's wording).
+**Recommendation:** B for Services, About and Contact (buyer-facing, honest), keep Zac's "we" lines on the Home hero.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-09] 2026-12-15 | web-director | Crown of thorns render next to a church offer; castle banner
+**Options:** A. Use the sword and gold crown of thorns render (Zac's own Blender work) as the hero, as built. Devils-advocate: to a church buyer it can read as Christ imagery used as decoration. B. Swap for the night version (prompts written, credits needed). The YouTube Banner castle photo looks like a stock image with licence NOT VERIFIED, so it is not used anywhere.
+**Recommendation:** A for now, revisit if a church says anything.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-10] 2026-12-15 | web-director | Items only Zac can supply for the rooms
+**Blocked:** Books room: real titles, links, covers (room is OFF). FrostCast: EP 124 YouTube link (recorded 12-09, ID NOT KNOWN, the room shows EP 123 to 119). Latest room: OFF until something ships. Image prompts for 5 pictures are written (copy\image-prompts.md), no credits spent: spend is Zac's call.
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-11] 2026-12-15 | web-director | Clip counts on Services
+**Blocked:** "Three short vertical clips" (Podcast Plus) and "four clips for the month" (Church Weekly) came from the research proposal, not from Zac. Confirm or change before upload (edit copy\pages.md, then python build.py).
+**Status:** OPEN (Zac)
+
+## [WEB-2026-12-15-12] 2026-12-15 | web-director | Capacity line on Services
+**Blocked:** The marketing pass added: "I am one editor, so I take on a small number of weekly shows at a time. Ask before you plan around a start date." No number, no reply-time promise. Zac must approve it. Also open: whether the Home headline "We knew you would" stays.
+**Status:** OPEN (Zac)
+
+- 2026-12-15 Zac (filed by chief-of-staff, daily brief): HostGator STAYS, his wife's site lives on it (website overhaul, WEB-2026-12-15 series stays open for the 12 small calls). Website direction: redesign after "looks AI-made", golden-ticket factory feel, sports editing stays, switchable rooms for Books, FrostCast (last five episodes) and Latest, use his three past logos.
+- 2026-12-15 Zac (filed by chief-of-staff): Fiverr one job (JOB-20261213-001) was a fraud attempt, cancelled 12-14, audio and transcripts to the Recycle Bin, notes and tracker row kept. Rule: a long public video link with no order details goes to Zac before machine time.
+- 2026-12-15 Zac (filed by chief-of-staff): Mac jobs 002 to 006 run one at a time, Zac names the job number and says yes in the Mac session (answers AISTUDIO-MAC-2026-12-15-01 and the README half of -03). KDP Books 2 and 3 upload Wed 12-16 evening (he said "tomorrow night" on 12-15).
+- 2026-12-15 chief-of-staff: LOCKS row 17 corrected (Etsy cap re-set 2026-11-27 by Zac, in force).
+
+2026-12-16 Zac: unlimited picture (still) generation. Cold open stills do not wait on credits; only video does. (Jarvis)
+
+## [FF-2026-12-16-01] 2026-12-16 | fantasy-football-director | Current Edictum and tag formula
+**Blocked:** Only a 2021 Edictum is on disk. It prices Franchise at the top 5 average and Transition at the top 10 average (plus a 10 percent floor); Zac says top 3. The 7 existing 2026 tags match the Edictum, not top 3. Zac ruled 2026-12-16: top 3 is the working rule, he will not ask Caesar now. Re-check against the new rulebook after the Super Bowl (list in playbook section 8).
+**Status:** WAITING ON NEW RULEBOOK (after Super Bowl LXI, Feb 14, 2027)
+
+## [FF-2026-12-16-02] 2026-12-16 | fantasy-football-director | Tag McPherson (T $47 or F $51) and drop Legette and Arnold from taxi
+**Blocked:** Zac's call. Deadline for tags and RFA names: Sun Feb 28, 2027, 11:59:59 PM ET. Lean: name Kancey RFA (free), tag McPherson optional, drop both taxi X players.
+**Status:** OPEN (Zac, not due until Feb 2027)
+
+## [FF-2026-12-16-03] 2026-12-16 | fantasy-football-director | Cash and picks: $70 cash, no 2027 R1 or R3
+**Blocked:** Check the new rulebook for whether 2028 picks can pay RFA compensation and whether bids need cash before Payday. Zac decides how many 2027 picks to keep (taxi salary is paid on Payday).
+**Status:** WAITING ON NEW RULEBOOK (after Super Bowl LXI, Feb 14, 2027)
+
+## [KDP-2026-12-16-SW-01] 2026-12-16 | software-director | Color test page: marker show-through fix changes the page count
+**Blocked:** The page plan's fix (color test on page 84) puts marker behind scene 40's picture (84 is the back of 83), and page 4 would need new words. Options: (A) keep as built: test page 4 backs onto how-to text, only text can be marked, 84 pages; (B) ordered move to page 84: damages scene 40; (C) 86 pages: page 4 becomes a tool-made verse index, 85 blank, 86 color test (its back is blank), scene N stays on page 2N+3, print cost still flat, needs a title for page 4 and kdp-director sign-off. Not applied: built as (A). Also: COPY-DROP-IN copyright text names WEB only, 14 scenes are KJV, checker fails the real build until it names both (copy not edited). KJV UK letters patent question still open in the page plan.
+**Status:** OPEN (kdp-director, then Zac)

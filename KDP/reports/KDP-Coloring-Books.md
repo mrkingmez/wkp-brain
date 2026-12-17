@@ -4,9 +4,9 @@ Nothing generated, spent, posted or uploaded. You approve each step.
 
 ## Read this first
 
-- The Amazon competitor numbers could not be pulled today. The Chrome extension now blocks Amazon. So the verdicts below are first calls, not measured.
-- Two ways to fix it (your pick): (A) yes to about $0.50 to $1 on the Composio Amazon tools, or (B) allow Amazon again in the Claude Chrome extension, free.
-- Do nothing on art until that pull is done. The plan itself is ready.
+- The Amazon competitor numbers were never pulled (Chrome extension blocks Amazon, the paid Composio pull is not approved). The verdicts below are first calls, not measured. We build anyway: still pictures are unlimited, so art costs nothing.
+- Price: hold $9.99 (about $3.15 royalty a book) until real coloring book prices are seen at upload. Decision KDP-2026-12-11-01.
+- Book 1 is in build (2026-12-16): scenes and verses, art prompts, builder coloring mode and listing copy are ordered. You generate the 40 pictures and the cover.
 
 ## Verdicts and build order
 
@@ -61,7 +61,7 @@ Nothing generated, spent, posted or uploaded. You approve each step.
 
 ## How the books get built
 
-1. Art: graphic-design writes one locked style prompt per book plus 40 scene prompts. You click Generate in Firefly. The credit cost is shown at the button, and you decide. Plan for about 50 to 60 tries per book to get 40 keepers.
+1. Art: graphic-design writes one locked style prompt per book plus 40 scene prompts. You paste them into Firefly (its own model first for sold interiors). Still pictures are unlimited. Plan for about 50 to 60 tries per book to get 40 keepers.
 2. Cleanup: software turns each picture into pure black and white at 300 dpi, drops stray gray, checks line weight and margins.
 3. Interior: our book builder gets a new coloring mode (pictures, typed verse, blank backs, page numbers). It needs a new check, because the old checker rejects pictures. This is a small build, run by software-director.
 4. Cover: reuse the cover sizing tool. About 84 pages is enough for spine text.
@@ -69,9 +69,8 @@ Nothing generated, spent, posted or uploaded. You approve each step.
 
 ## Your yeses and your jobs
 
-1. Pick A or B to get the Amazon numbers (A costs about $0.50 to $1).
-2. Okay the build order, or change it.
-3. Price call: our rule is never below $9.99. Coloring books may sell lower. If the pull shows most sell under $9.99, you decide to hold $9.99 or go lower.
-4. Firefly credits: you decide when and how many, after the pull.
+1. Okay the build order, or change it (Book 1 is running).
+2. Price call: hold $9.99 (proposed). Coloring books may sell lower on Amazon, so look at the live prices at upload and tell me if you want to go lower.
+3. Generate the 40 pictures and the cover from the prompt sheet.
 5. AI disclosure: KDP requires you to tick "AI-generated" for the pictures and the in-book text. You already do this for the puzzle books.
 6. Same author name and KDP account as the puzzle books. Still open from the puzzle books: author name.

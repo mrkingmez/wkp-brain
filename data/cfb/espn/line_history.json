@@ -3550,5 +3550,149 @@
     "state": "pre"
    }
   ]
+ },
+ "401932016": {
+  "away": "USA",
+  "home": "FRES",
+  "kickoff": "2026-12-17T00:30Z",
+  "open_spread_home": 6.0,
+  "open_total": 55.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": 3.5,
+    "total": 56.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874405": {
+  "away": "CONN",
+  "home": "FAU",
+  "kickoff": "2026-12-18T16:00Z",
+  "open_spread_home": -3.0,
+  "open_total": 65.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": -2.5,
+    "total": 67.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874406": {
+  "away": "CIN",
+  "home": "ALA",
+  "kickoff": "2026-12-18T19:30Z",
+  "open_spread_home": 11.5,
+  "open_total": 54.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": 16.5,
+    "total": 54.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874295": {
+  "away": "IU",
+  "home": "BYU",
+  "kickoff": "2026-12-19T01:00Z",
+  "open_spread_home": -2.5,
+  "open_total": 43.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": -1.5,
+    "total": 43.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874296": {
+  "away": "IOWA",
+  "home": "TENN",
+  "kickoff": "2026-12-19T17:00Z",
+  "open_spread_home": 6.0,
+  "open_total": 37.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": 4.5,
+    "total": 36.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874297": {
+  "away": "BOIS",
+  "home": "TEX",
+  "kickoff": "2026-12-19T20:30Z",
+  "open_spread_home": 21.0,
+  "open_total": 50.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": 18.5,
+    "total": 51.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874298": {
+  "away": "TTU",
+  "home": "MIA",
+  "kickoff": "2026-12-20T00:30Z",
+  "open_spread_home": 6.5,
+  "open_total": 64.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": 7.5,
+    "total": 62.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874407": {
+  "away": "APP",
+  "home": "MTSU",
+  "kickoff": "2026-12-21T16:00Z",
+  "open_spread_home": -4.0,
+  "open_total": 53.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": -6.0,
+    "total": 52.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
+ },
+ "401874408": {
+  "away": "WMU",
+  "home": "TXST",
+  "kickoff": "2026-12-21T19:30Z",
+  "open_spread_home": 7.5,
+  "open_total": 55.5,
+  "history": [
+   {
+    "seen": "2026-12-16 15:00",
+    "spread_home": 13.5,
+    "total": 55.5,
+    "provider": "DraftKings",
+    "state": "pre"
+   }
+  ]
  }
 }

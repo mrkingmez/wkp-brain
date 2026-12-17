@@ -1,0 +1,47 @@
+{
+ "mode": "coloring",
+ "name": "scripture-peace",
+ "title": "Still Waters",
+ "subtitle": "Scripture Coloring Book for Adults",
+ "series": "40 Calm Scenes With Bible Verses to Color and Unwind, Single-Sided Pages",
+ "author": "",
+ "copyright_holder": "Warrior King Productions",
+ "year": 2026,
+ "trim": "8.5x11",
+ "bleed": false,
+ "scenes": 40,
+ "front_pages": 4,
+ "target_pages": 84,
+ "dpi": 300,
+ "art_box_in": [
+  7.0,
+  8.0
+ ],
+ "art_dir": "D:\\WKP\\KDP\\books\\scripture-peace\\art",
+ "art_pattern": "Scripture-{nn}.png",
+ "cover_art": "Scripture-Cover.png",
+ "verses_file": "../../KDP/research/scripture-book1-page-plan-2026-12-16.md",
+ "copy_file": "configs/scripture-peace/COPY-DROP-IN.json",
+ "blank_back": "none",
+ "verse_size": 14,
+ "min_verse_size": 10,
+ "ref_size": 11,
+ "folio_size": 11,
+ "min_speck_px": 25,
+ "margins_in": {
+  "inside": 0.75,
+  "outside": 0.5,
+  "top": 0.5,
+  "bottom": 0.5
+ },
+ "cover": {
+  "bg": "#1F3A4D",
+  "title_color": "#F6EEDC",
+  "accent": "#E3C778",
+  "text": "#F6EEDC",
+  "bold": "georgiab.ttf",
+  "plain": "georgia.ttf",
+  "title_lines": 2,
+  "spine_text": true
+ }
+}

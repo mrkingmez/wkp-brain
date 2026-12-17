@@ -1,5 +1,8 @@
 # Fantasy Football â€” Activity Log
-2026-12-09 | Week 14 | Lineup + Card + Bowl card Mode | first run after Wed practice reports; both cards found in cards (Week 14 Entry.xls, NCAA_Bowl_Supplemental.xls); doc Fantasy-FootballeportsWeek14-Picks-and-Lineup-and-Bowl-Card-2026-12-09-wed.md; swaps Gibbens(bye)->Strnad, Waddle->Flowers; rerun Thu
+2026-12-16 | Offseason | Offseason prep | Playbook Fantasy-Football\reports\Fantasy-Offseason-Playbook-2026-12-16.md, docx D:\WKP Reports\Fantasy Offseason Playbook\2026-12-16 - Fantasy Offseason Playbook.docx; Edictum found at D:\Documents\IRFL Edictum (2021).doc; tag formula updated to top 3 (Zac, new rulebook after Super Bowl confirms), transition NOT KNOWN
+2026-12-16 | Week 15 | Card Mode | Week 15 card found (cards\CODENAME_Week 15 Entry.xls, saved 12/16 5:58 PM); picks doc Fantasy-Football\reports\Week15-Picks-2026-12-16-wed.md, docx D:\WKP Reports\Fantasy Football\2026-12-16 - Week 15 Picks.docx; lineup not run, IRFL season over; logged to predictions.csv
+2026-12-09 | Week 14 | Lineup + Card + Bowl card Mode | first run after Wed practice reports; both cards found in cards (Week 14 Entry.xls, NCAA_Bowl_Supplemental.xls); doc Fantasy-Football
+eportsWeek14-Picks-and-Lineup-and-Bowl-Card-2026-12-09-wed.md; swaps Gibbens(bye)->Strnad, Waddle->Flowers; rerun Thu
 2026-12-10 | Week 14 | Thursday 12:45 PM rerun (both cards) | doc edited in place; changes: IND Med to Low, NYG pick to SEA -7.5, Baylor High to Med, Memphis +2.5 replaces La Tech; lineup unchanged; Thursday practice reports not yet out
 
 Append-only. One entry per session where the director actually did

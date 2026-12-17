@@ -91,7 +91,21 @@ def panel():
                         g["result"] = "push" if margin == 0 else ("win" if (margin > 0) == (pick == "fav") else "loss")
                     except Exception: g["result"] = "no data (score parse)"
                 elif m: g["result"] = "in progress"
-                else: g["result"] = "no data (game not matched on ESPN)"
+                else:
+                    try:
+                        import espn_client
+                        ev = espn_client.cfb_pair_event(fav, dog, f"{when.day} {when.strftime('%B')}")
+                    except Exception:
+                        ev = None
+                    if ev and ev["competitions"][0]["status"]["type"].get("completed"):
+                        cs = ev["competitions"][0]["competitors"]
+                        fc = next((c for c in cs if _norm(fav) in _norm(c["team"].get("displayName", "")) or _norm(c["team"].get("shortDisplayName", "")) in _norm(fav)), cs[0])
+                        dc = next(c for c in cs if c is not fc)
+                        fp, dp = float(fc["score"]), float(dc["score"]); g["score"] = f"{fav} {int(fp)}, {dog} {int(dp)}"
+                        margin = fp - dp - float(sp)
+                        g["result"] = "push" if margin == 0 else ("win" if (margin > 0) == (pick == "fav") else "loss")
+                    elif ev: g["result"] = "in progress"
+                    else: g["result"] = "no data (game not matched on ESPN)"
         if g["result"] in rec: rec[g["result"]] += 1
         elif g["result"] == "pending" or g["result"] == "in progress": rec["pending"] += 1
         games.append(g)

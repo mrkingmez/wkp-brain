@@ -64,3 +64,6 @@ Post-Production/projects/ian-trailer/v1-fixes/frames/
 
 # added 2026-12-07: grows past GitHub 100 MB before 12-24. Stays on disk; gzip copies go in Investing/watch-week/snapshots/
 Investing/watch-week/decisions.jsonl
+
+# Personal career research (never in git)
+research/career-switch-2026-12-14.md

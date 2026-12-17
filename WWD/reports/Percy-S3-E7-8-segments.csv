@@ -1,0 +1,7 @@
+src_in,src_out,new_timeline_in,new_timeline_out,kz_offset,ww_offset,src_in_s,src_out_s,new_in_s,new_out_s,unit,note
+15369,15794,0,425,-6,1,512.300,526.467,0.000,14.167,frames 30fps; solo source frame = src - offset,intro take
+17869,26661,425,9217,-6,1,595.633,888.700,14.167,307.233,frames 30fps; solo source frame = src - offset,show A
+26661,46740,9217,29296,-6,2,888.700,1558.000,307.233,976.533,frames 30fps; solo source frame = src - offset,show A
+46740,72129,29296,54685,-9,2,1558.000,2404.300,976.533,1822.833,frames 30fps; solo source frame = src - offset,show A
+72284,72702,54685,55103,-9,2,2409.467,2423.400,1822.833,1836.767,frames 30fps; solo source frame = src - offset,show B
+73495,73752,55103,55360,-9,2,2449.833,2458.400,1836.767,1845.333,frames 30fps; solo source frame = src - offset,show C

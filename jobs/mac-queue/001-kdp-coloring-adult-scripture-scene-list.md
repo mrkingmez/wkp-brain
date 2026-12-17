@@ -1,4 +1,4 @@
-STATUS:
+STATUS: SUPERSEDED 2026-12-16, done on PC, result at KDP\research\scripture-book1-page-plan-2026-12-16.md
 # 001 KDP coloring book 1 (Adult Scripture and Peace): scene list and page plan
 
 ## Goal

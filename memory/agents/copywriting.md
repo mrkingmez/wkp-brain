@@ -13,3 +13,5 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 ## Lessons
 - 2026-11-26 | STANDING RULE: when a tool or source fails, try the other connected route (other browser, other connection, other source) before escalating; only Zac's money and public posting are hard stops; never spoof headers or user agents to get past a block (say it plainly in the report if no other route exists) | evidence: Zac 2026-11-26, wwd-pictures PJ S3 follow-up (no browser step ran, agent-runs.md 2026-11-26) | NEW
 - 2026-12-11 | Build Fiverr copy from a script that asserts every character limit, then slop_check; both passed first run | evidence: scratch\fiverr-fix\build.py, slop_check exit 0 | NEW
+- 2026-12-16 | Build listing files from a script that asserts word and character limits, then slop_check; passed first run on the coloring book 1 listing | evidence: scratch\kdp-coloring-copy\build.py | CONFIRMED
+- 2026-12-16 | EP125 Shorts copy: build from a script, keep host-attributed framing, never name a show or result the transcript does not state (nearly invented Loki for an unnamed show) | evidence: scratch\ep125\build_copy.py | NEW

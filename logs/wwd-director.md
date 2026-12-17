@@ -888,3 +888,47 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Actions taken:** posted check (WWD channel, no Eps 5-6 found; VidIQ out of credits, Composio search used). Transcribed the FINISHED render (GPU, 2 speakers, 29:06). Order run: rights note refreshed (SOP step 6), fact-research notes, Shorts bench (5 finished), then marketing-director built the package (copywriting, social-media, graphic-design, slop_check exit 0). Audio-only mp3 made early then REMOVED (new Zac lock 12-10, moved to scratch\pj56\AUDIO-moved). Fast QA on the render: 1920x1080 30 fps, AAC 48k stereo, 29:17; loudness -21.4 LUFS integrated, LRA 8.5, peak +2.5 dBFS (standard -14 LUFS, peak -1: FLAG, not fixed); 0 black frames; freezes only on pictures.
 **Deliverables:** WWD\reports\Percy-Jackson-S3-E5-6-Upload-Package.md, docx in D:\WKP Reports\WWD Upload Packages\Percy Jackson S3 E5 and 6 Upload Package\ and the movie folder, Rights-Note, Fact-Notes, shorts\ (5 clips and covers), transcript .txt beside the video. Library, board, TASKS rows updated.
 **Flags for Zac:** upload and paste the link; Matt makes the thumbnail; name the 3.5 s intro landscape footage (rights: blocks publishing until named), Veo tool, outro theme source, Subscribe animation credit block; four listen spots (00:09:30 dam height, 00:13:42, 00:17:07, 00:23:47); export is quiet and peaks over 0 dBFS; render has no Next Up card. NOTHING posted or scheduled.
+
+### 2026-12-14 wwd-pictures: Percy Jackson S3 Eps 7 and 8 picture pull
+**Actions taken:** pulled Disney press 307 and 308 (50 captioned stills), TMDb ep 7 and 8 backdrops, frames from Official Podcast 307 and 308 and Demigod Diaries 307; resized to 1920x1080 RGBA contain/fit; numbered `NNN - name.png`; tags file; dup check; coverage table.
+**Deliverables:** `L:\...\Percey Jackson\Season 3\EP 7 and 8\USE\` (57 incl. poster 000, numbers 001 to 056) and `USE-extra\` (24, 057 to 080), `USE\pictures-tags.md`, `WWD\reports\Percy-Jackson-S3-E7-8-Picture-Pull.md` and `-Picture-Fit.md`, sources `scratch\pj_s3_e78_urls.txt`.
+**Flags:** IMDb not available (blocked, Chrome extension not connected); gaps with no honest picture: Tyson, Chiron, dragon, Cronos, Beyonder card, constellation, post-credits; scratch originals and videos left (rm denied), path `D:\WKP\scratch\pj78`; run sheet must be keyed to the CUT transcript.
+
+### 2026-12-14 wwd-run-sheet: Percy Jackson S3 Eps 7 and 8 run sheet
+**Status:** done, lint PASS (24 stops, 15 pictures, 4 clips 28.95 s, 2 cams, 13 of 15 picture stops designed, 2 Cross Dissolves).
+**Actions taken:** keyed to the CUT transcript (30:45); built to the 12-09 density ruling (15 pictures, not 25 to 32); end card names FrostCast Wednesday, no Next Up; modern transitions only, 3 paired sounds.
+**Deliverables:** WWD\reports\Percy-Jackson-S3-E7-8-Edit-Run-Sheet.md and -Internal-Notes.md, Word copy in D:\WKP Reports\Asset Placement Run Sheets\, md copy in the movie folder.
+**Flags:** keyed to the trim, re-key when Zac's edit lands; sounds cite EP 3 and 4 files until an EP 7 and 8 Sounds folder exists; Premiere and audio not verified.
+
+### 2026-12-14 - Percy Jackson S3 Eps 7 and 8: sync, trim, assets, run sheet, sound pull, rights
+**Status:** DONE (built; nothing posted)
+**Trigger:** Zac: first transcript is in the folder
+**Classification:** Review
+**Actions taken:** assistant-editor: txt is a transcript of Zac's trimmed first pass (mix = txt + 512.7 s), cut 30:45, XML, preview, cut transcript. wwd-pictures: 57 USE + 24 extra. wwd-clip-scout: 7 clips, 4 placed. wwd-run-sheet: 24 stops, 15 pictures, lint PASS. assistant-editor: 5-file sound pull. wwd-rights: HIGH 0, MEDIUM 6. I repointed sound paths and rebuilt the docx.
+**Deliverables:** cut list docx (WWD Cut Lists), run sheet docx (Asset Placement Run Sheets), WWD\reports\Percy-Jackson-S3-E7-8-*, folder EP 7 and 8 (USE, USE-extra, clips, sync-cut, CUT transcript, XML).
+**Flags for Zac:** Premiere import untested; star-comments chunk (mix 40:23 to 40:49) was cut in Zac's own first pass, restore range in cut list; run sheet keyed to my trim, re-key after his edit; Disney+ marks burned into clips; outro theme origin NOT KNOWN; Veo intro AI box; no devils-advocate or qa-director pass; ~1.3 GB scratch in D:\WKP\scratch\pj78 for cleanup (rm denied).
+
+### 2026-12-16 - EP 125 show prep, Percy S3 EP 7 and 8 status, Doomsday and Dune 3 intake, Wednesday chain check
+**Status:** DONE (picture intake for both new films still running at time of entry)
+**Trigger:** Zac: work ahead for the week, no questions
+**Classification:** FrostCast / Review
+**Actions taken:** EP 125 show prep built (no Matt topic list on disk: EP 125 folder empty, no EP 125 image in Show docs\Pictures; built from fact-research news hooks). Percy EP 7 and 8 checked: XML parses, 40 clip items no length mismatch or overlap, all 3 media paths exist, 22 paths on run sheet exist, lint PASS. Doomsday and Dune 3 facts via fact-research. Opus key present (user and process env, not printed).
+**Deliverables:** WWD\reports\FrostCast-EP125-Show-Prep.md and -Internal-Notes.md, `D:\WKP Reports\FrostCast Show Prep\2026-12-16 - FrostCast EP 125 Show Prep.docx`, WWD\reports\Doomsday-Dune3-Review-Intake.md, scratch\ep125\facts-doomsday-dune3.md
+**Flags for Zac:** recheck Rotten Tomatoes and box office before 9 PM; Messenger transcript send to Matt for EP 124 and EP 125 needs Zac's logged-in Facebook and Chrome (not checkable from this bench); CALENDAR NEEDED lines in the intake file; Premiere import of the EP 7 and 8 XML still untested.
+
+### 2026-12-16 23:40 - FrostCast EP 125 chain (steps 1-5 plus 8; Messenger and Opus left to main session)
+**Status:** DONE (Messenger send and Opus shorts not done)
+**Trigger:** Zac: EP 125 is in the folder, run the Wednesday chain, no questions
+**Classification:** FrostCast
+**Elapsed:** about 45 min (transcribe 12 min on GPU, --num-speakers 3, Zac and Matt only, Matt split over two clusters)
+**Actions taken:** file stable (2,946,883,429 bytes, ffprobe 84:43, h264/aac); transcript 1,623 lines; chapters 16; fact-research brief (no cuts, six hedged errors flagged); audio cut doc (7 cuts, cold open 00:18:29 to 00:18:53, about 67:30); VIDEO-LIBRARY md and csv and PROJECT-BOARD updated (EP 125 recorded, next EP 126 Wed 12-23 9 PM).
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\EP 125\...transcript.txt and EP125-chapters.txt; L:\...\Audio\podcast Frostcast audio files\FrostCast ep 125 2026-12-16.md and .docx; D:\WKP Reports\FrostCast\2026-12-16 - FrostCast EP125 Audio Cut.docx; scratch\ep125\facts.md
+**Flags for Zac:** DELIVER TRANSCRIPT TO MATT VIA MESSENGER for EP 125 AND confirm EP 124 (no proof of send on disk; I have no browser tool; main session uses WINDOWS browser, confirm Sent plus filename). Opus Clip: waits for Zac's upload and "done"; then approved-copy plan and dry run. YouTube ID NOT KNOWN. Calendar for EP 126 not verified. Devils-advocate review not run (cut doc is internal).
+
+### 2026-12-16 23:55 - EP 125 Shorts scheduled (Opus P31217049JT3)
+**Status:** DONE
+**Trigger:** Zac "opus clips are done" (standing go, CLAUDE.md step 7)
+**Classification:** FrostCast
+**Actions taken:** 43 Opus clips read; picked 23 by time-range dedupe, dropped clips carrying unverified or wrong on-air claims (39rSk5SSfC Aragorn de-aging, 89X7IZKvOb and OdBF8TpaFW 30M per episode, hUTVCJrCGc leak talk, c5SdoZsQdy and 4xyhNxdGhC "tomorrow"); checked the six wrong asides against clip time ranges (none inside a chosen clip; DtvAw6y78m ends about 3 s before the Starfleet January line). Spoiler fence removed per Zac (nothing about Doomsday or Dune is a spoiler), prediction clips placed early by relevance. Copy: script-room unreachable (no Agent or Bash), copywriting desk wrote it, marketing-director judgment pass (2 edits), slop_check exit 0, no em dashes. Dry run 53 rows, 0 problems, then --go: 53 of 53 OK. Verified from Opus API byPage: 53 of 53 found (23 FB, 23 IG, 7 YT), first 2026-12-17 23:00Z (6 PM ET Thu), last 2026-12-23 23:30Z.
+**Deliverables:** WWD\opusclip\EP125-approved-copy.json, EP125-order.json, plan-P31217049JT3-checked.csv, schedule-log\P31217049JT3.json
+**Flags for Zac:** none blocking. originality and clearance did not run on copy; DtvAw6y78m copy says "this show" (show not named in transcript); qa-director not run.

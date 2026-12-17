@@ -18,6 +18,7 @@ Directors work with each other directly. Jarvis is not a switchboard.
 | Studio (video production, Post-Production house) | studio-director | Editing department (added 2026-11-17): head-editor, assistant-editor, documentary-editor, media-manager. SFX and VFX group (added 2026-11-17): sound-designer, vfx-compositor, motion-graphics, voice-director (added 2026-12-01, owns ALL AI voice and vocal work, open to every director, voice is NOT music) (work closely with, but are NOT part of, Animation). video-ugc is the UGC ad specialist between editing and marketing. Otherwise appoints one point man per project | **Every video production project that is not a WWD review**: client jobs, book trailers, promo video, short films, What If and other channel episodes once the channel starts. Added 2026-11-04 (Zac). Head of Studio. Picks the point man, orders the departments in sequence, gates the package, delivers it. wkp-channel-director owns what a channel covers, the studio owns producing it. |
 | QA (quality assurance) | qa-director | qa-documents, qa-claims, qa-media, qa-auditor | Independent check on every finished product before it reaches Jarvis and Zac. Reads and reports, never edits. Added 2026-11-10 (Zac). |
 | Software and Product | software-director | software-architect, software-engineer, data-sourcing, software-tester | Every app, tool, script suite, website or automation job, research to tested delivery. Free tools first. Added 2026-11-10 (Zac). |
+| Website (added 2026-12-15, Zac) | web-director (under software-director's division, open to every director) | (none, orders from shared departments) | The warriorkingproductions.com overhaul: public audit, platform decision with real costs, sitemap, page content needs, local build in `software\wkp-website\`. Never logs in, deploys, buys or contacts. Words via script-room and marketing-director, images via graphic-design, claims via fact-research, checks via software-tester and qa-director. |
 | Hostile review | devils-advocate | (none) | **Every new idea and every new product, any venture, before it is built.** Every short idea (Shorts, Reels, short films). **WWD: anything that might be off brand** (verdict says whether it is off brand and whether it is still a good idea). Any hostile read before something ships. |
 
 ## Venture directors
@@ -143,6 +144,7 @@ Department bosses may bounce ideas back and forth directly. For example, graphic
 
 ## Called by Jarvis only
 
+- business-rebuild-strategist (added 2026-12-15, Zac; reports to Jarvis, open to every director): recommends which offers, services, products and positioning rebuild Zac's business, ranked with sources and what each means for the site. Read-only, cheap and free first (2027 debt payoff). web-director reads its output.
 - venture-scout (new-venture research desk): when Zac asks "what else could we make money on" or wants a saturation check. Read-only. It only proposes. Promoting a venture is Zac's call.
 
 ## Limits (these stop loops)

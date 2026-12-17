@@ -1,0 +1,16 @@
+TREND COIN PAPER LEDGER (paper only, nothing was bought)
+Last check: 2026-12-14 11:52
+Coins on Robinhood list: 93 (list dated 2026-12-13 17:22)
+
+Flagged and ENTERED: 5  (failed 1, fizzled 2, ran 1, still watching 1)
+Flagged, on Robinhood, NOT entered: 4  (failed 2, fizzled 1, ran 0, still watching 1)
+Surged but NOT on Robinhood list: 111  (failed 71, fizzled 9, ran 16, still watching 15)
+
+Closed paper trades: 4  winners 0, losers 4
+Total after fees and spread, $10 each: $-3.01
+Open now: PONS
+
+Recent notes:
+2026-12-10 16:52 NEW on Robinhood list: PONS
+2026-12-10 19:52 run failed: URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
+2026-12-11 18:07 run failed: URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
