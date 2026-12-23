@@ -73,3 +73,11 @@ Run sheet came out 23 pages, 67 stops, 47 pictures, 7 clips, 22 paired transitio
 - 2026-12-14 | Before handing over, list main characters against the placed pictures (Atlas and Grover were missing after the first draft, advisor review caught it) | evidence: stops 4 and 20 added, council wide 026 dropped for clip C1 | NEW
 - 2026-12-14 | Re-read the Clip Scout report right before finishing (it was re-saved at 21:04 while the sheet was being built); compare the rows for the clips you placed | evidence: C1, C3, C6, C7 rows unchanged | CONFIRMED
 - 2026-12-14 | Cite sound files by their exact on-disk names; the EP 5 and 6 sheet quoted short names but the pulled copies carry a "NN mm-ss " prefix, so verify every path with an exists check | evidence: ls of EP 5 and 6 Sounds, outro file 34 31-03 Z1 OUTRO | NEW
+
+## 2026-12-22 Avengers Doomsday review (28 stops, 19 pictures, 5 clips, 3 sound cues, lint PASS)
+- 2026-12-22 | Re-time every stop from the transcript block that holds the search phrase; the director's placement table was a block off on about eight rows (Loki, Doom, Shuri, Thor), so run a phrase-to-block check before writing | evidence: scratch\doomsday-rs\proof.py, 26 of 26 | CONFIRMED
+- 2026-12-22 | The lint reads headings as mm:ss, so a stop past 59 minutes must be written 63:57 (1:03:57) or it fails the time-order check | evidence: lint_run_sheet.py regex | NEW
+- 2026-12-22 | Intro and music blocks copied from a scratch file go in as non-numbered ### or ## sections so the lint skips them; diff them against the source line by line after the edit | evidence: proof.py verbatim check | NEW
+- 2026-12-22 | Check the kit for a show-specific End card before naming one; the only green Doom card is the Doctor Doom Expose card and its headline says "The Doom file is closed", flag to wwd-director | evidence: End Card PNG viewed | NEW
+
+- 2026-12-22 | Sound density: after "too much" do not swing to near silence; Zac wants some transition sounds plus fun sounds on spoken lines (Doomsday, 33 stops: 8 on designed transitions, 7 on spoken lines), each with a measured source in-point, never trim only the tail of a file with a silent head | evidence: Zac "first too much then too little find me that sweet spot", S01 first 2 s near silent | NEW

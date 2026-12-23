@@ -932,3 +932,63 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Actions taken:** 43 Opus clips read; picked 23 by time-range dedupe, dropped clips carrying unverified or wrong on-air claims (39rSk5SSfC Aragorn de-aging, 89X7IZKvOb and OdBF8TpaFW 30M per episode, hUTVCJrCGc leak talk, c5SdoZsQdy and 4xyhNxdGhC "tomorrow"); checked the six wrong asides against clip time ranges (none inside a chosen clip; DtvAw6y78m ends about 3 s before the Starfleet January line). Spoiler fence removed per Zac (nothing about Doomsday or Dune is a spoiler), prediction clips placed early by relevance. Copy: script-room unreachable (no Agent or Bash), copywriting desk wrote it, marketing-director judgment pass (2 edits), slop_check exit 0, no em dashes. Dry run 53 rows, 0 problems, then --go: 53 of 53 OK. Verified from Opus API byPage: 53 of 53 found (23 FB, 23 IG, 7 YT), first 2026-12-17 23:00Z (6 PM ET Thu), last 2026-12-23 23:30Z.
 **Deliverables:** WWD\opusclip\EP125-approved-copy.json, EP125-order.json, plan-P31217049JT3-checked.csv, schedule-log\P31217049JT3.json
 **Flags for Zac:** none blocking. originality and clearance did not run on copy; DtvAw6y78m copy says "this show" (show not named in transcript); qa-director not run.
+
+### 2026-12-22 - [wwd-vfx] Next Up - Dune Part Three
+**Status:** DONE
+**Trigger:** wwd-director handoff, Next Up card for Dune Part Three
+**Actions taken:** make_akt_cards.py next --title "DUNE PART THREE" --sub "COMING TO THE DEN"; probed both files; viewed frames at 3 s and 5.5 s.
+**Deliverables:** P:\WWD Kit\Cards\Next Up - Dune Part Three.mov and (MP4).mp4
+**Flags for Zac:** audio stream (sword-impact sounds, same as sibling cards) not heard.
+
+## 2026-12-22 wwd-clip-scout: FrostCast 2026 highlight cut list
+**Did:** read 2026 FrostCast transcripts (EP 75 to 125 per VIDEO-LIBRARY), picked 20 moments (15:18) from 17 episodes plus 9 ranked alternates (5:15), checked every source mp4 exists and every in and out sits inside its length.
+**Deliverables:** D:\WKP Reports\WWD Highlight 2026\2026-12-22 - FrostCast 2026 Highlight Cut List.docx; D:\WKP\WWD\reports\FrostCast-2026-Highlight-Cut-List.md
+**Flags:** EP 84, 108, 114 no transcript; EP 100 not on disk; no audio heard; June has no main pick; speaker names inferred outside EP 107 and EP 120 to 125; on-air claims in moments 10, 11 and 13 not checked.
+
+### 2026-12-22 - [wwd-vfx] Awards rename to 2nd Annual Wolfie Awards, Winner Video Kit v2
+**Status:** DONE (see agent-runs row)
+**Actions taken:** rename on promo slide (16x9, 4x5), caption md, 8 playback cards and videos, social cards and videos; kit ident, between (3 s), end card (5 s), backup rebuilt in the nominee look via make_wolfie_kit_v2.py; NAMES-AND-SPELLING and Plan md updated.
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\ (00 Playback, Social Nominees, Cards and Art\Winner Video Kit, KIT-DONE.txt); old versions in _old8 and _old.
+**Flags for Zac:** kit Nominee Card still the old flat look; docs still carrying the old name listed in the hand-back. Nothing posted, no credits.
+
+2026-12-22 music: FrostCast 2026 highlight transition sting (2.000 s, hit 1.000 s) built from Adobe SFX plus own synthesis, saved to L: 2026 Highlight\Music and P:\WWD Kit\Music, ElevenLabs prompt beside it. Nothing spent or posted.
+
+### 2026-12-22 14:45 - [wwd-vfx] FrostCast 2026 highlight logo transition
+**Status:** DONE
+**Trigger:** Zac wants a cool but simple animated logo transition between clips of the 2026 highlight video.
+**Actions taken:** Built with make_highlight_transition.py (streak whip in, logo slam on frame 30, three claw light slashes, whip out). Alpha min 255 on frames 24 to 38. Decoded frames viewed. [PROVEN by ffprobe and alphaextract]
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\2026 Highlight\Transition\ (WWD Logo Transition.mov and (MP4).mp4); copies in P:\WWD Kit\Transitions\
+**Flags for Zac:** Not tried in Premiere. MP4 has no alpha (navy behind). Sound still to be muxed (music bench sting, assistant-editor).
+
+### 2026-12-22 14:50 - FrostCast 2026 highlight: transition, sting, rough stringout
+**Status:** DONE
+**Trigger:** Zac: highlight reel with music in the transitions and an animated logo transition between clips.
+**Classification:** FrostCast
+**Elapsed:** about 30 minutes
+**Actions taken:** wwd-vfx built a 2.000 s code-made logo transition (ProRes 4444 alpha plus MP4); music built a 2.000 s owned-audio sting and an ElevenLabs prompt; assistant-editor word-timed 20 moments and assembled a 15:49 stringout (-14.2 LUFS, TP -1.7) with FCP7 XML. Director checked durations, streams, file hashes, cut sheet and six stringout frames.
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\2026 Highlight\ (Transition, Music, Stringout); P:\WWD Kit\Transitions\WWD Logo Transition.*; P:\WWD Kit\Music\WWD Highlight Transition Sting.wav
+**Flags for Zac:** not heard or watched by anyone; Premiere import untested; ElevenLabs sting optional, generate before 01-01; FrostCast round logo exists (Frost-Cast\Title\FrostCast Logo trans.png) if preferred over the WWD badge. Devils-advocate and qa-director not run (caller: own checks only). Nothing posted, spent or committed.
+- 2026-12-22 wwd-sound: Doomsday SFX cues ready (S01 to S27), D:\WKP\scratch\doomsday-rs\sfx-cues.md; run sheet not edited. S01 needs a 2.2 s in-point.
+
+### 2026-12-22 - wwd-run-sheet: Avengers Doomsday run sheet revised in place (intro and sounds)
+**Status:** DONE, waiting on wwd-vfx for full intro.mp4 and the final-frame still
+**Actions taken:** intro is now one file at stop 1; old intro section removed; 15 sounds placed (8 on transitions, 7 on lines); S28 to S33 copied and measured; 33 stops; lint PASS; docx rebuilt.
+**Deliverables:** D:\WKP\WWD\reports\Avengers-Doomsday-Edit-Run-Sheet.md; D:\WKP Reports\Asset Placement Run Sheets\2026-12-22 - Avengers Doomsday Edit Run Sheet.docx
+**Flags:** not heard, not tried in Premiere, no qa-director. Nothing posted or spent.
+
+### 2026-12-22 19:55 - Doomsday run sheet: video sounds and single-file intro
+**Status:** DONE (full intro.mp4 still being built by wwd-vfx)
+**Trigger:** Zac: "Are there no sound effects for the video? or the intro", then "find me that sweet spot"
+**Classification:** Review
+**Elapsed:** about 20 minutes
+**Actions taken:** wwd-sound built the cue list (27 cues, trimmed to 15 after Zac's corrections); wwd-run-sheet revised the sheet in place (33 stops, 15 video sounds, intro is one file), lint PASS.
+**Deliverables:** D:\WKP Reports\Asset Placement Run Sheets\2026-12-22 - Avengers Doomsday Edit Run Sheet.docx; WWD\reports\Avengers-Doomsday-Edit-Run-Sheet.md
+**Flags for Zac:** music hit times (2, 5, 7 s) were written for the old intro, check against full intro.mp4 before generating music. No sound heard, not tried in Premiere, no qa-director pass.
+
+### 2026-12-22 19:55 - [wwd-vfx] Doomsday full intro
+**Status:** DONE
+**Trigger:** Zac: words and logo on his intro video, final-frame still, sound where fit
+**Actions taken:** Built 8 s full intro (title 3.7 s, REVIEW 4.75 s, SPOILERS 5.55 s, badge 4.0 s, owned SFX). Frames viewed, -14.2 LUFS, TP -2.0. Not heard. No qa-director pass. Script make_doomsday_full_intro.py.
+**Deliverables:** L:\Winter Wolfs Den review show\Raw Footage\Advengers DoomsDays\full intro.mp4 and full intro - final frame.png
+**Flags for Zac:** listen to the mix; no music (file not on disk)
+- 2026-12-22 music: Doomsday intro music prompts and cut lines retimed to the 8 s intro. Nothing generated or spent.

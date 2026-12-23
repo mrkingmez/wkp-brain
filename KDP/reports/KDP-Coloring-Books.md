@@ -74,3 +74,13 @@ Nothing generated, spent, posted or uploaded. You approve each step.
 3. Generate the 40 pictures and the cover from the prompt sheet.
 5. AI disclosure: KDP requires you to tick "AI-generated" for the pictures and the in-book text. You already do this for the puzzle books.
 6. Same author name and KDP account as the puzzle books. Still open from the puzzle books: author name.
+
+## Status 2026-12-17: Book 1 (Adult Scripture and Peace)
+
+- Done: 40 verses retrieved (14 KJV, 26 WEB, because the WEB on file prints Yahweh), page plan of 84 pages, art prompt sheet for all 40 pictures plus the cover, listing copy, in-book words, back cover lines, builder coloring mode and checker (placeholder build passes).
+- Waiting on you: generate the 40 pictures and the cover and save them as Scripture-01 to Scripture-40 and Scripture-Cover in D:\WKP\KDP\books\scripture-peace\art\.
+- Color test page: keep it as built (page 4, 84 pages). Marker can show through only onto the how-to text. The 86-page fix costs two pages and new words. Your call (KDP-2026-12-16-SW-01).
+- KJV UK patent: keep the 14 KJV verses and untick the UK territory at upload if the screen allows it, else swap those verses to WEB wording. Your call (KDP-2026-12-17-01).
+- Price: hold $9.99 until live coloring book prices are seen at upload (KDP-2026-12-11-01).
+- Still owed by you: the author name exactly as typed for Book 1, and a title check for Still Waters on Amazon and USPTO.
+- Realistic upload: Mon 12-21 or Tue 12-22. Saturday 12-19 only if all 41 pictures are done and the build passes.

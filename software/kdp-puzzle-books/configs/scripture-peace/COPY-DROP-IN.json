@@ -10,22 +10,22 @@
   "title": "Color Test Page",
   "size": 13,
   "body": [
-   "Try your pencils and markers here before you start a scene."
+   "Test your pencils and light markers here before you color."
   ]
  },
  "copyright_lines": [
   "Copyright {year} {holder}. All rights reserved.",
   "No part of this book may be copied, stored or shared without written permission, except for short quotations in a review. You may color and share finished pages for personal use.",
-  "Scripture quotations are from the World English Bible (WEB), which is in the public domain. The name is a trademark of eBible.org.",
+  "Scripture quotations are from the World English Bible (WEB), which is in the public domain, and the King James Version (KJV), which is in the public domain in the United States. The name World English Bible is a trademark of eBible.org.",
   "The pictures in this book were made with AI image tools."
  ],
  "back_cover": [
-  "PLACEHOLDER headline for the back cover",
-  "PLACEHOLDER one line of description",
-  "PLACEHOLDER bullet one",
-  "PLACEHOLDER bullet two",
-  "PLACEHOLDER bullet three"
+  "Forty Quiet Scenes. No Rules, No Hurry.",
+  "Still water, open pasture, sky, birds, flowers and one country lane, each with a Bible verse underneath. Best with colored pencils or light markers.",
+  "40 calm scenes, no people",
+  "One verse per scene, World English Bible or King James",
+  "Single-sided pages with a blank page behind every picture"
  ],
- "back_line": "PLACEHOLDER optional small line for blank backs (only used when blank_back is line)",
- "_source": "front-matter-text.md from the writing room (2026-12-16). back_cover and back_line are still placeholders: the cover words have not been written."
+ "back_line": "Sit down, pick a color, and take your time.",
+ "_source": "front-matter-text.md copyright wording and Still Waters back cover words from the copywriting desk (2026-12-17)."
 }

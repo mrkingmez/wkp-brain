@@ -1,4 +1,4 @@
-r"""2nd Annual Frozen Wolfie Awards: nominee videos for 8 awards, 2026-12-09.
+r"""2nd Annual Wolfie Awards: nominee videos for 8 awards, 2026-12-09.
 For each award in nominee_cards.json: 2.0 s open (category and show name, owned hit at low gain), four EQUAL 2.4 s slots
 (one muted clip each, title in our own lower third, alphabetical, leading The/A ignored, digits first), 1.0 s end hold.
 Clip audio is never mapped. Clips are contain-fitted, never cropped. Card-only slot = night-ice background, same lower third.

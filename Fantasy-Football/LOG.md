@@ -128,3 +128,8 @@ Lessons to test (one change at a time): (1) the exposure cap of 3 and QB cap kep
 - 2026-12-03 Week 13 final pre-lock rerun (Lineup+Card): no new MFL trade, saved lineup unchanged (Flournoy in, Waddle out, Kinchens in); Burrow and Herbert full Thursday; sim 140.7; pick 14 flipped to LAC +6.5; Moore Thursday status not retrieved.
 - 2026-12-10 (evening) Week 14 + bowl rerun, official Thursday reports: no lineup swaps changed, no ATS pick changed. Burrow and Daniels full, Golden limited again, Gibbs 2nd DNP, LAC +3.5 now HOOK (LV -3.0), docx/md edited in place.
 2026-12-12 | WEEK 14 | Bowl card filled (Sanders), news refresh 8:50 AM ET, no ATS pick changes (30 Med, 43 stronger, 21 no edge); CFP bracket Georgia, total 46 | D:\WKP Reports\Fantasy Football\2026-12-12 - Sanders_2026_NCAA_Bowl_Supplemental.xls
+2026-12-18 | WEEK 15 | Card Mode (Friday fill, Zac: fill all 20 incl. played game) | no pick flipped; HOU gap 7.5 (Lawrence OUT), NYJ Low to Med; tiebreaker KC 23 NE 13 | D:\WKP Reports\Fantasy Football\2026-12-18 - Sanders_Week 15 Entry.xls
+
+2026-12-19 Zac: submitted the Week 15 pick'em card with ONE change from the filled card: row 19 Minnesota at Detroit, his entry is DETROIT (+3.5) instead of Minnesota -3.5. All other 19 picks as filled. Submitted file lives in his Documents\Picks 2026\week 15 (not on this PC). Detroit pick is his call, not a model pick. (Jarvis)
+
+2026-12-19 Zac: pick'em scoring, no pick = wrong pick. Rule in Fantasy-Football/CLAUDE.md. Dashboard and tracker code to be checked and fixed by software-director after the Monday 12-21 reset (pick None must count as a loss). (Jarvis)

@@ -1,4 +1,4 @@
-r"""2nd Annual Frozen Wolfie Awards winner-video kit, 2026-12-08. 1920x1080, 30 fps, code-built (Pillow).
+r"""2nd Annual Wolfie Awards winner-video kit, 2026-12-08. 1920x1080, 30 fps, code-built (Pillow).
 Look: night-ice field, frost ferns growing in from the corners, the trophy art seen through a cut-ice facet window,
 all words typed here (never AI lettering). Category and title are parameters, BLANK by default.
 Sound: owned AWD-04 hit on ident and end card only. Every other piece carries a silent track.
@@ -14,7 +14,8 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1920, 1080, 30
-SHOW = "2nd Annual Frozen Wolfie Awards"
+SHOW = "2nd Annual Wolfie Awards"
+DIAMONDS = False   # the blank kit Nominee Card (Winner Video Kit) keeps its slot diamonds; main() sets True for --only nominee
 KIT = r"L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\Cards and Art\Winner Video Kit"
 ART = os.path.join(KIT, "art", "trophy.png")
 HIT = r"P:\WWD Kit\Wolfie Awards 2026\Sounds\AWD-04-winner-hit-sfx.wav"
@@ -491,6 +492,8 @@ def nominee_image(st, category, nominees, i=0):
         s = ImageDraw.Draw(slot)
         s.polygon(pts, fill=(8, 36, 62, 205))
         s.line(pts + pts[:1], fill=ICE + (230,), width=3)
+        if DIAMONDS:
+            s.polygon([(x0 + 34, y + 36), (x0 + 58, y + 69), (x0 + 34, y + 102), (x0 + 10, y + 69)], fill=CYAN + (255,))
         if nominees[k]:
             f, lines = fit(nominees[k], BOLD, 62, TEXT_W - 90, 2)
             top = y + 69 - (len(lines) - 1) * f.size * 0.55
@@ -544,6 +547,8 @@ def main():
     for w in want:
         for name in names[w]:
             must_not_exist(os.path.join(a.outdir, name))
+    global DIAMONDS
+    DIAMONDS = True
     st = Stage(a.art)
     path = lambda name: os.path.join(a.outdir, name)
     if "ident" in want:

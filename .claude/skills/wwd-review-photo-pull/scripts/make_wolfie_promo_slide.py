@@ -6,7 +6,7 @@ import make_wolfie_winner_kit as k
 k.TROPHY_RENDER = r"D:/Blender Projects/Frozen Wolfie Trophy v1 Renders/FrozenWolfie_Trophy_ThreeQuarter_Transparent.png"
 OUT = r"L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\Social Nominees"
 SC = r"D:\WKP\scratch\promo"
-L1, L2, L3, DATE = "THE 2ND ANNUAL", "WINTER WOLF'S DEN", "AWARDS", "30 DECEMBER 2026"
+L1, L2, L3, DATE = "THE 2ND ANNUAL", "WOLFIE", "AWARDS", "30 DECEMBER 2026"
 k.check_text(L1, L2, L3, DATE)
 
 def ferns(size):

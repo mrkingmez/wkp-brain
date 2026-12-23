@@ -85,6 +85,8 @@ def _md_verses(text):
             ref, vt = cells[cols[1]], cells[cols[2]].strip("“”\"")
             if ref and vt and n not in rows:
                 tr = cells[cols[3]].strip().upper() if cols[3] is not None else ""
+                if cols[3] is not None and tr not in ("WEB", "KJV"):
+                    raise ValueError(f"scene {n}: translation column says '{tr}', only WEB or KJV are allowed")
                 rows[n] = {"n": n, "ref": ref, "text": vt, "tr": tr if tr in ("WEB", "KJV") else ""}
     return [rows[k] for k in sorted(rows)]
 

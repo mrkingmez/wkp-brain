@@ -237,3 +237,5 @@ the main venture status board (personal, not income), so it won't
 appear there — that's expected, not a gap.
 
 ## Repo structure (once built tonight)
+## No pick counts as a wrong pick (Zac 2026-12-19)
+In the pick'em pool, a game with no pick marked on the submitted card is scored as a LOSS (a wrong pick), not skipped or excluded. Grading, the tracker and the dashboard pick'em panel must count unmarked games as wrong. Example: Week 15 row 1, SF at LAC, had no pick on the submitted card and counts as a miss. (memory/feedback-no-pick-is-wrong-pick.md)

@@ -2,6 +2,10 @@
 
 **Nothing was submitted anywhere. You enter the card yourself.** Card found: `Fantasy-Football\cards\CODENAME_Week 15 Entry.xls` (saved 12/16 5:58 PM), opened and read in full, 20 games (16 NFL, 4 college). Card locks at Thursday kickoff, **Thursday 12/17, 8:15 PM ET, San Francisco at LA Chargers**.
 
+## FILLED CARD (Friday 12/18, refreshed that morning)
+Filled file: `D:\WKP Reports\Fantasy Football\2026-12-18 - Sanders_Week 15 Entry.xls` (green cells = picks, tiebreaker KC 23, NE 13, total 36). The card has no confidence-point column. Zac enters it himself. Row 1 (SF at LAC) kicked off Thu 12/17 8:15 PM ET: filled with the Wednesday pick, no result looked up (Zac: fill everything).
+Changes vs Wednesday: no pick flipped. Row 15 Lawrence OUT, Ewers starts, HOU -4.0, gap 7.5, High. Row 16 NYJ -5.5, 2.0 gap, LEAN, Low to Med. Row 9 IND -1.0, gap 2.5, Med. Row 13 Daniels full Wed and Thu, stays WAS. Row 20 Mahomes expects to play. Row 8 Willis status uncertain. Row 19 Gibbs 90 to 95 percent.
+
 ## What changed since Week 14
 
 1. Your IRFL season is over (Lions out of the playoffs), so there is no lineup, no swap table and no bench this week. Offseason prep is in its own document.

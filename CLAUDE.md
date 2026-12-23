@@ -327,3 +327,13 @@ Read these before any job. If one is wrong, Zac strikes it. Each came from him, 
 Transcription STAYS on the main desktop. Do not move it unless it is measured faster on the Mac and Zac is told first. The Mac takes lighter jobs: reports, the KDP venture and some other ventures. Blender and Unreal on the Mac: not decided.
 
 **Keeping the PC and Mac in step (Zac 2026-12-13, from the Mac Setup Guide).** Pull before you start, push before you stop, on both machines. At session start pull the latest from GitHub. At the end commit and push. Do not work the same job on both machines at once. Leaving one machine for the other: commit and push first. On a merge conflict keep both sides' work and show Zac before pushing. Never use reset --hard or delete a folder to clear an error. Client files, D:\WKP Reports and big regenerable data stay on the PC and are not pushed.
+
+## WWD review sync cut: ONLY when Zac asks (LOCKED 2026-12-19, Zac)
+For WWD reviews, a sync cut (syncing and trimming the raw recording) is built ONLY when Zac asks for one, in those words. It is a Zac-ask-only job: never start it on a transcript landing, a recording finishing, a folder appearing, or as a chain step. Agents and Jarvis do not offer it and do not prep it unprompted. Applies to wwd-director and every WWD bench. (memory/feedback-sync-cut-only-on-ask.md)
+
+## WWD review pictures and sounds (LOCKED 2026-12-19, Zac; replaces the older 25 to 32 and standard 18 picture counts)
+1. **The picture pull waits for the first transcript Zac saves.** No pull before it, none from trailers or references. Read the transcript, then pull only what that transcript calls for. (The Percy Jackson S3 pull of about 80 pictures, 56 to 57 kept in USE, was far too many.)
+2. **Not every topic or reference gets a picture.** A WWD review is a two-shot show, NOT faceless (faceless content exists, but not here). Too many pictures means too many cuts. Leave beats uncovered when the hosts carry them.
+3. **USE folder target 18 to 24 pictures.** Only a very large cast (Doomsday scale) may reach about 30. Never 50 or more.
+4. **Sound effects.** Not on every transition, and fewer in the later part of the video. DO use them freely during the video where they make a point or are funny or fun, as many as the moment calls for.
+Applies to wwd-director, wwd-pictures, wwd-run-sheet, wwd-sound, wwd-clip-scout. (memory/feedback-review-picture-pull-rules.md)

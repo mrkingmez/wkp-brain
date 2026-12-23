@@ -1196,4 +1196,77 @@ Zac said yes to a free Voice Studio. Tested Kitten TTS Mini and Qwen3-TTS (both 
 
 ## [KDP-2026-12-16-SW-01] 2026-12-16 | software-director | Color test page: marker show-through fix changes the page count
 **Blocked:** The page plan's fix (color test on page 84) puts marker behind scene 40's picture (84 is the back of 83), and page 4 would need new words. Options: (A) keep as built: test page 4 backs onto how-to text, only text can be marked, 84 pages; (B) ordered move to page 84: damages scene 40; (C) 86 pages: page 4 becomes a tool-made verse index, 85 blank, 86 color test (its back is blank), scene N stays on page 2N+3, print cost still flat, needs a title for page 4 and kdp-director sign-off. Not applied: built as (A). Also: COPY-DROP-IN copyright text names WEB only, 14 scenes are KJV, checker fails the real build until it names both (copy not edited). KJV UK letters patent question still open in the page plan.
+**kdp-director recommendation (2026-12-17):** Option A, keep 84 pages as built. Cost: zero pages, zero new words. Risk: marker on the test page can show through only onto the how-to text on page 3, which nobody needs to read after the first look. Option C costs 2 pages (86), a new page-4 title and words, and 3 more near-blank pages, and KDP warns about excessive blank pages with no number given. B is out, it damages scene 40. Test page wording now says pencil or light marker.
 **Status:** OPEN (kdp-director, then Zac)
+
+2026-12-16 Zac: cold open prompts missed (Medieval Times look). Rework as Game of Thrones grade reference boards per WWD\reports\Cold-Open-Rework-Brief-2026-12-17.md; run after the 3:50 AM reset. (Jarvis)
+
+## [KDP-2026-12-17-01] 2026-12-17 | kdp-director | Coloring book 1: KJV UK letters patent
+**Blocked:** 14 of 40 verses use the King James Version because the WEB on file prints Yahweh. KJV is public domain in the US; in the UK printing is covered by a Crown letters patent held by Cambridge University Press (kdp-director reading, not retrieved from a UK source this run). KDP also prints for UK marketplaces. Not verified whether the patent reaches KDP print on demand.
+**Options:** A. Keep the 14 KJV verses and untick the UK territory on the KDP rights screen (verify the territory choice exists at upload). B. Swap the 14 verses to WEB wording that avoids the name or to a WEB edition that prints LORD (not retrieved). C. Keep as is, worldwide.
+**Recommendation:** A, and only if the territory screen allows it; else B. A one-line verse is the smallest exposure, but an account was already lost once.
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-17-01] 2026-12-17 | ai-filmmaker | FrostCast cold open length: 11 seconds or 30 seconds
+**Blocked:** Not blocking the boards. Zac's 12-16 feedback calls the animation "30 seconds". Read from the eight screenshots in `L:\Winter Wolfs Den review show\New opening short\` (a ChatGPT chat Matt forwarded; only two bubbles are Matt's own words and neither gives a length): the reply says "I picture about 10-12 seconds", a four shot plan of 2 + 2 + 3 to 4 + 3 seconds, "only ~10 seconds, you could run the thing on every FrostCast without murdering retention" and "~10 seconds finished runtime". The only "12-second" line is its example of what NOT to ask a model for ("12-second tracking shot involving five recurring characters performing seven precisely choreographed actions ... That way lies madness"). The July Production Guide says 10.5 s (hard ceiling 12.0). Nothing on disk says 30 seconds. Current cut: 11.0 s, four shots (shots 3 and 4 each built from two clips).
+**Options:** A. Keep the 11 second cut (matches Matt's text). B. Zac supplies the extra beats for a 30 second version; ai-filmmaker adds shots and boards. Matt's text would have to be extended, it has no beats past the chair.
+**Recommendation:** A. Zac's newest words win on length, so B is his call alone.
+**Status:** OPEN (Zac)
+
+## [WWD-2026-12-17-02] 2026-12-17 | ai-filmmaker | FrostCast cold open: where Matt's text and Zac's 12-16 look rule conflict
+**Blocked:** Not blocking. Matt's idea says "tavern door", "tavern clamor", mugs and a fiddle or lute tavern sound. Zac 12-16 said the 12-07 look read as Medieval Times and wants a Game of Thrones grade. Resolution taken (Zac wins on LOOK, Matt wins on story and beats): the place is a stone northern inn's common room, busy and lived in, with soft-focus patrons (Matt's "lived in", "clamor"); the vessel is a heavy clay mug (Matt's word, not tankard); no tavern, tankard, lantern or bench words in any prompt. Lute and guitar music kept (Matt's "fiddle/lute-style"). One beat NOT taken: Matt's reply has Winter Wolf "stand" and then grab the chair; the clip is 1.4 s and one action per clip, so he starts already standing with his hand on the chair back (the July guide's Keyframe D does the same).
+**Options:** A. Keep as resolved. B. Bring "tavern" wording back in the room. C. Give the chair beat more seconds so he can stand first.
+**Recommendation:** A.
+**Status:** OPEN (Zac)
+
+2026-12-17 Zac: weekly usage low, keep light until the Monday night 12-21 reset, no free resets left. No new agents or fan-outs unless he orders one. (Jarvis)
+
+2026-12-17 Zac: Book 3 (Brass Key Puzzles) was uploaded Wed 12-16 night and is in the 72 hour KDP review. That is the first new book of the week of 12-13; coloring book can be the second if ready. (Jarvis)
+
+2026-12-17 Zac (chat): (1) KDP pen name for the puzzle books is Elmer I. Saunders (matches KDP\books author.txt, so the coloring book title page is right; the Shattered Empire series is separate). Closes the author-name ask in KDP-2026-12-16 items. (2) FrostCast cold open is 30 SECONDS (closes WWD-2026-12-17-01: length 30 s; needs a 30 s shot list, Matt's text only covers 10 to 12 s). (3) NEW WORK, in Zac's order: award show Wed 12-30 (heavy); memorial video for everyone who died in 2026, picture plus short film or TV clips, post Tue 12-29; 2026 FrostCast highlight video, 15 minutes, post Thu 12-31, built from this year's episodes; HYPE LIST 2027 is the first FrostCast of the new year (Wed 2027-01-06); affiliate ad reels for Surfshark, Opus Clip, StreamYard, ElevenLabs. Zac is building a priority list because tokens are limited (see project-credits-light-until-monday). (Jarvis)
+
+2026-12-17 Zac (chat): ElevenLabs goes back to the FREE plan (cancel the paid tier; he considered Claude Max at $100/month for the Dec crunch, not decided). Consequences to check: free tier music and voices are non-commercial and need attribution; do NOT use ElevenLabs-generated audio in any public video from the cancel date unless the free-tier terms allow it; anything already generated under the paid plan stays licensed as generated (verify in the terms). Zac does the cancel himself. (Jarvis)
+
+2026-12-17 Zac (chat): ElevenLabs renews Fri 2027-01-01 at $22. Plan: cancel before then (any day through 12-31), back to free. Paid features stay usable until the renewal date, so generate award show, memorial and ad reel audio by 12-31. The 12-21 and 12-22 calendar reminders can move to about 12-30. (Jarvis)
+
+2026-12-17 Zac (chat): ElevenLabs credits left 66,979 before the 2027-01-01 renewal ($22). Use them on award show music and cues, memorial bed and voice, affiliate reel voiceovers, cold open sounds, by 12-31; save every file to disk; verify music license for the current tier. (Jarvis)
+
+2026-12-17 Zac (chat): memorial video (post Tue 12-29) needs music. After the Monday 12-21 reset: music agent checks the owned P: library, then 2 or 3 ElevenLabs instrumental options (slow piano and strings, respectful, no trailer feel), length matched to the final cut, license check for the current tier, before the 2027-01-01 renewal. Needs the name list first. (Jarvis)
+
+2026-12-17 Zac (chat): Firefly video credits: 4,000 arrive Sun 12-20 and 7,000 arrive Fri 12-25, both already paid (no new bill until the Feb renewal). That is 11,000 video credits for the rest of December. Replaces the old "12-20 and 12-25 or 23 and 27" guesses. Zac generates; agents write prompts, never spend. Exact cost per shot is shown before any run. Likely uses: 30 s cold open (priority), award show trophy and winner animations, memorial clips only if rights allow. (Jarvis)
+
+2026-12-17 Zac (chat): new FrostCast intro (30 s cold open) schedule: REVEAL Wed 2027-01-06 (the HYPE LIST first episode of the year), regular use from Wed 2027-01-13. Video generation uses the 12-20 (4,000) and 12-25 (7,000) Firefly credits alongside the award show. Jarvis reading of his words, confirm if wrong. (Jarvis)
+
+2026-12-17 Zac (chat): confirmed ("Right"): intro reveal Wed 2027-01-06, regular use from Wed 2027-01-13. Queued first after the Monday 12-21 reset: ai-filmmaker builds the 30 s shot list so Zac can generate on 12-20 with the 4,000 credits. Zac may need it before the reset (12-20 is Sunday): if so he says so. (Jarvis)
+
+2026-12-17 Zac (chat): project sheets also need EP 126 (Wed 12-23, before the awards show), a posting schedule section on every sheet, and a Retro Watch of Last Action Hero (date not known). (Jarvis)
+
+2026-12-17 Zac (chat): Retro Watch of The Last Action Hero has no record date yet. Sheet carries it as unscheduled until he sets one. (Jarvis)
+
+2026-12-17 Zac (chat): project sheets EXCLUDE the website redesign. Zac adds longer-horizon projects: Den Files, the next EXPOSE, finish Shattered Empire book (third draft), start the next book, start the new channel, finish the AI short film and the Blender/Unreal short film (one combined project, RUBY TWO first, folder is Ruby-One). Plan: December and early January projects get full sheets; these get a one-page roadmap with a first step each, full sheets later. (Jarvis)
+
+## [INFRA-2026-12-17-01] 2026-12-17 | Daily rollup (jarvis) | Stray folder software\kdp-puzzle-books\--help
+**Blocked:** software-director made a stray folder named `--help` by mistake (agent-runs 12-17) and rm was denied. Needs Zac or an approved removal command. Harmless, but it sits in a tracked tree.
+**Options:** A. Zac deletes it by hand. B. Approve one targeted removal by an agent, by exact path.
+**Recommendation:** A, with the scratch cleanup in INFRA-2026-12-14-01.
+**Status:** OPEN (Zac)
+
+## [FF-2026-12-18-01] 2026-12-18 | Daily rollup (jarvis) | Week 15 pick'em card not delivered to Zac's phone
+**Blocked:** fantasy-football-director filled the card but has no SendUserFile tool, so the delivery to Zac's phone (his 12-18 12:52 order, and standing rule 2 for weekday daytime) did not happen. Files: `D:\WKP Reports\Fantasy Football\2026-12-18 - Sanders_Week 15 Entry.xls` and `2026-12-16 - Week 15 Picks.docx`.
+**Options:** A. Jarvis sends both files to Zac's phone in the main session. B. Skip, Zac picks them up from the folder.
+**Recommendation:** A. It is Jarvis's route, no money or posting involved.
+**Status:** OPEN (Jarvis)
+
+2026-12-19 Zac: WWD review sync cut is ask-only. Written to root CLAUDE.md, memory/feedback-sync-cut-only-on-ask.md. wwd-director spec still to be updated after the Monday reset (chief-of-staff). (Jarvis)
+
+2026-12-19 Zac (chat): WWD review picture and sound rules changed (root CLAUDE.md section "WWD review pictures and sounds", memory feedback-review-picture-pull-rules). STALE SPEC LINES TO FIX after the Monday 12-21 reset (chief-of-staff): SOP\SOP-WWD-Review-Workflow.md, .claude\agents\wwd-pictures.md, wwd-clip-scout.md, qa-claims.md, .claude\skills\wwd-review-photo-pull\SKILL.md (standard 18 plus extras, 25 to 32 range, picture pull before transcript). Percy 7 and 8 USE folder is left alone (Zac 12-19). (Jarvis)
+
+2026-12-19 Zac: Percy Jackson S3 EP 7 and 8 USE folder stays as is. The new picture rules are moving forward only. Zac decides what he uses in each edit. Do not trim, flag or list it as a problem. (Jarvis)
+
+2026-12-19 Zac: pick'em, no pick counts as a wrong pick; dashboard/tracker fix queued for software-director after the 12-21 reset. (Jarvis)
+
+2026-12-19 Zac: found the real sign picture for the FrostCast cold open: P:\01 Warrior King Productions\02 Video Project\AI Video Project\Pictures\ChatGPT Image Aug 14, 2025, 07_10_57 PM.png (shield board, blue wolf head, sword left, crossed swords right, text THE WINTER WOLF'S DEN, Victorian street behind). Use it as the attach image for the door and sign in PIC1, PIC2 and T2 (crop the sign tightly), instead of letting the model invent one. His 2025 first-idea video: P:\01 Warrior King Productions\02 Video Project\AI Video Project\Raw Footage\Victorian_London_Night_Walk_Video.mp4 (look reference only, not yet viewed). ai-filmmaker to update the attach lines after the Monday 12-21 reset. (Jarvis)
+
+2026-12-22 Zac: memorial video picks so far: Dolly Parton (add) and Lance Henriksen (Zac worked with Lance on a film, title not given yet). Rest of the list still to be checked off by Zac. (Jarvis)
+
+2026-12-22 Zac: the awards show name is "2nd Annual Wolfie Awards" (replaces Frozen Wolfie Awards and Winter Wolf's Den Awards on all graphics; wwd-vfx updating). Avengers: Doomsday and Dune Part Three missed the cutoff for this year and are eligible for NEXT year's show (3rd annual, 2027). All 2026 nominees and winners are final. (Jarvis)

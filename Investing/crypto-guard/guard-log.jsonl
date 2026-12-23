@@ -1,3 +1,4 @@
 {"t_utc": "2026-12-14T16:56:10Z", "event": "OK", "task_state": "Running", "restart_started": false, "auto_restart_setting": false, "last_scan_age_min": 1.4, "stale": false, "open_positions": {}, "unprotected": false}
 {"t_utc": "2026-12-15T01:37:17Z", "event": "STALE_TASK_NOT_RUNNING", "task_state": "Ready", "restart_started": false, "auto_restart_setting": false, "last_scan_age_min": 25.6, "stale": true, "open_positions": {}, "unprotected": false}
 {"t_utc": "2026-12-15T14:32:17Z", "event": "OK", "task_state": "Running", "restart_started": false, "auto_restart_setting": false, "last_scan_age_min": 2.3, "stale": false, "open_positions": {}, "unprotected": false}
+{"t_utc": "2026-12-19T15:32:17Z", "event": "STALE_TASK_NOT_RUNNING", "task_state": "", "restart_started": false, "auto_restart_setting": false, "last_scan_age_min": 29.0, "stale": true, "open_positions": {"main": 3, "zac": 1, "zac_60": 1}, "unprotected": true}

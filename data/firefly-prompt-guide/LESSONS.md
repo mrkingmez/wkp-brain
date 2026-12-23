@@ -164,3 +164,6 @@ Row log:
 | Date | Project | Shot | Engine and settings | What went wrong | Fix that worked | Source attempt folder |
 |---|---|---|---|---|---|---|
 | 2026-11-29 | Ian trailer | 30 s, 10 keyframes | Firefly, Kling 4.0, one run | Our two blocks crashed Kling. ChatGPT's rewrite ran but the boot did not react, the tear hit the woman, and it was too fast | Crash: ChatGPT structure PROVEN. Three faults: fixes written, NOT run | `scratch\mail\kling-fix.txt` |
+
+## 2026-12-17 FrostCast cold open (Zac feedback 2026-12-16, results of the 12-07 stills, not a new run)
+- Wordless boards and costume-shop words (tunic, tankard, tavern, lanterns, "soft painted finish") gave a Medieval Times look instead of the prestige fantasy Zac wanted. Rebuilt 2026-12-17 as labeled boards with a grounded finish line. Whether the new wording works on Nano Banana: UNTESTED until Zac reports. Files: data\firefly-prompt-guide\BOARD-PROMPTING-2026-12-17.md, scratch\frostcast-open\still-prompts-v2.md.

@@ -1,6 +1,6 @@
 # Watch week scorecard (paper only)
 
-Generated 2026-12-16 21:00 UTC. Config hash counted: b559c847b5717f4a. Source files: decisions.jsonl (82477 lines, 82477 with this hash), paper-trades.csv (40 rows, 40 with this hash). 
+Generated 2026-12-22 21:00 UTC. Config hash counted: b559c847b5717f4a. Source files: decisions.jsonl (111463 lines, 111463 with this hash), paper-trades.csv (40 rows, 40 with this hash). 
 
 Not financial advice. No real order was ever placed. Trades are our own simulated fills.
 
@@ -16,10 +16,10 @@ Not financial advice. No real order was ever placed. Trades are our own simulate
 - End rule: last day 2026-12-24. Open trades are closed at the last mark seen by the final scan (close to, not equal to, the official close).
 
 ## Counts (each traceable to lines in decisions.jsonl)
-- COUNTED decisions (score 70 or higher, once per setup): 19. TRADE 15, WATCH 4. These are the decisions that count toward the 50.
-- Evaluation lines (TRADE, SKIP, WATCH), all logged, NOT the counted number: 82160. TRADE 16, WATCH 54, SKIP 82090.
-- Fresh evaluations (a new closed bar was actually scored): 1249. TRADE 16, WATCH 54, SKIP 1179.
-- Fresh evaluations by regime tag: RANGE 1249.
+- COUNTED decisions (score 70 or higher, once per setup): 28. TRADE 23, WATCH 5. These are the decisions that count toward the 50.
+- Evaluation lines (TRADE, SKIP, WATCH), all logged, NOT the counted number: 111040. TRADE 25, WATCH 72, SKIP 110943.
+- Fresh evaluations (a new closed bar was actually scored): 1809. TRADE 25, WATCH 72, SKIP 1712.
+- Fresh evaluations by regime tag: RANGE 1809.
 
 ## MAIN ledger (fills at the next hourly bar open)
 - Paper trades opened: 10. Closed: 10 (of those closed by the end rule at the last mark: 0). Still open, not in P and L: 0.
@@ -52,7 +52,7 @@ Results split by regime tag at entry:
 | Regime | Trades | Wins | Net P and L |
 |---|---|---|---|
 | RANGE | 10 | 2 | -65.83 |
-- Day trades (opened and closed the same ET day): 3. Most in any rolling 5 trading days: 2 (limit 3). Most in one calendar month: 3 (limit 3). Entries refused by the PDT guard: 6. Rule text NOT confirmed, holidays not modeled.
+- Day trades (opened and closed the same ET day): 3. Most in any rolling 5 trading days: 2 (limit 3). Most in one calendar month: 3 (limit 3). Entries refused by the PDT guard: 15. Rule text NOT confirmed, holidays not modeled.
 
 Every closed trade (trace):
 
@@ -100,7 +100,7 @@ Results split by regime tag at entry:
 | Regime | Trades | Wins | Net P and L |
 |---|---|---|---|
 | RANGE | 10 | 2 | 24.88 |
-- Day trades (opened and closed the same ET day): 3. Most in any rolling 5 trading days: 3 (limit 3). Most in one calendar month: 3 (limit 3). Entries refused by the PDT guard: 1. Rule text NOT confirmed, holidays not modeled.
+- Day trades (opened and closed the same ET day): 3. Most in any rolling 5 trading days: 3 (limit 3). Most in one calendar month: 3 (limit 3). Entries refused by the PDT guard: 6. Rule text NOT confirmed, holidays not modeled.
 
 Every closed trade (trace):
 
@@ -118,21 +118,21 @@ Every closed trade (trace):
 | Z0007 | META | D018083 (18083) | D060764 (60764) | target | 1493.12 | 1467.74 | 2.478 |
 
 ## Buy-and-hold baseline (SPY, same IEX bars, from the scan marks in decisions.jsonl)
-- SPY mark 734.84 at 2026-12-01T14:30:12Z (line 21) to 697.49 at 2026-12-16T20:59:18Z (line 82476): -5.083 percent.
-- main ledger net P and L as percent of the book: -0.066 percent (versus baseline -5.083).
-- zac ledger net P and L as percent of the book: 0.025 percent (versus baseline -5.083).
+- SPY mark 734.84 at 2026-12-01T14:30:12Z (line 21) to 728.52 at 2026-12-22T20:59:05Z (line 111462): -0.860 percent.
+- main ledger net P and L as percent of the book: -0.066 percent (versus baseline -0.860).
+- zac ledger net P and L as percent of the book: 0.025 percent (versus baseline -0.860).
 
 ## Plan checks (the numbers, not a verdict)
-- Counted decisions: 19 (the plan asks for 50).
+- Counted decisions: 28 (the plan asks for 50).
 - Zac-ledger closed trades: 10. About 20 means the plumbing works, 50 or more is needed before any edge claim.
 - Zac-ledger net P and L at 30 bps each side: -1214.29 (NOT positive). The plan passes only if this is positive.
 - This scorecard is evidence for the trading-director and Zac. It never says go live.
 
 ## Skip reasons (SKIP lines)
-- bar already evaluated, nothing new: 59782
+- bar already evaluated, nothing new: 87654
 - max open positions reached: 12800
-- already holding or signal pending: 7949
-- no setup on the latest closed bar: 1179
-- FAIL: 380
+- already holding or signal pending: 8037
+- no setup on the latest closed bar: 1712
+- FAIL: 740
 
 Checks for QA: totals above equal the sums of the table rows; decision ids resolve to decisions.jsonl lines; if results look too good, check the haircut and the stop-first assumption before believing them.

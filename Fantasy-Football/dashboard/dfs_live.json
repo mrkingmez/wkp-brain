@@ -1,84 +1,89 @@
 {
- "generated_at": "2026-12-15T04:08:31.060820+00:00",
- "week": 14,
+ "generated_at": "2026-12-22T04:24:41.635658+00:00",
+ "week": 15,
  "games_live": false,
  "notes": [
-  "No entries file in D:\\Draft Kings\\Week 14."
+  "No entries file in D:\\Draft Kings\\Week 15."
  ],
  "entries": [],
  "games": [
   {
-   "teams": "JAX@PIT",
+   "teams": "KC@NE",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "NE@MIN",
+   "teams": "LAC@SF",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "CIN@KC",
+   "teams": "PHI@SEA",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "CLE@ATL",
+   "teams": "BUF@CHI",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "DET@TEN",
+   "teams": "GB@MIA",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "MIA@CHI",
+   "teams": "TEN@IND",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "NYJ@DEN",
+   "teams": "NYG@CLE",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "PHI@IND",
-   "state": "post",
-   "detail": "Final"
-  },
-  {
-   "teams": "WSH@HOU",
+   "teams": "PIT@BAL",
    "state": "post",
    "detail": "Final/OT"
   },
   {
-   "teams": "CAR@NO",
+   "teams": "TB@NO",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "BAL@TB",
+   "teams": "WSH@ATL",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "LV@LAC",
+   "teams": "CAR@CIN",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "SF@LAR",
+   "teams": "HOU@JAX",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "SEA@NYG",
+   "teams": "ARI@NYJ",
    "state": "post",
    "detail": "Final"
   },
   {
-   "teams": "GB@BUF",
+   "teams": "LV@DEN",
+   "state": "post",
+   "detail": "Final"
+  },
+  {
+   "teams": "LAR@DAL",
+   "state": "post",
+   "detail": "Final"
+  },
+  {
+   "teams": "MIN@DET",
    "state": "post",
    "detail": "Final"
   }

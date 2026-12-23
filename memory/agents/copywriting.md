@@ -15,3 +15,4 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 - 2026-12-11 | Build Fiverr copy from a script that asserts every character limit, then slop_check; both passed first run | evidence: scratch\fiverr-fix\build.py, slop_check exit 0 | NEW
 - 2026-12-16 | Build listing files from a script that asserts word and character limits, then slop_check; passed first run on the coloring book 1 listing | evidence: scratch\kdp-coloring-copy\build.py | CONFIRMED
 - 2026-12-16 | EP125 Shorts copy: build from a script, keep host-attributed framing, never name a show or result the transcript does not state (nearly invented Loki for an unnamed show) | evidence: scratch\ep125\build_copy.py | NEW
+- 2026-12-22 | Show-day awards posts: read promo caption first and avoid its lines; slop_check passed first run | evidence: scratch\awards-social\show-day-copy.md | NEW

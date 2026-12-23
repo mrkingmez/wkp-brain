@@ -1,4 +1,6 @@
-# 2nd Annual Frozen Wolfie Awards: Plan
+# 2nd Annual Wolfie Awards: Plan
+
+Show name ruled by Zac 2026-12-22: 2nd Annual Wolfie Awards (replaces "Frozen Wolfie Awards" and "Winter Wolf's Den Awards" on every card, video and slide).
 
 Show: Wednesday 12/30, 9 PM, live. The nominee sheet is a separate one-page file in the same folder.
 

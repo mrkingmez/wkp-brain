@@ -1,4 +1,4 @@
-r"""2nd Annual Frozen Wolfie Awards: nominee cards for all 8 awards, 2026-12-09.
+r"""2nd Annual Wolfie Awards: nominee cards for all 8 awards, 2026-12-09.
 Reads nominee_cards.json (written beside the outputs in Cards and Art\Nominee Cards), builds
 'NN Nominees <Short>.png' and '.mp4' into 00 Playback using make_wolfie_winner_kit (same layout as Nominee Card.png).
 Nominees only. Never overwrites: an existing output stops the run.

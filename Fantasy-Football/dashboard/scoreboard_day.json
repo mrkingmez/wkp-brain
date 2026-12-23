@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "games": {
-    "401873123": {
-      "id": "401873123",
-      "kickoff": "2026-12-15T01:15Z",
-      "date": "2026-12-14",
-      "away_team": "PIT",
-      "away_score": "9",
-      "home_team": "JAX",
-      "home_score": "27",
+    "401873139": {
+      "id": "401873139",
+      "kickoff": "2026-12-22T01:15Z",
+      "date": "2026-12-21",
+      "away_team": "NE",
+      "away_score": "23",
+      "home_team": "KC",
+      "home_score": "20",
       "state": "post",
       "status": "Final",
       "detail": "Final",
       "on_card": true,
-      "updated": "2026-12-15T12:18:55.000849+00:00"
+      "updated": "2026-12-22T23:30:45.315710+00:00"
     }
   }
 }

@@ -26,3 +26,10 @@ Format: `- YYYY-MM-DD | lesson, one imperative sentence | evidence: file, log li
 - 2026-12-03 | ffmpeg alimiter needs level=0 or it re-normalizes to the input peak, and amix duration=longest plus apad failed to pad: add an anullsrc input of the full length instead | evidence: mix_sound.py A mixes ended at 4.7 s | NEW
 - 2026-12-03 | Pillow alpha_composite rejects negative offsets: crop the sprite to the canvas first, and when rotating a hanging tag about its hole, offset the sprite center along the string axis (sin, cos) and rotate by the same angle | evidence: first B tag frames sat at the top edge | NEW
 - 2026-12-03 | Zac asked for one plate style everywhere: build a single plate function with size params and check stacked-text heights against the banner and strip areas before rendering (NOW touched the strip line on the first pass) | evidence: Texas plate v1 stills | NEW
+
+## 2026-12-22 Doomsday intro lettering
+- Free OFL fonts are on the PC inside D:\Tools\huashu-motion\src\fonts (woff, convert with fontTools). Windows system fonts have unclear video license.
+- Python plus OpenCV premultiplied compositing gives pro title looks (bevel, sweep, streak, particle conjure) without AE. Render ~3.5 min for 240 frames at 1080p.
+- A hard expanding ring looked plastic; keep rings very soft. Check the review recording folder actually holds the recording before promising an fps match.
+- 2026-12-22 v2: Screen blend cannot darken, so dark-backed text washes out over saturated bright green; offer the alpha mov first. Test composites in gbrp, yuv blends shift colors. Confirm fps from the real recording folder (30 fps, not the trailer clips).
+- 2026-12-22 | Firefly Graph (beta) is a node canvas that saves a repeatable recipe of prompts, pictures and models; treat its character continuity as an untested claim, read the credit number on each node, and never run it without Zac; no timeline or title tool is documented in Graph, so titles and lettering stay in code, After Effects or Premiere | evidence: ANIMATION\Firefly-Graph-2026-12-22.md | NEW, UNTESTED

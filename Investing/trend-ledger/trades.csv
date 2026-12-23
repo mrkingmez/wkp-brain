@@ -1,6 +1,11 @@
 ﻿coin,status,time_in,price_in,why_in,time_out,price_out,why_out,result_usd_on_10,result_pct,stop_price,high_seen
+STRK,CLOSED,2026-12-19 06:37,0.04742184,"up 16% in 24h, volume 0.6x normal, $3,505,033, stop -5%",2026-12-19 13:49,0.04470548,stop,-0.75,-7.5,0.0448756529,0.04812
+PONS,CLOSED,2026-12-19 02:52,0.1602794,"up 16% in 24h, volume 1.2x normal, $2,086,584, stop -6%",2026-12-19 05:19,0.1506415014,stop (low touched it between checks),-0.78,-7.8,0.1510947857,0.163
+ENA,OPEN,2026-12-17 09:52,0.1146429,"up 15% in 24h, volume 1.1x normal, $4,111,077, stop -5%",,,,,,0.108910755,0.13864
+WLD,OPEN,2026-12-17 05:22,0.206618,"up 9% in 24h, volume 3.6x normal, $2,672,252, stop -5%",,,,,,0.1962871,0.2725
+SENT,OPEN,2026-12-17 04:07,0.02721139,"up 20% in 24h, volume 1.9x normal, $1,049,221, stop -6%",,,,,,0.0256438443,0.02828
 PONS,CLOSED,2026-12-16 01:07,0.152456,"up 18% in 24h, volume 1.4x normal, $2,281,775, stop -5%",2026-12-16 02:10,0.1443987004,stop (low touched it between checks),-0.71,-7.1,0.1448332,0.1518
-VVV,OPEN,2026-12-15 23:22,24.5559475,"up 16% in 24h, volume 0.8x normal, $7,939,911, stop -5%",,,,,,23.328150125,25.6003
+VVV,CLOSED,2026-12-15 23:22,24.5559475,"up 16% in 24h, volume 0.8x normal, $7,939,911, stop -5%",2026-12-18 23:22,28.4406214,time stop 3 days,1.36,13.6,23.328150125,29.336
 STRK,CLOSED,2026-12-15 07:07,0.04479398,"up 16% in 24h, volume 1.4x normal, $7,109,065, stop -9%",2026-12-16 04:38,0.0405539207,stop (low touched it between checks),-1.12,-11.2,0.0406759486,0.04966
 ETC,CLOSED,2026-12-13 11:37,5.058129,"up 8% in 24h, volume 3.4x normal, $1,044,491, stop -5%",2026-12-14 03:37,4.774633,stop,-0.74,-7.4,4.7900414286,5.2
 PONS,CLOSED,2026-12-11 23:07,0.1357059,"up 30% in 24h, volume 1.5x normal, $1,925,952, stop -7%",2026-12-14 23:07,0.1303079,time stop 3 days,-0.58,-5.8,0.1260627714,0.1576

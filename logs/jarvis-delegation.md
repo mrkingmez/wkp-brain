@@ -34,3 +34,5 @@ eports, a tester output to scratch) so the commit Zac asked for would push. Why 
 2026-12-14 | wkp-monday-brief (inline, scheduled 5:30 AM run) | reports/monday/WKP Monday Brief 2026-12-14.md, docx in D:\WKP Reports\Monday Brief\ | four calendars plus Red Wings read; weather open-meteo; numbers from weekly-2026-12-11; ESPN NHL tool returned the wrong team (calendar used); most TV not checked; hockey search found no game this week; no qa-director pass; not committed, not sent
 
 2026-12-14 | daily rollup (inline, jarvis skill, Zac) | logs/daily-rollup.md new section, dated line on INFRA-2026-11-12-01, new INFRA-2026-12-14-01 (scratch) | why inline: log housekeeping, no agents started
+2026-12-19 | wkp-saturday-wrap | Jarvis | ran; md reports/saturday/2026-12-19-saturday-wrap.md, docx in D:\WKP Reports\Saturday Wrap\
+- 2026-12-22 05:30 wkp-daily-brief run inline at Zac's request (skill is retired). Why inline: one-screen on-screen rundown, no deliverable file. Calendar via Google Calendar connector (Composio calendar not connected), weather from Open-Meteo.

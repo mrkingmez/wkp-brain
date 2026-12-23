@@ -486,13 +486,11 @@ def test_real_config_builds_84_pages_and_validates_with_placeholders_allowed(ful
     assert man["spine_in_white"] == specs.spine_width(84)
 
 
-def test_real_config_strict_fails_only_because_copyright_page_omits_kjv(full):
-    """Open flag for kdp-director: the copy file names WEB only, but 14 scenes are KJV. The checker must FAIL on that and nothing else."""
+def test_real_config_strict_passes_with_real_copy(full):
+    """2026-12-17: the copy file now names the WEB and the KJV and has real back cover lines, so strict mode (no allow-placeholders) passes on stand-in art. The KJV-omission failure stays covered by test_translation_named_on_copyright_page_passes_and_missing_fails."""
     out, _ = full
     rep = cv.validate(os.path.join(out, "interior.pdf"), os.path.join(out, "manifest.json"))
-    assert not rep["ok"]
-    assert len(rep["errors"]) == 1 and "King James" in rep["errors"][0] and "page 2" in rep["errors"][0], rep["errors"]
-    assert cv.validate(os.path.join(out, "interior.pdf"), os.path.join(out, "manifest.json"), True)["ok"]   # warning only with --allow-placeholders
+    assert rep["ok"], rep["errors"]
 
 
 def test_translation_named_on_copyright_page_passes_and_missing_fails(tmp_path, art_dir):
@@ -534,7 +532,7 @@ def test_placed_picture_measures_300_dpi_in_the_pdf_itself(mini, tmp_path):
 def test_validator_cli_exit_codes(full):
     out, _ = full
     assert cv.main([os.path.join(out, "interior.pdf"), "--allow-placeholders"]) == 0
-    assert cv.main([os.path.join(out, "interior.pdf")]) == 1          # strict: KJV not named on the copyright page (open flag)
+    assert cv.main([os.path.join(out, "interior.pdf")]) == 0          # strict passes now the copy names WEB and KJV
     assert cv.main([os.path.join(out, "manifest.json")]) == 1          # not a PDF
     assert cv.main([os.path.join(out, "nope.pdf")]) == 1
     assert cv.main([]) == 2

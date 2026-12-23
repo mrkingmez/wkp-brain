@@ -22,7 +22,7 @@ Canonical spellings. If a name is not here and you are unsure, ask your director
 | FrostCast | The weekly podcast. One word, capital F and C. Episodes: "FrostCast Episode 121" or "EP 121" | Frost Cast, Frostcast (a folder and file name only), Frost-Cast (the L:\ folder `Frost-Cast` is how it is spelled on disk), Forstcast |
 | Den Files | Internal name of the "Story Behind the Story" series. Two words, both capitalized | DenFiles (file names only), Dan Files |
 | Retro Watch / RETROwatch | The playlist is spelled RETROWATCH, the content line is "Retro Watch" | |
-| Wolfie Awards | Recurring awards sticker ("Frozen Wolfie Awards" was the 2026-01-01 episode) | Wolfy, Wolfie Award (singular only for "Wolfie Award Nominee") |
+| Wolfie Awards | Recurring awards sticker ("Frozen Wolfie Awards" was the 2026-01-01 episode). This year's show is the "2nd Annual Wolfie Awards" (Zac 2026-12-22). Not "Frozen Wolfie Awards" and not "Winter Wolf's Den Awards" for the 2026 show | Wolfy, Wolfie Award (singular only for "Wolfie Award Nominee") |
 | WarriorKingDesigns | Etsy shop. One word, camel case | Warrior King Designs (the art folder `D:\04 New Warrior King Designs\` is spelled that way on disk), WarriorKingDesign |
 | Kingdom Planners | Etsy planner shop, back burner | Kingdom Planner |
 | WKP Channel | What If, Hidden Hinge, AAR Commander | |

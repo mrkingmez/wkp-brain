@@ -36,7 +36,8 @@ Next: **EP 126, Wed 2026-12-23, 9 PM** (every Wednesday; calendar NOT VERIFIED).
 | title | series | date | status | youtube_id |
 |---|---|---|---|---|
 | EXPOSE: Doom (Who Is Doctor Doom?) | WWD EXPOSE | 2026-12-05 | Live, social posted, no Shorts needed (Zac 2026-12-07) | PTLXT5YJnS8 |
-| Percy Jackson S3 Eps 5 and 6 review (finished render, package built, not yet posted) | WWD review | 2026-12-10 | Finished 2026-12-10, waiting on Zac to upload (YouTube ID NOT KNOWN) | NOT KNOWN |
+| Percy Jackson Season 3 Review: Eps 7 and 8 (finale) | WWD review | publish date not read; live by 2026-12-22 | Live on YouTube (checked 2026-12-22) | 2wyrQlbYjfM |
+| Percy Jackson Season 3 Review: Eps 5 and 6 / Who Is the Bane of Olympus? | WWD review | 2026-12-10 (render date, not publish date) | Live on YouTube (checked 2026-12-22) | WrGzbM6b3IM |
 | Percy Jackson S3 Eps 3 and 4 review | WWD review | 2026-12-03 | Live | AjQK_o0JlBI |
 | Percy Jackson S3 review, "Percy or Thalia?" (Eps 1 and 2) | WWD review | 2026-11-27 | Live | 38ou8utxshQ |
 | Godzilla UNLEASHES on the Box Office / FrostCast Episode 119 | FrostCast | 2026-11-05 | Live on YouTube (checked 2026-12-07) | VevRb1Ep9Wc |

@@ -55,6 +55,8 @@ Skills still to write (training gap found 2026-11-01): `blender-sculpting-and-re
 
 ## Current state (update after each job)
 
+- **2026-12-22:** Adobe Firefly Graph (beta) studied from maker pages (`ANIMATION\Firefly-Graph-2026-12-22.md`). Verdict: one stills test by Zac before any use. Plan access, node credit numbers and Kling in Graph NOT VERIFIED.
+
 - **2026-11-29:** Training round run: 12 graded drills, `ANIMATION\training\round-2026-11-29\` (drills, artifacts, grades). 11 PASS, 1 FAIL (B-5 planar head). Blender MCP was down (addon outdated, protocol 16, run `uvx mcp-for-blender install-addon`), all Blender work headless. Unreal never run. Skill fixes found, not yet applied: ue-scene-lighting-render (EV100, cvar names), ue-mcp-and-automation (bind default 127.0.0.1), ue-import-pipeline (glTF export_apply).
 
 - **2026-11-24:** Previs method built (Zac's go). Folder `ANIMATION\previs\` (HOWTO.md, CHECKLIST.md, lens_cheatsheet.md, cards, renders), template `D:\Blender Projects\Previs Template v1.blend`, deliverable `D:\WKP Reports\Previs Method\2026-11-24 - Previs Method.docx`, pointers in the prompting playbook D2 and G. Run: `python ANIMATION\previs\previs.py <card.json> --plan --sheet` (headless Blender, no credits). Layout only, not look. Proven on the Ian garage hand-off and WWD cold open shot 1. UNTESTED: whether any engine holds a previs as a structure reference. Blender MCP was down, so `look` was not used.

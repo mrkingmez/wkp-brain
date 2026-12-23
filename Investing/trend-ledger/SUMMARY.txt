@@ -1,18 +1,23 @@
 TREND COIN PAPER LEDGER (paper only, nothing was bought)
-Last check: 2026-12-16 23:37
-Coins on Robinhood list: 93 (list dated 2026-12-16 17:22)
+Last check: 2026-12-19 23:37
+Coins on Robinhood list: 94 (list dated 2026-12-19 18:07)
 
-Flagged and ENTERED: 8  (failed 4, fizzled 2, ran 1, still watching 1)
-Flagged, on Robinhood, NOT entered: 8  (failed 3, fizzled 2, ran 0, still watching 3)
-Surged but NOT on Robinhood list: 138  (failed 97, fizzled 11, ran 21, still watching 9)
+Flagged and ENTERED: 13  (failed 4, fizzled 4, ran 3, still watching 2)
+Flagged, on Robinhood, NOT entered: 17  (failed 4, fizzled 3, ran 2, still watching 8)
+Surged but NOT on Robinhood list: 185  (failed 111, fizzled 19, ran 26, still watching 29)
 
-Closed paper trades: 7  winners 0, losers 7
-Total after fees and spread, $10 each: $-5.42
-Open now: VVV
+Closed paper trades: 10  winners 1, losers 9
+Total after fees and spread, $10 each: $-5.59
+Open now: SENT, WLD, ENA
 
 Recent notes:
-2026-12-10 16:52 NEW on Robinhood list: PONS
-2026-12-10 19:52 run failed: URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
-2026-12-11 18:07 run failed: URLError: <urlopen error _ssl.c:993: The handshake operation timed out>
-2026-12-16 07:09 VVV exit check failed (URLError)
-2026-12-16 14:22 VVV exit check failed (URLError)
+2026-12-19 12:25 SENT exit check failed (HTTPError)
+2026-12-19 12:25 WLD exit check failed (HTTPError)
+2026-12-19 12:25 ENA exit check failed (HTTPError)
+2026-12-19 12:25 STRK exit check failed (HTTPError)
+2026-12-19 12:37 OFFLINE gap since 2026-12-19 11:22: surges in that time were not seen
+2026-12-19 14:39 SENT exit check failed (URLError)
+2026-12-19 14:45 WLD exit check failed (URLError)
+2026-12-19 20:25 SENT exit check failed (URLError)
+2026-12-19 20:25 WLD exit check failed (URLError)
+2026-12-19 22:11 SENT exit check failed (URLError)

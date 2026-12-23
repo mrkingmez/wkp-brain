@@ -1,4 +1,4 @@
-r"""2nd Annual Frozen Wolfie Awards: social nominee cards, 2026-12-09.
+r"""2nd Annual Wolfie Awards: social nominee cards, 2026-12-09.
 For each card in nominee_cards.json (already in alphabetical order) writes, into Social Nominees:
   'NN Nominees <Short> 4x5.png'  1080x1350 (Instagram and Facebook feed)
   'NN Nominees <Short> 16x9.png' 1920x1080 (same render as the playback card)

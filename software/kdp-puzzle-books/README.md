@@ -71,7 +71,7 @@ What you drop in, and where:
 |---|---|---|
 | 40 scene pictures | `D:\WKP\KDP\books\scripture-peace\art\Scripture-01.png` to `Scripture-40.png` | Any size, 3:4 best. Black lines on white. No words in the picture |
 | Cover picture | `D:\WKP\KDP\books\scripture-peace\art\Scripture-Cover.png` | Front cover art only. Title, subtitle, author, spine and back are typed by the tool |
-| Verses | ONE source: fact-research's page plan, `D:\WKP\KDP\research\scripture-book1-page-plan-2026-12-16.md` (set in `verses_file`). The tool reads its table: 40 verses, WEB or KJV per row, cut verses get a closing period. Nothing to type. (`configs\scripture-peace\verses.json` is an old placeholder file, not used) | Final list is in |
+| Verses | ONE source: fact-research's page plan, `D:\WKP\KDP\research\scripture-book1-page-plan-2026-12-16.md` (set in `verses_file`). The tool reads its table: 40 verses, WEB or KJV per row, cut verses get a closing period. Nothing to type. (`configs\scripture-peace\verses.json` is an old placeholder file, not used) |
 | Front and back words | `configs\scripture-peace\COPY-DROP-IN.json` | How to use, color test page, copyright wording are the writing room's real text. Back cover lines are still PLACEHOLDER. FLAG: the copyright text names only the World English Bible, but 14 scenes use the King James Version, so the checker FAILS the real build until the copyright page names both |
 | Title | `title` and `subtitle` in `configs\scripture-peace.json` | Still Waters is in as a stand-in until Zac picks one |
 | Author name | `author.txt` (same as the puzzle books) | Never typed into the config |
@@ -84,7 +84,7 @@ Test it first with pretend pictures (nothing real is touched):
 4. `python build_book.py configs\scripture-peace.json --art D:\WKP\scratch\coloring-test\art --out D:\WKP\scratch\coloring-test\out --allow-placeholders`
 5. `python make_coloring_cover.py configs\scripture-peace.json --art D:\WKP\scratch\coloring-test\art --out D:\WKP\scratch\coloring-test\out`
 
-Build the real book once the 40 pictures and the cover picture are in the art folder and the two copy files hold real text:
+(Short version of the section at the end.) Build the real book once the 40 pictures and the cover picture are in the art folder and the two copy files hold real text:
 
 1. Open the Start menu, type `cmd`, press Enter.
 2. `cd /d D:\WKP\software\kdp-puzzle-books`
@@ -150,7 +150,7 @@ reportlab BSD. pymupdf AGPL 3.0: fine for this local tool; if the tool itself is
 - `author.txt` (one line) puts the author on all title pages and covers. The copyright line stays Warrior King Productions.
 - `python make_covers.py` builds cover.pdf for each book that has front-art and back-art pictures.
 
-## Build Scripture Book 1 for real (when Zac drops the pictures)
+## Build Scripture Book 1 for real (when Zac drops the pictures) - this is the one to follow
 
 1. Put `Scripture-01.png` to `Scripture-40.png` and `Scripture-Cover.png` in `D:\WKP\KDP\books\scripture-peace\art\`.
 2. Put the author name in `author.txt` (one line). Before this step, ask kdp-director to fix the copyright page copy (it must name both the WEB and the KJV) and to supply the back cover lines.
@@ -158,3 +158,5 @@ reportlab BSD. pymupdf AGPL 3.0: fine for this local tool; if the tool itself is
 4. `cd /d D:\WKP\software\kdp-puzzle-books`
 5. `python build_book.py configs\scripture-peace.json` and then `python make_coloring_cover.py configs\scripture-peace.json`
 6. Only use `interior.pdf` if the build prints PASS. It builds into `D:\WKP\KDP\books\scripture-peace\` and never touches the puzzle books' folders.
+7. Read the NOTE lines the build prints: a PASS with notes about pictures touching the edge or soft lines means look at those pictures. The author-name error message refers to the file `D:\WKP\KDP\books\1 Put my name in the books.bat`. Until the copyright page names the King James Version, the build prints a FAIL on purpose.
+8. Needs Python packages from `requirements.txt` (`pip install -r requirements.txt`, includes numpy and scipy). The config's art folder is a D: path, so on the Mac pass `--art <folder>`.
