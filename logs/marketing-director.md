@@ -153,3 +153,8 @@ Brass Key: OK
 
 Verdict: all three pass the marketing gate, no changes. Claims match the listing copy, hooks lead, no answer given away.
 Not checked: rendered covers, interiors, print proof. Note outside the back covers: the Brass Key listing says 112 pages, TASKS.md (2026-12-02) says 110 pages each; check against the current interior.
+
+2026-12-23 market-research (for kdp-director): January activity books, lead large print mixed, then Easter, then Bible; Amazon blocked today. KDP/research/activity-books-market-2026-12-23.md
+2026-12-23 market-research (for kdp-director): coloring pages, test Firefly Image 5 with new positive prompts before paying for any tool. KDP/reports/Coloring-Page-Tools.md
+
+2026-12-24 marketing-director: judgment pass on WWD/opusclip/EP126-approved-copy.json (23 Shorts, script-room draft). Small edits: Eastwood IG fragment, KingZ/Henriksen IG wording, two generic lines, one "kind of" hit, two posts brought to 3 hashtags. slop_check exit 0. Checked against clip text and show prep; clips not watched. Nothing scheduled or posted.

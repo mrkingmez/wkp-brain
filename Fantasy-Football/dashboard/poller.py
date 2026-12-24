@@ -426,8 +426,10 @@ def build_pickem_panel(week: int, nfl_scoreboard: dict, cfb_scoreboard_data: dic
             pick_state = favored_state
         elif g["pick"] == "underdog":
             pick_state = underdog_state
+        elif g["pick"] is None:
+            pick_state = "lost"  # no pick = wrong pick (Zac 2026-12-19)
         else:
-            pick_state = None
+            pick_state = None  # both sides filled, not guessing
 
         # Zac's hand-applied color is NEVER authoritative -- ESPN's score
         # is what grades a pick, everywhere in this codebase. The color
@@ -456,7 +458,10 @@ def build_pickem_panel(week: int, nfl_scoreboard: dict, cfb_scoreboard_data: dic
         # stays self-describing and app.js stays a thin renderer.
         # A card row with no readable spread (typo, blank cell, file mid-save) must not
         # crash the whole poll cycle: show the pick without a line instead.
-        if g["spread"] is None:
+        if g["pick"] is None:
+            pick_line = None
+            pick_display = "NO PICK"
+        elif g["spread"] is None:
             pick_line = None
             pick_display = g["pick_team"]
         else:
@@ -534,18 +539,21 @@ def build_card_record(enriched_games: list) -> dict:
     marked by fill color, read directly by pickem_card.py, so each
     game's real 'pick'/'pick_team' fields are trustworthy now -- this
     reports Zac's ACTUAL running record, not a favorite-side reference.
-    A game whose pick state is None or 'ambiguous' (zero or multiple
-    filled cells -- confirmed zero such rows on the real Week 1 card,
-    but a future week's card could still have one) is counted as
-    undecided/unknown rather than guessed."""
+    A game with no pick marked counts as a LOSS (Zac 2026-12-19); 'unmarked'
+    says how many of the losses those are. A game with both sides filled is
+    reported as unknown rather than guessed."""
     total = len(enriched_games)
-    won = lost = undecided = unknown_pick = 0
+    won = lost = undecided = unknown_pick = unmarked = 0
 
     for g in enriched_games:
         if g["pick"] == "favored":
             state = g["favored_state"]
         elif g["pick"] == "underdog":
             state = g["underdog_state"]
+        elif g["pick"] is None:
+            lost += 1
+            unmarked += 1
+            continue
         else:
             unknown_pick += 1
             continue
@@ -564,7 +572,7 @@ def build_card_record(enriched_games: list) -> dict:
         "note": "Real record -- picks read from filled cell color on the submitted card.",
         "record": {
             "won": won, "lost": lost,
-            "undecided": undecided, "unknown_pick": unknown_pick, "total": total,
+            "undecided": undecided, "unknown_pick": unknown_pick, "unmarked": unmarked, "total": total,
         },
     }
 

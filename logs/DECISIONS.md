@@ -1270,3 +1270,16 @@ Zac said yes to a free Voice Studio. Tested Kitten TTS Mini and Qwen3-TTS (both 
 2026-12-22 Zac: memorial video picks so far: Dolly Parton (add) and Lance Henriksen (Zac worked with Lance on a film, title not given yet). Rest of the list still to be checked off by Zac. (Jarvis)
 
 2026-12-22 Zac: the awards show name is "2nd Annual Wolfie Awards" (replaces Frozen Wolfie Awards and Winter Wolf's Den Awards on all graphics; wwd-vfx updating). Avengers: Doomsday and Dune Part Three missed the cutoff for this year and are eligible for NEXT year's show (3rd annual, 2027). All 2026 nominees and winners are final. (Jarvis)
+
+## [KDP-2026-12-23-01] 2026-12-23 | kdp-director | January 2027 activity book set
+**Blocked:** Uploads and covers. Zac owes: yes or no on the set and dates (large print Jan 5, Easter Jan 12, Bible Jan 26, coloring Book 1 slot Jan 19), three titles, Easter angle (church or bunny), price ($9.99 proposed), Amazon and USPTO title check.
+**Recommendation:** Yes, church Easter, $9.99. Sheet: D:\WKP Reports\KDP Activity Books\2026-12-23 - KDP Activity Books.docx
+
+2026-12-23 WWD-2026-12-17-01 CLOSED: 30 seconds (Zac 12-17 and 12-23). Package rebuilt. (ai-filmmaker)
+
+## [DESK-2026-12-23-01] 2026-12-23 | software-director | Desk assistant: gates, selling, spend
+**Blocked:** Building with mic, AI model, internet search and picture alerts (PAWS-2026-12-15-02 cleared only an adult camera prototype with no cloud or LLM). Any sale (PAWS child-safety blocker; a warning label does not lift it). Any purchase ($201.03 to $284.77 before tax and shipping). PAWS is still paused (PAWS-2026-12-15-03).
+**Options:** A. Adults-only personal prototype, free PC build first, no sale, no purchase yet. B. Same plus buy parts now (replaces the ESP32 robot plan). C. Hold.
+**Recommendation:** A. Plan: D:\WKP Reports\PAWS Desk Assistant\2026-12-23 - Desk Assistant Plan.docx
+
+- 2026-12-23 (kdp-director): Still Waters built. AI disclosure answer recorded for upload: Yes; text some sections, little editing, Claude; images cover and interior, Z-Image-Turbo; translations No. Spine text left off (84 pages, about 5.8 pt). Upload sheet applies KDP-2026-12-17-01 option A (untick UK) and $9.99 as proposals; both stay OPEN for Zac.

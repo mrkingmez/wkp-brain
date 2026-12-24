@@ -102,3 +102,6 @@ learnings go here.
 - [Worked with Lance Henriksen](user-worked-with-lance-henriksen.md) - Zac worked with Lance on a film; personal loss, confirmed memorial pick (Zac 2026-12-22)
 - [Wolfie Awards name and cutoff](project-wolfie-awards-name-and-cutoff.md) - show is "2nd Annual Wolfie Awards"; Doomsday and Dune Part Three go to next year's nominees (Zac 2026-12-22)
 - [ElevenLabs music](feedback-elevenlabs-music-poor.md) - weak but still the music tool, the only one he can download from (Zac 2026-12-22)
+- [Coloring pages local](feedback-coloring-pages-local.md) - make coloring pages on the PC (Z-Image-Turbo), not Firefly; Zac does not run tests (Zac 2026-12-23)
+- [Read the book first](feedback-read-the-book-first.md) - dedicated word-for-word reader for his books, never ask what the text already says (Zac 2026-12-23)
+- [Double usage push](project-double-usage-push.md) - 2x usage this renewal and next, start open tasks without waiting, tweak later (Zac 2026-12-23)

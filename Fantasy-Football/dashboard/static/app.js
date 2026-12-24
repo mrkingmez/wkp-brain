@@ -162,7 +162,10 @@ function renderPickemRecord(record) {
       <span><span class="rec-num">${r.lost}</span> lost</span>
       <span><span class="rec-num">${r.undecided}</span> undecided</span>`;
     if (r.unknown_pick > 0) {
-      html += `<span><span class="rec-num">${r.unknown_pick}</span> unmarked pick</span>`;
+      html += `<span><span class="rec-num">${r.unknown_pick}</span> both sides marked</span>`;
+    }
+    if (r.unmarked > 0) {
+      html += `<span><span class="rec-num">${r.unmarked}</span> no pick (in lost)</span>`;
     }
     wrap.innerHTML = html;
     el.appendChild(wrap);

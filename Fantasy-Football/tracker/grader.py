@@ -127,7 +127,7 @@ def grade_week(season: int, week: int) -> dict:
 
         logged_at = datetime.fromisoformat(row["logged_at"])
         kickoff = datetime.fromisoformat(game["kickoff"].replace("Z", "+00:00")) if game["kickoff"] else None
-        if kickoff and logged_at >= kickoff:
+        if kickoff and logged_at >= kickoff and row.get("pick_ats") != "NOPICK":
             refused.append(
                 f"REFUSED row {i} ({row['away_team']}@{row['home_team']}, {row['source']}): "
                 f"logged_at {row['logged_at']} is at or after kickoff {game['kickoff']} -- integrity violation, not graded"
@@ -180,7 +180,9 @@ def grade_week(season: int, week: int) -> dict:
         # has no underdog for an exact tie to fall to -- flagged rather
         # than guessed at either direction.
         result_ats = ""
-        if row.get("pick_ats") and row.get("line_used") not in ("", None):
+        if row.get("pick_ats") == "NOPICK":
+            result_ats = "incorrect"  # no pick = wrong pick (Zac 2026-12-19)
+        elif row.get("pick_ats") and row.get("line_used") not in ("", None):
             line = float(row["line_used"])
             picked_home = row["pick_ats"] == game["home_team"]
 

@@ -992,3 +992,63 @@ Note revised in place: WWD\reports\Percy-Jackson-S3-E1-2-Rights-Note.md. HIGH 0,
 **Deliverables:** L:\Winter Wolfs Den review show\Raw Footage\Advengers DoomsDays\full intro.mp4 and full intro - final frame.png
 **Flags for Zac:** listen to the mix; no music (file not on disk)
 - 2026-12-22 music: Doomsday intro music prompts and cut lines retimed to the 8 s intro. Nothing generated or spent.
+
+### 2026-12-22 21:10 - [wwd-vfx] Doomsday full intro redo (10 s, new sound)
+**Status:** BLOCKED (run sheet .docx open in Word; everything else done)
+**Trigger:** Zac: sound too comical, build of power then release; slow the video down
+**Actions taken:** full intro.mp4 and final frame png replaced in place, picture slowed to 10 s, new SFX (title 4.6, REVIEW 5.95, SPOILERS 6.95). Run sheet .md timing updated. -14.2 LUFS, TP -1.9. Not heard.
+**Deliverables:** L:\Winter Wolfs Den review show\Raw Footage\Advengers DoomsDays\full intro.mp4, full intro - final frame.png
+**Flags for Zac:** close Word so the docx can be updated; run sheet music file name and -18 dB level need a decision
+
+### 2026-12-23 - FrostCast EP 126 SHOW PREP
+**Status:** DONE
+**Trigger:** Jarvis relayed: show prep for tonight from Matt's photographed list (7 topics)
+**Classification:** FrostCast (show prep)
+**Elapsed:** not measured
+**Actions taken:** wwd-show-prep format run by wwd-director; web research by news feeds and article pages (Wikipedia rate-limited, AP refused); md written, docx built and read back (0 em dashes). No devils-advocate, writing room or qa-director pass (internal prep).
+**Deliverables:** D:\WKP Reports\FrostCast Show Prep\2026-12-23 - FrostCast EP 126 Show Prep.docx; WWD\reports\FrostCast-EP126-Show-Prep.md
+**Flags for Zac:** confirm with Matt that "Obsession trailer" means Anything but Ghosts; villain entrance picks are from general knowledge, not checked online; box office through Tuesday 12/22. Jarvis: send the docx to Zac's phone.
+
+### 2026-12-23 12:30 - Wolfie Awards: finish everything that does not need Zac
+**Status:** DONE (waiting on Zac's watch, music call, interview)
+**Trigger:** Zac: just jump on it and get it done.
+**Classification:** Show (Award Show 2026)
+**Elapsed:** about 45 min, CPU encodes only
+**Actions taken:** inline (no benches, secrecy). Audited disk against plan and sheet. Rebuilt the winner videos so the cards between clips show the award only; added no-music copies and backup cards; built category intros, honor cards, vote and break cards, tribute video, backup cold open, named sound cues; put quiet music under nominee videos (no-music copies kept). Checked frame sheets, durations and loudness; audio not heard. Not done: Firefly cold open prompts, writing room pass 2 on clip lines, qa-director pass, wwd-rights recheck of the new renders.
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Award Show 2026\ ; D:\WKP Reports\WWD Award Show\2026-12-23 - Wolfie Awards Ready and Waiting.docx
+**Flags for Zac:** music licence for live use unconfirmed; private-upload copyright check; interview.
+
+- 2026-12-23 wwd-rights: Memorial 2026 rights note saved to WWD/reports/Memorial-2026-Rights-Note.md. 26 not-free stills rated 12 HIGH, 11 MEDIUM, 3 LOW; both music tracks not verified. Nothing posted or spent.
+
+### 2026-12-23 - Memorial 2026 rough cut
+**Status:** DONE (waiting on Zac)
+**Trigger:** Zac: "just jump on it", memorial video as far as possible.
+**Classification:** Other WWD video (memorial montage)
+**Elapsed:** about one session
+**Actions taken:** pictures pulled inline (Wikimedia Commons first, obituary pictures for 26); build script for captions, MP4, XML; wwd-rights note; qa-director pass ordered. Devils-advocate and writing room not run (only names, years, credits on screen).
+**Deliverables:** L:\Winter Wolfs Den review show\Frost-Cast\Memorial 2026\ ; D:\WKP Reports\WWD Memorial 2026\2026-12-23 - Memorial Rough Cut.docx
+**Flags for Zac:** 26 not-free pictures (12 high risk); music license unproven; Guardian logo on Byrne; upload package and thumbnail owed.
+
+### 2026-12-23 - Memorial picture swap
+**Status:** DONE
+**Actions taken:** searched free pictures for 26; one swap (Bobby Prince), Byrne logo-free copy; old files in _work\replaced; MP4, XML, docx, rights note updated.
+**Flags for Zac:** 25 pictures still not free, 12 high risk; music license unproven.
+- 2026-12-23 wwd-rights: Doomsday render rights note written (WWD\reports\Avengers-Doomsday-Rights-Note.md), frames plus audio match; sounds and package not verified.
+
+### 2026-12-24 04:00 - EP 126 Shorts scheduled (Opus P3122403tCgC)
+**Status:** DONE
+**Trigger:** Zac: "the shorts on opus clips are done and ready for you"
+**Classification:** FrostCast
+**Elapsed:** about 2 h 45 min wall clock (01:14 to 04:00), most of it waiting on the usage limit
+**Actions taken:** 44 Opus clips read, 23 picked; script-room wrote the captions (ended on the limit after writing the file); marketing-director judgment pass (small edits); slop_check clean; dry run 53 rows, 0 problems; --go 53 of 53 OK; verified from the Opus API. Cocaine Bear clip left out (on-air claim is wrong: show only, not fact-checked beyond general knowledge). No Doomsday review project exists on Opus.
+**Deliverables:** WWD\opusclip\EP126-approved-copy.json, EP126-order.json, plan-input-P3122403tCgC.csv, plan-P3122403tCgC-checked.csv, schedule-log\P3122403tCgC.json
+**Flags for Zac:** none needed. Clips not watched; no qa-director or devils-advocate pass.
+
+### 2026-12-24 04:00 - Doomsday review package and Shorts; FrostCast EP 126 chain
+**Status:** DONE (waiting on Zac; Messenger send with Jarvis)
+**Trigger:** Zac: "Doomsday review is render and in it folder and forstcast ep 126 is also downloaded lets get them going"
+**Classification:** Review + FrostCast
+**Elapsed:** started 12-23 22:50, paused at the usage limit, finished 12-24 about 04:10
+**Actions taken:** transcripts (Doomsday writer crashed on a cp1252 character at 44:32, tail rebuilt from faster-whisper words; EP 126 clean); wwd-rights note (moderate, record only); marketing-director copy (copywriting desk, graphic-design prompts, slop clean; no script-room pass); 5 Shorts built and frame-checked; upload package md and docx; EP 126 chapters (16), fact-research (Dune budget false, cut), audio cut (about 65:48). No qa-director pass. No devils-advocate.
+**Deliverables:** D:\WKP Reports\WWD Upload Packages\Avengers Doomsday Upload Package\ ; L:\...\Raw Footage\Advengers DoomsDays\ (package copy, shorts\, transcript); L:\...\Frost-Cast\EP 126\ (transcript, EP126-chapters.txt); L:\...\Audio\podcast Frostcast audio files\FrostCast ep 126 2026-12-23.md/.docx; D:\WKP Reports\FrostCast\2026-12-23 - FrostCast EP126 Audio Cut.docx
+**Flags for Zac:** DELIVER TRANSCRIPT TO MATT VIA MESSENGER (EP 126). Upload Doomsday, tick AI box, send thumbnail ask to Matt. EP 126 Opus Shorts scheduling not run in this job.

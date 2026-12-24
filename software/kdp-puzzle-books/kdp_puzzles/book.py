@@ -265,10 +265,10 @@ def page_puzzles(c, g, n, cfg, item):
     for i, e in enumerate(ents):
         r, col = divmod(i, cols)
         cx, cy = x + col * cw, top - (r + 1) * ch
-        c.setFont(FONT_B, 13)
+        c.setFont(FONT_B, cfg.get("cell_label_fs", 13))
         c.setFillGray(0)
         c.drawString(cx + 6, cy + ch - 15, f"{word} {e['num']}")
-        c.setFont(FONT, 11)
+        c.setFont(FONT, cfg.get("cell_sub_fs", 11))
         c.drawRightString(cx + cw - 6, cy + ch - 15, _right(cfg, e))
         _draw(c, e, cx + 10, cy + 10, cw - 20, ch - 34, False, style, None)
 
@@ -353,12 +353,12 @@ def page_keys(c, g, n, cfg, item):
     for i, e in enumerate(ents):
         r, col = divmod(i, cols)
         cx, cy = x + col * cw, top - (r + 1) * ch
-        c.setFont(FONT_B, 11)
+        c.setFont(FONT_B, cfg.get("key_head_fs", 11))
         c.setFillGray(0)
         c.drawString(cx + 4, cy + ch - 13, f"{word} {e['num']}")
-        c.setFont(FONT, 9)
+        c.setFont(FONT, cfg.get("key_page_fs", 9))
         c.drawRightString(cx + cw - 4, cy + ch - 13, f"page {e['page']}")
-        bx, by, bw, bh = cx + 8, cy + 6, cw - 16, ch - 26
+        bx, by, bw, bh = cx + 8, cy + 6, cw - 16, ch - 26 - max(0, cfg.get("key_head_fs", 11) - 11)
         if e["kind"] == "logicgrid":
             logic_key(c, e["puzzle"], bx, by, bw, bh, fs=item.get("fs", 10))
         else:

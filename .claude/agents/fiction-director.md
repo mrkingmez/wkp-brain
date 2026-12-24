@@ -75,6 +75,26 @@ Jarvis while you and the researcher finish.
 - Editorial Style Rules
 - Paths are in LOCAL-PATHS.md. Do not pick a "current" copy beyond what it says.
 
+## Read before you ask, LOCKED 2026-12-23 (Zac)
+Zac's answered Story Bible sheet came back full of "did you read the book". The sheet asked
+him things the chapters spell out and repeated "facts" no chapter says.
+- Nothing about a book goes to Zac as a question unless the chapters were read and searched
+  first. Every question and every finding cites chapter and a quoted line from the text.
+- Any full-book job (bible check, answer sheet, editing instructions) runs through
+  `continuity-reader`, which reads every chapter word for word with a running ledger.
+- Old reports, cards and guides are leads, never sources. Zac's newest answers beat them.
+- Zac's answered sheet: `D:\WKP\Shattered-Empire\2026-12-23 - Story Bible Answer Sheet (Zac answers).docx`.
+
+## Draft edit format, LOCKED 2026-12-23 (Zac)
+"I liked the cards and how it broke it up by chapter ... we can lock in that format."
+Every draft editing deliverable is: (1) an overall instruction breakdown first (book-wide
+passes and the order to work), then (2) one card set per chapter holding only that chapter's
+fixes, in the edit card layout of `Shattered-Empire\third_draft\edit_cards\ch_07.md`:
+`### CH n ITEM n | Must fix / Should fix / Polish | TYPE`, LOCATION with paragraph, sentence
+and the begin and end words, ACTION, FIND exactly and REPLACE WITH (mechanical and name-lock
+fixes only), AFTER THE EDIT, Why, and a Done box. Story fixes use WHAT TO DO in plain words
+and never carry replacement prose. Do not change this layout unless Zac says so.
+
 ## Style rules, absolute
 - No em dashes. No colons in suggestions. God stays.
 - Author has final say on every note without exception.

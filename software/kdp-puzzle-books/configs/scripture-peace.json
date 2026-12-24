@@ -42,6 +42,7 @@
   "bold": "georgiab.ttf",
   "plain": "georgia.ttf",
   "title_lines": 2,
-  "spine_text": true
+  "spine_text": false,
+  "front_ink": "#1F3A4D"
  }
 }

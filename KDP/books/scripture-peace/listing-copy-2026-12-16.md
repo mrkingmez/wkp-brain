@@ -25,7 +25,7 @@ Title plus subtitle: 122 characters.
 <li>Bible text from the World English Bible (WEB) and the King James Version (KJV), public domain in the US</li>
 <li>Single-sided pages: a blank page sits behind every scene, so markers do not bleed through</li>
 <li>A how-to page and a color test page up front</li>
-<li>About 84 pages, 8.5 x 11 inches, black ink on white paper, paperback</li>
+<li>84 pages, 8.5 x 11 inches, black ink on white paper, paperback</li>
 </ul>
 <p>Keep it by the chair near the window or on the kitchen table after supper. Best with colored pencils or light markers.</p>
 ```
@@ -66,7 +66,7 @@ Title plus subtitle: 123 characters.
 <li>Bible text from the World English Bible (WEB) and the King James Version (KJV), public domain in the US</li>
 <li>Single-sided pages: a blank page sits behind every scene, so markers do not bleed through</li>
 <li>A how-to page and a color test page up front</li>
-<li>About 84 pages, 8.5 x 11 inches, black ink on white paper, paperback</li>
+<li>84 pages, 8.5 x 11 inches, black ink on white paper, paperback</li>
 </ul>
 <p>Color a page before the house wakes up, or save it for the evening. Best with colored pencils or light markers.</p>
 ```
@@ -107,7 +107,7 @@ Title plus subtitle: 124 characters.
 <li>Bible text from the World English Bible (WEB) and the King James Version (KJV), public domain in the US</li>
 <li>Single-sided pages: a blank page sits behind every scene, so markers do not bleed through</li>
 <li>A how-to page and a color test page up front</li>
-<li>About 84 pages, 8.5 x 11 inches, black ink on white paper, paperback</li>
+<li>84 pages, 8.5 x 11 inches, black ink on white paper, paperback</li>
 </ul>
 <p>Bring it to a church group, a porch swing or a lunch break. Best with colored pencils or light markers.</p>
 ```
@@ -139,8 +139,8 @@ Forty calm scenes of lakes, streams, a calm sea with a small empty boat, sunbeam
 [AUTHOR NAME] makes quiet coloring books for adults: calm scenes of water, pasture and sky, each paired with one Bible verse from the World English Bible and the King James Version, both public domain in the US. Pages are single-sided, with a blank page behind every picture so markers stay put.
 
 ## AI disclosure answers
-- Cover and interior art: AI-generated (made with AI image tools).
-- Text: not AI-generated. The text is the book's own front matter and the Bible verses.
+- Cover and interior art: AI-generated (Z-Image-Turbo, run on Zac's PC, 2026-12-23).
+- Text: AI-generated, some sections (title page wording, how-to, color test line, back cover and listing words were drafted with Claude). The Bible verses are not AI-written.
 - Layout: placed by software only (verses, page numbers, margins).
 - Bible text: World English Bible (WEB) and King James Version (KJV), public domain in the US. Verses are copied word for word from eBible.org, some shown as one complete line of the verse, no word changed. Not AI-written.
 

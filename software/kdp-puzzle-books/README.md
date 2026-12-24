@@ -160,3 +160,8 @@ reportlab BSD. pymupdf AGPL 3.0: fine for this local tool; if the tool itself is
 6. Only use `interior.pdf` if the build prints PASS. It builds into `D:\WKP\KDP\books\scripture-peace\` and never touches the puzzle books' folders.
 7. Read the NOTE lines the build prints: a PASS with notes about pictures touching the edge or soft lines means look at those pictures. The author-name error message refers to the file `D:\WKP\KDP\books\1 Put my name in the books.bat`. Until the copyright page names the King James Version, the build prints a FAIL on purpose.
 8. Needs Python packages from `requirements.txt` (`pip install -r requirements.txt`, includes numpy and scipy). The config's art folder is a D: path, so on the Mac pass `--art <folder>`.
+
+## Activity books (added 2026-12-23)
+
+`python build_activity.py configs\activity\large-print-variety.json` (or `bible-activity.json`). Same checker as the
+puzzle books. The config can carry its own word search themes, cryptogram lines and larger type sizes.

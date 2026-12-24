@@ -51,18 +51,20 @@ def make(cfg, front_art, author, out_dir, pages):
     soft = s > 1.6
     fw = mc.px(7.4)
     cx = front_x + mc.px(TRIM_W / 2)
-    mc.shade(img, (front_x, 0, W, mc.px(5.9)), st["bg"], 0.72)
+    ink = st.get("front_ink")          # dark lettering straight on a pale sky, no shaded panel
+    if not ink:
+        mc.shade(img, (front_x, 0, W, mc.px(5.9)), st["bg"], 0.72)
     mc.shade(img, (front_x, mc.px(9.85), W, H), st["bg"], 0.80)
     d = ImageDraw.Draw(img)
     y = mc.px(0.55)
     if cfg.get("series"):
         f, lines = mc.fit(d, cfg["series"].upper(), st["plain"], mc.px(0.24), fw, 2)
-        y = mc.centered(d, lines, f, cx, y, st["accent"]) + mc.px(0.1)
+        y = mc.centered(d, lines, f, cx, y, ink or st["accent"]) + mc.px(0.1)
     f, lines = mc.fit(d, cfg["title"], st["bold"], mc.px(1.0), fw, st.get("title_lines", 3))
-    y = mc.centered(d, lines, f, cx, y, st["title_color"], 1.08)
+    y = mc.centered(d, lines, f, cx, y, ink or st["title_color"], 1.08)
     if cfg.get("subtitle"):
         f, lines = mc.fit(d, cfg["subtitle"], st["plain"], mc.px(0.34), fw, 3)
-        y = mc.centered(d, lines, f, cx, y + mc.px(0.2), st["text"])
+        y = mc.centered(d, lines, f, cx, y + mc.px(0.2), ink or st["text"])
     if y > mc.px(5.9):
         raise ValueError("front cover words run past the title panel")
     if author:

@@ -29,7 +29,7 @@ title, series, episode, date, date_basis, status, youtube_id, local_path, upload
 | 119 | Wed 2026-11-04 | Godzilla UNLEASHES on the Box Office | VevRb1Ep9Wc |
 | 118 | published 2026-10-29 | James Gunn fires back after Clayface "Flop" | kYsixGzX3PQ |
 
-Next: **EP 126, Wed 2026-12-23, 9 PM** (every Wednesday; calendar NOT VERIFIED). EP 125 recorded 2026-12-16 (chain run by wwd-director), EP 124 recorded 2026-12-09. Newest FrostCast ID held is EP 123 `hU3iGCwiaWg` (2026-12-07).
+EP 126 recorded Wed 2026-12-23 (chain run 2026-12-24, wwd-director; YouTube ID NOT KNOWN). Avengers: Doomsday review rendered 2026-12-23, package built 2026-12-24, not posted. Next: **EP 127 and the 2nd Annual Wolfie Awards, Wed 2026-12-30, 9 PM**. Newest FrostCast ID held is EP 123 `hU3iGCwiaWg`.
 
 ## In production or just finished (not in the live list)
 

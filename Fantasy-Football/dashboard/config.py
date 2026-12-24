@@ -22,6 +22,7 @@ CARDS_DIR = FF_ROOT / "cards"  # BLANK templates only, per Zac's naming spec (20
 
 # Real card locations, exact filenames per Zac (2026-09-13):
 PICKUPS_DIR = Path(r"D:\Documents\Pickups 2026")
+CARD_ROOTS = [PICKUPS_DIR, Path(r"D:\Documents\Picks 2026")]
 CARD_CODENAME = "Sanders"
 
 
@@ -30,20 +31,34 @@ def model_picks_docx_path(week: int) -> Path:
 
 
 def _find_card(week: int, suffix: str) -> Path:
-    """Real filenames drift week to week ('Sanders_Week1 Entry.xls' vs
-    'Sanders_Week 5 Entry.xls', 'Week 2P' vs 'Week 5p'). Match on
-    codename + week + suffix, ignoring the optional space and case.
-    Returns the canonical (no-space) path if nothing matches, so callers'
+    """Real filenames drift week to week ('Sanders_Week1 Entry.xls',
+    'Sanders_Week 5 Entry.xls', 'Week 5p', 'EntryV2', 'Entry (1).xlsx',
+    one 'Saanders' typo). Match .xls and .xlsx in every card root. If more
+    than one file matches, take the most recently saved one that has picks
+    on it. Returns the canonical path if nothing matches, so callers'
     .exists() check still reports ABSENT correctly."""
     import re
-    folder = PICKUPS_DIR / f"Week {week}"
     pat = re.compile(
-        rf"^{re.escape(CARD_CODENAME)}_Week\s*{week}{suffix}\s+Entry\.xls$", re.IGNORECASE)
-    if folder.is_dir():
-        for p in sorted(folder.iterdir()):
-            if pat.match(p.name):
-                return p
-    return folder / f"{CARD_CODENAME}_Week{week}{suffix.upper()} Entry.xls"
+        rf"^Sa+nders[_ ]+Week\s*{week}{suffix}\s+Entry(\s*V\d+)?(\s*\(\d+\))?\.xlsx?$",
+        re.IGNORECASE)
+    matches = []
+    for root in CARD_ROOTS:
+        for name in (f"Week {week}", f"Week{week}"):
+            folder = root / name
+            if folder.is_dir():
+                matches += [p for p in folder.iterdir() if pat.match(p.name)]
+    if not matches:
+        return PICKUPS_DIR / f"Week {week}" / f"{CARD_CODENAME}_Week{week}{suffix.upper()} Entry.xls"
+    matches.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+    if len(matches) > 1:
+        import pickem_card
+        for p in matches:
+            try:
+                if pickem_card.read_card(p)["picks_parsed"]:
+                    return p
+            except Exception:
+                continue  # unreadable or half-saved copy, try the next one
+    return matches[0]
 
 
 def hybrid_card_path(week: int) -> Path:

@@ -102,10 +102,13 @@ def verify(p):
     return count_simple_paths(w, h, edges, tuple(d["start"]), tuple(d["goal"])) == 1
 
 
+LABEL_FS = 9  # START and FINISH; a large print book raises it
+
+
 def draw(c, p, x, y, w, h, solution=False):
     d = p.data
     cols, rows = d["w"], d["h"]
-    cell = min(w / cols, (h - 34) / rows)   # room for the START and FINISH labels
+    cell = min(w / cols, (h - 16 - 2 * LABEL_FS) / rows)   # room for the START and FINISH labels
     ox = x + (w - cell * cols) / 2
     oy = y + (h - cell * rows) / 2
     edges = {frozenset(map(tuple, e)) for e in d["edges"]}
@@ -133,12 +136,12 @@ def draw(c, p, x, y, w, h, solution=False):
                 c.line(x0, y0, x0, y0 + cell)
             if col == cols - 1:
                 c.line(x0 + cell, y0, x0 + cell, y0 + cell)
-    c.setFont(FONT_B, 9)
+    c.setFont(FONT_B, LABEL_FS)
     c.setFillGray(0)
     sx = ox + start[1] * cell + cell / 2
     gx = ox + goal[1] * cell + cell / 2
     c.drawCentredString(sx, oy + rows * cell + 4, "START")
-    c.drawCentredString(gx, oy - 11, "FINISH")
+    c.drawCentredString(gx, oy - LABEL_FS - 2, "FINISH")
     if solution:
         c.setLineWidth(max(1.2, cell * 0.28))
         c.setStrokeGray(0.55)

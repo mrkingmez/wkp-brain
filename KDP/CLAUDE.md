@@ -24,6 +24,8 @@ the app.
 **ACTIVE again from 2026-12-02 (Zac's call: "What do we need to start the KDP", wants books made by Mon 2026-12-07, needs automation).**
 First product line: mixed LOGIC PUZZLE books at several difficulty levels (sudoku, logic grids, mazes, word search, cryptograms, kakuro/KenKen style), built by an automated pipeline at `D:\WKP\software\kdp-puzzle-books\`. Math Case Files (below) is the SECOND line. Zac uploads and publishes by hand, agents never. One KDP account only. The 2026-09-01 downgrade text is superseded.
 
+**Coloring pages (Zac 2026-12-23):** made with the free local ComfyUI (Z-Image-Turbo) on the PC, in the style of `books\scripture-peace\art\Scripture-01.png`, not Firefly or Nano Banana.
+
 ## Current Reality (as of 2026-08-24 build-up)
 - Zero books published. Zero KDP catalog presence. This is a from-scratch
   venture, not a pivot of something existing.

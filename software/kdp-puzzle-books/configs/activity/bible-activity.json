@@ -1,0 +1,530 @@
+{
+ "name": "bible-activity",
+ "title": "Lamp and Sling: A Bible Puzzle Quest",
+ "subtitle": "Puzzle Book for Ages 8 to 12: Word Search, Mazes, Sudoku and Secret Verse Codes",
+ "series": "",
+ "author": "",
+ "copyright_holder": "Warrior King Productions",
+ "year": 2027,
+ "edition": "Bible verses are from the World English Bible, which is in the public domain. First edition.",
+ "trim": "8.5x11",
+ "bleed": false,
+ "target_pages": 110,
+ "seed": 20270101,
+ "label": "Puzzle",
+ "body_size": 14,
+ "show_type": true,
+ "key_fs": 10,
+ "margins_in": {
+  "inside": 0.75,
+  "outside": 0.5,
+  "top": 0.5,
+  "bottom": 0.5
+ },
+ "key_grid": {
+  "cryptogram": [
+   1,
+   4
+  ]
+ },
+ "front": [
+  {
+   "page": "title"
+  },
+  {
+   "page": "copyright"
+  },
+  {
+   "page": "text",
+   "title": "Before You Start",
+   "size": 16,
+   "body": [
+    "This book has five parts, and each part starts with stories from the Bible. You get word searches to hunt through, mazes to trace, number puzzles to solve and verses written in secret code.",
+    "Start anywhere you like. If you get stuck, the answers are in the back."
+   ]
+  },
+  {
+   "page": "howto",
+   "title": "How to Play: Part 1",
+   "types": [
+    "wordsearch",
+    "maze",
+    "sudoku"
+   ],
+   "levels": {
+    "sudoku": [
+     "kids6",
+     "easy"
+    ]
+   }
+  },
+  {
+   "page": "howto",
+   "title": "How to Play: Part 2",
+   "types": [
+    "cryptogram",
+    "cagemath",
+    "futoshiki"
+   ]
+  }
+ ],
+ "howto_text": {
+  "sudoku": {
+   "text": [
+    "Fill in the empty squares so each row, each column and each outlined box has every number exactly once.",
+    "6x6 puzzles use the numbers 1 to 6, and their outlined boxes are 2 rows tall and 3 columns wide. 9x9 puzzles use 1 to 9.",
+    "Each puzzle has only one answer, so you can work it out without guessing."
+   ]
+  },
+  "maze": {
+   "text": [
+    "Draw a path from START to FINISH without crossing any walls. Only one path gets you there."
+   ]
+  },
+  "cagemath": {
+   "text": [
+    "Fill each row and each column with the numbers 1 to 4, each number once.",
+    "Thick lines make cages. The numbers in a cage add up to the small number in its corner. A cage with just one square gives you the answer, so fill those in first."
+   ]
+  },
+  "futoshiki": {
+   "text": [
+    "Fill each row and each column with the numbers 1 to 4, each number once.",
+    "The pointed end of each sign aims at the smaller number, like this: 1 < 3. A few squares are filled in for you."
+   ]
+  },
+  "wordsearch": {
+   "text": [
+    "Hunt for every word on the list. Words read left to right or top to bottom. In the bigger grids they can also run on a diagonal, going down or up. Circle each one you find."
+   ]
+  },
+  "cryptogram": {
+   "text": [
+    "A Bible verse is hiding in code. Each letter has been traded for a different one, and the trade stays the same for the whole puzzle.",
+    "Write the real letter on the line under each code letter. Use the hint letters to get started."
+   ]
+  }
+ },
+ "level_desc": {
+  "sudoku": {
+   "kids6": "6x6 grid, numbers 1 to 6. A little harder.",
+   "easy": "9x9 grid, numbers 1 to 9. The big one."
+  }
+ },
+ "word_themes": {
+  "Creation": "LIGHT EARTH WATER SKY SEA LAND TREE SEED FRUIT SUN MOON STARS BIRD FISH WHALE GARDEN RIVER ADAM PLANT NIGHT CLOUD GRASS",
+  "Noah": "NOAH ARK RAIN FLOOD DOVE OLIVE LEAF BOAT WOOD PAIRS LION ZEBRA CAMEL RAINBOW PROMISE FAMILY WAVES RAVEN SHEEP HORSE",
+  "David": "DAVID SLING STONE SHEEP KING SAUL HARP SONG PSALM BRAVE GIANT GOLIATH BROOK STAFF FLOCK FIELD JESSE CROWN LAMB SHIELD",
+  "Daniel and Jonah": "DANIEL LIONS DEN PRAY KING DARIUS ANGEL WINDOW JONAH FISH SHIP STORM SEA CITY NINEVEH PLANT SAILOR BEACH ROPE TRUST",
+  "Friends of Jesus": "JESUS PETER JOHN MARY MARTHA JAMES ANDREW BOAT NETS BREAD FISH FOLLOW LOVE HEAL HILL CROWD LAMP PEACE FRIEND SOWER"
+ },
+ "quotes": [
+  [
+   "Be still, and know that I am God.",
+   "Psalm 46:10, World English Bible"
+  ],
+  [
+   "He makes me lie down in green pastures. He leads me beside still waters.",
+   "Psalm 23:2, World English Bible"
+  ],
+  [
+   "I will lift up my eyes to the hills. Where does my help come from?",
+   "Psalm 121:1, World English Bible"
+  ],
+  [
+   "Consider the lilies of the field, how they grow.",
+   "Matthew 6:28, World English Bible"
+  ],
+  [
+   "The heavens declare the glory of God. The expanse shows his handiwork.",
+   "Psalm 19:1, World English Bible"
+  ],
+  [
+   "Let the rivers clap their hands. Let the mountains sing for joy together.",
+   "Psalm 98:8, World English Bible"
+  ],
+  [
+   "He makes the storm a calm, so that its waves are still.",
+   "Psalm 107:29, World English Bible"
+  ],
+  [
+   "My soul rests in God alone. My salvation is from him.",
+   "Psalm 62:1, World English Bible"
+  ],
+  [
+   "Weeping may stay for the night, but joy comes in the morning.",
+   "Psalm 30:5, World English Bible"
+  ],
+  [
+   "Let the field and all that is in it exult!",
+   "Psalm 96:12, World English Bible"
+  ],
+  [
+   "You crown the year with your bounty. Your carts overflow with abundance.",
+   "Psalm 65:11, World English Bible"
+  ]
+ ],
+ "sections": [
+  {
+   "pages": [
+    {
+     "page": "text",
+     "kicker": "Part 1",
+     "title": "In the Beginning",
+     "size": 16,
+     "body": [
+      "The first page of the Bible tells how God made light, sky, land and sea, then filled the world with plants, animals and people. Read it in Genesis 1.",
+      "Look for his creation in the word searches. Then crack two secret codes to uncover Bible verses."
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "type": "wordsearch",
+     "level": "kids",
+     "count": 3,
+     "opts": {
+      "theme": "Creation"
+     }
+    },
+    {
+     "type": "maze",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "cryptogram",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "maze",
+     "level": "easy",
+     "count": 2
+    },
+    {
+     "type": "wordsearch",
+     "level": "medium",
+     "count": 3,
+     "opts": {
+      "theme": "Creation"
+     }
+    },
+    {
+     "type": "sudoku",
+     "level": "kids6",
+     "count": 4,
+     "per_page": 2
+    },
+    {
+     "type": "cagemath",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "futoshiki",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "sudoku",
+     "level": "easy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "pages": [
+    {
+     "page": "text",
+     "kicker": "Part 2",
+     "title": "Noah and the Big Boat",
+     "size": 16,
+     "body": [
+      "God told Noah to build a huge boat. Noah brought his family and the animals aboard and waited out the flood. Afterward God set a rainbow in the clouds as his promise. Read it in Genesis 6 to 9.",
+      "Climb aboard for the word searches. Then crack two secret codes to uncover Bible verses."
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "type": "wordsearch",
+     "level": "kids",
+     "count": 3,
+     "opts": {
+      "theme": "Noah"
+     }
+    },
+    {
+     "type": "maze",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "cryptogram",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "maze",
+     "level": "easy",
+     "count": 2
+    },
+    {
+     "type": "wordsearch",
+     "level": "medium",
+     "count": 3,
+     "opts": {
+      "theme": "Noah"
+     }
+    },
+    {
+     "type": "sudoku",
+     "level": "kids6",
+     "count": 4,
+     "per_page": 2
+    },
+    {
+     "type": "cagemath",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "futoshiki",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "sudoku",
+     "level": "easy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "pages": [
+    {
+     "page": "text",
+     "kicker": "Part 3",
+     "title": "David the Shepherd",
+     "size": 16,
+     "body": [
+      "David looked after his father's sheep and played the harp for King Saul. Later he faced the giant Goliath with a sling and a stone. Read it in 1 Samuel 16 and 17.",
+      "Find David's world in the word searches. Then crack two secret codes to uncover Bible verses."
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "type": "wordsearch",
+     "level": "kids",
+     "count": 3,
+     "opts": {
+      "theme": "David"
+     }
+    },
+    {
+     "type": "maze",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "cryptogram",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "maze",
+     "level": "easy",
+     "count": 2
+    },
+    {
+     "type": "wordsearch",
+     "level": "medium",
+     "count": 3,
+     "opts": {
+      "theme": "David"
+     }
+    },
+    {
+     "type": "sudoku",
+     "level": "kids6",
+     "count": 4,
+     "per_page": 2
+    },
+    {
+     "type": "cagemath",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "futoshiki",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "sudoku",
+     "level": "easy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "pages": [
+    {
+     "page": "text",
+     "kicker": "Part 4",
+     "title": "Daniel and Jonah",
+     "size": 16,
+     "body": [
+      "Daniel kept praying to God and was thrown into a den of lions, where God kept him safe. Jonah ran from God and spent three days and nights inside a great fish. Read Daniel 6 and the book of Jonah.",
+      "Both stories hide in the word searches. Then crack two secret codes to uncover Bible verses."
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "type": "wordsearch",
+     "level": "kids",
+     "count": 3,
+     "opts": {
+      "theme": "Daniel and Jonah"
+     }
+    },
+    {
+     "type": "maze",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "cryptogram",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "maze",
+     "level": "easy",
+     "count": 2
+    },
+    {
+     "type": "wordsearch",
+     "level": "medium",
+     "count": 3,
+     "opts": {
+      "theme": "Daniel and Jonah"
+     }
+    },
+    {
+     "type": "sudoku",
+     "level": "kids6",
+     "count": 4,
+     "per_page": 2
+    },
+    {
+     "type": "cagemath",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "futoshiki",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "sudoku",
+     "level": "easy",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "pages": [
+    {
+     "page": "text",
+     "kicker": "Part 5",
+     "title": "Friends of Jesus",
+     "size": 16,
+     "body": [
+      "Jesus called fishermen to follow him, fed a hungry crowd with five loaves and two fish, and visited Martha and Mary at home. Read it in Luke 5, 9 and 10.",
+      "Meet his friends in the word searches. Then crack two secret codes to uncover Bible verses."
+     ]
+    }
+   ],
+   "blocks": [
+    {
+     "type": "wordsearch",
+     "level": "kids",
+     "count": 3,
+     "opts": {
+      "theme": "Friends of Jesus"
+     }
+    },
+    {
+     "type": "maze",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "cryptogram",
+     "level": "kids",
+     "count": 2,
+     "per_page": 2
+    },
+    {
+     "type": "maze",
+     "level": "easy",
+     "count": 2
+    },
+    {
+     "type": "wordsearch",
+     "level": "medium",
+     "count": 3,
+     "opts": {
+      "theme": "Friends of Jesus"
+     }
+    },
+    {
+     "type": "sudoku",
+     "level": "kids6",
+     "count": 4,
+     "per_page": 2
+    },
+    {
+     "type": "cagemath",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "futoshiki",
+     "level": "kids",
+     "count": 4,
+     "per_page": 4
+    },
+    {
+     "type": "sudoku",
+     "level": "easy",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "title_size": 30
+}

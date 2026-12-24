@@ -2,7 +2,7 @@
 
 Prepared 2026-12-22 by fact-research for the Winter Wolf's Den memorial video (post Tue 2026-12-29). Fresh as of today. No picture or clip has been pulled and no narration is written. No cause of death is stated.
 
-**Counts.** Group A 15, Group B 39, Group C 21. Total confirmed 75. NOT CONFIRMED list at the bottom.
+**Counts.** Group A 16, Group B 39, Group C 21. Total confirmed 76. NOT CONFIRMED list at the bottom.
 
 ## How this was built and what confirmed means
 
@@ -15,7 +15,7 @@ Prepared 2026-12-22 by fact-research for the Winter Wolf's Den memorial video (p
 - Search results and news feeds re-date old stories. Every death below was checked against the death date, not the page date.
 
 
-## GROUP A, MUST INCLUDE (15)
+## GROUP A, MUST INCLUDE (16)
 
 ### Tom Noonan
 - **Died:** 14 Feb 2026. **Born:** 12 Apr 1951. **Age:** 74.
@@ -160,6 +160,16 @@ Prepared 2026-12-22 by fact-research for the Winter Wolf's Den memorial video (p
 - **Tie to the Den:** Sci-fi and horror staple. Den reviewed Terminator 2 and Terminator Zero.
 - **Covered on the channel:** Not found in WWD files.
 - **Sources:** [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/); [Variety](https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/)
+
+### Clint Eastwood
+- **Died:** 22 Dec 2026. **Born:** 31 May 1930. **Age:** 96.
+- **Role:** Actor, director and producer.
+- **Known for:** Dirty Harry; The Good, the Bad and the Ugly; Unforgiven; Million Dollar Baby; Gran Torino.
+- **Best picture and clip title:** The Good, the Bad and the Ugly or Dirty Harry.
+- **Zac pick:** confirmed pick by Zac.
+- **Tie to the Den:** Famous elsewhere. Tie is westerns and 1970s action (Dirty Harry).
+- **Covered on the channel:** Not found in WWD files.
+- **Sources:** [CBS News](https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/); [Al Jazeera](https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96)
 
 
 ## GROUP B, STRONG (39)

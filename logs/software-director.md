@@ -22,3 +22,8 @@ Built `software\wkt-regime-shadow\`. Tester: pass 1 FAIL, pass 2 FAIL, pass 3 PA
 Downloaded 7 approved items into D:\AI Studio\_quarantine, verified every size and sha256, scanned (Defender unavailable, ClamAV 1.5.5 portable substitute, picklescan, Authenticode), installed ComfyUI 0.48.0 and models in D:\AI Studio, ran ESRGAN, BiRefNet (native node), ACE-Step, Wan 5B and TRELLIS.2 tiny tests offline, all PASS. Kokoro files clean, its node HELD (FREEAI-2026-12-10-01). BiRefNet-Hugo node refused (trust_remote_code). Detail in researchree-ai-studio-tools-2026-12-09.md. Owed: devils-advocate, qa-director, ACE-Step rights check.
 
 [2026-12-11 software-director] Etsy AI connection research done, see TASKS.
+
+## 2026-12-23 dashboard fix and tablet deck
+Dashboard: config._find_card, pickem_card xlsx, poller unmarked = loss, tracker logger/grader NOPICK. server.py auto-starts poller.py in its own console: stop both. software\tablet-deck\ built, guide docx in D:\WKP Reports\Old Tablet\. No firewall change (python.exe already allowed inbound, Private and Public). No git.
+
+- 2026-12-23 Desk assistant paper plan (Zac): md PAWS\reports, docx D:\WKP Reports\PAWS Desk Assistant. Budget $0. DESK-2026-12-23-01 queued. Wording through script-room. No code, no purchases, no model downloads.

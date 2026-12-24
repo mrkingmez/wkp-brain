@@ -33,3 +33,6 @@ Benches: none called, built headless by animation-director (Blender MCP down). R
 Re-material clear faceted glass, v2 blend, renders and exports overwritten same names, neutral and head close-up added. Not re-audited, no second QA, no Unreal import. Floor still a soft pale pool.
 2026-12-17 ai-filmmaker: FrostCast cold open rework (boards, look canon, video prompts, shot-to-board map). See agent-runs.md.
 - 2026-12-22 | Firefly Graph research and training (asked by Zac). Benches: web-fetch for research. Gate: STANDARDS.md not applicable (no 3D asset). Files: D:\WKP Reports\Firefly Graph\2026-12-22 - Firefly Graph.docx, ANIMATION\Firefly-Graph-2026-12-22.md, lessons in 7 agent files. No login, no credits.
+
+## 2026-12-23 | ai-filmmaker | FrostCast opening, 30 seconds
+Same files in the FrostCast Opening reports folder updated. Benches: graphic-design (stills), ai-video-prompt-checker (PASS). Nothing generated, spent or posted.

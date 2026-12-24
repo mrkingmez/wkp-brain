@@ -56,3 +56,12 @@ Full notes at the end of `scratch\frostcast-open\still-prompts.md`: legs and boo
 FIX LIST of 5, record `scratch\checks\frostcast-open-check-2026-12-07.md`. Video fixes applied in `video.py`; still fixes (PIC1 hinge side, PIC7 standing eye level, PIC8 pivot end position) sent back to graphic-design.
 Creative call added: Matt's "Camera advances" during the chair pull is held off until the ending (viewpoint lowers to the seat), so the pull is one clean action with a still camera.
 Quoted lines also show Matt's inner double quotes as single quotes ('about damn time').
+
+## 2026-12-23, 30 second rebuild (ai-filmmaker)
+- Zac's 16 pictures in New opening short are canon. Costume words now follow his sheets (Winter Wolf bald, KingZ grey fur collar, Oracle brass lens, ReelDon brown hood). His ReelDon sheets show a face; the shots keep it in shadow (WWD-2026-12-07-01, record only).
+- Same beats, longer: 4,4,4 | 4 | 4 | 4,3,3 = 30. Added: walk into the room (PIC3 to P1) and approach to the table (PIC7a to PIC7). PIC6b is now an end frame.
+- Watch: PIC2 shows the sign edge-on and cut at the top, so V1 may redraw the sign and its lettering (F3). Fallback is a slow push on PIC1.
+- Credits (Zac's readings only): Veo 3.1 1080p 400 per 8 s; Kling 4.0 600 per 10 s, 1,800 per 30 s. Veo 4 s and Fast not on file.
+- Music: Midnight Tale was flagged by the music agent 12-07 as Content ID pre-registered. Recheck before it plays on a live stream.
+- Still text by graphic-design: scratch\frostcast30\still-prompts-30.md. Previous package copy: scratch\frostcast30\bak. Not checked: docx opened in Word, any generation.
+- PIC9 dropped after checker pass (unused). PIC2 sign to be patched from PIC1 before video.

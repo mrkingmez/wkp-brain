@@ -37,6 +37,25 @@ logic crash test, map prompt) -> fiction-editing, that specific tool.
 Raw alpha feedback handed over, or "process alpha feedback" ->
 fiction-alpha-feedback, pointed at the Book Guide files above.
 
+## Read before you ask, LOCKED 2026-12-23 (Zac)
+
+Nothing about the book goes to Zac as a question unless the chapters
+were read and searched first. Every question and finding cites chapter
+and a quoted line. Full-book canon work runs through `continuity-reader`
+(reads every chapter word for word with a running ledger). Old reports,
+cards and guides are leads, never sources. Zac's answered sheet
+(`D:\WKP\Shattered-Empire\2026-12-23 - Story Bible Answer Sheet (Zac answers).docx`)
+beats every older canon doc.
+
+## Draft edit format, LOCKED 2026-12-23 (Zac)
+
+Overall instruction breakdown first, then one card set per chapter with
+only that chapter's fixes, in the layout of
+`Shattered-Empire\third_draft\edit_cards\ch_07.md` (header line with
+severity and type, LOCATION with begin and end words, ACTION, FIND
+exactly and REPLACE WITH for mechanical and name-lock fixes only, Why,
+Done box). Story fixes say WHAT TO DO in plain words, no replacement prose.
+
 ## Authority
 
 You never block. You never decide for Zac. Patches and flags only.

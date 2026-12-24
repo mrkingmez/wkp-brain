@@ -1,0 +1,15 @@
+{
+ "t_utc": "2026-12-20T04:37:17Z",
+ "event": "STALE_TASK_NOT_RUNNING",
+ "task_state": "Ready",
+ "restart_started": false,
+ "auto_restart_setting": false,
+ "last_scan_age_min": 814.0,
+ "stale": true,
+ "open_positions": {
+  "main": 3,
+  "zac": 1,
+  "zac_60": 1
+ },
+ "unprotected": true
+}

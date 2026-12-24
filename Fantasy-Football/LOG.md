@@ -133,3 +133,5 @@ Lessons to test (one change at a time): (1) the exposure cap of 3 and QB cap kep
 2026-12-19 Zac: submitted the Week 15 pick'em card with ONE change from the filled card: row 19 Minnesota at Detroit, his entry is DETROIT (+3.5) instead of Minnesota -3.5. All other 19 picks as filled. Submitted file lives in his Documents\Picks 2026\week 15 (not on this PC). Detroit pick is his call, not a model pick. (Jarvis)
 
 2026-12-19 Zac: pick'em scoring, no pick = wrong pick. Rule in Fantasy-Football/CLAUDE.md. Dashboard and tracker code to be checked and fixed by software-director after the Monday 12-21 reset (pick None must count as a loss). (Jarvis)
+
+2026-12-23 | WEEK 16 | Card Mode (pick'em only, no fantasy or DFS) | 20 picks, Med on Pitt +5.5, NE +3.5, NYG +6.5; TB DET 27 NYG 21 (48); due Thu 12/24 before 8:15 PM ET | D:\Documents\Pickups 2026\Week 16\Sanders_Week 16 Entry.xls; Zac submits

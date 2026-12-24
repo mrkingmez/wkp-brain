@@ -22,28 +22,28 @@ Times are from the first transcript (raw recording, last word at 1:13:10), so th
 
 ## Music: intro and outro prompts (ElevenLabs Music)
 
-Intro 8 s, outro 18 s used.
+Intro 10 s, outro 18 s used.
 
 Save the finished picks as `Doomsday Intro Music.mp3` and `Doomsday Outro Music.mp3` in `D:\WKP Reports\WWD Doomsday Intro\`.
 
 ### Settings for all four prompts
 - Tool: ElevenLabs, Music, newest Eleven Music model in the dropdown. Instrumental ON.
 - Paste each prompt exactly, one prompt per generation.
-- Intro length: set 8 seconds. If the app will not go below 30 seconds, set 30. Cut 0.0 to 8.0 s so hit 1 lands on 3.7 s.
+- Intro length: set 10 seconds. If the app will not go below 30 seconds, set 30. Cut 0.0 to 10.0 s so hit 1 lands on 4.6 s.
 - Outro length: set 30 seconds. Cut at 18.0 s (6 s Next Up card plus 12 s End card).
 - Generate while on the paid plan, before 1 Jan 2027.
 - Credit cost: about 900 credits per generation. The number in the app before Generate wins.
 
-### INTRO, 8 seconds
-Hits match the final intro: 3.7 s title, 4.75 s REVIEW, 5.55 s SPOILERS magic, ring out to 8.0 s. At 120 BPM 8 s is 4 bars.
+### INTRO, 10 seconds
+Hits match the final intro: 4.6 s title, 5.95 s REVIEW, 6.95 s SPOILERS magic, ring out to 10.0 s. At 120 BPM 10 s is 5 bars.
 
 MAIN, paste:
-Instrumental only. Original 8 second cinematic hero-team title sting, exactly 4 bars at 120 BPM, 4/4, C minor. 0.0 to 3.7 seconds: dark swell, low sub drone, string tremolo and a rising snare roll that peaks at 3.7 seconds. At 3.7 seconds: the biggest hit of the piece, full brass section, taiko drums, crunchy electric guitar power chord and a deep sub boom, with a short tail. 3.7 to 4.5 seconds: sustained low tension, slow rise, then a quick reverse swell into the next hit. At 4.75 seconds: a second hit, a little smaller, brass and drums with a cymbal crash. 4.75 to 5.35 seconds: quieter, tense, a single guitar and string line. 5.35 to 5.55 seconds: a short rising shimmer. At 5.55 seconds: a lighter magical hit, bright glass bells and harp shimmer over a soft low boom. 5.55 to 8.0 seconds: the shimmer rings out with a long reverb tail and decays to a clean silence at 8.0 seconds, no more hits after 5.55. Heroic, powerful, dark, mystical. Real orchestra, live drums, distorted guitar. No vocals, no melody, no retro synths, no arcade sounds.
+Instrumental only. Original 10 second cinematic hero-team title sting, exactly 5 bars at 120 BPM, 4/4, C minor. 0.0 to 4.6 seconds: dark swell, low sub drone, string tremolo and a rising snare roll that peaks at 4.6 seconds. At 4.6 seconds: the biggest hit of the piece, full brass section, taiko drums, crunchy electric guitar power chord and a deep sub boom, with a short tail. 4.6 to 5.6 seconds: sustained low tension, slow rise, then a quick reverse swell into the next hit. At 5.95 seconds: a second hit, a little smaller, brass and drums with a cymbal crash. 5.95 to 6.7 seconds: quieter, tense, a single guitar and string line. 6.7 to 6.95 seconds: a short rising shimmer. At 6.95 seconds: a lighter magical hit, bright glass bells and harp shimmer over a soft low boom. 6.95 to 10.0 seconds: the shimmer rings out with a long reverb tail and decays to a clean silence at 10.0 seconds, no more hits after 6.95. Heroic, powerful, dark, mystical. Real orchestra, live drums, distorted guitar. No vocals, no melody, no retro synths, no arcade sounds.
 
 ALTERNATE, more guitar-driven, paste:
-Instrumental only. Original 8 second guitar-driven superhero title sting, exactly 4 bars at 120 BPM, 4/4, C minor. 0.0 to 3.7 seconds: low gong swell, rising feedback guitar and a building snare roll peaking at 3.7 seconds. At 3.7 seconds: the biggest hit, a three-note distorted guitar riff doubled by french horns and trumpets over taiko and kick drum, with a sub boom. 3.7 to 4.5 seconds: sustained tension, slow rise, then a quick reverse cymbal into the next hit. At 4.75 seconds: a second, punchier hit with crash cymbal and a palm-muted guitar chug. 4.75 to 5.35 seconds: quiet and tense. 5.35 to 5.55 seconds: a short rising chime. At 5.55 seconds: a glittering magical accent, celesta and chimes over a soft low hit. 5.55 to 8.0 seconds: let it ring out into big hall reverb and fade to silence at 8.0 seconds, no hits after 5.55. Bold, driving, slightly dark and mystical. Real drums, real brass, distorted electric guitar. No vocals, no synth stabs, no arcade sounds.
+Instrumental only. Original 10 second guitar-driven superhero title sting, exactly 5 bars at 120 BPM, 4/4, C minor. 0.0 to 4.6 seconds: low gong swell, rising feedback guitar and a building snare roll peaking at 4.6 seconds. At 4.6 seconds: the biggest hit, a three-note distorted guitar riff doubled by french horns and trumpets over taiko and kick drum, with a sub boom. 4.6 to 5.6 seconds: sustained tension, slow rise, then a quick reverse cymbal into the next hit. At 5.95 seconds: a second, punchier hit with crash cymbal and a palm-muted guitar chug. 5.95 to 6.7 seconds: quiet and tense. 6.7 to 6.95 seconds: a short rising chime. At 6.95 seconds: a glittering magical accent, celesta and chimes over a soft low hit. 6.95 to 10.0 seconds: let it ring out into big hall reverb and fade to silence at 10.0 seconds, no hits after 6.95. Bold, driving, slightly dark and mystical. Real drums, real brass, distorted electric guitar. No vocals, no synth stabs, no arcade sounds.
 
-Cut: 0.0 to 8.0 s, fade the last 0.5 s. Exports run loud, check the level against the voice. If a hit lands off, slide the audio so hit 1 sits on 3.7 s. Save as `Doomsday Intro Music.mp3`.
+Cut: 0.0 to 10.0 s, fade the last 0.5 s. Exports run loud, check the level against the voice. If a hit lands off, slide the audio so hit 1 sits on 4.6 s. Save as `Doomsday Intro Music.mp3`.
 
 ### OUTRO, 18 seconds used
 Plays across the 6 s Next Up card and the 12 s End card, after the last word. It starts as a groove, not a big hit.
@@ -65,7 +65,7 @@ Cut: 0.0 to 18.0 s, 2 s fade from 16.0 s. If the final chord lands later in the 
 ## Placements, in video order
 
 ### 1. 00:00 | INTRO TITLE AND STING | search: "multiverse is on the brink"
-Nothing goes over the hosts' opening but the intro. Video: `L:\Winter Wolfs Den review show\Raw Footage\Advengers DoomsDays\full intro.mp4` on V5 at 00:00:00:00 (the words, logo and sound are already in it). Music: `D:\WKP Reports\WWD Doomsday Intro\Doomsday Intro Music.mp3` on A7 at 00:00, cut 0.0 to 8.0 s, fade the last 0.5 s, -18 dB so his voice stays on top. If the music runs past the end of the video, put `L:\Winter Wolfs Den review show\Raw Footage\Advengers DoomsDays\full intro - final frame.png` on V5 right after it and hold it until the music ends at 00:00:08:00. Hard cut in, hard cut out.
+Nothing goes over the hosts' opening but the intro. Video: `L:\Winter Wolfs Den review show\Raw Footage\Advengers DoomsDays\full intro.mp4` on V5 at 00:00:00:00 (the words, logo and sound are already in it). Music: `D:\WKP Reports\WWD Doomsday Intro\Doomsday Intro Music.mp3` on A7 at 00:00, cut 0.0 to 10.0 s, fade the last 0.5 s, -18 dB so his voice stays on top. If the music runs past the end of the video, put `L:\Winter Wolfs Den review show\Raw Footage\Advengers DoomsDays\full intro - final frame.png` on V5 right after it and hold it until the music ends at 00:00:10:00. Hard cut in, hard cut out.
 
 ### 2. 03:10 | PNG 000 | 000 - poster.png (the Doomsday poster, Doom in green smoke) | search: "the entire internet is wrong"
 Winter Wolf: "I'll say this, just to get our review flat out underway. Guys, the entire internet is wrong about this movie." Picture `USE\000 - poster.png` from 03:16 to 03:23 (7 s). In: Light Leak Impacts 12f (Modern Transitions > Lights & Blurs). Out: hard cut. Sound: S01 `P:\WWD Kit\Avengers Doomsday (2026)\Sounds\S01 poster-cinematic-hit.mp3` on A5 on the first frame of the transition, start the file at 2.2 s, use 2.2 to 4.2 s with a 0.5 s fade out, -14 dB. The review opens on the big claim, so the poster hits with a flash and a hit.

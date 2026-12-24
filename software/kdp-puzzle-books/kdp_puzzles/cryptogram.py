@@ -46,6 +46,8 @@ def decode(cipher, key):
 
 ROW_H = 42
 CELL_W = 17.0
+FS = 13       # letter size; a large print book raises these
+HINT_FS = 10
 
 
 def _words(text, grouped):
@@ -153,29 +155,29 @@ def draw(c, p, x, y, w, h, solution=False):
         for cwd, pwd in zip(cs, ps):
             for a, b in zip(cwd, pwd):
                 if a in string.ascii_uppercase:
-                    c.setFont(FONT_B, 13)
+                    c.setFont(FONT_B, FS)
                     c.drawCentredString(xx + cw / 2, yy, a)
                     if solution:
-                        c.setFont(FONT_B, 13)
+                        c.setFont(FONT_B, FS)
                         c.drawCentredString(xx + cw / 2, yy - 17, b)
                     else:
                         c.setLineWidth(0.7)
                         c.line(xx + 1.5, yy - 19, xx + cw - 1.5, yy - 19)
                         if a in hint_map:
-                            c.setFont(FONT, 13)
+                            c.setFont(FONT, FS)
                             c.drawCentredString(xx + cw / 2, yy - 17, hint_map[a])
                 else:
-                    c.setFont(FONT_B, 13)
+                    c.setFont(FONT_B, FS)
                     c.drawCentredString(xx + cw / 2, yy, a)
                 xx += cw
             xx += cw * 0.7
     yb = top - 18 - len(lines) * row_h - 4
     if d["hints"] and not solution:
-        c.setFont(FONT, 10)
+        c.setFont(FONT, HINT_FS)
         c.drawString(x, yb, "Hint letters: " + ", ".join(f"{a} = {b}" for a, b in d["hints"]))
         yb -= 14
     if solution:
-        c.setFont(FONT, 9)
+        c.setFont(FONT, max(9, HINT_FS - 2))
         c.drawString(x, yb, "- " + p.solution["attrib"])
 
 

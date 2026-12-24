@@ -1,0 +1,300 @@
+[P1] The climb was cold, steep, and miserable, but Riven liked it that way. Misery, at least, was predictable. The wind screamed across the face of the mountain, pulling at his coat and whistling past his ears like some banshee laughing at the climb. Below them, Stormhaven lay in darkness, save for flickers of torchlight and the thin silhouettes of patrolling guards. The city was full of monsters and liars. Up here, the only lie was the next handhold.
+[P2] Nyssa was already ahead of him, her body moving with the same sharp efficiency he remembered from years of near-death misadventures, her boots bit into the stone, her braid swinging like a metronome, unbothered by the cold.
+[P3] He'd chased her like this for a decade.
+[P4] "Tell me again why we don’t take the road like normal people?" she called back over her shoulder, breath fogging in the air.
+[P5] "Because normal people aren’t trying to save a governor’s family from being butchered in the next sixteen hours," he muttered. Then louder: "You said you wanted to beat the sunrise. I’m just giving you the chance."
+[P6] Nyssa snorted. "You always give me just enough rope to hang myself."
+[P7] "And you never take it. That’s the worst part."
+[P8] They crested the first rise, crawling up onto a narrow ledge. Riven leaned against the rock wall, flexing his fingers. They ached from the cold and the climb.
+[P9] Nyssa was already scanning the city below, wind brushing strands of hair across her face. He watched her a moment longer than he meant to.
+[P10] "You’ve been different," he said.
+[P11] She blinked. "What do you mean?"
+[P12] "I mean you, you’re more focused. Is it the new crew? Is it Dain?" he asked with a slightly childish tone in his voice.
+[P13] Her shoulders stiffened. "You’re not going to let that go, are you? What is your problem with him?"
+[P14] Riven shrugged, still catching his breath. "Why would I? And nothing."
+[P15] She gave him a sideways look. "It was harmless flirting at first. We all do it. You do it."
+[P16] "Sure," he said. "But now you actually like him. Admit it."
+[P17] She looked away.
+[P18] Riven pressed on. "I knew it. I’ve watched you roll your eyes every time someone mentioned Dain back in Dunlow. You couldn’t stand him."
+[P19] "I didn’t know him then."
+[P20] "Exactly."
+[P21] She hesitated, then sat down beside him on the ledge. The wind pushed her coat against her frame. "He surprised me. He’s not what I thought. Not some pampered relic of a crumbling house. He listens. He fights smart. He’s good with Weslin."
+[P22] Riven nodded slowly. "He is. Doesn’t mean it doesn’t sting."
+[P23] She flinched. "Riv..."
+[P24] "Just once," Riven said, turning to face her, eyes sharp. "Just once, I want to know why it’s never me. Why is it always some brooding fool with a blade and a history he won't shut up about?”
+[P25] Her jaw worked, but no words came.
+[P26] He wasn’t done. “I’ve been falling for you since we were barely old enough to swing a dagger. Every stupid, dangerous year after that just made it worse.”
+[P27] "I know," she whispered.
+[P28] "Then why not me?"
+[P29] She looked up at him, eyes glassy with unshed tears. "Because I can’t lose you."
+[P30] That hit like a hammer.
+[P31] "If we tried," she said, voice tight, "and it broke... if it didn’t work... I wouldn’t just lose a lover. I’d lose the only constant I’ve ever had. You’re my anchor, Riven. You’re the part of me that doesn’t shake, no matter what hell we’re in."
+[P32] Riven stared at her.
+[P33] She kept going. "All those other guys? They were warm bodies. Distractions. Even Dain. At first. But something’s changed. Not just with him. With this whole damn team. I didn’t know what to expect when we began this mission, but I enjoy being part of it. I like fighting for something bigger."
+[P34] She glanced at him, tentative. "Both Harmon and Dain talked about family. A new home, after. Maybe a life, a future, a real future of not stealing for my next meal. And for once, that didn’t sound awful."
+[P35] Riven exhaled slowly. The ache in his chest was worse than the one in his fingers.
+[P36] "Dain’s not a bad man," he said at last. "He fights like hell. Cares more than he lets on. But I don’t envy him. Not if he ends up with you."
+[P37] Her eyes flared. "Excuse me?"
+[P38] "You’re a lot, Nyssa. All fire and knives and secrets. You tear through people like they’re cobwebs. You don’t mean to, but you do."
+[P39] "I never wanted to hurt anyone."
+[P40] "I know. That’s the problem. You hurt people without even realizing it. I can't blame you for it." Riven paused, held her gaze. "I think he'd be good for you. If you let him." 
+[P41] “That almost sounds like approval.”
+[P42] “No,” Riven said. “But I don’t disapprove either. And if he’s serious, really serious, then maybe for once, you should give him a chance. I mean a real chance. Let yourself be happy.”
+[P43] She looked down at her hands, eyes glassy but dry. “And what about you?”
+[P44] “I’ll survive,” he said. “Always have.”
+[P45] She was quiet for a long time.
+[P46] Then she said, "Do you hate me?"
+[P47] He barked a bitter laugh. "I could never. Even when I should. Even when it hurts. Gods, Nyssa, I want to hate you sometimes, just so it’d be easier."
+[P48] Her hand found his. Cold fingers laced together.
+[P49] "I do love you, Riven," she said. "Maybe not the way you want. But I do. And maybe one day I’ll be brave enough to risk it. But until then, I need you. I need us."
+[P50] He looked down at their hands. Then out over the ledge.
+[P51] "Then don’t run," he said. "Not from me. Not from him. Not from yourself."
+[P52] She gave him a look. "You trying to be wise now?"
+[P53] “Trying,” he said, “but wisdom keeps dodging.”
+[P54] They both laughed.
+[P55] Then Nyssa said, "Remember when we stole that baron’s carriage and sold it for gambling chips in Ashvale?" 
+[P56] "You mean the one with the stuffed bear head inside?"
+[P57] "Still creeps me out."
+[P58] "I still have the poker set."
+[P59] They sat together for a while longer, the wind carrying the silence between them.
+[P60] Then Riven stood. "Come on. We’ve got a statue to rob."
+[P61] Nyssa stood too, brushing frost from her legs. "With traps. And a possible ambush."
+[P62] "Wouldn’t be us if it wasn’t."
+[P63] And side by side, they climbed into the night.
+[P64] The climb leveled out into a narrow plateau nestled among the trees after a while. Snow dusted the ground in a soft layer. The world was so quiet it felt like they were the only two souls in it. Pines swayed gently above, and in the clearing stood the statue.
+[P65] She wasn’t grand, not in the way kings built statues to themselves. No crown, no pedestal etched in gold. Just a woman in weathered armor, hands on a broadsword, the edges of her face softened by time and frost.
+[P66] "Lady Veyra," Riven muttered, breathing hard from the climb. "Builder of the old bastion. First architect of the northern defenses. Died before the city was ever finished. They say she mapped every stone of this mountain in her head before she laid the first brick."
+[P67] Nyssa blinked snow from her lashes. "Romantic."
+[P68] "She was the only one who ever built something here that lasted. Until now."
+[P69] They walked toward it slowly, their boots crunching over frozen soil. Riven crouched at the base first, brushing snow away from the hidden latch.
+[P70] Only it wasn't hidden anymore.
+[P71] The small recessed compartment beneath the statue's base had been forced open, splintered at the seams. A broken hinge hung loose. Bits of brass and steel lay in the snow like shattered teeth.
+[P72] Nyssa crouched beside him. "Someone beat us to it."
+[P73] "Looks fresh. Within the day, maybe."
+[P74] She looked around, instantly alert. But the forest was still. No tracks, no waiting blades. Whoever had come and gone hadn’t stayed.
+[P75] Riven sighed and leaned back on his heels. "So much for easy."
+[P76] "Since when have we done easy?"
+[P77] “Easy would’ve been suspicious anyway.”
+[P78] She offered him a hand and pulled him to his feet. They stood there for a beat, silence spinning between them again. They scanned the area.
+[P79] Nyssa broke it first. "We should look around to see if we can find where they went.”
+[P80] “Agreed.”
+[P81] “Riven, we haven’t had the time to talk like we normally do. I am sorry for that.”
+[P82] “I understand, we have been in a go-go-go pace. Don’t apologize. We’ve barely had room to breathe,” replied Riven.
+[P83] “Details, details. Never let them get in the way before, why start now?” Nyssa paused as something cleared in her mind. “I have something I want to ask you. I haven’t really stopped thinking about it since you said it.”
+[P84] “Get it out, doesn't need such a build-up,” Riven said. 
+[P85] “Fine. Back when we were climbing, you said something back there... about me giving this a real chance. What did you mean?"
+[P86] Riven nodded. "I did. And I mean you should give him a real chance, and I meant it. If this situation with Dain is different, as you said, then treat it accordingly. Don’t use the same excuses. Don’t keep one foot out the door while pretending you’re ready to open it."
+[P87] Nyssa folded her arms. Her gaze drifted past him, out over the edge of the ridge to the city below, lights flickering beneath a veil of early snow.
+[P88] "I didn’t even know him," she said. "Not really. Before this mission, that is. Just stories. Rumors about the loud-mouthed noble with a sword bigger than his sense of subtlety. We were always up for the same contracts. He stole two of mine without even realizing it. So I made sure to even the score."
+[P89] Riven smiled faintly. "Naturally."
+[P90] "Then we both answered Harmon’s call. And I met him for real. Not the job-stealer. Not the myth. Just this... weird, brash, grieving bastard who acts like he has all the answers."
+[P91] She shrugged. "I hated him all over again." Riven laughed.
+[P92] She kept going. "But I kept watching. And underneath the bluster, the cocky grin, the 'I-always-have-a-plan' routine... he was just this guy. Hurting. Lost. The worst part is that he is unsure of himself and uses anger as a means to mask his insecurities. Sounds like anyone you know? Like when you and I split. I saw myself in him. Or who I used to be."
+[P93] Riven tilted his head, voice softer now. "Mask his insecurities? Those are some big concepts coming from you.” A beat. “Maybe he deserves better than being your next distraction."
+[P94] She looked at him sharply. But not angry. “Maybe we both deserve better than the messes we used to choose."
+[P95] Riven exhaled slowly. His breath fogged the air between them.
+[P96] "If you think it’s real," he said, "then give it a real shot. Don’t treat him like the others. We know how it ends when you do. One of you leaves first, the other pretends they weren’t surprised."
+[P97] Nyssa winced. "You make it sound so simple."
+[P98] "It’s not. But it is a choice."
+[P99] She was quiet for a moment.
+[P100] "What about you?" she asked. "What’s next for Riven, master of the backup plan?"
+[P101] He grinned, "Hmm… A warm bed. Decent food. A city where I'm just some man with a pint and no history. Teach a few orphans the trade. Pretend I've never heard of a heist. Acting all respectable."
+[P102] She rolled her eyes. "Be serious."
+[P103] "I am. The next Mr. Hogan, remember him?"
+[P104] "Yeah, that could work for you, but I know you are not serious. Maybe you should stay as well."
+[P105] He tilted his head, his smile fading a bit. "Maybe I can find a place like Dain wants to build. Quiet. Honest work. If you stay, maybe I will stay too."
+[P106] Nyssa looked at him, eyes softening.
+[P107] "You still mean that? After everything?"
+[P108] Riven nodded. “Always did. But we will see.”
+[P109] She walked over to him and hugged him. "You’re coming with me."
+[P110] He just shrugged.
+[P111] They turned together, moving past the broken statue and toward the narrow path beyond it. Trees closed in overhead, the scent of pine and damp moss rich in the air. Their boots crunched softly on packed snow.
+[P112] After a moment, Nyssa spoke again.
+[P113] "Harmon ever say what happens after this?"
+[P114] Riven shook his head. "But I think he knows this is more than a mission. For him, as well as the other. The fresh start is nice as well."
+[P115] Nyssa nodded. "Then let’s not waste it."
+[P116] Riven looked at her the way he always had when the words ran out. "Let’s not.”
+[P117] “Well,” Nyssa muttered, still looking around for any sign of where the keys might have gone. “They’re definitely not here now.”
+[P118] Riven walked up beside her, “So what do you think, someone on our trail, or did we just get outpaced by some unlucky bastard on a scav hunt?”
+[P119] “Wouldn’t be the first time this city handed us a coincidence with a knife behind its back.”
+[P120] He frowned, tapping the empty compartment. “This was done fast. Sloppy. Whoever took them didn’t care about hiding their tracks.”
+[P121] “Or didn’t have time.”
+[P122] “Or both,” he added, sitting back on his heels. “Still. We know where the map room is. Can’t exactly go back and tell Harmon we failed the mission because the keys were gone.”
+[P123] Nyssa sighed, standing and stretching her arms overhead. “So what? You gonna pick the lock?”
+[P124] “Not exactly. I’ve got something better,” he said, brushing his palms together. “But I’ll need my tool kit.”
+[P125] She raised a brow. “We didn’t exactly bring a lot when we busted out of that prison. And unless you’ve been keeping a satchel in your teeth, I don’t remember you carrying anything.”
+[P126] Riven smirked. “I’ve got a stash.”
+[P127] Nyssa cocked a brow. “A stash?”
+[P128] “Yeah. A little bolt-hole. Hideaway. Cache of goodies.”
+[P129] “A ‘stashy-stash’?”
+[P130] “Don’t mock the sacred.”
+[P131] She smirked. “How come I don’t know about this?”
+[P132] Riven shrugged. “We were apart for over a year. And a boy’s gotta eat.”
+[P133] Nyssa rolled her eyes. “So you took some jobs.”
+[P134] “A few.”
+[P135] “Anything exciting?”
+[P136] “You know the kind. Dangerous, poorly paid, morally questionable.”
+[P137] “Ah. So your usual.”
+[P138] He gave her a wink and dusted his gloves. “C’mon. It’s not far. We rappel down, hook around the cliff face. I’ll take you there.”
+[P139] She blinked. “Wait. Your little secret hideout is right near this cliff?”
+[P140] “Hey, you never know when you’ll need a quick exit.”
+[P141] Nyssa chuckled as they unhooked the climbing rope. “This feels like old times.”
+[P142] Riven grinned and clipped his harness. “Race you to the bottom?”
+[P143] “You’re gonna regret that.”
+[P144] They dropped over the edge in near-unison, rappelling face-first down the stone face like ghosts sprinting down a wall. The cold wind bit at their cheeks as they moved, boots kicking snow from narrow ledges, ropes humming with strain.
+[P145] Riven touched down first, barely, and raised both arms in triumph. “Still got it.”
+[P146] Nyssa landed beside him, unclipping with a huff. “You cheated.”
+[P147] “Define cheating.”
+[P148] “You started before me.”
+[P149] “There are those details again.”
+[P150] They moved quickly through the broken shale, around the narrow cliff base where the snow drifted thick and undisturbed. Riven crouched behind a moss-covered outcrop and felt for a flat stone.
+[P151] Nyssa tilted her head. “Don’t tell me this is another one of your trick walls.”
+[P152] Riven didn’t reply. He twisted the stone hard, and the rock groaned inward. A gap opened beneath the brush, revealing a dark crevice that descended into the stone.
+[P153] Nyssa peered in. “How long has this been here?”
+[P154] “Three years. Maybe four. Found it on a job running messages through the old tunnel routes.”
+[P155] She followed him inside, ducking under low arches of stone until they emerged into a chamber carved from the natural rock. It wasn’t large, maybe the size of a small cottage, but it was dry and layered with soft sand and old furs. A lantern hung from an iron hook on the wall, still functional, still full.
+[P156] Nyssa lifted it and lit it with a match. Warm light filled the room.
+[P157] The space wasn’t luxurious, but it was homey in a haphazard way. Two battered lockers stood against the far wall, both sealed with old Dwarven latches. A cot. A dented kettle. A pile of black and gray gear neatly folded beside a small field desk.
+[P158] “Not bad,” she said, arms crossed. “A little less than impressive, though. Where’s the butler?”
+[P159] Riven walked past her to the lockers. “He quit. Something about my charming personality.”
+[P160] He popped one open. Inside: weapons, rolls of tools, and a black leather satchel lined with iron picks and magical thread.
+[P161] Nyssa poked at the cot. “So you’ve been playing house while I’ve been doing actual jobs?”
+[P162] “Someone had to live comfortably.”
+[P163] “Comfortable? Riven, this place looks like a goblin’s pantry.”
+[P164] He ignored her and grabbed a folded tunic from the bottom shelf, then the gloves, belt, and cloak. In minutes, he’d stripped out of his travel-stained garb and stepped out in sleek gray and black. The new gear hugged his form like a second skin, tight leather, reinforced shoulders, and a hood he pulled low.
+[P165] He turned. “Well?”
+[P166] She blinked. “Damn.”
+[P167] “Told you I cleaned up,” Riven said. 
+[P168] “You had this while we were walking around in rags?”
+[P169] “No, only in the last two years. I still travel light. Rags work.”
+[P170] She threw a glove at him. “You’re the worst.”
+[P171] He caught it midair and tossed it back.
+[P172] The teasing faded after a breath, replaced by quiet.
+[P173] Nyssa sat on the cot, staring at the flame in the lantern. “You know, this team... It’s different. I didn’t expect to like them.”
+[P174] Riven said nothing.
+[P175] She looked up. “I figured they’d be another crew we’d forget by next season. But... Dain’s not who I thought. And Harmon... he’s like a war priest without the prayers. Ash’s hilarious. Weslin’s, well, he’s a kid, but he’s trying.”
+[P176] Riven leaned against the stone arch, listening.
+[P177] “I think,” she said, softer, “If this is something more, I might want to stay. If Harmon would have me. This team, I mean. Maybe we could find something that actually... lasts.”
+[P178] She looked at him. “Not just you and me running the next scam or stealing from the next noble. A place. A life.”
+[P179] His voice was low. “You really do want me to stay, too?”
+[P180] “I don’t want to build a life without you in it. Look, I’m sorry for the hard sell,” she said suddenly.
+[P181] Riven looked over, brows lifting. “Didn’t know you were selling.”
+[P182] “Please.” She huffed. “That whole ‘maybe we stay after this job’ bit earlier on the mountain, then this little part? That was me playing at subtlety.”
+[P183] “Subtle as a brick through glass.”
+[P184] “I know.” Her smile didn’t quite reach her eyes. “Time’s catching up. Feels like the world’s moving on without me. And I’ll blink, and we’ll still be running, still surviving, nothing more.”
+[P185] He nodded slowly, saying nothing.
+[P186] She glanced at him, then looked away. “And I want you in it. Whatever comes next, I want you there. So... sorry for the pitch. I just…” She stopped, inhaled. “Harmon asked me to say something to you. I think he wants you to stay. He thought maybe you’d listen to me.”
+[P187] Riven leaned against the stone wall, arms crossed. “You’re the only one I do listen to.”
+[P188] “Then listen now,” she said, turning toward him. “I don’t know what happens when this mission’s done. But I want it to be something more than just another night we survive.”
+[P189] Her voice lowered. “I’m tired of counting victories by the number of wounds we didn’t take.”
+[P190] He studied her, quiet, unreadable.
+[P191] Then finally, he said, “That’s not a hard sell, Nyss. That’s just you saying you’re ready.”
+[P192] She gave him a tired smile. “Maybe I am.”
+[P193] For a moment, nothing passed between them but the sound of the flame flickering.
+[P194] Riven held the moment, then let it go. "All right." He shook his head. "You still owe me seventy silver from Ironvale." 
+[P195] "I’ll put it on your tab," Nyssa said. 
+[P196] They smiled at each other, faint and genuine. “Then let’s go steal a map.”
+[P197] They reemerged into the cold, locking the hideout behind them, and started the trek back toward the hidden entrance to the Sixth Tier.
+[P198] Whatever waited in the vault beneath Stormhaven, it wasn’t guarded by just a broken lock.
+[P199] And they were running out of time.
+[P200] The city was a sleeping giant by the time Nyssa and Riven moved again.
+[P201] Midnight had long passed, but the streets still twitched with life in narrow alleys and forgotten courtyards. Lamplight flickered on the fog-slick stone. A bottle broke in the distance, followed by a man’s slurred curse. The only people out this late were the desperate, the drunk, or the dangerous.
+[P202] They stuck to the shadows.
+[P203] Ducking low behind broken carts and slipping between awnings, they moved in silence, fluid, practiced. This was the kind of night they'd trained for. Cold air carried the scent of piss and rain-soaked ash. A cat hissed and vanished into a cellar door.
+[P204] Riven tapped Nyssa's shoulder and nodded up ahead. A squat building hugged the base of a crumbled watchtower, more decorative than defensible now, one of the old city’s leftover bones. “That’s it.”
+[P205] “A king’s vault without a king,” she murmured.
+[P206] “Fitting, right?”
+[P207] It didn’t look like much. A cracked dome, an ivy-choked lintel, and a faded sigil long since worn to memory. But this was the site, beneath it, the Builder’s Cache. A six-tiered archive, sealed and forgotten, where the original blueprints and fail-safes of the city had been buried under royal order.
+[P208] And guarded.
+[P209] Two figures paced the outer courtyard.
+[P210] “Who are they?” Riven whispered. “They look like the same ones we saw back in the alley near the north gates.”
+[P211] Nyssa crouched beside him. “Why here?”
+[P212] “They’re looking for something. Maybe the same thing we are.”
+[P213] “Two isn’t bad.” She loosened her daggers. “Want to see who’s rustier?”
+[P214] Riven smirked. “Loser buys the next round.”
+[P215] She nodded. “Hope you brought coin. I’m thirsty.”
+[P216] They split.
+[P217] Riven ghosted through the overgrown hedges, low to the ground, blade drawn. Nyssa moved to the left, dancing over loose bricks and crunching moss. The first merc heard something, turned, and caught a knee to the throat. Nyssa spun him around, jabbed her dagger into his side, then caught the falling crossbow before it hit the ground.
+[P218] Riven went wide and fast, launching a stone past his target’s head. The man flinched, just long enough for Riven to close the distance and smash his elbow into the back of his skull. The merc crumpled.
+[P219] Nyssa looked over, raising a brow.
+[P220] “Still got it,” Riven mouthed.
+[P221] They dragged the bodies into the vines, then circled toward the main door.
+[P222] A handprint panel, old tech. Riven pressed his palm flat. Nothing.
+[P223] “I thought you said you had something.”
+[P224] “I said I might.”
+[P225] Nyssa rolled her eyes. “You’re such a liar.”
+[P226] He pulled a flat, rune-etched key from inside his boot. “Let’s call it flexible truth.”
+[P227] The door groaned open. He looked at her with a big, toothy cheese-eating grin. She smirked, and they walked in together. 
+[P228] Inside, the Builder’s Cache was a tomb of forgotten knowledge. Rows of stone shelves, built deep into the mountain’s edge, stretched into shadow. Dust coated everything. Lanterns sparked into life as they entered, reacting to movement.
+[P229] “Looks like no one’s been here in decades,” Nyssa said.
+[P230] “Except for the four armored assholes heading toward us,” Riven said, pointing at the advancing danger.
+[P231] Two had already crossed the second tier, weapons raised. The others flanked low, moving with trained discipline. Crossbows first.
+[P232] Riven ducked behind a stone lectern as a bolt cracked overhead.
+[P233] Nyssa dove into a roll, kicking over a rusted support beam. It collapsed with a clang, drawing fire. She came up slicing, catching one merc’s leg and twisting him down into the stairwell.
+[P234] Riven charged the flanker, trading steel. His blade scraped off the half-plate, but he feinted left, then swept the man’s legs and drove his dagger between the plates under the arm.
+[P235] The last two regrouped.
+[P236] “Trade?” Nyssa shouted.
+[P237] “Switch!”
+[P238] They crossed paths. Nyssa tackled the one coming at Riven, grappling with him between the shelves. She jammed his helmet sideways, blinded him, then cracked him over the head with a steel-capped scroll tube repeatedly until he stopped fighting.
+[P239] Riven faked a stumble, baiting the final merc close, then yanked the merc forward by his collar and smashed his head into the railing.
+[P240] Silence fell again.
+[P241] Nyssa wiped blood from her lip. “Four beats two. You're buying.”
+[P242] “We’ll call it a draw,” Riven said, breathing hard.
+[P243] They moved quickly, checking corners. No more enemies.
+[P244] Now came the real work.
+[P245] They tore through drawers, map cases, and scroll racks. Dust choked the air, ancient vellum cracking under careful fingers. Riven found city plans, hundreds of them. Sewer systems, postern gates, maintenance tunnels, old codebooks, and ledgers.
+[P246] It took time. The archive wasn’t organized by any clear system, just tiers and categories in an old script, some crumbling with age, others sealed in old iron boxes. They split up, calling out anything relevant. Lanterns flickered over their shoulders. A soft whir echoed as another torch came to life.
+[P247] “There!” Nyssa pointed to a silver-sealed case tucked behind a false panel. They pried it open.
+[P248] Blueprints. Diagrams of the tower. Not just the structure, but the protections. Wards. Locks. Triggers.
+[P249] “Jackpot.”
+[P250] Riven tucked the bundle into his bag. “Time to go.”
+[P251] But as they exited the room, Nyssa froze.
+[P252] “Five more. Coming fast.”
+[P253] Five men wearing the same half plate flashed beneath the lanterns, crossbows leveled, footsteps hammering stone.
+[P254] “We’ve got seconds,” Nyssa hissed, eyes cutting toward the corridor’s far end. “Options?”
+[P255] Riven scanned the hall, no cover, no retreat. “No window. Just a one-way drop to the city’s bones.”
+[P256] Nyssa grinned. “That’s why we're not taking the hall.”
+[P257] She grabbed his arm and pulled hard left, toward a narrow recess in the wall half-hidden behind a stack of sealed crates. An old brass hinge barely glinted in the dim lanternlight.
+[P258] Riven blinked. “Wait, is that—?”
+[P259] “Builder supply shaft,” she said, already kicking the latch. “Used to drop gear down to the bottom level, below ground. We have done this before, remember?”
+[P260] “I thought I was drunk that night.”
+[P261] “You were. Still a good tip.”
+[P262] The hatch groaned open, revealing a tight vertical chute just wide enough for one. Rusted rails lined the inside. Riven didn’t hesitate. He threw himself feet-first, boots skidding against the metal guide. The sharp scent of oil and mildew hit him halfway down.
+[P263] Above, Nyssa grabbed the rope, flipped, and launched herself after him, headfirst. Wind whipped her cloak as she angled her descent, twisting at the last second to avoid colliding.
+[P264] They dropped into darkness, boots slamming onto damp stone as they landed side by side in the old reliquary shaft, narrow, slick, and dripping with age.
+[P265] This part of the secret archive was in worse condition than the rest of the place. 
+[P266] Nyssa staggered upright first, shaking damp from her hands. “We’re not out yet.”
+[P267] “Not even close.” Riven spun, listening. Above, muffled voices echoed down the shaft, angry, urgent. A crossbow bolt clattered off the stone lip and sparked beside them.
+[P268] “Lovely. They’ve got angles.”
+[P269] Nyssa snatched a lantern off the wall and shattered it on the floor behind them. The oil hissed across the stone. Riven lit it with a striker. Flames leapt up, snarling a wall between them and the shaft.
+[P270] “Won’t stop them for long,” he said, turning.
+[P271] “Doesn’t have to.”
+[P272] They sprinted down the corridor, books and crates stacked haphazardly along the walls, ancient maps left to curl and rot. Water dripped from the ceiling in fat, steady drops. A heavy gate loomed ahead.
+[P273] Riven cursed. “Storage lock. External.”
+[P274] He dropped to one knee, pulled a blade from his belt, not for fighting, but for prying open the casing on the wall. “Keep an eye back,” he muttered, hands working fast. “This is a Builder lock. Needs a pattern pulse, but I can brute-force the timing pins.”
+[P275] Nyssa took cover beside a stone column, eyes flicking between the fire behind and the hallway ahead. Shadows danced on the walls, in the firelight. Bootsteps pounded closer, sharp, angry, too many to count. The men were descending.
+[P276] “I’d rather not get skewered while you do math.”
+[P277] Riven didn’t look up. “Then buy me ten seconds.”
+[P278] A bolt struck the archway overhead, shattering stone. Another zipped past her shoulder and pinged against metal. She ducked and threw one of her knives blind, heard a surprised grunt, then Riven’s voice: “Got it!”
+[P279] The gate hissed open.
+[P280] They ducked through and slammed it behind them. Riven jammed the locking bar into place and twisted until it groaned. The mechanism clicked shut.
+[P281] Nyssa let out a breath. “Now what?”
+[P282] Riven scanned the final chamber. It was small, no more than ten by twenty feet, lined with shelves of scrolls and dusty crates, and across from them: a stone wall slick with water and moss. He pressed his palm to the far corner.
+[P283] “The runoff drains to the outer service trench,” he said. “There should be a fault seam.”
+[P284] He shoved. Stone shifted, barely. Just enough to show a hairline crack.
+[P285] “Help me.”
+[P286] They both leaned into it, gritting teeth, groaning in effort. Metal buckled under their combined weight, and footsteps hammered the gate behind them. The seam gave way, opening a hidden vent barely wide enough for a person to crawl through.
+[P287] “Builder engineering. Always a tight fit,” Riven muttered.
+[P288] “Ladies first?” Nyssa asked with a grin, breath ragged.
+[P289] “You’re taller.”
+[P290] She slipped through, boots scraping metal. Riven followed, dragging the cover back into place behind them just as the sound of metal slamming against the last gate echoed down the corridor.
+[P291] They crawled for a hundred feet through slime and pitch-black air thick with stone mold and dust. 
+[P292] A grate gave way, and they tumbled out behind a drainage canal near the western barracks wall, hidden beneath the old smeltery that hadn’t burned coal in a decade.
+[P293] They lay there a moment, chests heaving. The cold air had never tasted better.
+[P294] Nyssa finally sat up. “Let’s not do that again.”
+[P295] Riven grinned, bruised and grimed. “We made it.”
+[P296] “Barely.”
+[P297] “But we’ve got what we came for.”
+[P298] He patted the satchel beneath his cloak, the stolen blueprints wrapped in waxed cloth.
+[P299] Footsteps echoed in the alley ahead. They both froze. But it was just a dog… emaciated, sniffing a pile of old bones, uninterested.
+[P300] Riven stood. “Come on. Time to disappear.”

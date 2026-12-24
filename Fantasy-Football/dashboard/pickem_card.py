@@ -56,6 +56,7 @@ SECTION_RE = re.compile(r"^(NFL|NCAA|Monday Night Tie ?Breaker)\s*\(?\s*([^)]+)\
 # colors actually observed and confirmed by Zac so far.
 FILL_COLOR_HINTS = {
     (0, 128, 128): "ungraded",   # old teal fill, Weeks 1-14
+    (51, 153, 102): "ungraded",  # green on the Week 15 card (2026-12-19), both .xls and .xlsx
     (34, 139, 34): "ungraded",   # forest green fill, bowl card 2026-12-12 (Zac: admin reads dark green as the pick; any fill still identifies the pick)
     (221, 8, 6): "loss",         # Zac recolors here by hand once he's decided the pick lost
 }
@@ -71,15 +72,54 @@ def find_current_week_card(cards_dir: Path, codename: str, week: int) -> Path | 
     return matches[0] if matches else None
 
 
-def _cell_fill(sheet, xf_list, colour_map, row: int, col: int) -> tuple[bool, tuple | None, str | None]:
-    """Returns (is_filled, rgb, color_hint)."""
-    xf_index = sheet.cell_xf_index(row, col)
-    pci = xf_list[xf_index].background.pattern_colour_index
-    if pci in (None, 64, 65):
-        return False, None, None
-    rgb = colour_map.get(pci)
-    hint = FILL_COLOR_HINTS.get(rgb, "unknown_color")
-    return True, rgb, hint
+class _XlsSheet:
+    def __init__(self, path: Path):
+        wb = xlrd.open_workbook(str(path), formatting_info=True)
+        self._s = wb.sheet_by_index(0)
+        self._xf, self._colours = wb.xf_list, wb.colour_map
+        self.nrows, self.ncols = self._s.nrows, self._s.ncols
+
+    def value(self, row: int, col: int):
+        return self._s.cell_value(row, col)
+
+    def fill(self, row: int, col: int) -> tuple[bool, tuple | None, str | None]:
+        """Returns (is_filled, rgb, color_hint)."""
+        pci = self._xf[self._s.cell_xf_index(row, col)].background.pattern_colour_index
+        if pci in (None, 64, 65):
+            return False, None, None
+        rgb = self._colours.get(pci)
+        return True, rgb, FILL_COLOR_HINTS.get(rgb, "unknown_color")
+
+
+class _XlsxSheet:
+    def __init__(self, path: Path):
+        import openpyxl
+        wb = openpyxl.load_workbook(str(path), data_only=True)
+        self._s = wb.worksheets[0]
+        self.nrows, self.ncols = self._s.max_row, self._s.max_column
+
+    def value(self, row: int, col: int):
+        v = self._s.cell(row + 1, col + 1).value
+        return "" if v is None else v
+
+    def fill(self, row: int, col: int) -> tuple[bool, tuple | None, str | None]:
+        f = self._s.cell(row + 1, col + 1).fill
+        if f is None or f.fill_type != "solid":
+            return False, None, None
+        colour, rgb = f.fgColor, None
+        if colour.type == "rgb":
+            rgb = tuple(int(colour.rgb[i:i + 2], 16) for i in (2, 4, 6))
+        elif colour.type == "indexed":
+            from openpyxl.styles.colors import COLOR_INDEX
+            if colour.indexed >= 64:
+                return False, None, None
+            h = COLOR_INDEX[colour.indexed]
+            rgb = tuple(int(h[i:i + 2], 16) for i in (2, 4, 6))
+        elif colour.type == "theme" and colour.theme == 0 and not colour.tint:
+            return False, None, None  # plain white theme background
+        if rgb == (255, 255, 255):
+            return False, None, None
+        return True, rgb, FILL_COLOR_HINTS.get(rgb, "unknown_color")
 
 
 def _resolve_pick(favored: str, underdog: str, fav_fill: tuple, dog_fill: tuple) -> dict:
@@ -95,10 +135,8 @@ def _resolve_pick(favored: str, underdog: str, fav_fill: tuple, dog_fill: tuple)
 
 
 def read_card(path: Path) -> dict:
-    wb = xlrd.open_workbook(str(path), formatting_info=True)
-    sheet = wb.sheet_by_index(0)
-    xf_list = wb.xf_list
-    colour_map = wb.colour_map
+    path = Path(path)
+    sheet = _XlsxSheet(path) if path.suffix.lower() == ".xlsx" else _XlsSheet(path)
 
     games = []
     tiebreaker = None
@@ -106,12 +144,12 @@ def read_card(path: Path) -> dict:
     section_date = None
 
     for r in range(sheet.nrows):
-        col0 = str(sheet.cell_value(r, 0)).strip()
-        col1 = str(sheet.cell_value(r, 1)).strip()
-        col2_raw = sheet.cell_value(r, 2)
+        col0 = str(sheet.value(r, 0)).strip()
+        col1 = str(sheet.value(r, 1)).strip()
+        col2_raw = sheet.value(r, 2)
         col2 = str(col2_raw).strip()
-        col3 = str(sheet.cell_value(r, 3)).strip()
-        col4 = str(sheet.cell_value(r, 4)).strip() if sheet.ncols > 4 else ""
+        col3 = str(sheet.value(r, 3)).strip()
+        col4 = str(sheet.value(r, 4)).strip() if sheet.ncols > 4 else ""
 
         # Header text normally sits in col 2 (Weeks 1-3); the Week 5 card
         # has it in col 1 instead, so accept either when the rest of the
@@ -138,8 +176,8 @@ def read_card(path: Path) -> dict:
             # ANY col1+col3 row in this section as a fresh tiebreaker game,
             # so the score-prediction row silently clobbered the real one.
             if col1 and col3 and tiebreaker is None:
-                fav_fill = _cell_fill(sheet, xf_list, colour_map, r, 1)
-                dog_fill = _cell_fill(sheet, xf_list, colour_map, r, 3)
+                fav_fill = sheet.fill(r, 1)
+                dog_fill = sheet.fill(r, 3)
                 tiebreaker = {
                     "favored": col1,
                     "spread": _to_float(col2_raw),
@@ -156,8 +194,8 @@ def read_card(path: Path) -> dict:
             continue
 
         if col1 and col3 and section in ("NFL", "NCAA"):
-            fav_fill = _cell_fill(sheet, xf_list, colour_map, r, 1)
-            dog_fill = _cell_fill(sheet, xf_list, colour_map, r, 3)
+            fav_fill = sheet.fill(r, 1)
+            dog_fill = sheet.fill(r, 3)
             games.append({
                 "section": section,
                 "section_date": section_date,

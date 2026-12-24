@@ -1,0 +1,1720 @@
+{
+ "mode": "coloring",
+ "name": "scripture-peace",
+ "title": "Still Waters",
+ "subtitle": "Scripture Coloring Book for Adults",
+ "author": "Elmer I. Saunders",
+ "trim": "8.5x11",
+ "bleed": false,
+ "pages": 84,
+ "target_pages": 84,
+ "front_pages": 4,
+ "scene_count": 40,
+ "page_kinds": [
+  "title",
+  "copyright",
+  "howto",
+  "testpage",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank",
+  "scene",
+  "blank"
+ ],
+ "blank_back": "none",
+ "back_line": "",
+ "art_box_in": [
+  7.0,
+  8.0
+ ],
+ "dpi": 300,
+ "margins_pt": {
+  "inside": 54.0,
+  "outside": 36.0,
+  "top": 36.0,
+  "bottom": 36.0
+ },
+ "spine_in_white": 0.1892,
+ "translations_used": [
+  "KJV",
+  "WEB"
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "page": 5,
+   "ref": "Ps 23:1",
+   "verse": "The LORD is my shepherd; I shall not want.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-01.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.75,
+    "line_weight_pt_median": 3.6,
+    "line_weight_pt_p10": 3.12,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "3db9d684487a29a42f87799b0f03baa2729937f03eed40e03994a12522ea3f13"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 2,
+   "page": 7,
+   "ref": "Ps 23:2",
+   "verse": "He makes me lie down in green pastures. He leads me beside still waters.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-02.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.05,
+    "line_weight_pt_median": 3.6,
+    "line_weight_pt_p10": 2.83,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "dc8b3fb3ddc811ae9599767306122096a41df44acb2459f2ca00445c4c0ee86e"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 3,
+   "page": 9,
+   "ref": "Ps 46:10",
+   "verse": "Be still, and know that I am God.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-03.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 11.09,
+    "line_weight_pt_median": 4.93,
+    "line_weight_pt_p10": 4.56,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "be84819f099fa926d09cd52e1269b12b4fb4b4aedafecf392b3871e09557e25b"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 4,
+   "page": 11,
+   "ref": "Ps 121:1",
+   "verse": "I will lift up my eyes to the hills. Where does my help come from?",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-04.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 7.8,
+    "line_weight_pt_median": 4.31,
+    "line_weight_pt_p10": 4.08,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "1092cafa382a953209541c6bce17f178ad52b2bacfbf42b8426cfe511b6415a1"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 5,
+   "page": 13,
+   "ref": "Isa 40:31",
+   "verse": "They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-05.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 10.72,
+    "line_weight_pt_median": 4.56,
+    "line_weight_pt_p10": 3.42,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "1e09f441052a2243c7f2066153f8d45d4fa107ee74f7af0390f1a2e554106b0b"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 6,
+   "page": 15,
+   "ref": "Matt 6:26",
+   "verse": "See the birds of the sky, that they don\u2019t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-06.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 11.85,
+    "line_weight_pt_median": 3.86,
+    "line_weight_pt_p10": 1.68,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "ae2b8206b90065bb9fa1cbbf2a22509a43a6a41b9faafe3612b1eac22f3e9842"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 7,
+   "page": 17,
+   "ref": "Matt 6:28",
+   "verse": "Consider the lilies of the field, how they grow.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-07.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 14.07,
+    "line_weight_pt_median": 4.05,
+    "line_weight_pt_p10": 3.6,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "80083c03636f8a4051fa9ea1f78edb344bbb4b559583885957a8691ab02ada24"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 8,
+   "page": 19,
+   "ref": "Phil 4:7",
+   "verse": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-08.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 8.73,
+    "line_weight_pt_median": 3.86,
+    "line_weight_pt_p10": 2.64,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "943524475fe9db950613aef5ea2acda7875df0558f7b6d9b0a37079f0f3e365c"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 9,
+   "page": 21,
+   "ref": "John 14:27",
+   "verse": "Peace I leave with you. My peace I give to you; not as the world gives, I give to you.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-09.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 13.86,
+    "line_weight_pt_median": 3.86,
+    "line_weight_pt_p10": 3.12,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "694a4a41f01311676ad6b0999a7a4d80c7225ebdc657f524f5799863b9ecc99d"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 10,
+   "page": 23,
+   "ref": "Ps 19:1",
+   "verse": "The heavens declare the glory of God. The expanse shows his handiwork.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-10.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 6.3,
+    "line_weight_pt_median": 4.56,
+    "line_weight_pt_p10": 3.51,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "85b4c4ac82fc164025ab30c1146f3ad2e9b1e01240f366921f2d9649db8c564f"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 11,
+   "page": 25,
+   "ref": "Ps 91:4",
+   "verse": "He will cover you with his feathers. Under his wings you will take refuge. His faithfulness is your shield and rampart.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-11.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.53,
+    "line_weight_pt_median": 4.08,
+    "line_weight_pt_p10": 3.6,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "5e3914026b49b1dd8ce878f21d2e449906667fe81541dae2ead87458f52d4065"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 12,
+   "page": 27,
+   "ref": "Prov 3:5",
+   "verse": "Trust in the LORD with all thine heart; and lean not unto thine own understanding.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-12.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 8.99,
+    "line_weight_pt_median": 4.05,
+    "line_weight_pt_p10": 3.42,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "e6ccbbc74e230d265e6c2484f9cb411ff171fd39c2be811d88890a8344e4dcb6"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 13,
+   "page": 29,
+   "ref": "Isa 41:10",
+   "verse": "Don\u2019t you be afraid, for I am with you. Don\u2019t be dismayed, for I am your God. I will strengthen you. Yes, I will help you.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-13.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.78,
+    "line_weight_pt_median": 3.6,
+    "line_weight_pt_p10": 2.64,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "2be14dd5072a23fb824dc0bdc9a2714c8ca3bd0289970a32353b1a444e77a95e"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 14,
+   "page": 31,
+   "ref": "Matt 11:28",
+   "verse": "Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-14.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 8.75,
+    "line_weight_pt_median": 4.08,
+    "line_weight_pt_p10": 2.64,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "fad6eb6bbd4b08c5c7838e131efa2e7851c575619be4c84bdff1528f3c783522"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 15,
+   "page": 33,
+   "ref": "Ps 4:8",
+   "verse": "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-15.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.33,
+    "line_weight_pt_median": 4.08,
+    "line_weight_pt_p10": 3.6,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "33e5d4f58acca85231d7954af9d111b58dffb73d546cfe858c56f08ce40ade30"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 16,
+   "page": 35,
+   "ref": "Ps 37:7",
+   "verse": "Rest in the LORD, and wait patiently for him.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-16.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 10.06,
+    "line_weight_pt_median": 4.77,
+    "line_weight_pt_p10": 3.51,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "ad64a47dad1b4f16a68f2eea7bddad61f6844aa40b5445d8c41055ac52b9af5b"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 17,
+   "page": 37,
+   "ref": "Ps 62:1",
+   "verse": "My soul rests in God alone. My salvation is from him.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-17.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 8.3,
+    "line_weight_pt_median": 5.04,
+    "line_weight_pt_p10": 4.56,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "29ae41a9d88828039fed2dafc0b7f55fba8c1e26782cc2c5f8e44ea6722c804a"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 18,
+   "page": 39,
+   "ref": "Ps 118:24",
+   "verse": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-18.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 10.64,
+    "line_weight_pt_median": 3.12,
+    "line_weight_pt_p10": 2.68,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "754a0a8c6e619ec121a09d81ad417fe0cfe8e5fd3fec14066d269067a6184a2b"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 19,
+   "page": 41,
+   "ref": "Lam 3:22-23",
+   "verse": "It is of the LORD\u2019s mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-19.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 10.8,
+    "line_weight_pt_median": 4.08,
+    "line_weight_pt_p10": 0.72,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "54c7a4e14a121ac37c892f7ca01524fd91262c7ed605c678a7e4f2bb1594ba96"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 3
+   }
+  },
+  {
+   "n": 20,
+   "page": 43,
+   "ref": "Ps 1:3",
+   "verse": "He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-20.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 12.57,
+    "line_weight_pt_median": 3.63,
+    "line_weight_pt_p10": 3.15,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "c31982fef899e9c4c38a426047e541a0bb9d2305a7b203bb5bbc7ab66560ea9d"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 21,
+   "page": 45,
+   "ref": "Song 2:12",
+   "verse": "The flowers appear on the earth. The time of the singing has come, and the voice of the turtledove is heard in our land.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-21.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 12.22,
+    "line_weight_pt_median": 4.56,
+    "line_weight_pt_p10": 4.08,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "be57b8164c31e290e36e70264ed9bd229b515b506d70ec5da9b31f06ce645c7a"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 22,
+   "page": 47,
+   "ref": "Ps 36:5",
+   "verse": "Thy mercy, O LORD, is in the heavens; and thy faithfulness reacheth unto the clouds.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-22.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 8.9,
+    "line_weight_pt_median": 3.12,
+    "line_weight_pt_p10": 2.8,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "cc7521170b28d65ee41c01dc07a84d431a4bace2bc2db6b656afbbbddbd2b296"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 23,
+   "page": 49,
+   "ref": "Ps 96:12",
+   "verse": "Let the field and all that is in it exult!",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-23.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 13.04,
+    "line_weight_pt_median": 3.63,
+    "line_weight_pt_p10": 3.51,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "35b78ec2328cba4d4e9e4f05e98c1a8d0512dea1e9adc3a9632d1b814ece1d85"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 24,
+   "page": 51,
+   "ref": "Ps 98:8",
+   "verse": "Let the rivers clap their hands. Let the mountains sing for joy together.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-24.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 10.42,
+    "line_weight_pt_median": 4.08,
+    "line_weight_pt_p10": 3.6,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "88b6da271deb9d19ae94540685b3f4f8f7a067f73614272876c7f84446f19e73"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 25,
+   "page": 53,
+   "ref": "Ps 107:29",
+   "verse": "He makes the storm a calm, so that its waves are still.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-25.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.03,
+    "line_weight_pt_median": 3.6,
+    "line_weight_pt_p10": 2.64,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "f60fa0fc0bfb21db7f482ebe68fff03724c9cbad1969d81401f18c846c60156a"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 26,
+   "page": 55,
+   "ref": "Isa 26:3",
+   "verse": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-26.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 13.08,
+    "line_weight_pt_median": 2.83,
+    "line_weight_pt_p10": 2.16,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "9188154938dc1c8cda1f6b2b8624db98ffdc0fde4112b70b65ffd10487213f45"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 27,
+   "page": 57,
+   "ref": "Rom 15:13",
+   "verse": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-27.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.07,
+    "line_weight_pt_median": 3.6,
+    "line_weight_pt_p10": 2.34,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "bd0c59a027ddd6fce489fa63fb17b50d338342b106821a7ebb48bb7fe96704de"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 28,
+   "page": 59,
+   "ref": "Ps 29:11",
+   "verse": "The LORD will give strength unto his people; the LORD will bless his people with peace.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-28.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 13.64,
+    "line_weight_pt_median": 3.6,
+    "line_weight_pt_p10": 2.16,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "3c53e1f4df6842755fce6ef8e8c313b7846eee0e5dd8731cc7106bd0d8468465"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 29,
+   "page": 61,
+   "ref": "Ps 27:1",
+   "verse": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-29.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 13.21,
+    "line_weight_pt_median": 5.04,
+    "line_weight_pt_p10": 1.2,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "568baeb63f15df23ae8a3e188763d52c087be3455cbe40d2488bdc9a898efde4"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 30,
+   "page": 63,
+   "ref": "Ps 28:7",
+   "verse": "The LORD is my strength and my shield; my heart trusted in him, and I am helped.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-30.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 8.99,
+    "line_weight_pt_median": 3.6,
+    "line_weight_pt_p10": 3.51,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "7cac5e1fe03ead696982ca226ad50d820d4c4dee90051927a89af173ea5a79d9"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 31,
+   "page": 65,
+   "ref": "Ps 18:2",
+   "verse": "The LORD is my rock, and my fortress, and my deliverer.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-31.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 7.69,
+    "line_weight_pt_median": 5.04,
+    "line_weight_pt_p10": 3.51,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "ca32d6dd914cf2a84a4293e993ba6472ffb36d7022d4cd0adc6140a18896c6e0"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 32,
+   "page": 67,
+   "ref": "Ps 42:1",
+   "verse": "As the deer pants for the water brooks, so my soul pants after you, God.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-32.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 1,
+    "ink_percent": 7.87,
+    "line_weight_pt_median": 3.86,
+    "line_weight_pt_p10": 2.16,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "c2165cf83aea27f09f4a722c9df96da58a1fecbb98667f519496e6dda79ccd25"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 33,
+   "page": 69,
+   "ref": "Zeph 3:17",
+   "verse": "He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-33.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.03,
+    "line_weight_pt_median": 3.42,
+    "line_weight_pt_p10": 3.12,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "20b1144a5ab84a849b222fdadf626ea92bdb0f79bdf843974cbe9aa67efb4c91"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 34,
+   "page": 71,
+   "ref": "Ps 84:3",
+   "verse": "Yes, the sparrow has found a home, and the swallow a nest for herself, where she may have her young.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-34.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 10.02,
+    "line_weight_pt_median": 2.64,
+    "line_weight_pt_p10": 1.2,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "025b036874b6ebfc261941b19acda44019a46b292701d1d4a1ff6b74904ad032"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 35,
+   "page": 73,
+   "ref": "Isa 55:12",
+   "verse": "The mountains and the hills will break out before you into singing; and all the trees of the fields will clap their hands.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-35.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 7.93,
+    "line_weight_pt_median": 5.06,
+    "line_weight_pt_p10": 4.93,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "03de2ce6d209a003108a69e69ab5d5759f3db7a2ada972997e593cbb2f50e6c7"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 36,
+   "page": 75,
+   "ref": "Col 3:15",
+   "verse": "And let the peace of God rule in your hearts, to which also you were called in one body, and be thankful.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-36.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 13.18,
+    "line_weight_pt_median": 5.04,
+    "line_weight_pt_p10": 4.56,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "c286d932c4294bd12f79d4b15fc5c2c6a80a31ad03aa66256a5437792e3a7a78"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 37,
+   "page": 77,
+   "ref": "Ps 30:5",
+   "verse": "Weeping may stay for the night, but joy comes in the morning.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-37.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 10.78,
+    "line_weight_pt_median": 4.08,
+    "line_weight_pt_p10": 1.2,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "8ac679258ba5af3f8885d33f9d28f9c53b9866afda8ac61be03560b3aea207b3"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 1
+   }
+  },
+  {
+   "n": 38,
+   "page": 79,
+   "ref": "Num 6:24-26",
+   "verse": "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-38.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 7.55,
+    "line_weight_pt_median": 4.19,
+    "line_weight_pt_p10": 4.05,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "b121d11535d9bd6548e3b95ebd946ccb30245cf212bd9a463a9477e255f009ea"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 3
+   }
+  },
+  {
+   "n": 39,
+   "page": 81,
+   "ref": "Ps 65:11",
+   "verse": "You crown the year with your bounty. Your carts overflow with abundance.",
+   "translation": "WEB",
+   "art": {
+    "file": "Scripture-39.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 9.87,
+    "line_weight_pt_median": 3.12,
+    "line_weight_pt_p10": 1.2,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "610dc169c29f9110cc6cef1687f501a94fc9185d5fa7a9b27cf6c2d96aef3b50"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  },
+  {
+   "n": 40,
+   "page": 83,
+   "ref": "Ps 150:6",
+   "verse": "Let every thing that hath breath praise the LORD. Praise ye the LORD.",
+   "translation": "KJV",
+   "art": {
+    "file": "Scripture-40.png",
+    "src_px": [
+     2100,
+     2400
+    ],
+    "src_effective_dpi": 300.0,
+    "placed_in": [
+     7.0,
+     8.0
+    ],
+    "placed_px": [
+     2100,
+     2400
+    ],
+    "resample": "lanczos",
+    "scaled": "none",
+    "scale_factor": 1.0,
+    "threshold": 100,
+    "specks_removed": 0,
+    "ink_percent": 6.64,
+    "line_weight_pt_median": 4.29,
+    "line_weight_pt_p10": 3.72,
+    "touches_art_box_edge": false,
+    "edge_ink_pixels": 0,
+    "warnings": [],
+    "empty": false,
+    "source_sha256": "ceb8a79b5b1c519609c1bdfd9ed53aa24882b86905e2c40a2d2d19301626a4fb"
+   },
+   "typeset": {
+    "verse_size_pt": 14,
+    "verse_lines": 2
+   }
+  }
+ ],
+ "art_dir": "D:\\WKP\\KDP\\books\\scripture-peace\\art"
+}

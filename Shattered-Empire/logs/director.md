@@ -28,3 +28,9 @@
 **Result:** One master answer sheet, S1 to S207 plus 197 tick rows in 6 batch tables, docx `D:\WKP Reports\Story Bible Answer Sheet\2026-11-21 - Shattered Empire Story Bible Answer Sheet.docx` (104 pages), md in `third_draft\`. Merged the 11-20 Update Sheet (28 story-level plus 338 chapter questions, every one covered or closed, checked by script), Garkins note, 33 pitches plus 2 wild cards, OD-1 to OD-7, Story Guide v2 and Draft 3, master prompt locks, Zac's first pass notes. 59 already-locked items listed with sources, 8 guide-only answers, 14 old questions closed by locks. Section 5 sample lines all verified word for word against chapter text by script. Build scripts saved in `third_draft\answer_sheet_build\`.
 **Locked:** THE TEAMS ARE NOT BEING MADE SMALLER (Zac 2026-11-21). Pitch 5 recruit-roll cut and Q6 trim marked RULED NO. Recorded in canon_ledger.md, REFERENCE\LOCKS.md, memory.
 **Flags:** Two Story Guides exist (v2 Oct 5, Draft 3 Nov 4); asked as the master-guide question. Drive copies not checked. Length 235k vs stated debut epic norm 120k to 150k (two confirmed sources only).
+
+### 2026-12-24 - Draft 3 Editing Instructions (Zac's order 2026-12-23)
+**Skill run:** fiction-editing rules (no prose written), fiction-alpha-feedback not used. New desk continuity-reader (spec created this job).
+**Result:** Zac's answered sheet copied to Shattered-Empire\. Every chapter read word for word in 11 sequential sections with a running ledger. 717 cards in the LOCKED card format, 15 author choices, answers_from_book.md (108 entries). Docx `D:\WKP Reports\Shattered Empire Draft 3\2026-12-23 - Shattered Empire Draft 3 Editing Instructions.docx`.
+**Locked:** read before you ask (Zac 2026-12-23); draft edit card format (Zac 2026-12-23).
+**Flags:** Ch 53 P88 twin ring and Ch 21 P56 Dain with the horses are on Zac's page though he ruled them out. Accord third member ruled Moradaer from the page. Drive copy not checked.

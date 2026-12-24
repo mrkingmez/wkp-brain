@@ -321,14 +321,15 @@ def _log_xls_card(season: int, week: int, source: str, path: Path, nfl_teams: li
 
     rows, refusals = [], []
     for card_game in _all_card_rows(card):
-        if card_game["pick"] not in ("favored", "underdog"):
+        no_pick = card_game["pick"] is None  # counts as a loss (Zac 2026-12-19)
+        if card_game["pick"] == "ambiguous":
             refusals.append(
                 f"SKIPPED {card_game['favored']} vs {card_game['underdog']}: "
-                f"pick state is '{card_game['pick']}' (zero or multiple filled cells), not logging a guess."
+                f"both sides are filled, not logging a guess."
             )
             continue
 
-        pick_team_text = card_game["pick_team"]
+        pick_team_text = card_game["pick_team"] or card_game["favored"]  # favored only locates the game
         nfl_match = team_match.match_nfl_team(pick_team_text, nfl_teams)
 
         if nfl_match:
@@ -355,9 +356,13 @@ def _log_xls_card(season: int, week: int, source: str, path: Path, nfl_teams: li
 
         if kickoff:
             kickoff_dt = datetime.fromisoformat(kickoff.replace("Z", "+00:00"))
-            if now >= kickoff_dt:
+            if now >= kickoff_dt and not no_pick:
                 refusals.append(f"REFUSED: {away_team}@{home_team} already kicked off ({kickoff})")
                 continue
+        if no_pick and not (kickoff and now >= kickoff_dt):
+            # not locked yet: he can still mark it, and this file is append-only
+            refusals.append(f"SKIPPED {away_team}@{home_team}: no pick marked yet")
+            continue
 
         rows.append({
             "logged_at": now.isoformat(),
@@ -365,7 +370,7 @@ def _log_xls_card(season: int, week: int, source: str, path: Path, nfl_teams: li
             "away_team": away_team, "home_team": home_team,
             "source": source,
             "pick_su": "",
-            "pick_ats": abbr,
+            "pick_ats": "NOPICK" if no_pick else abbr,
             "line_used": _game_line_used(card_game),
             "line_source": "monday_card",
             "confidence": "",

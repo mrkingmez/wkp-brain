@@ -169,13 +169,18 @@ def verify(p):
     return not _bad_fill(grid, n, None)
 
 
+LIST_FS = 13  # word list type size; a large print book raises it
+
+
 def draw(c, p, x, y, w, h, solution=False):
     d = p.data
     n = d["n"]
     words = d["words"]
     wl_cols = 3 if len(words) > 8 else 2
     rows_w = -(-len(words) // wl_cols)
-    wl_h = 0 if solution else rows_w * 19 + 30
+    lf = LIST_FS
+    lead = lf + 6
+    wl_h = 0 if solution else rows_w * lead + lf + 17
     gridsz = min(w, h - wl_h)
     cell = gridsz / n
     ox = x + (w - gridsz) / 2
@@ -201,13 +206,13 @@ def draw(c, p, x, y, w, h, solution=False):
             c.drawCentredString(ox + col * cell + cell / 2, oy + (n - 1 - r) * cell + cell / 2 - fs * 0.35, d["grid"][r][col])
     if solution:
         return
-    c.setFont(FONT_B, 13)
-    c.drawString(x, oy - 19, "Find these words:")
-    c.setFont(FONT, 13)
+    c.setFont(FONT_B, lf)
+    c.drawString(x, oy - lead, "Find these words:")
+    c.setFont(FONT, lf)
     colw = w / wl_cols
     for i, wd in enumerate(words):
         cc, rr = divmod(i, rows_w)
-        c.drawString(x + cc * colw, oy - 38 - rr * 19, wd)
+        c.drawString(x + cc * colw, oy - 2 * lead - rr * lead, wd)
 
 
 HOWTO = {
