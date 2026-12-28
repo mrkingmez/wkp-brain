@@ -1283,3 +1283,9 @@ Zac said yes to a free Voice Studio. Tested Kitten TTS Mini and Qwen3-TTS (both 
 **Recommendation:** A. Plan: D:\WKP Reports\PAWS Desk Assistant\2026-12-23 - Desk Assistant Plan.docx
 
 - 2026-12-23 (kdp-director): Still Waters built. AI disclosure answer recorded for upload: Yes; text some sections, little editing, Claude; images cover and interior, Z-Image-Turbo; translations No. Spine text left off (84 pages, about 5.8 pt). Upload sheet applies KDP-2026-12-17-01 option A (untick UK) and $9.99 as proposals; both stay OPEN for Zac.
+
+## [WWD-2026-12-27-01] 2026-12-27 | Nightly rollup (jarvis) | Pre-show countdown video: breakdown not yet supplied
+**Blocked:** TASKS.md row (WWD / FrostCast) has carried "Pre-show countdown video | Blocked on Zac | Zac is finding the breakdown himself" with no date attached and no update seen in the last 15 commits (most recent: 2026-12-25 weekly numbers pull). This is Zac's own task (he said he'd find the breakdown himself), not a choice between options an agent can resolve, and no venture CLAUDE.md or memory file gives a breakdown to work from. Logging only because the Escalation rule calls for any Blocked row to be on record here; no action is being requested of Zac that he has not already taken on himself.
+**Options:** None — nothing for an agent to decide. A. Zac supplies the breakdown when he has it. B. Row stays Blocked with no deadline, as he set it.
+**Recommendation:** No action needed from this rollup. Leave as Zac's own open item; flag again only if it starts blocking the award show, memorial or highlight video builds it's meant to sit ahead of.
+**Status:** OPEN (Zac, no deadline set)
