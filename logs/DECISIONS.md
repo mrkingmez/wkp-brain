@@ -1304,3 +1304,19 @@ Zac said yes to a free Voice Studio. Tested Kitten TTS Mini and Qwen3-TTS (both 
 **Options:** A. Zac (or chief-of-staff, in a normal session) updates the "WKP Nightly Rollup" scheduled task's stored prompt via update_trigger to match current CLAUDE.md venture status, so future rollups don't have to silently override it. B. Leave it — each future rollup keeps resolving the conflict in CLAUDE.md's favor on its own, as this one did.
 **Recommendation:** A. A stored prompt that contradicts the file it's supposed to defer to is a standing honesty risk if a future run follows the stale prompt instead of checking CLAUDE.md.
 **Status:** OPEN (Zac or chief-of-staff — needs update_trigger, which this session cannot call)
+
+---
+
+## [WWD-2027-01-01-01] 2027-01-01 | WWD Quarterly Release Calendar (scheduled routine) | Q1 2027 new TV shows: classify each for coverage level
+
+**Blocked:** Quarterly release-calendar run for Jan-Mar 2027 (WWD lane: MCU, DCU, sci-fi, fantasy, horror). 10 movies added to the WWD calendar (thewinterwolfsden@gmail.com) as Theatrical Release events, dates cross-checked against trade coverage (Variety, TheWrap, Deadline-adjacent outlets) where possible: Pendulum (horror, Jan 1), Children of Blood and Bone (fantasy, Jan 15 — one outlet ties it to March 26 instead, Jan 15 is the studio-confirmed date), Visitation (horror, Jan 29), Karōshi (sci-fi, Feb 5), Remain (Feb 5 — GENRE FLAG: Shyamalan/Sparks supernatural romance-thriller, Fangoria calls it horror-adjacent, Box Office Mojo files it as drama/fantasy/romance, added as fantasy/supernatural), Narnia: The Magician's Nephew (fantasy, Feb 12 theatrical, Netflix streaming April 2), The Exorcist: Martyrs (horror, March 12), Sonic the Hedgehog 4 (sci-fi/action, March 19 — BORDERLINE, flagging since it's more video-game action than core nerd-verse), Wolf Cre3k f.k.a. Wolf Creek: Legacy (horror, March 19, same day as Sonic — real head-to-head), Godzilla x Kong: Supernova (sci-fi/kaiju, March 26).
+Four new-season TV premieres added as Episode 1 / full-drop events per Step 3 (immediate, no wait): Your Friendly Neighborhood Spider-Man S2 (Disney+, MCU animated, Jan 13), 3 Body Problem S2 (Netflix sci-fi, full 6-episode drop Jan 14), Ahsoka S2 (Disney+, Star Wars/sci-fi, Jan 20), Neuromancer (Apple TV, new series, sci-fi cyberpunk, Jan 22).
+Found but NOT calendared because no real date exists yet (would be fabricating): Daredevil: Born Again S3 (Disney+, "expected March 2027" per two outlets, no confirmed day) — will add once a real date surfaces. Also passed over as untitled/unconfirmed placeholder listings with no real title to calendar: an untitled Shudder horror film (Jan 8, limited), an untitled Neon horror film (Feb 19), an untitled Cineverse horror franchise event film (March 5).
+Backfill check (Step 5): grepped this file and `_archive/` for any prior quarter's version of this exact routine (Q4 2026, Oct-Dec) — found none. The Q4 2026 run referenced in this routine's own instructions was done by hand in a prior session, not logged here in this classify-and-wait format, so there is nothing DECIDED to backfill episode-by-episode events from, and nothing marked "no" to remove. This is effectively the first run of this routine in DECISIONS.md form.
+**Options for Zac on each of the 4 shows above** — '100% in' (every episode gets its own calendar event, added once he answers), 'whole season review' or 'give it a look' (Episode 1's date already on the calendar is enough, no further action), or 'no' (remove the Episode 1 event just added).
+1. Your Friendly Neighborhood Spider-Man S2 — ?
+2. 3 Body Problem S2 — ?
+3. Ahsoka S2 — ?
+4. Neuromancer — ?
+**Recommendation:** None — Zac's call on each, per his genre/franchise taste, not something an agent should guess.
+**Status:** OPEN
